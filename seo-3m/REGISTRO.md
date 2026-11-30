@@ -14,8 +14,8 @@ build-id verificado en equiposcontraincendio.com, HSTS y CSP presentes. Línea b
 
 | Estado | URLs |
 |---|---|
-| Migradas y verificadas en compilación | 129 (lote 1: 6 · lote 2: 13 · lote 3: 68 · Edomex · lote 5: 26 · lote 6: 15) |
-| Pendientes (indexables sin módulos) | 57 artículos |
+| Migradas y verificadas en compilación | 186 (lote 1: 6 · lote 2: 13 · lote 3: 68 · Edomex · lote 5: 26 · lote 6: 15 · lote 7: 57) |
+| Pendientes (indexables sin módulos) | 0 — el `postbuild` corre el gate en modo `--estricto` |
 | Archivos de categoría del blog (pendientes de decisión) | 8 |
 | Utilitarias indexables (privacidad, términos, cookies) | 3 — fuera del estándar, sin cambio de indexación |
 | noindex (paginación, archivos, 404, gracias) | 9 — excluidas |
@@ -164,6 +164,25 @@ artículos y categorías de producto, y añadir tres módulos los haría competi
 (a) darles una introducción editorial propia con su propio ángulo, o (b) `noindex,follow`
 (cambio de indexación: requiere autorización). El gate los cuenta aparte como «archivo».
 
+## Lote 7 (2026-11-30): 57 artículos del blog
+
+Redactados en paralelo por tres agentes con un brief común (evidencia: el campo `keywords` de
+cada artículo; lista de módulos ya ocupados por páginas comerciales para no competir) y un
+verificador en fuente (`check-art`). Solo se tocaron `seoModulos`, `seoDescription`, `title`
+(10 casos, siempre ≤ 70 por el esquema) y encabezados `##` existentes; ningún ancla enlazada.
+Revisión posterior: se corrigieron dos choques entre artículos («dron con cámara térmica»,
+«brigada contra incendio» usados como M3 en otros artículos) y tres módulos incompletos
+(«requisitos», «cuánto cuesta», «cuándo es obligatoria»). Muestra de descripciones contrastada
+con el cuerpo de cada artículo (1.50 m, 200 m², NOM-017-STPS-2024, doce requisitos: presentes).
+
+Casos a vigilar en Search Console (posible solapamiento informativo ↔ comercial):
+`programa-interno-proteccion-civil` (M1 «Programa Interno de Protección Civil») frente al trámite
+CDMX; `mantenimiento-recarga-extintores-nom` frente a mantenimiento y recarga; `constancia-dc-3-que-es`
+(«Qué es la constancia DC-3») frente a capacitación DC-3. Módulos telegráficos por el límite de 60:
+«Fórmula NOM-002», «Comparar proveedores», «Color y forma», «Visto bueno».
+
+60 títulos quedan entre 81 y 90 caracteres (aviso, dentro del techo).
+
 ## Decisiones (confirmadas por Frank el 2026-11-30)
 
 1. **Longitud del title — regla profesional.** El ejemplo de Frank era ilustrativo; el ajuste es
@@ -183,7 +202,6 @@ artículos y categorías de producto, y añadir tres módulos los haría competi
 
 ## Pendientes (lotes siguientes)
 
-- 57 artículos del blog sin módulos (lote 7).
 - Footer emite H2 («Teléfono y WhatsApp», «Oficinas», «Horario») en todas las páginas: no es del
   lote SEO-3M; documentado para revisar aparte.
 - `og:image:alt` usa el title completo de tres módulos: aceptable, revisar si se prefiere un alt
