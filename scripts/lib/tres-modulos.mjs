@@ -13,7 +13,12 @@
 // ============================================================================
 
 export const SEPARADOR = ' | '
-export const TITLE_SOFT_MAX = 70
+// Longitud profesional (2026-11-30): Google muestra ~60 car. del title, así que
+// «M1 | M2» debe caber entero en 60 (lo visible lleva la búsqueda principal y la
+// intención comercial); M3 puede quedar en la cola truncada. Techo total 90.
+export const VISIBLE_MAX = 60
+export const TITLE_MAX = 90
+export const TITLE_SOFT_MAX = 80
 export const DESC_MIN = 110
 export const DESC_MAX = 155
 
@@ -113,7 +118,10 @@ export function evaluar(html) {
   if (raices(m2).every((r) => r1.has(r))) errores.push('M2 no añade nada a M1 (módulo redundante)')
   if (raices(m3).every((r) => r12.has(r))) errores.push('M3 no añade nada a M1+M2 (módulo redundante)')
 
-  if (p.title.length > TITLE_SOFT_MAX) avisos.push(`title ${p.title.length} car. (>${TITLE_SOFT_MAX}: la SERP puede truncarlo)`)
+  const visible = `${m1}${SEPARADOR}${m2}`.length
+  if (visible > VISIBLE_MAX) errores.push(`«M1 | M2» mide ${visible} car. (>${VISIBLE_MAX}: la SERP no lo muestra entero; acorta M1 o M2)`)
+  if (p.title.length > TITLE_MAX) errores.push(`title ${p.title.length} car. (>${TITLE_MAX}: acorta M3)`)
+  else if (p.title.length > TITLE_SOFT_MAX) avisos.push(`title ${p.title.length} car. (>${TITLE_SOFT_MAX}: valora acortar M3)`)
   if (p.ogTitle && p.ogTitle !== p.title) errores.push('og:title distinto del <title>')
 
   if (!p.description) errores.push('sin meta description')

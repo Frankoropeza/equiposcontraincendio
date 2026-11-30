@@ -1,8 +1,8 @@
 export const TITLE_MAX = 60
 // Estándar SEO-3M (2026-11-30): un title «M1 | M2 | M3» no se recorta a 60;
 // conserva sus tres módulos completos. Solo se rechaza por encima de este techo
-// (audit-tres-modulos avisa desde los 70).
-export const TITLE_3M_MAX = 100
+// (audit-tres-modulos exige además «M1 | M2» ≤ 60).
+export const TITLE_3M_MAX = 90
 export const SEPARADOR_3M = ' | '
 export function esTituloTresModulos(title) {
   const mods = String(title ?? '').split(SEPARADOR_3M)

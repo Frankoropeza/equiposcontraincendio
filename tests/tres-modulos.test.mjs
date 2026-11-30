@@ -3,7 +3,7 @@ import test from 'node:test'
 import { abreCon, cubre, evaluar, modulosDe } from '../scripts/lib/tres-modulos.mjs'
 
 const page = ({
-  title = 'Equipo contra incendio | Venta de equipos contra incendios | Equipo contra incendio en CDMX',
+  title = 'Equipo contra incendio | Venta de equipos contra incendios | Equipo en CDMX',
   description = 'Equipo contra incendio para comercios e industrias: catálogo de venta de equipos contra incendios con entrega y servicio de equipo contra incendio en CDMX.',
   h1 = '<h1>Equipo contra incendio <span>para empresas</span></h1>',
   h2 = '<h2>Venta de equipos contra incendios</h2><h2>Equipo contra incendio en CDMX y Edomex</h2>',
@@ -54,4 +54,10 @@ test('detecta módulos redundantes', () => {
 
 test('«Ciudad de México» equivale a «CDMX»', () => {
   assert.ok(abreCon('Equipo contra incendio en Ciudad de México', 'equipo contra incendio en CDMX'))
+})
+
+test('«M1 | M2» debe caber en los 60 car. visibles y el total en 90', () => {
+  const largo = evaluar(page({ title: 'Equipo contra incendio para empresas | Venta de equipos contra incendios | Equipo contra incendio en CDMX' }))
+  assert.ok(largo.errores.some((e) => e.startsWith('«M1 | M2» mide')))
+  assert.equal(evaluar(page()).estado, 'ok')
 })

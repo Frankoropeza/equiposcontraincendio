@@ -26,8 +26,8 @@ description y H1 actuales, errores y avisos).
 | `/` | portada | Venta de equipo contra incendio: extintores y sistemas | Equipo contra incendio · Venta de equipos contra incendios · Equipo certificado NOM | 83 | Ahrefs MX 2026-09-11: «equipo contra incendio» 350/mes. M2/M3 = KEYWORDS ya elegidas por Frank; M3 no cabía con el tope de 60. |
 | `/productos/extintores/` | categoría | Extintores contra incendio: venta y recarga \| CDMX, México | Extintores · Venta de extintores · Extintores para empresas | 59 | Ahrefs MX: «extintores» 8.4k, «venta de extintores» 250. M3 = hipótesis. |
 | `/productos/extintor-pqs/` | ficha | Extintores PQS ABC de 1 a 70 kg \| Cotización en CDMX | Extintor PQS · Venta de extintores PQS ABC · Extintor PQS de 1 a 70 kg | 69 | Hipótesis. Capacidades 1–70 kg = variantes reales del archivo. |
-| `/servicios/mantenimiento/recarga-de-extintores/` | servicio | Recarga y mantenimiento de extintores en CDMX y Edomex | Recarga de extintores · Costo de recarga de extintor · Recarga de extintores en CDMX | 84 | Hipótesis. Sin cifras de precio: la página explica qué define el costo. |
-| `/cobertura/cdmx/` | geográfica | Extintores y equipo contra incendio en CDMX \| 16 alcaldías | Equipo contra incendio en CDMX · Extintores en CDMX · Servicio en las 16 alcaldías | 82 | Hipótesis. Cobertura respaldada por `areaServed` y las 16 alcaldías del archivo. |
+| `/servicios/mantenimiento/recarga-de-extintores/` | servicio | Recarga y mantenimiento de extintores en CDMX y Edomex | Recarga de extintores · Costo de recarga de extintor · Recarga en CDMX | 71 | Hipótesis. Sin cifras de precio: la página explica qué define el costo. |
+| `/cobertura/cdmx/` | geográfica | Extintores y equipo contra incendio en CDMX \| 16 alcaldías | Equipo contra incendio en CDMX · Extintores en CDMX · Servicio en 16 alcaldías | 78 | Hipótesis. Cobertura respaldada por `areaServed` y las 16 alcaldías del archivo. |
 | `/blog/tipos-de-extintores/` | artículo | Tipos de extintores: qué tipo de extintor usar en cada fuego | Tipos de extintores · Tipos de extintores y su uso · Extintor por clase de fuego | 80 | Hipótesis; variantes tomadas del campo `keywords` del artículo. |
 
 Sin datos de Search Console en esta sesión: ninguna asignación trae volumen ni posición
@@ -52,22 +52,22 @@ inventados. Las marcadas «hipótesis» deben contrastarse con GSC antes de esca
   alcaldías de …» (data-driven; en Edomex dice «Servicio en los 12 municipios de …»).
 - **Artículo:** H2 «Tipos de extintores y su uso según la clase de fuego» (M2).
 
-## Decisiones y tensiones
+## Decisiones (confirmadas por Frank el 2026-11-30)
 
-1. **Longitud del title.** El gate anterior (`audit-meta`) rechazaba títulos >60. Con tres módulos
-   completos salen 59–84 car. Solución aplicada: un title de exactamente tres módulos queda exento
-   del tope de 60 (techo duro 100, aviso desde 70) y **nunca se recorta**; el resto de títulos sigue
-   con el tope de 60. Consecuencia: en la SERP M3 puede verse truncado; sigue contando para
-   relevancia. `buildKeywordTitle()` (que descartaba M3) ya no se usa en la portada.
-2. **«en México».** El sitio declara cobertura CDMX y Edomex (`areaServed`). No se usó «en México»
-   como módulo; se retiró de un H2 de recarga. Si hay venta con envío nacional, confirmar y
-   se puede asignar a la portada.
-3. **Canibalización.** Una URL por intención: «equipo contra incendio en CDMX» → `/cobertura/cdmx/`
+1. **Longitud del title — regla profesional.** El ejemplo de Frank era ilustrativo; el ajuste es
+   nuestro. Regla del gate: «M1 | M2» cabe entero en los 60 car. que muestra Google (lo visible
+   lleva la búsqueda principal y la intención comercial), el title completo ≤ 90 (error) y aviso
+   desde 80 para valorar acortar M3. Nunca se recorta ni se descarta un módulo.
+   `audit-meta` exime de su tope de 60 solo a los títulos de exactamente tres módulos.
+   La portada queda en 83 a propósito: M1 | M2 visibles completos (58 car.) y M3 es el claim
+   confirmado «equipo certificado NOM».
+2. **Geolocalización: depende del sitio.** «En México» era un ejemplo. Cada sitio usa la cobertura
+   que declara (`SITE.business.areaServed`); aquí CDMX y Edomex. Nada de «en México» en este sitio.
+3. **«Equipo certificado NOM» aplica a todo el catálogo.** Se retiró el matiz «cuando el
+   fabricante la emite» del copy de la portada.
+4. **Canibalización.** Una URL por intención: «equipo contra incendio en CDMX» → `/cobertura/cdmx/`
    (no la portada); «tipos de extintores» → artículo (no la categoría); «mantenimiento de
    extintores» → `/servicios/mantenimiento/` (no la página de recarga).
-4. **«Equipo certificado NOM»** (M3 portada) estaba ya en KEYWORDS y en el copy; la nota del sitio
-   dice que la certificación se entrega «cuando el fabricante la emite». Confirmar con Frank que
-   el claim aplica a todo el catálogo o matizarlo.
 
 ## Pendientes (lotes siguientes)
 

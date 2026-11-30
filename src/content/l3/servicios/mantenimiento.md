@@ -390,9 +390,9 @@ detalleAparte:
   seo:
     # SEO-3M 2026-11-30: «mantenimiento de extintores» es de la madre
     # (/servicios/mantenimiento/); esta URL se queda con recarga, costo y CDMX.
-    modulos: ["recarga de extintores", "costo de recarga de extintor", "recarga de extintores en CDMX"]
+    modulos: ["recarga de extintores", "costo de recarga de extintor", "recarga en CDMX"]
     title: Recarga y mantenimiento de extintores en CDMX y Edomex
-    description: "Recarga de extintores PQS, CO₂, clase K y agente limpio: qué define el costo de recarga de extintor y cómo pedir la recarga de extintores en CDMX."
+    description: "Recarga de extintores PQS, CO₂, clase K y agente limpio: qué define el costo de recarga de extintor y cómo pedir el servicio de recarga en CDMX."
   hero:
     badge: Servicio de recarga · agente por agente
     title: Recarga de extintores y mantenimiento
@@ -403,7 +403,7 @@ detalleAparte:
       - Recargar no es lo mismo que dar mantenimiento. La recarga repone el agente extintor; el mantenimiento abre el extintor, revisa el cilindro por dentro, cambia lo desgastado y comprueba que no tenga fugas. La NOM-154-SCFI-2005 fija ese procedimiento; la NOM-002-STPS-2010 es la que obliga a realizar el mantenimiento al menos una vez al año y a recargar el extintor después de usarlo.
   cobertura:
     eyebrow: Cobertura del servicio
-    title: Recarga de extintores en CDMX y Estado de México
+    title: Servicio de recarga de extintores en CDMX y Estado de México
     desc: Coordinamos día y hora del servicio en tu inmueble, en las 16 alcaldías y en la zona conurbada.
     body:
       - "Para cotizar la recarga de extintores en CDMX nos basta el tipo de agente, la capacidad en kilogramos y la cantidad de equipos. Con eso te decimos qué corresponde a cada extintor —recarga, mantenimiento, prueba hidrostática o reemplazo— antes de agendar."

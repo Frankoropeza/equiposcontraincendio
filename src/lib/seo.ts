@@ -262,8 +262,9 @@ export function buildKeywordTitle(keywords: readonly string[]): string {
  */
 export type SeoModulos = readonly [string, string, string];
 
-/** Tope blando: por encima Google suele truncar el título en la SERP. */
-export const TITLE_3M_SOFT_MAX = 70;
+/** «M1 | M2» cabe entero en lo visible de la SERP (~60); el title completo ≤ 90. */
+export const TITLE_3M_VISIBLE_MAX = 60;
+export const TITLE_3M_MAX = 90;
 
 /** «M1 | M2 | M3» — primera letra de cada módulo en mayúscula, sin marca, sin recorte. */
 export function tituloTresModulos(modulos: readonly string[]): string {
