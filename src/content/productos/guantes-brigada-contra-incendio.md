@@ -8,7 +8,8 @@ image: /images/productos/guantes-brigada-contra-incendio.avif
 price: "Cotizar"
 order: 21
 seoTitle: "Guantes para bombero | Protección estructural"
-seoDescription: "Guantes para bombero en CDMX y Estado de México: compara material, puño, longitud y tallas para cotizar según el riesgo específico de tu inmueble."
+seoModulos: ["guantes para bombero", "venta de guantes para bombero", "guante estructural"]
+seoDescription: "Guantes para bombero para brigada contra incendio: venta de guantes para bombero según riesgo y función, incluido el guante estructural de carnaza."
 relatedProducts: ["casco-brigada-contra-incendio"]
 relatedServices: ["diagnostico-de-riesgo", "capacitacion-dc3"]
 faqs:
@@ -82,13 +83,13 @@ ficha:
       value: "Fabricante cuando no exista NOM, NMX o Estándar Técnico"
     - label: "Reemplazo"
       value: "Daño, desgaste, vida útil o evento que indique NOM-017"
-  showcaseTitle: "Guantes por tarea"
-  showcaseAccent: "de la brigada"
+  showcaseTitle: "Guante estructural:"
+  showcaseAccent: "guantes por tarea de la brigada"
   showcaseDesc: "Configuraciones para contrastar con la tarea, el área de riesgo y las condiciones de no uso."
   faqAccent: "sobre guantes para brigada"
   guia:
-    title: "Cómo elegir guantes"
-    titleAccent: "por riesgo y función"
+    title: "Venta de guantes para bombero:"
+    titleAccent: "cómo elegir guantes por riesgo y función"
     desc: "Relaciona cada tarea con el riesgo identificado antes de seleccionar el modelo y solicitar cotización."
 fichaHeads:
   vitrina:

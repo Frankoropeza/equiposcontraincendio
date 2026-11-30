@@ -9,7 +9,8 @@ price: "Cotizar"
 brand: "CONINC"
 order: 7
 seoTitle: "Gabinete contra incendio de sobreponer o empotrar"
-seoDescription: "Gabinetes contra incendio para hidrante y manguera de 1½ pulgadas de 15 o 30 m: de sobreponer, de empotrar y combinados con extintor, válvula y chiflón."
+seoModulos: ["gabinete contra incendio", "gabinete para manguera", "gabinete para hidrante"]
+seoDescription: "Gabinete contra incendio de sobreponer o de empotrar: gabinete para manguera de 15 o 30 m y gabinete para hidrante según tu muro. Cotiza en CDMX y Edomex."
 faqs:
   - question: "¿Qué es un gabinete contra incendio?"
     answer: "Es la caja metálica que aloja, junto a una toma de la red hidráulica o hidrante, la manguera de 1½ pulgadas, su válvula y el chiflón, y en algunos modelos también un extintor portátil. Su función es que el equipo esté protegido, señalizado y listo para usarse en segundos."
@@ -79,13 +80,13 @@ ficha:
       value: Sobreponer o empotrable
     - label: Complemento
       value: Extintor portátil en modelo combinado
-  showcaseTitle: Datos clave del gabinete
-  showcaseAccent: para manguera contra incendio de 15 o 30 m
+  showcaseTitle: "Gabinete para hidrante:"
+  showcaseAccent: "datos clave del gabinete para manguera contra incendio de 15 o 30 m"
   showcaseDesc: Montaje, medidas, equipo que aloja y revisión del conjunto.
   faqAccent: sobre gabinetes contra incendio
   guia:
-    title: Cómo elegir tu gabinete
-    titleAccent: de sobreponer, de empotrar o con extintor
+    title: "Gabinete para manguera:"
+    titleAccent: "cómo elegir tu gabinete de sobreponer, de empotrar o con extintor"
     desc: Revisa recorrido, montaje y red hidráulica para pedir el gabinete que funcione en tu inmueble.
 fichaHeads:
   vitrina:

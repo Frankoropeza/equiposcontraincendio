@@ -9,7 +9,8 @@ price: "Cotizar"
 brand: "CONINC"
 order: 38
 seoTitle: "Detector de monóxido de carbono CO"
-seoDescription: "Detector de monóxido de carbono para estacionamiento cerrado y cuarto de calderas, fijo o portátil, con control de ventilación. CDMX y Edomex."
+seoModulos: ["detector de monóxido de carbono", "venta de detectores de CO", "CO en estacionamientos"]
+seoDescription: "Detector de monóxido de carbono para estacionamiento y caldera: venta de detectores de CO fijos para medir CO en estacionamientos y calderas."
 faqs:
   - question: "¿Un detector de CO detecta incendios?"
     answer: "No, y confundirlos es peligroso. El detector de monóxido de carbono vigila un gas tóxico producido por combustión incompleta, que puede acumularse sin que haya ningún incendio. El detector de humo vigila el producto de un fuego. Son equipos distintos, para riesgos distintos, y un inmueble puede necesitar los dos."
@@ -84,13 +85,13 @@ ficha:
       value: Estacionamiento y caldera
     - label: Ojo
       value: El sensor se agota solo
-  showcaseTitle: Datos clave
-  showcaseAccent: del detector de CO
+  showcaseTitle: "CO en estacionamientos:"
+  showcaseAccent: "datos clave del detector de CO"
   showcaseDesc: Fijo, direccionable, control de ventilación, portátil y calibración.
   faqAccent: sobre detectores de monóxido
   guia:
-    title: Qué vigila un
-    titleAccent: detector de CO
+    title: "Venta de detectores de CO:"
+    titleAccent: "qué vigila un detector de CO"
     desc: Por qué no es de incendio, dónde se instala y por qué el sensor caduca.
 fichaHeads:
   vitrina:

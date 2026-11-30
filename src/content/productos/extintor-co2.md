@@ -8,7 +8,8 @@ image: /images/productos/extintor-co2-dioxido-de-carbono.avif
 price: "Cotizar"
 order: 2
 seoTitle: "Extintor CO2 tipo BC: capacidades y venta en CDMX"
-seoDescription: "Extintor de CO2 (dióxido de carbono): no conduce electricidad ni deja residuo. Portátiles y sobre ruedas para fuegos B y C. Cotiza en CDMX y Edomex."
+seoModulos: ["extintor CO2", "venta de extintores de CO2", "extintor de 5 a 100 lb"]
+seoDescription: "Extintor CO2 de dióxido de carbono tipo BC para riesgo eléctrico: venta de extintores de CO2 y el extintor de 5 a 100 lb que va en tu área. CDMX y Edomex."
 variantes:
   - nombre: "Extintor CO2 de 2.27 kg (5 lb)"
     badge: "Compacto"
@@ -100,13 +101,13 @@ ficha:
       value: Portátiles y sobre ruedas
     - label: Documentación
       value: Ficha e instrucciones del modelo
-  showcaseTitle: Datos clave
-  showcaseAccent: de los extintores de dióxido de carbono
+  showcaseTitle: "Extintor de 5 a 100 lb:"
+  showcaseAccent: "datos clave de los extintores de dióxido de carbono"
   showcaseDesc: Compara carga de agente y formato; consulta el peso total en la ficha del modelo.
   faqAccent: sobre extintores de CO2
   guia:
-    title: Cómo elegir tu extintor de CO2
-    titleAccent: para riesgos B y C
+    title: "Venta de extintores de CO2:"
+    titleAccent: "cómo elegir tu extintor de CO2 para riesgos B y C"
     desc: Revisa clasificación, condiciones del lugar y manejo antes de seleccionar una capacidad.
 fichaHeads:
   vitrina:

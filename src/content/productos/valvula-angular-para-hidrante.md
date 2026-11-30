@@ -9,7 +9,8 @@ price: "Cotizar"
 brand: "CONINC"
 order: 24
 seoTitle: "Válvula angular de bronce para hidrante"
-seoDescription: "Válvula angular de bronce de 1½ y 2½ pulgadas para gabinete e hidrante, con tapa y cadena. Venta, cambio y revisión en CDMX y Edomex."
+seoModulos: ["válvula angular para hidrante", "válvula de bronce", "válvula de 1½ y 2½"]
+seoDescription: "Válvula angular para hidrante y gabinete: válvula de bronce con tapa y cadena, en válvula de 1½ y 2½ pulgadas. Cotiza en CDMX y Edomex."
 faqs:
   - question: "¿Qué es la válvula angular de un gabinete?"
     answer: "Es la llave que abre el paso del agua de la red a la manguera. Se llama angular porque gira el flujo 90 grados: entra por la tubería vertical del montante y sale hacia el frente, que es donde se conecta la manguera. Es la pieza que se opera en la emergencia, así que su estado importa tanto como el de la manguera."
@@ -84,13 +85,13 @@ ficha:
       value: Globo o compuerta
     - label: Detalle clave
       value: Tapa con cadena
-  showcaseTitle: Datos clave
-  showcaseAccent: de la válvula angular
+  showcaseTitle: "Válvula de 1½ y 2½:"
+  showcaseAccent: "datos clave de la válvula angular"
   showcaseDesc: Medidas, mecanismos, tapa con cadena y rehabilitación.
   faqAccent: sobre válvulas angulares
   guia:
-    title: Qué mirar en una
-    titleAccent: válvula de toma
+    title: "Válvula de bronce:"
+    titleAccent: "qué mirar en una válvula de toma"
     desc: Medida por clase de toma, mecanismo, estado del asiento y la rosca.
 fichaHeads:
   vitrina:

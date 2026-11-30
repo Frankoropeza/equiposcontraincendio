@@ -8,7 +8,8 @@ image: /images/productos/etiqueta-collarin-mantenimiento-extintor.avif
 conversionMode: service
 order: 15
 seoTitle: "Etiqueta y collarín de mantenimiento de extintor"
-seoDescription: "Qué documentan la etiqueta y el collarín de un extintor y por qué deben corresponder al mantenimiento efectivamente realizado por el taller."
+seoModulos: ["etiqueta y collarín de extintor", "etiqueta de mantenimiento", "collarín NOM-154"]
+seoDescription: "Etiqueta y collarín de extintor: la etiqueta de mantenimiento y el collarín NOM-154 se colocan en el servicio, como evidencia del trabajo realizado."
 faqs:
   - question: "¿Puedo comprar una etiqueta o un collarín por separado?"
     answer: "No se entregan como evidencia suelta. Deben corresponder al servicio efectivamente realizado y a la información del taller responsable."
@@ -28,8 +29,8 @@ variantes:
     waText: "Hola, necesito mantenimiento y revisar el collarín de servicio de mi extintor"
 ficha:
   heroBadge: Evidencia del servicio · No se vende suelta
-  heroTitle: Etiqueta y collarín
-  heroAccent: de mantenimiento
+  heroTitle: "Etiqueta y collarín de extintor"
+  heroAccent: "del servicio de mantenimiento"
   descRight:
     - Conoce qué función documental cumple cada elemento y por qué debe corresponder a un servicio real.
     - Si falta, está ilegible o genera dudas, solicita revisión del extintor en lugar de pedir una etiqueta por separado.
@@ -41,13 +42,13 @@ ficha:
       value: El taller responsable
     - label: Si falta evidencia
       value: Solicitar revisión
-  showcaseTitle: Evidencia vinculada
-  showcaseAccent: al trabajo realizado
+  showcaseTitle: "Collarín NOM-154:"
+  showcaseAccent: "evidencia vinculada al trabajo realizado"
   showcaseDesc: Identificación del servicio, responsable y condición visible.
   faqAccent: sobre etiqueta y collarín
   guia:
-    title: Cómo revisar
-    titleAccent: la evidencia visible
+    title: "Etiqueta de mantenimiento:"
+    titleAccent: "cómo revisar la evidencia visible"
     desc: Verifica legibilidad, correspondencia y estado del extintor.
 fichaHeads:
   vitrina:

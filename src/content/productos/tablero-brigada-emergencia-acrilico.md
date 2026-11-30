@@ -8,7 +8,8 @@ image: /images/productos/tablero-brigada-emergencia-acrilico.avif
 price: "Cotizar"
 order: 16
 seoTitle: "Tablero acrílico para brigada de emergencia"
-seoDescription: "Tablero acrílico para organizar información visible de la brigada de emergencia. Contenido, formato, cantidad y montaje se definen por proyecto."
+seoModulos: ["tablero acrílico para brigada", "tablero de emergencia", "información de brigada"]
+seoDescription: "Tablero acrílico para brigada de emergencia: tablero de emergencia con la información de brigada a la vista del personal. Cotiza en CDMX y Edomex."
 faqs:
   - question: "¿Qué información incluye el tablero?"
     answer: "No publicamos un paquete universal. La organización debe definir qué información necesita mostrar y compartir los archivos aprobados antes de producir el tablero."
@@ -38,13 +39,13 @@ ficha:
       value: Proporcionado y aprobado por el cliente
     - label: Montaje
       value: A confirmar según ubicación
-  showcaseTitle: Datos para definir
-  showcaseAccent: el tablero
+  showcaseTitle: "Información de brigada:"
+  showcaseAccent: "datos para definir el tablero"
   showcaseDesc: Contenido, dimensiones, cantidad y punto de montaje.
   faqAccent: sobre tableros de brigada
   guia:
-    title: Cómo preparar
-    titleAccent: la cotización
+    title: "Tablero de emergencia:"
+    titleAccent: "cómo preparar la cotización"
     desc: Reúne archivos, medidas y fotografías del punto de montaje.
 fichaHeads:
   vitrina:

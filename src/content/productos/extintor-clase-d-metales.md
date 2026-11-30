@@ -8,7 +8,8 @@ image: /images/productos/extintor-clase-d-metales.avif
 price: "Cotizar"
 order: 49
 seoTitle: "Extintor clase D para fuegos de metales"
-seoDescription: "Extintor clase D para magnesio, aluminio en viruta y titanio, con aplicador de baja velocidad. Venta en CDMX y Edomex."
+seoModulos: ["extintor clase D", "venta de extintores clase D", "extintor para metales"]
+seoDescription: "Extintor clase D para fuegos de metales combustibles: venta de extintores clase D de 13 kg o 30 lb, el extintor para metales que pide la metalmecánica."
 faqs:
   - question: "¿Qué es un fuego clase D?"
     answer: "El de metales combustibles: magnesio, aluminio y titanio en forma de viruta o polvo, sodio, potasio y litio metálico. Arden a temperaturas muy altas y reaccionan con el agua, así que ningún agente común sirve. Es la clase que más se ignora en los inventarios de extintores, y la que menos perdona equivocarse."
@@ -71,13 +72,13 @@ ficha:
       value: De baja velocidad
     - label: Verificar
       value: Compatibilidad con tu metal
-  showcaseTitle: Datos clave
-  showcaseAccent: del clase D
+  showcaseTitle: "Extintor para metales:"
+  showcaseAccent: "datos clave del clase D"
   showcaseDesc: Presentaciones portátiles de 13 kg y 30 lb.
   faqAccent: sobre extintores clase D
   guia:
-    title: Cuándo necesitas un
-    titleAccent: extintor clase D
+    title: "Venta de extintores clase D:"
+    titleAccent: "cuándo necesitas un extintor clase D"
     desc: Qué metales lo piden, por qué el agua empeora y qué verificar antes de comprar.
 fichaHeads:
   vitrina:

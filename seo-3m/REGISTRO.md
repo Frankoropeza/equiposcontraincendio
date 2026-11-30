@@ -11,8 +11,8 @@ Rama `seo/tres-modulos` (desde `origin/main` 5e5abbe). **Sin publicar.**
 
 | Estado | URLs |
 |---|---|
-| Migradas y verificadas en compilación | 19 (lote 1: 6 · lote 2: 13) |
-| Pendientes (indexables sin módulos) | 175 |
+| Migradas y verificadas en compilación | 87 (lote 1: 6 · lote 2: 13 · lote 3: 68) |
+| Pendientes (indexables sin módulos) | 107 |
 | Utilitarias indexables (privacidad, términos, cookies) | 3 — fuera del estándar, sin cambio de indexación |
 | noindex (paginación, archivos, 404, gracias) | 9 — excluidas |
 
@@ -59,10 +59,10 @@ módulo se reescribe para desarrollar M2/M3 (no se añadieron secciones vacías)
 
 | URL | M1 · M2 · M3 | Car. |
 |---|---|---|
-| `/productos/accesorios/` | Accesorios para extintor · Soporte para extintor · Gabinete para extintor | 73 |
-| `/productos/deteccion-alarmas/` | Alarma contra incendio · Detectores de humo · Panel de alarma contra incendio | 77 |
-| `/productos/equipo-bombero/` | Equipo para bomberos · Traje de bombero · EPP para brigada contra incendio | 74 |
-| `/productos/hidrantes-mangueras/` | Hidrantes contra incendio · Mangueras contra incendio · Gabinetes con manguera | 78 |
+| `/productos/accesorios/` | Accesorios para extintor · Soportes para extintor · Gabinetes para extintor | 75 |
+| `/productos/deteccion-alarmas/` | *(ajustada en lote 3, ver abajo)* | 86 |
+| `/productos/equipo-bombero/` | *(ajustada en lote 3, ver abajo)* | 68 |
+| `/productos/hidrantes-mangueras/` | *(ajustada en lote 3, ver abajo)* | 80 |
 | `/productos/senalizacion/` | Señales de protección civil · Señales de evacuación · Señalización NOM-003-SSPC | 79 |
 | `/productos/supresion-fija/` | Sistemas fijos contra incendio · Sistemas de supresión · Sistemas fijos en CDMX | 79 |
 | `/servicios/capacitacion-dc3/` | Capacitación de brigada contra incendios · Constancia DC-3 · Curso de extintores | 80 |
@@ -79,6 +79,33 @@ hace falta, geo; «riesgo ordinario o alto» queda para `/herramientas/riesgo-de
 «bitácora de extintores» para la plantilla. Todas las asignaciones son hipótesis sin GSC.
 ⚠︎ 82 car.: pasa del aviso de 80, dentro del techo de 90; no hay M3 más corto sin perder
 la frase completa.
+
+## Lote 3 (2026-11-30): 68 fichas de producto
+
+Módulos por ficha en `seoModulos` (frontmatter); matriz completa en el CSV. Patrón:
+M1 = producto en singular con su modificador (lo que dice el H1); M2 = intención comercial
+(«venta de …») o el término alterno real (CO2 sobre ruedas, sustituto del Novec 1230);
+M3 = especificidad respaldada por las variantes del archivo (capacidades, medidas, aplicación).
+El H2 de la ficha técnica y el de la guía de compra se reescriben para abrir con M3 y M2
+(se conserva su texto anterior como acento). H1 reescrito solo donde no lideraba con M1
+(fotoeléctrico, etiqueta y collarín, gabinete para extintor, panel de voz, pitón, racores,
+pin de seguridad, FK-5-1-12, FM-200).
+
+Etiqueta y collarín, refacciones y pin/sello no se venden sueltos (se colocan en el servicio):
+sus módulos no llevan «venta».
+
+**Criterio categoría ↔ ficha** (para no competir): la categoría toma la familia en plural y la
+ficha el singular con modificador. Por eso se ajustaron tres categorías del lote 2:
+- `/productos/deteccion-alarmas/`: Alarma contra incendio · Sistema de detección de humo ·
+  Alarma contra incendio en CDMX (86 car.). «Detectores de humo» y «panel de alarma» son de sus fichas.
+- `/productos/equipo-bombero/`: Equipo para bomberos · Venta de equipo de bombero · EPP para
+  brigada (68). «Trajes para bomberos» es de su ficha.
+- `/productos/hidrantes-mangueras/`: Hidrantes contra incendio · Mangueras contra incendio ·
+  Red de hidrantes NTC 2024 (80). «Gabinete contra incendio» es de su ficha.
+- `/productos/accesorios/`: soportes y gabinetes en plural; las fichas en singular.
+
+El gate rechazó dos módulos redundantes (detección por aspiración, sirena estroboscópica) y
+se corrigieron. 14 títulos quedan entre 81 y 90 car. (aviso, dentro del techo).
 
 ## Decisiones (confirmadas por Frank el 2026-11-30)
 
@@ -99,9 +126,9 @@ la frase completa.
 
 ## Pendientes (lotes siguientes)
 
-- 175 URLs indexables sin módulos: 68 fichas de producto, 57 artículos, 26 trámites/giros,
-  4 herramientas, 4 plantillas, 8 archivos de categoría del blog, cobertura Edomex, índices y
-  páginas institucionales. Orden: fichas → Edomex → trámites/giros → artículos → índices.
+- 107 URLs indexables sin módulos: 57 artículos, 26 trámites/giros, 4 herramientas,
+  4 plantillas, 8 archivos de categoría del blog, cobertura Edomex, índices y páginas
+  institucionales. Orden: Edomex → trámites/giros → artículos → herramientas/plantillas → índices.
 - Footer emite H2 («Teléfono y WhatsApp», «Oficinas», «Horario») en todas las páginas: no es del
   lote SEO-3M; documentado para revisar aparte.
 - `og:image:alt` usa el title completo de tres módulos: aceptable, revisar si se prefiere un alt

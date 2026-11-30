@@ -9,7 +9,8 @@ price: "Cotizar"
 brand: "CONINC"
 order: 17
 seoTitle: "Bomba contra incendio NFPA 20: venta e instalación"
-seoDescription: "Bomba contra incendio para hidrantes y rociadores: carcasa partida, turbina vertical, motor eléctrico o diésel y tablero listado. CDMX y Edomex."
+seoModulos: ["bomba contra incendio", "venta de bombas contra incendio", "bomba contra incendio NFPA 20"]
+seoDescription: "Bomba contra incendio para hidrantes y rociadores: venta de bombas contra incendio e instalación de la bomba contra incendio NFPA 20 en CDMX y Edomex."
 faqs:
   - question: "¿Para qué sirve una bomba contra incendio?"
     answer: "Para darle a la red de hidrantes y rociadores el caudal y la presión que el cálculo hidráulico exige, que casi nunca son los que tiene la toma municipal. Sin bomba, un sistema de rociadores bien diseñado puede no descargar lo que necesita en el punto más desfavorable del inmueble."
@@ -87,13 +88,13 @@ ficha:
       value: Listado para contra incendio
     - label: Prueba
       value: Arranque periódico y caudal anual
-  showcaseTitle: Datos clave
-  showcaseAccent: del equipo de bombeo
+  showcaseTitle: "Bomba contra incendio NFPA 20:"
+  showcaseAccent: "datos clave del equipo de bombeo"
   showcaseDesc: Tipos de bomba, impulsor eléctrico o diésel, tablero y pruebas.
   faqAccent: sobre bombas contra incendio
   guia:
-    title: Cómo se selecciona una
-    titleAccent: bomba contra incendio
+    title: "Venta de bombas contra incendio:"
+    titleAccent: "cómo se selecciona una bomba contra incendio"
     desc: Dónde está el agua, qué caudal pide el sistema y qué pruebas exige después.
 fichaHeads:
   vitrina:

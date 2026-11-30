@@ -8,7 +8,8 @@ image: /images/productos/extintor-espuma-afff-portatil.avif
 price: "Cotizar"
 order: 43
 seoTitle: "Extintor de espuma AFFF para clase A y B"
-seoDescription: "Extintor de espuma AFFF de 6 y 9 litros y móviles sobre ruedas, para líquidos inflamables. Venta y recarga en CDMX y Edomex."
+seoModulos: ["extintor de espuma AFFF", "venta de extintores de espuma", "AFFF de 6 a 150 L"]
+seoDescription: "Extintor de espuma AFFF para líquidos inflamables: venta de extintores de espuma en presentaciones de AFFF de 6 a 150 L, con recarga en CDMX y Edomex."
 faqs:
   - question: "¿Para qué sirve un extintor de espuma?"
     answer: "Para fuegos clase A y B, y especialmente para líquidos inflamables. La espuma forma una capa sobre la superficie del líquido que lo sella: corta el oxígeno, enfría y evita que los vapores sigan saliendo. Esa película es lo que impide el reencendido, que es el problema real de un derrame ardiendo."
@@ -95,13 +96,13 @@ ficha:
       value: 6 y 9 litros
     - label: Móviles
       value: 50 y 150 litros
-  showcaseTitle: Datos clave
-  showcaseAccent: del extintor de espuma
+  showcaseTitle: "AFFF de 6 a 150 L:"
+  showcaseAccent: "datos clave del extintor de espuma"
   showcaseDesc: Capacidades portátiles y móviles de espuma AFFF.
   faqAccent: sobre extintores de espuma
   guia:
-    title: Cuándo conviene un
-    titleAccent: extintor de espuma
+    title: "Venta de extintores de espuma:"
+    titleAccent: "cuándo conviene un extintor de espuma"
     desc: Qué resuelve frente al PQS, dónde no usarlo y qué capacidad te toca.
 fichaHeads:
   vitrina:

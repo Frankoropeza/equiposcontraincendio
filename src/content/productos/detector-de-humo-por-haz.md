@@ -9,7 +9,8 @@ price: "Cotizar"
 brand: "CONINC"
 order: 36
 seoTitle: "Detector de humo por haz proyectado"
-seoDescription: "Detector de humo por haz proyectado para nave, bodega, auditorio y atrio: reflectivo o motorizado, para techos altos. CDMX y Edomex."
+seoModulos: ["detector de humo por haz", "venta de detectores por haz", "detector para techos altos"]
+seoDescription: "Detector de humo por haz proyectado: venta de detectores por haz reflectivo o de alineación, el detector para techos altos donde no llega uno puntual."
 faqs:
   - question: "¿Cuándo hace falta un detector por haz?"
     answer: "Cuando el techo es tan alto que el humo pierde temperatura al subir y se estratifica antes de llegar al plafón, de modo que un detector puntual nunca se entera. Es el caso de naves industriales, bodegas de alto apilamiento, auditorios, templos y atrios de centro comercial."
@@ -84,13 +85,13 @@ ficha:
       value: Reflectivo o motorizado
     - label: Enemigo
       value: Polvo y desalineación
-  showcaseTitle: Datos clave
-  showcaseAccent: del detector por haz
+  showcaseTitle: "Detector para techos altos:"
+  showcaseAccent: "datos clave del detector por haz"
   showcaseDesc: Reflectivo, motorizado, largo alcance, montaje y alineación.
   faqAccent: sobre detectores por haz
   guia:
-    title: Cuándo hace falta un
-    titleAccent: detector por haz
+    title: "Venta de detectores por haz:"
+    titleAccent: "cuándo hace falta un detector por haz"
     desc: Qué problema resuelve, cuántos se necesitan y qué lo desalinea.
 fichaHeads:
   vitrina:

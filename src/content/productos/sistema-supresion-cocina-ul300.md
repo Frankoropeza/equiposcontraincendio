@@ -9,7 +9,8 @@ price: "Cotizar"
 brand: "CONINC"
 order: 13
 seoTitle: "Sistema de supresión para cocina UL 300 | Campana"
-seoDescription: "Sistema de supresión para campana de cocina con agente húmedo UL 300: tanques de 1.5 y 3 gal, boquillas por aparato, corte de gas e instalación en CDMX."
+seoModulos: ["sistema de supresión para cocina", "supresión UL 300", "campana de restaurante"]
+seoDescription: "Sistema de supresión para cocina comercial: supresión UL 300 con tanque de agente sobre la campana de restaurante. Cotiza en CDMX y Edomex."
 faqs:
   - question: "¿Qué es un sistema de supresión para cocina?"
     answer: "Es un sistema fijo instalado en la campana de extracción que descarga agente húmedo sobre los aparatos de cocción y dentro del ducto cuando se dispara. Funciona sin que nadie esté presente: la detección por eslabón fusible abre el cartucho de gas, el agente sale por las boquillas y al mismo tiempo se corta el gas o la energía de los aparatos."
@@ -103,13 +104,13 @@ ficha:
       value: Aparatos, plenum y ducto
     - label: "Servicio"
       value: Revisión cada seis meses
-  showcaseTitle: Datos clave
-  showcaseAccent: del sistema de cocina
+  showcaseTitle: "Campana de restaurante:"
+  showcaseAccent: "datos clave del sistema de cocina"
   showcaseDesc: Tamaños de tanque, boquillas por aparato, corte de gas y mantenimiento.
   faqAccent: sobre supresión en cocina
   guia:
-    title: Cómo se dimensiona un
-    titleAccent: sistema de cocina
+    title: "Supresión UL 300:"
+    titleAccent: "cómo se dimensiona un sistema de cocina"
     desc: Puntos de flujo, tamaño de tanque, aparatos que se protegen y qué pide el dictamen.
 fichaHeads:
   vitrina:

@@ -8,7 +8,8 @@ image: /images/productos/extintor-agente-limpio-site-de-servidores.avif
 price: "Cotizar"
 order: 5
 seoTitle: "Extintores de agente limpio: venta para sites"
-seoDescription: "Venta de extintores de agente limpio en capacidades portátiles para sites y equipo electrónico. Compara Halotron I y FE-36, y cotiza en CDMX y Edomex."
+seoModulos: ["extintor de agente limpio", "extintor para site", "agente limpio HFC"]
+seoDescription: "Extintor de agente limpio para equipo electrónico: extintor para site y equipo sensible con agente limpio HFC, Halotron I o FE-36, que no deja residuo."
 variantes:
   - nombre: "Extintor de agente limpio Halotron I de 1.1 kg (2.5 lb)"
     desc: "Presentación portátil de 1.1 kg (2.5 lb). Solicita la ficha del fabricante para confirmar clasificación, peso total y dimensiones. La capacidad de agente no permite determinar la protección de una sala completa."
@@ -98,13 +99,13 @@ ficha:
       value: Por confirmar en cotización
     - label: Documentación
       value: Ficha técnica e instrucciones del equipo
-  showcaseTitle: "Halotron I y FE-36 (HFC):"
-  showcaseAccent: datos clave y kilogramos
+  showcaseTitle: "Agente limpio HFC:"
+  showcaseAccent: "halotron I y FE-36 (HFC): datos clave y kilogramos"
   showcaseDesc: Agente, modelo y documentación para comparar alternativas sin residuo de polvo.
   faqAccent: sobre agente limpio
   guia:
-    title: Cómo elegir tu
-    titleAccent: extintor de agente limpio
+    title: "Extintor para site:"
+    titleAccent: "cómo elegir tu extintor de agente limpio"
     desc: Qué clasificación necesitas, qué capacidad elegir y qué mantenimiento pide.
 fichaHeads:
   vitrina:

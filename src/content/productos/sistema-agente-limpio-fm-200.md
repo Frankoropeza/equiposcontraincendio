@@ -9,7 +9,8 @@ price: "Cotizar"
 brand: "CONINC"
 order: 14
 seoTitle: "Sistema de agente limpio FM-200 (HFC-227ea) para site"
-seoDescription: "Sistema fijo de agente limpio HFC-227ea (FM-200) para site y cuarto eléctrico: cilindros, boquillas, panel de liberación e instalación en CDMX y Edomex."
+seoModulos: ["sistema FM-200", "agente limpio HFC-227ea", "FM-200 para site"]
+seoDescription: "Sistema FM-200 para site y cuarto eléctrico: agente limpio HFC-227ea en cilindros dimensionados por volumen; el FM-200 para site no deja residuo. CDMX."
 faqs:
   - question: "¿Qué es un sistema de agente limpio?"
     answer: "Es un sistema fijo que inunda un recinto cerrado con un gas extintor que no conduce la electricidad, no deja residuo y no moja. Se usa donde el agua o el polvo harían más daño que el fuego: sites, cuartos de datos, cuartos eléctricos, archivos y cuartos de control."
@@ -85,8 +86,8 @@ relatedServices:
   - mantenimiento
 ficha:
   heroBadge: HFC-227ea · NFPA 2001 como referencia · Site y cuarto eléctrico
-  heroTitle: Sistema de agente limpio
-  heroAccent: HFC-227ea
+  heroTitle: "Sistema FM-200 de agente limpio"
+  heroAccent: "HFC-227ea"
   descRight:
     - "Inundación total con agente limpio gaseoso para site, cuarto de datos, cuarto eléctrico y archivo: cilindros, red de boquillas, detección y panel de liberación."
     - No conduce, no moja y no deja residuo. Se usa donde el agua o el polvo harían más daño que el propio fuego.
@@ -100,13 +101,13 @@ ficha:
       value: Ninguno; no conduce ni moja
     - label: Condición
       value: El recinto tiene que sellar
-  showcaseTitle: Datos clave
-  showcaseAccent: del agente limpio
+  showcaseTitle: "FM-200 para site:"
+  showcaseAccent: "datos clave del agente limpio"
   showcaseDesc: Tamaños de cilindro, red de boquillas, integridad del recinto y mantenimiento.
   faqAccent: sobre sistemas de agente limpio
   guia:
-    title: Cómo se dimensiona un
-    titleAccent: sistema de agente limpio
+    title: "Agente limpio HFC-227ea:"
+    titleAccent: "cómo se dimensiona un sistema de agente limpio"
     desc: Volumen neto del recinto, cilindros, integridad del cuarto y qué pide el mantenimiento.
 fichaHeads:
   vitrina:

@@ -9,7 +9,8 @@ price: "Cotizar"
 brand: "CONINC"
 order: 6
 seoTitle: "Detector de humo fotoeléctrico: autónomo y para panel"
-seoDescription: "Compara detectores de humo fotoeléctricos para detección temprana: autónomos de batería, interconectados, combinados con CO o para panel de alarma."
+seoModulos: ["detector de humo fotoeléctrico", "venta de detectores de humo", "detector con batería AA"]
+seoDescription: "Detector de humo fotoeléctrico autónomo o para panel: venta de detectores de humo, incluido el detector con batería AA, con instalación en CDMX y Edomex."
 faqs:
   - question: "¿Qué detector de humo se adapta mejor a mi instalación?"
     answer: "Puedes elegir un modelo autónomo con batería AA, batería sellada de 10 años o alimentación de 120 V. También hay opciones interconectadas, combinadas con monóxido de carbono y de dos hilos para panel."
@@ -62,8 +63,8 @@ variantes:
     waText: "Hola, necesito cotizar detectores fotoeléctricos de 2 hilos para un panel de alarma"
 ficha:
   heroBadge: Fotoeléctrico · Autónomo, interconectado o para panel
-  heroTitle: Detectores de humo
-  heroAccent: que avisan a tiempo
+  heroTitle: "Detectores de humo fotoeléctricos"
+  heroAccent: "que avisan a tiempo"
   descRight:
     - Elige entre modelos autónomos, interconectados, combinados con monóxido de carbono o compatibles con panel de alarma.
     - Así puedes cubrir un espacio sin panel, mantener respaldo por batería o llevar la alerta entre equipos compatibles.
@@ -77,13 +78,13 @@ ficha:
       value: Cableada, inalámbrica o circuito de 2 hilos
     - label: Integración
       value: Autónomo o panel compatible
-  showcaseTitle: Datos clave
-  showcaseAccent: de los detectores de humo
+  showcaseTitle: "Detector con batería AA:"
+  showcaseAccent: "datos clave de los detectores de humo"
   showcaseDesc: Principio de detección, alimentación, tipo de aviso y pruebas periódicas.
   faqAccent: sobre detectores de humo
   guia:
-    title: Cómo elegir tu
-    titleAccent: detector de humo
+    title: "Venta de detectores de humo:"
+    titleAccent: "cómo elegir tu detector de humo"
     desc: Compara alimentación, interconexión y compatibilidad para elegir el detector que necesita tu inmueble.
 fichaHeads:
   vitrina:

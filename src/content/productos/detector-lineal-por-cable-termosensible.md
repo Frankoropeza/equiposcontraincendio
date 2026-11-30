@@ -9,7 +9,8 @@ price: "Cotizar"
 brand: "CONINC"
 order: 39
 seoTitle: "Detector lineal por cable termosensible"
-seoDescription: "Cable detector lineal de calor para charolas portacables, bandas y túneles: digital o analógico con localización. CDMX y Edomex."
+seoModulos: ["detector lineal por cable", "cable termosensible", "cable para charolas"]
+seoDescription: "Detector lineal por cable termosensible para charolas y túneles: cable termosensible digital o analógico y cable para charolas de cableado. Cotiza en CDMX."
 faqs:
   - question: "¿Qué es un detector lineal por cable?"
     answer: "Un cable que funciona como un detector continuo a lo largo de todo su recorrido: si en cualquier punto se alcanza su temperatura de disparo, el sistema da alarma. En vez de cubrir un área desde el plafón, sigue físicamente al riesgo, metro a metro."
@@ -84,13 +85,13 @@ ficha:
       value: Localiza el punto caliente
     - label: Digital
       value: Se repone el tramo activado
-  showcaseTitle: Datos clave
-  showcaseAccent: del cable detector
+  showcaseTitle: "Cable termosensible:"
+  showcaseAccent: "datos clave del cable detector"
   showcaseDesc: Digital, analógico, alta temperatura, recubrimientos e interfaz.
   faqAccent: sobre detectores lineales de calor
   guia:
-    title: Cuándo va un
-    titleAccent: detector lineal
+    title: "Cable para charolas:"
+    titleAccent: "cuándo va un detector lineal"
     desc: Qué riesgos tienen forma de línea, digital o analógico, y qué pasa tras una alarma.
 fichaHeads:
   vitrina:

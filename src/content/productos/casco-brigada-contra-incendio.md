@@ -8,7 +8,8 @@ image: /images/productos/casco-brigada-contra-incendio.avif
 price: "Cotizar"
 order: 20
 seoTitle: "Casco de bombero | Opciones estructurales"
-seoDescription: "Casco de bombero para brigada en CDMX y Estado de México: compara opciones estructurales, forestales e industriales y cotiza según tu inmueble."
+seoModulos: ["casco de bombero", "venta de cascos de bombero", "casco estructural"]
+seoDescription: "Casco de bombero para brigada contra incendio: venta de cascos de bombero y casco estructural con cascarón de fibra de vidrio. Cotiza en CDMX y Edomex."
 relatedProducts: ["guantes-brigada-contra-incendio"]
 relatedServices: ["diagnostico-de-riesgo", "capacitacion-dc3"]
 faqs:
@@ -88,13 +89,13 @@ ficha:
       value: "Riesgo, función y área de intervención"
     - label: "Reemplazo"
       value: "Daño, desgaste, vida útil o evento que indique NOM-017"
-  showcaseTitle: "Opciones de casco"
-  showcaseAccent: "para tu brigada"
+  showcaseTitle: "Casco estructural:"
+  showcaseAccent: "opciones de casco para tu brigada"
   showcaseDesc: "Formatos para revisar frente al riesgo identificado y a la función de cada integrante."
   faqAccent: "sobre casco para brigada"
   guia:
-    title: "Cómo elegir casco"
-    titleAccent: "para la brigada de tu empresa"
+    title: "Venta de cascos de bombero:"
+    titleAccent: "cómo elegir casco para la brigada de tu empresa"
     desc: "Identifica el riesgo, las funciones y las condiciones de no uso antes de solicitar cotización."
 fichaHeads:
   vitrina:

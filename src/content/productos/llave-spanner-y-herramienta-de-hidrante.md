@@ -9,7 +9,8 @@ price: "Cotizar"
 brand: "CONINC"
 order: 29
 seoTitle: "Llave spanner y herramienta para hidrante"
-seoDescription: "Llave spanner para racor de manguera y llave universal de hidrante, en juego o individuales, con soporte de gabinete. CDMX y Edomex."
+seoModulos: ["llave spanner", "herramienta para hidrante", "llave para gabinete contra incendio"]
+seoDescription: "Llave spanner de racor para manguera contra incendio: herramienta para hidrante y llave para gabinete contra incendio, una por gabinete. Cotiza en CDMX."
 faqs:
   - question: "¿Para qué sirve una llave spanner?"
     answer: "Para apretar y aflojar los racores de la manguera sin dañarlos. Los racores traen unas orejas o muescas donde la llave hace palanca; sin ella, la gente termina usando desarmadores, pinzas o un golpe de martillo, y eso deforma la rosca hasta dejar la toma inservible."
@@ -84,13 +85,13 @@ ficha:
       value: Una por gabinete e hidrante
     - label: Presentación
       value: Individual o juego de dos
-  showcaseTitle: Datos clave
-  showcaseAccent: de la llave spanner
+  showcaseTitle: "Llave para gabinete contra incendio:"
+  showcaseAccent: "datos clave de la llave spanner"
   showcaseDesc: Tipos, por qué dos piezas, material y dotación por punto.
   faqAccent: sobre llaves spanner
   guia:
-    title: Por qué cada gabinete
-    titleAccent: necesita la suya
+    title: "Herramienta para hidrante:"
+    titleAccent: "por qué cada gabinete necesita la suya"
     desc: Qué hace, por qué en juego, qué material y dónde se guarda.
 fichaHeads:
   vitrina:

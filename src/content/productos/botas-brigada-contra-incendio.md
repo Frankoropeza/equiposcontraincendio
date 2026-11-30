@@ -8,7 +8,8 @@ image: /images/productos/botas-brigada-contra-incendio.avif
 price: "Cotizar"
 order: 22
 seoTitle: "Botas para bombero | Calor, agua o electricidad"
-seoDescription: "Botas para bombero: elige protección térmica o dieléctrica según el riesgo. La Guía III de NOM-002 es enunciativa, no obligatoria."
+seoModulos: ["botas para bombero", "venta de botas para bombero", "botas para brigada"]
+seoDescription: "Botas para bombero según el riesgo dominante: venta de botas para bombero contra calor, agua o electricidad, y botas para brigada de emergencia en CDMX."
 relatedProducts: ["capucha-proteccion-brigada"]
 relatedServices: ["diagnostico-de-riesgo", "gestion-documental"]
 faqs:
@@ -84,13 +85,13 @@ ficha:
       value: Caucho con componentes de acero
     - label: Riesgo eléctrico
       value: Dieléctrica con casquillo no metálico
-  showcaseTitle: "Elige la bota"
-  showcaseAccent: "por riesgo, no por nombre"
+  showcaseTitle: "Botas para brigada:"
+  showcaseAccent: "elige la bota por riesgo, no por nombre"
   showcaseDesc: "Materiales, componentes y límites que debes confirmar en la ficha del fabricante."
   faqAccent: "sobre botas para brigada"
   guia:
-    title: "Cómo documentar la selección"
-    titleAccent: "de botas para tu brigada"
+    title: "Venta de botas para bombero:"
+    titleAccent: "cómo documentar la selección de botas para tu brigada"
     desc: "Relaciona el riesgo identificado con la ficha técnica, el grado de protección y las condiciones de no uso publicadas por el fabricante."
 fichaHeads:
   vitrina:

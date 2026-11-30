@@ -7,9 +7,9 @@ seccion:
   href: /productos/
 categoriaProductos: accesorios
 seo:
-  modulos: ["accesorios para extintor", "soporte para extintor", "gabinete para extintor"]
+  modulos: ["accesorios para extintor", "soportes para extintor", "gabinetes para extintor"]
   title: Soportes, gabinetes y refacciones para extintor en CDMX
-  description: "Accesorios para extintor en CDMX y Edomex: soporte para extintor de pared o vehicular, gabinete para extintor y refacciones de servicio."
+  description: "Accesorios para extintor en CDMX y Edomex: soportes para extintor de pared o vehiculares, gabinetes para extintor y refacciones de servicio."
   serviceName: Accesorios y refacciones para extintor
   serviceType: Suministro e instalación de soportes, gabinetes y refacciones para extintor
   image: /images/showcase/refacciones-equipo-contra-incendio.avif

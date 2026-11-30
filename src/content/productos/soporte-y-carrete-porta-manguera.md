@@ -9,7 +9,8 @@ price: "Cotizar"
 brand: "CONINC"
 order: 28
 seoTitle: "Carrete y soporte porta manguera contra incendio"
-seoDescription: "Carrete giratorio, rack y canastilla porta manguera para gabinete contra incendio, en acero pintado o inoxidable. Venta en CDMX y Edomex."
+seoModulos: ["carrete porta manguera", "soporte porta manguera", "carrete para gabinete"]
+seoDescription: "Carrete porta manguera giratorio para gabinete contra incendio: soporte porta manguera y carrete para gabinete según tu manguera. Cotiza en CDMX."
 faqs:
   - question: "¿Para qué sirve el carrete del gabinete?"
     answer: "Para que la manguera se pueda tender sin pelearse con ella. Una manguera mal acomodada se traba, se enreda y obliga a sacarla entera antes de poder avanzar, que es exactamente lo que no sobra en un conato. El carrete o el rack definen cómo sale la manguera cuando alguien jala."
@@ -84,13 +85,13 @@ ficha:
       value: Acero pintado o inoxidable
     - label: Dato clave
       value: Longitud que va a cargar
-  showcaseTitle: Datos clave
-  showcaseAccent: del porta manguera
+  showcaseTitle: "Carrete para gabinete:"
+  showcaseAccent: "datos clave del porta manguera"
   showcaseDesc: Tipos de acomodo, montaje, materiales y reacomodo periódico.
   faqAccent: sobre carretes y soportes
   guia:
-    title: Qué acomodo conviene
-    titleAccent: para tu manguera
+    title: "Soporte porta manguera:"
+    titleAccent: "qué acomodo conviene para tu manguera"
     desc: Carrete o rack, fondo del gabinete, material por ambiente y reacomodo.
 fichaHeads:
   vitrina:

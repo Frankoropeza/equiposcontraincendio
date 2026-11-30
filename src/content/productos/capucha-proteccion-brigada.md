@@ -8,7 +8,8 @@ image: /images/productos/capucha-proteccion-brigada.avif
 price: "Cotizar"
 order: 23
 seoTitle: "Capucha para bombero | Barrera de partículas"
-seoDescription: "Capucha para bombero: compara capas térmicas y bloqueadoras de partículas. NFPA es referencia técnica, no ley en México."
+seoModulos: ["capucha para bombero", "venta de capuchas para bombero", "capucha de 21 pulgadas"]
+seoDescription: "Capucha para bombero con barrera de partículas bajo el casco: venta de capuchas para bombero, incluida la capucha de 21 pulgadas, según la exposición."
 relatedProducts: ["botas-brigada-contra-incendio"]
 relatedServices: ["diagnostico-de-riesgo", "gestion-documental"]
 faqs:
@@ -90,13 +91,13 @@ ficha:
       value: Capa bloqueadora requerida por NFPA 1970
     - label: Evidencia
       value: Información del fabricante cuando no hay NOM
-  showcaseTitle: "Compara la capucha"
-  showcaseAccent: "por capas y exposición"
+  showcaseTitle: "Capucha de 21 pulgadas:"
+  showcaseAccent: "compara la capucha por capas y exposición"
   showcaseDesc: "Configuración térmica, barrera de partículas y datos publicados por el fabricante."
   faqAccent: "sobre capuchas y monjas"
   guia:
-    title: "Cómo elegir una monja"
-    titleAccent: "para el riesgo de tu brigada"
+    title: "Venta de capuchas para bombero:"
+    titleAccent: "cómo elegir una monja para el riesgo de tu brigada"
     desc: "Relaciona la exposición al humo o al calor con las capas publicadas, el grado de protección y las condiciones de no uso del fabricante."
 fichaHeads:
   vitrina:

@@ -9,7 +9,8 @@ price: "Cotizar"
 brand: "CONINC"
 order: 27
 seoTitle: "Racores, coples y adaptadores contra incendio"
-seoDescription: "Racores y adaptadores de bronce y aluminio para manguera contra incendio: 1½ y 2½, reducciones y conexión rápida Storz. CDMX y Edomex."
+seoModulos: ["racores contra incendio", "coples y adaptadores", "racor de 1½ y 2½ pulgadas"]
+seoDescription: "Racores contra incendio para manguera y gabinete: coples y adaptadores para resolver la rosca, y racor de 1½ y 2½ pulgadas. Cotiza en CDMX y Edomex."
 faqs:
   - question: "¿Por qué importa tanto la compatibilidad de rosca?"
     answer: "Porque una toma que no acopla con la manguera del cuerpo de bomberos es una toma inservible, y eso se descubre durante la emergencia. La incompatibilidad de roscas entre jurisdicciones es un problema conocido en Norteamérica, no una rareza local. La norma que cubre las conexiones es hoy la NFPA 1960, que consolidó lo que antes eran NFPA 1961 y 1963."
@@ -70,8 +71,8 @@ relatedServices:
   - mantenimiento
 ficha:
   heroBadge: Bronce y aluminio · 1½ y 2½ · Reducciones y Storz
-  heroTitle: Racores, coples
-  heroAccent: y adaptadores
+  heroTitle: "Racores contra incendio,"
+  heroAccent: "coples y adaptadores"
   descRight:
     - Las piezas que deciden si tu toma de agua acopla con la manguera que llega a apagar el incendio.
     - La incompatibilidad de rosca es un problema conocido y barato de resolver, siempre que se resuelva antes y no durante.
@@ -85,13 +86,13 @@ ficha:
       value: Racor, reducción, adaptador, Storz
     - label: Regla
       value: El adaptador va montado
-  showcaseTitle: Datos clave
-  showcaseAccent: de racores y adaptadores
+  showcaseTitle: "Racor de 1½ y 2½ pulgadas:"
+  showcaseAccent: "datos clave de racores y adaptadores"
   showcaseDesc: Medidas, reducciones, adaptadores de rosca y acople rápido.
   faqAccent: sobre racores y compatibilidad
   guia:
-    title: Cómo se resuelve la
-    titleAccent: compatibilidad de rosca
+    title: "Coples y adaptadores:"
+    titleAccent: "cómo se resuelve la compatibilidad de rosca"
     desc: Identificar lo instalado, comparar con el cuerpo local y montar el adaptador.
 fichaHeads:
   vitrina:

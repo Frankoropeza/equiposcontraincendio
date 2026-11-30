@@ -9,7 +9,8 @@ price: "Cotizar"
 brand: "CONINC"
 order: 41
 seoTitle: "Módulo direccionable monitor y de control"
-seoDescription: "Módulos direccionables monitor, de control, relevador, aislador y de zona convencional para lazo de panel de alarma. CDMX y Edomex."
+seoModulos: ["módulo direccionable", "módulo monitor", "módulo de control"]
+seoDescription: "Módulo direccionable para lazo de alarma contra incendio: módulo monitor de uno o varios puntos y módulo de control para activar equipos. Cotiza en CDMX."
 faqs:
   - question: "¿Qué hace un módulo monitor?"
     answer: "Lleva al lazo del panel una señal que viene de otro equipo: el interruptor de flujo de los rociadores, el tamper de una válvula, la señal de un panel de liberación o el contacto de cualquier equipo con salida seca. Convierte un contacto que nadie veía en un punto supervisado con su propia dirección."
@@ -90,13 +91,13 @@ ficha:
       value: Un corto no tumba el lazo
     - label: Clave
       value: Documentar cada dirección
-  showcaseTitle: Datos clave
-  showcaseAccent: de los módulos
+  showcaseTitle: "Módulo de control:"
+  showcaseAccent: "datos clave de los módulos"
   showcaseDesc: Monitor, control, relevador, aislador y zona convencional.
   faqAccent: sobre módulos direccionables
   guia:
-    title: Qué hace cada
-    titleAccent: módulo del lazo
+    title: "Módulo monitor:"
+    titleAccent: "qué hace cada módulo del lazo"
     desc: Señales que entran, órdenes que salen y por qué importa el aislador.
 fichaHeads:
   vitrina:

@@ -9,7 +9,8 @@ price: "Cotizar"
 brand: "CONINC"
 order: 7
 seoTitle: "Detector de gas LP y natural: venta e instalación"
-seoDescription: "Detector y sensor de gas LP y natural para cocinas, calderas y cuartos de máquinas: dónde se coloca, corte automático y lo que pide la NTC 2024 en CDMX."
+seoModulos: ["detector de gas", "venta de detectores de gas", "detector de gas LP y natural"]
+seoDescription: "Detector de gas para cocinas, calderas y cuartos de máquinas: venta de detectores de gas e instalación del detector de gas LP y natural en CDMX y Edomex."
 faqs:
   - question: "¿Dónde se coloca un detector de gas?"
     answer: "Depende del gas. El gas LP pesa más que el aire y se acumula abajo, así que su detector va cerca del piso; el gas natural es más ligero y sube, así que el suyo va cerca del techo. En ambos casos, cerca del equipo de combustión y lejos de puertas, ventanas y extractores que diluyan la fuga. La altura exacta la indica el fabricante."
@@ -81,13 +82,13 @@ ficha:
       value: Electroválvula en la línea de gas
     - label: Integración
       value: Autónomo o panel de alarma
-  showcaseTitle: Datos clave
-  showcaseAccent: del detector de gas
+  showcaseTitle: "Detector de gas LP y natural:"
+  showcaseAccent: "datos clave del detector de gas"
   showcaseDesc: Gas detectado, altura de montaje, tipo de aviso y calibración.
   faqAccent: sobre detectores de gas
   guia:
-    title: Cómo elegir tu
-    titleAccent: detector de gas
+    title: "Venta de detectores de gas:"
+    titleAccent: "cómo elegir tu detector de gas"
     desc: Tipo de gas, dónde se coloca, corte automático y lo que pide la norma en la CDMX.
 fichaHeads:
   vitrina:

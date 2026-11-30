@@ -9,7 +9,8 @@ price: "Cotizar"
 brand: "CONINC"
 order: 10
 seoTitle: "Lámparas de emergencia para empresas: venta e instalación"
-seoDescription: "Lámparas de emergencia LED con batería para rutas de evacuación, escaleras y salidas: autonomía, instalación y lo que pide la NOM-025. CDMX y Edomex."
+seoModulos: ["lámparas de emergencia", "venta de lámparas de emergencia", "lámparas para salidas"]
+seoDescription: "Lámparas de emergencia para empresas: venta de lámparas de emergencia LED y de sobreponer, y lámparas para salidas y rutas de evacuación en CDMX y Edomex."
 faqs:
   - question: "¿Qué es una lámpara de emergencia?"
     answer: "Es una luminaria con batería propia que se enciende sola cuando se corta la energía eléctrica. Su trabajo no es alumbrar como una lámpara normal, sino dejar visibles la ruta de evacuación, las escaleras y las salidas el tiempo suficiente para que la gente salga."
@@ -75,13 +76,13 @@ ficha:
       value: 90 min (NFPA 101)
     - label: Ubicación
       value: Rutas, escaleras y salidas
-  showcaseTitle: Datos clave
-  showcaseAccent: de las lámparas de emergencia
+  showcaseTitle: "Lámparas para salidas:"
+  showcaseAccent: "datos clave de las lámparas de emergencia"
   showcaseDesc: Autonomía, montaje, cobertura y prueba periódica de baterías.
   faqAccent: sobre lámparas de emergencia
   guia:
-    title: Dónde van las
-    titleAccent: lámparas de emergencia
+    title: "Venta de lámparas de emergencia:"
+    titleAccent: "dónde van las lámparas de emergencia"
     desc: Lo que pide la norma, dónde se colocan y cómo elegir el modelo para cada punto.
 fichaHeads:
   vitrina:

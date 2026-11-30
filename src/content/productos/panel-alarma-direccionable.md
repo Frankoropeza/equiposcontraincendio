@@ -9,7 +9,8 @@ price: "Cotizar"
 brand: "CONINC"
 order: 31
 seoTitle: "Panel de alarma direccionable contra incendio"
-seoDescription: "Panel de alarma direccionable por lazos para edificio, hotel y plaza: identifica el punto exacto, con batería de respaldo. CDMX y Edomex."
+seoModulos: ["panel de alarma direccionable", "panel por lazos", "panel de dos lazos"]
+seoDescription: "Panel de alarma direccionable contra incendio: panel por lazos que identifica cada dispositivo, de un lazo, panel de dos lazos o de cuatro o más."
 faqs:
   - question: "¿Qué diferencia hay entre un panel convencional y uno direccionable?"
     answer: "El convencional te dice que algo pasó en una zona —por ejemplo, el nivel 3— y ahí termina. El direccionable te dice qué dispositivo exacto se activó y dónde está. En un edificio de varios niveles esa diferencia son minutos de búsqueda, y en un inmueble grande son los minutos que deciden el resultado."
@@ -91,13 +92,13 @@ ficha:
       value: Clima, compuertas, elevadores
     - label: Respaldo
       value: Fuente y baterías supervisadas
-  showcaseTitle: Datos clave
-  showcaseAccent: del panel direccionable
+  showcaseTitle: "Panel de dos lazos:"
+  showcaseAccent: "datos clave del panel direccionable"
   showcaseDesc: Lazos, anunciador remoto, módulos de salida, baterías y puesta en marcha.
   faqAccent: sobre paneles direccionables
   guia:
-    title: Cuándo conviene un
-    titleAccent: panel direccionable
+    title: "Panel por lazos:"
+    titleAccent: "cuándo conviene un panel direccionable"
     desc: Qué cambia frente al convencional, cómo se dimensiona y qué controla.
 fichaHeads:
   vitrina:

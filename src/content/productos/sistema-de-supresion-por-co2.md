@@ -9,7 +9,8 @@ price: "Cotizar"
 brand: "CONINC"
 order: 16
 seoTitle: "Sistema de supresión por CO2 para industria"
-seoDescription: "Sistema fijo de CO2 para cuarto eléctrico, generador y maquinaria: inundación total o aplicación local, con alarma previa y retardo. CDMX y Edomex."
+seoModulos: ["sistema de supresión por CO2", "inundación total con CO2", "CO2 de aplicación local"]
+seoDescription: "Sistema de supresión por CO2 para industria: inundación total con CO2 en cilindros de alta presión o CO2 de aplicación local sobre el equipo. CDMX."
 faqs:
   - question: "¿Qué es un sistema fijo de CO2?"
     answer: "Es un sistema que descarga bióxido de carbono sobre un riesgo para desplazar el oxígeno y apagar el fuego. Se usa en cuartos eléctricos, generadores, maquinaria y cabinas de pintura, donde el agua haría daño y donde normalmente no hay personas trabajando. La referencia de diseño es la NFPA 12."
@@ -86,13 +87,13 @@ ficha:
       value: Cuartos y procesos sin ocupación
     - label: Obligado
       value: Predescarga, retardo y señal
-  showcaseTitle: Datos clave
-  showcaseAccent: del sistema de CO2
+  showcaseTitle: "CO2 de aplicación local:"
+  showcaseAccent: "datos clave del sistema de CO2"
   showcaseDesc: Esquemas de descarga, alta y baja presión, seguridad y mantenimiento.
   faqAccent: sobre sistemas de CO2
   guia:
-    title: Cómo se decide un
-    titleAccent: sistema de CO2
+    title: "Inundación total con CO2:"
+    titleAccent: "cómo se decide un sistema de CO2"
     desc: Cuándo sí y cuándo no, inundación o aplicación local, y qué exige en seguridad.
 fichaHeads:
   vitrina:

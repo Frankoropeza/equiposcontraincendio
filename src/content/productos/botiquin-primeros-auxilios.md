@@ -9,7 +9,8 @@ price: "Cotizar"
 brand: "CONINC"
 order: 11
 seoTitle: "Botiquín de primeros auxilios para empresas: qué debe tener"
-seoDescription: "Botiquín de primeros auxilios para empresas: qué debe contener, de pared o portátil, dónde se coloca y qué piden la LFT y Protección Civil. CDMX y Edomex."
+seoModulos: ["botiquín de primeros auxilios", "botiquín para empresas", "contenido del botiquín"]
+seoDescription: "Botiquín de primeros auxilios para tu centro de trabajo: botiquín para empresas y el contenido del botiquín para una emergencia. Cotiza en CDMX."
 faqs:
   - question: "¿Es obligatorio tener botiquín en una empresa?"
     answer: "Sí. La Ley Federal del Trabajo, en su artículo 504, obliga al patrón a mantener en el centro de trabajo los medicamentos y el material de curación necesarios para primeros auxilios y a capacitar a personal para prestarlos. En la Ciudad de México, la ley de protección civil también incluye el botiquín en las medidas mínimas de los negocios de bajo riesgo."
@@ -86,13 +87,13 @@ ficha:
       value: Primeros auxilios (verde)
     - label: Revisión
       value: Mensual, con bitácora
-  showcaseTitle: Datos clave
-  showcaseAccent: del botiquín para una emergencia
+  showcaseTitle: "Botiquín para empresas:"
+  showcaseAccent: "datos clave del botiquín para una emergencia"
   showcaseDesc: Contenido, montaje, personas que cubre y revisión del material.
   faqAccent: sobre el botiquín de primeros auxilios
   guia:
-    title: Qué debe tener
-    titleAccent: el botiquín de tu empresa
+    title: "Contenido del botiquín:"
+    titleAccent: "qué debe tener el botiquín de tu empresa"
     desc: Lo que pide la ley, el contenido base y dónde colocarlo.
 fichaHeads:
   vitrina:

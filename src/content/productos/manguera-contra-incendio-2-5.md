@@ -9,7 +9,8 @@ price: "Cotizar"
 brand: "CONINC"
 order: 23
 seoTitle: "Manguera contra incendio de 2½ pulgadas"
-seoDescription: "Manguera contra incendio de 2½ pulgadas para hidrante y toma de bomberos: 15, 22.5 y 30 m, poliéster o caucho, racores de bronce. CDMX y Edomex."
+seoModulos: ["manguera de 2½ pulgadas", "manguera para hidrante", "manguera de 2½ de 15 a 30 m"]
+seoDescription: "Manguera de 2½ pulgadas contra incendio: manguera para hidrante y toma exterior, en manguera de 2½ de 15 a 30 m con racores. Cotiza en CDMX y Edomex."
 faqs:
   - question: "¿Para qué sirve la manguera de 2½ pulgadas?"
     answer: "Para las tomas pensadas para el cuerpo de bomberos y para los puntos del inmueble que necesitan caudal alto. En la clasificación de la NFPA 14 corresponde a la Clase I, mientras que la de 1½ es la Clase II, la que usa el personal del inmueble. Un sistema Clase III tiene las dos."
@@ -87,13 +88,13 @@ ficha:
       value: I, para cuerpo de bomberos
     - label: Clave
       value: Compatibilidad de rosca
-  showcaseTitle: Datos clave
-  showcaseAccent: de la manguera de 2½
+  showcaseTitle: "Manguera de 2½ de 15 a 30 m:"
+  showcaseAccent: "datos clave de la manguera de 2½"
   showcaseDesc: Longitudes, cubiertas, racores, adaptadores y revisión.
   faqAccent: sobre mangueras de 2½ pulgadas
   guia:
-    title: Cuándo va una
-    titleAccent: manguera de 2½
+    title: "Manguera para hidrante:"
+    titleAccent: "cuándo va una manguera de 2½"
     desc: Clase I contra Clase II, longitud por tramos y el tema de la rosca.
 fichaHeads:
   vitrina:

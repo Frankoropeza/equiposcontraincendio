@@ -8,7 +8,8 @@ image: /images/productos/sello-seguridad-pin-extintor.avif
 conversionMode: service
 order: 14
 seoTitle: "Pin y sello de seguridad para extintor"
-seoDescription: "Qué indican el pin y el sello de seguridad de un extintor y por qué se colocan como parte del mantenimiento, no como evidencia independiente."
+seoModulos: ["pin de seguridad para extintor", "sello de seguridad", "marchamo de extintor"]
+seoDescription: "Pin de seguridad para extintor: el sello de seguridad o marchamo de extintor muestra que no se ha usado. Qué hacer si falta o está roto, en el servicio."
 faqs:
   - question: "¿El pin y el sello se venden por separado?"
     answer: "No se venden como evidencia suelta. El taller los coloca cuando corresponde dentro del servicio realizado al extintor."
@@ -28,8 +29,8 @@ variantes:
     waText: "Hola, necesito mantenimiento porque el sello de seguridad de mi extintor falta o está roto"
 ficha:
   heroBadge: Evidencia visible · Solo con el servicio
-  heroTitle: Pin y sello
-  heroAccent: de seguridad
+  heroTitle: "Pin de seguridad para extintor"
+  heroAccent: "y sello o marchamo"
   descRight:
     - Consulta qué indica cada elemento y qué hacer cuando falta, está roto o presenta una condición dudosa.
     - No se cotizan como piezas sueltas para aparentar un servicio que no se realizó.
@@ -41,13 +42,13 @@ ficha:
       value: El taller que realiza el servicio
     - label: Si falta
       value: Solicitar revisión
-  showcaseTitle: Qué acredita
-  showcaseAccent: cada elemento
+  showcaseTitle: "Marchamo de extintor:"
+  showcaseAccent: "qué acredita cada elemento"
   showcaseDesc: Integridad visible, revisión y relación con la etiqueta de servicio.
   faqAccent: sobre pin y sello
   guia:
-    title: Qué hacer
-    titleAccent: si falta o está roto
+    title: "Sello de seguridad:"
+    titleAccent: "qué hacer si falta o está roto"
     desc: Documenta el estado y solicita revisión del extintor.
 fichaHeads:
   vitrina:

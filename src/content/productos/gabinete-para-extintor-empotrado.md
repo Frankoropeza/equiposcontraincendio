@@ -8,7 +8,8 @@ image: /images/productos/gabinete-para-extintor-empotrado.avif
 price: "Cotizar"
 order: 12
 seoTitle: "Gabinete para extintor de empotrar o sobreponer"
-seoDescription: "Gabinete para extintor con visor, de empotrar o sobreponer. Confirma dimensiones del extintor, vano, profundidad y ambiente antes de cotizar."
+seoModulos: ["gabinete para extintor", "venta de gabinete para extintor", "gabinete empotrable"]
+seoDescription: "Gabinete para extintor de empotrar o de sobreponer: venta de gabinete para extintor y del gabinete empotrable según tu muro y tu extintor. CDMX y Edomex."
 faqs:
   - question: "¿Qué diferencia hay entre sobreponer y empotrar?"
     answer: "El gabinete de sobreponer se instala sobre la superficie del muro. El empotrable requiere coordinar un vano, profundidad y marco con la obra."
@@ -29,8 +30,8 @@ variantes:
     waText: "Hola, necesito cotizar un gabinete empotrable para extintor y revisar el vano"
 ficha:
   heroBadge: Sobreponer · Empotrar · Medida por extintor
-  heroTitle: Gabinete
-  heroAccent: para extintor
+  heroTitle: "Gabinete para extintor"
+  heroAccent: "empotrable o de sobreponer"
   descRight:
     - "Dos formas de montaje: sobre el muro o integrado dentro del vano disponible."
     - Comparte las medidas del extintor y del muro para confirmar espacio interior, profundidad y apertura.
@@ -42,13 +43,13 @@ ficha:
       value: Puerta con visor
     - label: Medida
       value: Según extintor y vano
-  showcaseTitle: Datos para definir
-  showcaseAccent: el gabinete
+  showcaseTitle: "Gabinete empotrable:"
+  showcaseAccent: "datos para definir el gabinete"
   showcaseDesc: Extintor, tipo de muro, vano y espacio de apertura.
   faqAccent: sobre gabinetes para extintor
   guia:
-    title: Qué medir
-    titleAccent: antes de pedir
+    title: "Venta de gabinete para extintor:"
+    titleAccent: "qué medir antes de pedir"
     desc: Dimensiones del equipo y condiciones reales del muro.
 fichaHeads:
   vitrina:

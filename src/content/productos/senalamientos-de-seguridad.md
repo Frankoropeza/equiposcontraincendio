@@ -9,7 +9,8 @@ price: "Cotizar"
 brand: "CONINC"
 order: 9
 seoTitle: "Señalamientos de seguridad: tipos, colores y venta"
-seoDescription: "Señalamientos y señalética de seguridad industrial y de protección civil: prohibición, obligación, precaución e información según la NOM-026."
+seoModulos: ["señalamientos de seguridad", "venta de señalamientos", "señales de prohibición"]
+seoDescription: "Señalamientos de seguridad para empresas: venta de señalamientos de obligación, precaución e información, y señales de prohibición por área en CDMX."
 faqs:
   - question: "¿Qué son los señalamientos de seguridad?"
     answer: "Son señales que comunican, con un color, una forma y un símbolo, una prohibición, una obligación, un peligro o una condición segura dentro de un centro de trabajo. En México, su color, forma y significado los fija la NOM-026-STPS-2008; las señales de protección civil siguen la NOM-003-SSPC-2011."
@@ -82,13 +83,13 @@ ficha:
       value: S ≥ L²/2000 (NOM-026)
     - label: Versiones
       value: Estándar y fotoluminiscente
-  showcaseTitle: Datos clave
-  showcaseAccent: de los señalamientos
+  showcaseTitle: "Señales de prohibición:"
+  showcaseAccent: "datos clave de los señalamientos"
   showcaseDesc: Familias de señal, color y forma, medidas y norma aplicable.
   faqAccent: sobre señalamientos de seguridad
   guia:
-    title: Qué señal va
-    titleAccent: en cada área
+    title: "Venta de señalamientos:"
+    titleAccent: "qué señal va en cada área"
     desc: Tipos, colores, ubicación y tamaño de los señalamientos de un centro de trabajo.
 fichaHeads:
   vitrina:

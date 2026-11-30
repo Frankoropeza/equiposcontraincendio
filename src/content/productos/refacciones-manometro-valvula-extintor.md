@@ -8,7 +8,8 @@ image: /images/productos/refacciones-manometro-valvula-extintor.avif
 conversionMode: service
 order: 13
 seoTitle: "Refacciones, manómetro y válvula para extintor"
-seoDescription: "Revisión de manómetro, válvula, empaques, manguera y boquilla durante el mantenimiento del extintor en CDMX y Edomex."
+seoModulos: ["refacciones para extintor", "manómetro para extintor", "válvula para extintor"]
+seoDescription: "Refacciones para extintor que cambia el taller en el servicio: manómetro para extintor, válvula para extintor, empaques y sellos. Solicítalas en CDMX."
 faqs:
   - question: "¿Puedo cambiar por mi cuenta el manómetro o la válvula?"
     answer: "No es una intervención exterior como colocar un soporte. El taller revisa la pieza con el equipo fuera de servicio y confirma la refacción correspondiente al modelo."
@@ -53,13 +54,13 @@ ficha:
       value: Según modelo del extintor
     - label: Intervención
       value: En taller
-  showcaseTitle: Componentes que revisa
-  showcaseAccent: el taller
+  showcaseTitle: "Válvula para extintor:"
+  showcaseAccent: "componentes que revisa el taller"
   showcaseDesc: Identificación, compatibilidad y sustitución dentro del servicio.
   faqAccent: sobre refacciones de extintor
   guia:
-    title: Cómo solicitar
-    titleAccent: la revisión
+    title: "Manómetro para extintor:"
+    titleAccent: "cómo solicitar la revisión"
     desc: Documenta el equipo y la pieza sin desmontarla por tu cuenta.
 fichaHeads:
   vitrina:
