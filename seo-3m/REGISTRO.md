@@ -5,14 +5,17 @@ description abre con M1 e incluye M2 y M3; un H1 que lidera con M1; M2 y M3 desa
 propios. Gate: `node scripts/audit-tres-modulos.mjs` (en `postbuild`); `--estricto` falla mientras
 quede una URL indexable sin migrar; `--csv` regenera la matriz.
 
-Rama `seo/tres-modulos` (desde `origin/main` 5e5abbe). **Sin publicar.**
+Rama `seo/tres-modulos` (desde `origin/main` 5e5abbe). **Publicado 2026-11-30** (autorización de Frank):
+`main` 4c5bc4b, deploy local con wrangler (monitor de Actions en BLOQUEADO → `[skip ci]`),
+build-id verificado en equiposcontraincendio.com, HSTS y CSP presentes. Línea base para medir:
+88 URLs migradas desde esta fecha; grupo de control = las 106 pendientes.
 
 ## Estado al 2026-11-30 (lote 1 = piloto)
 
 | Estado | URLs |
 |---|---|
-| Migradas y verificadas en compilación | 88 (lote 1: 6 · lote 2: 13 · lote 3: 68 · Edomex) |
-| Pendientes (indexables sin módulos) | 106 |
+| Migradas y verificadas en compilación | 114 (lote 1: 6 · lote 2: 13 · lote 3: 68 · Edomex · lote 5: 26) |
+| Pendientes (indexables sin módulos) | 80 |
 | Utilitarias indexables (privacidad, términos, cookies) | 3 — fuera del estándar, sin cambio de indexación |
 | noindex (paginación, archivos, 404, gracias) | 9 — excluidas |
 
@@ -113,6 +116,24 @@ se corrigieron. 14 títulos quedan entre 81 y 90 car. (aviso, dentro del techo).
 municipios (83 car.). H2 «Extintores y equipo en el Estado de México: perfil de riesgo» y 5
 enlaces internos nuevos (diagnóstico, recarga, hidrantes, detección, capacitación DC-3).
 Con esto queda migrada toda la parte comercial: portada, categorías, fichas, servicios y cobertura.
+
+## Lote 5 (2026-11-30): Protección Civil — 23 giros, 2 trámites y el índice
+
+Evidencia: cada giro trae `kwPrincipal` y `kwSecundarias` investigadas (con `sources` y
+`verifiedAt`); los módulos salen de ahí. Patrón: M1 = «Protección Civil para <giro>»,
+M2 = requisito o subsector del giro (requisitos para abrir un bar, programa interno, NOM-009…),
+M3 = equipo o trámite concreto (extintores para <giro>, dictamen de bomberos, alerta sísmica…).
+«Protección Civil» va con mayúscula (es la institución).
+
+`GiroL3` y la ficha de trámite leen `seoH2` (sección → módulo): el H2 de esa sección abre con
+el módulo y el encabezado original pasa a acento («Extintores por nivel: qué equipo revisar»).
+H1 reescritos para liderar con M1 donde abrían con «Requisitos de…» (8 giros); la frase
+«requisitos» se conserva en el acento.
+
+Índice `/proteccion-civil/`: Permiso de Protección Civil · Trámite de Protección Civil ·
+Protección Civil por giro (sin cambiar H2: ya los cubrían). Trámite CDMX: Programa Interno
+de Protección Civil CDMX · Trámite en línea · Quién firma el programa. Trámite Edomex:
+Programa de Protección Civil Edomex · Programa Específico · Revalidación del programa.
 
 ## Decisiones (confirmadas por Frank el 2026-11-30)
 

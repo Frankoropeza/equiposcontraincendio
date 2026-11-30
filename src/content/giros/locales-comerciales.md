@@ -5,8 +5,8 @@ grupo: comercio
 riesgoProbable: bajo
 prioridad: alta
 orden: 13
-h1: "Requisitos de Protección Civil para un"
-h1Accent: "local comercial"
+h1: "Protección Civil para un local comercial:"
+h1Accent: "requisitos"
 heroBadge: "Directorio por giro · Comercio"
 intro:
   - "Un local comercial pequeño casi siempre queda en bajo riesgo, y eso lleva a pensar que Protección Civil no le pide nada. No es así: hay un mínimo que se revisa en cada visita y, en el Estado de México, un visto bueno municipal que se renueva cada año y que suele pedir la factura de tus extintores."
@@ -16,7 +16,9 @@ ctaLabel: "Locales comerciales"
 image: "/images/servicios/etiquetado-inspeccion-extintor.avif"
 imageAlt: "Etiqueta de servicio en un extintor revisado para un local comercial"
 seoTitle: "Visto bueno de Protección Civil para un local comercial"
-seoDescription: "Requisitos de Protección Civil de un local comercial: extintor, señalización, botiquín, dictamen o visto bueno municipal e inspecciones. CDMX y Edomex."
+seoDescription: "Protección Civil para local comercial: requisitos, visto bueno, dictamen municipal en Edomex y extintor para local comercial en CDMX y Edomex."
+seoModulos: ["Protección Civil para local comercial", "dictamen municipal", "extintor para local comercial"]
+seoH2: {"edomex": 2, "servicios": 3}
 kwPrincipal: "requisitos de protección civil para un local comercial"
 kwSecundarias:
   - "protección civil para negocios"

@@ -418,6 +418,8 @@ const tramites = defineCollection({
       fundamento: z.array(z.string()).optional(),
       /** Qué falta confirmar. Se publica a la vista: honestidad > apariencia. */
       pending: z.array(z.string()).optional(),
+      /** SEO-3M: sección (datos, requisitos, fundamento) que desarrolla M2/M3. */
+      seoH2: z.record(z.string(), z.union([z.literal(2), z.literal(3)])).optional(),
       /** Fuentes oficiales consultadas. Obligatorio. */
       sources: z
         // Validación de URL absoluta con la API superior de Zod 4.
@@ -445,6 +447,8 @@ const giros = defineCollection({
       title: z.string(), nombre: z.string(), h1: z.string(), h1Accent: z.string(), heroBadge: z.string(),
       cardDescription: z.string().max(90), ctaLabel: z.string().max(24), image: z.string(), imageAlt: z.string(),
       seoTitle: z.string().max(60), seoDescription: z.string().min(120).max(160), kwPrincipal: z.string(),
+      // SEO-3M: [M1, M2, M3] y qué sección (aplica, cdmx, edomex, equipo, cambia, errores, servicios, normas, pasos) desarrolla M2/M3.
+      seoModulos: z.tuple([z.string().min(3), z.string().min(3), z.string().min(3)]).optional(), seoH2: z.record(z.string(), z.union([z.literal(2), z.literal(3)])).optional(),
       impactoCdmx: z.string(), impactoEdomex: z.string(), waMessage: z.string(), fusionaDe: z.string().optional(),
       grupo: z.enum(['alimentos-y-bebidas', 'hospedaje-y-eventos', 'oficinas-y-servicios', 'educacion-y-cuidado', 'salud', 'comercio', 'deporte-y-bienestar', 'industria-y-logistica', 'movilidad', 'habitacional', 'por-nivel-de-riesgo']),
       riesgoProbable: z.enum(['bajo', 'bajo-medio', 'medio', 'medio-alto', 'alto']),

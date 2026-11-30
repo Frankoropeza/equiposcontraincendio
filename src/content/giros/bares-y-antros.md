@@ -5,8 +5,8 @@ grupo: alimentos-y-bebidas
 riesgoProbable: alto
 prioridad: alta
 orden: 3
-h1: "Requisitos de Protección Civil para"
-h1Accent: "bares y antros"
+h1: "Protección Civil para bares y antros:"
+h1Accent: "requisitos y equipo contra incendio"
 heroBadge: "Directorio por giro · Alimentos y bebidas"
 intro:
   - "Un bar o un antro junta todo lo que las autoridades revisan con más cuidado: mucha gente, poca luz, música alta, alcohol y horarios nocturnos. Por eso es el giro con más controles: permiso en lugar de aviso, visto bueno que se renueva cada año y un sistema de seguridad que aprueba la Secretaría de Seguridad Ciudadana."
@@ -16,7 +16,9 @@ ctaLabel: "Bares y antros"
 image: "/images/productos/senalizacion-luces-emergencia.avif"
 imageAlt: "Señal de salida iluminada y luces de emergencia en un pasillo"
 seoTitle: "Requisitos de Protección Civil para bares y antros"
-seoDescription: "Permiso de impacto zonal, visto bueno anual, aforo, salidas y equipo contra incendio para bares y antros en CDMX y Edomex. Qué revisar antes de la visita."
+seoDescription: "Protección Civil para bares y antros en CDMX y Edomex: requisitos para abrir un bar, visto bueno, programa interno y extintores para bar."
+seoModulos: ["Protección Civil para bares", "requisitos para abrir un bar", "extintores para bar"]
+seoH2: {"aplica": 2, "servicios": 3}
 kwPrincipal: "requisitos de protección civil para un bar"
 kwSecundarias:
   - "protección civil para antros"

@@ -64,10 +64,18 @@ const relatedTramite = Array.from(new Map([
   { label: 'Contacto', href: '/contacto/', desc: 'Cotiza equipo y servicios.' },
 ].map((item) => [item.href, item])).values()).slice(0, 4)
 
+const mods = d.seoModulos;
+const capi = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
+const lowi = (t: string) => t.replace(/\p{L}/u, (c) => c.toLowerCase());
+const h2 = (key: string, title: string, accent: string) => {
+  const i = d.seoH2?.[key];
+  return mods && i ? { title: `${capi(mods[i - 1]!)}:`, titleAccent: lowi(`${title} ${accent}`) } : { title, titleAccent: accent };
+};
 ---
 
 <PageLayout
   title={d.seoTitle ?? d.title}
+  modulos={d.seoModulos}
   description={d.seoDescription ?? d.description}
   image={d.image}
   pageType="page"
@@ -95,8 +103,7 @@ const relatedTramite = Array.from(new Map([
 
   <DataTable
     eyebrow="Datos del trámite"
-    title="Datos del"
-    titleAccent="trámite"
+    {...h2('datos', 'Datos del', 'trámite')}
     desc={`Verificado el ${fmt(d.verifiedAt)} en la fuente oficial. Los trámites cambian: confirma en el enlace antes de iniciar.`}
     columns={['Dato', 'Detalle']}
     rows={ficha}
@@ -105,7 +112,7 @@ const relatedTramite = Array.from(new Map([
   {d.requisitos && d.requisitos.length > 0 && (
     <section class:list={['section', usaSurface('requisitos') && 'section--surface']}>
       <div class="container">
-        <SectionHeading layout="duo" eyebrow="Requisitos" title="Lo que debes" titleAccent="reunir" desc="Lo que pide la autoridad para ingresar el trámite." />
+        <SectionHeading layout="duo" eyebrow="Requisitos" {...h2('requisitos', 'Lo que debes', 'reunir')} desc="Lo que pide la autoridad para ingresar el trámite." />
         <div class="info-grid">
           {d.requisitos.map((item) => (
             <article class="info-card"><span class="info-card__num" aria-hidden="true"></span><p>{item}</p></article>
@@ -118,7 +125,7 @@ const relatedTramite = Array.from(new Map([
   {d.fundamento && d.fundamento.length > 0 && (
     <section class:list={['section', usaSurface('fundamento') && 'section--surface']}>
       <div class="container">
-        <SectionHeading layout="duo" eyebrow="Fundamento jurídico" title="La base del" titleAccent="trámite" desc="Las leyes y reglamentos en los que se apoya." />
+        <SectionHeading layout="duo" eyebrow="Fundamento jurídico" {...h2('fundamento', 'La base del', 'trámite')} desc="Las leyes y reglamentos en los que se apoya." />
         <div class="info-grid">
           {d.fundamento.map((item) => (
             <article class="info-card"><span class="info-card__num" aria-hidden="true"></span><p>{item}</p></article>

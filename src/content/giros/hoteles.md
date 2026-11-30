@@ -16,7 +16,9 @@ ctaLabel: "Hoteles"
 image: "/images/servicios/instalacion-deteccion-alarma.avif"
 imageAlt: "Instalación de detección y alarma contra incendio en un pasillo"
 seoTitle: "Protección Civil para hoteles | Guía del sector hotelero"
-seoDescription: "Programa Interno, rutas por piso, alarma, extintores, caldera y cocina en un hotel de CDMX o Edomex, y qué ensaya el personal de seguridad hotelera."
+seoDescription: "Protección Civil para hoteles en CDMX y Edomex: requisitos, programa interno para hotel, detectores de humo y extintores para hoteles."
+seoModulos: ["Protección Civil para hoteles", "programa interno para hotel", "extintores para hoteles"]
+seoH2: {"pasos": 2, "servicios": 3}
 kwPrincipal: "protección civil para hoteles"
 kwSecundarias:
   - "requisitos de protección civil para hoteles"

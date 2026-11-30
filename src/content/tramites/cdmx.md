@@ -23,7 +23,9 @@ image: "/images/general/hero-proveedor-equipo-contra-incendio.avif"
 imageAlt: "Inmueble equipado con protección contra incendio en la Ciudad de México"
 verifiedAt: 2026-09-09
 seoTitle: "Programa Interno de Protección Civil CDMX"
-seoDescription: "Cómo se presenta hoy el Programa Interno de Protección Civil en CDMX: plataforma digital de la SGIRPC, quién lo firma y cómo validar si estás obligado."
+seoDescription: "Programa Interno de Protección Civil CDMX: cómo es el trámite en línea en la plataforma SGIRPC, quién firma el programa y si estás obligado."
+seoModulos: ["Programa Interno de Protección Civil CDMX", "trámite en línea", "quién firma el programa"]
+seoH2: {"datos": 3}
 relatedServices: ["gestion-documental", "diagnostico-de-riesgo", "inspeccion"]
 relatedZones: ["cdmx"]
 order: 1
@@ -36,7 +38,7 @@ faqs:
     answer: "Nosotros preparamos el inmueble y el expediente técnico: diagnóstico de riesgo, equipo contra incendio conforme a la norma, señalización, capacitación de brigada y la documentación del equipo. La firma del programa corresponde a quien está registrado para ello."
 ---
 
-## Cómo funciona hoy
+## Cómo funciona hoy el trámite en línea
 
 La Ciudad de México concentra el trámite en una **plataforma digital** de la Secretaría de Gestión Integral de Riesgos y Protección Civil. La plataforma tiene dos puertas:
 

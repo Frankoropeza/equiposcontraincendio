@@ -5,8 +5,8 @@ grupo: educacion-y-cuidado
 riesgoProbable: medio
 prioridad: alta
 orden: 8
-h1: "Requisitos de Protección Civil para"
-h1Accent: "guarderías y estancias infantiles"
+h1: "Protección Civil para guarderías"
+h1Accent: "y estancias infantiles: requisitos"
 heroBadge: "Directorio por giro · Educación y cuidado"
 intro:
   - "Las guarderías son el único giro con una norma oficial que dice, con números, qué equipo contra incendio deben tener: cuántos extintores, un detector de humo en cada sala, una lámpara de emergencia por nivel y un simulacro cada dos meses. Es la NOM-009-SSPC-2015, antes NOM-009-SEGOB-2015."
@@ -16,7 +16,9 @@ ctaLabel: "Guarderías"
 image: "/images/productos/dispositivos-deteccion-alarma.avif"
 imageAlt: "Detectores de humo y dispositivos de alarma contra incendio"
 seoTitle: "Requisitos de Protección Civil para guarderías | NOM-009"
-seoDescription: "Medidas de seguridad en materia de protección civil para guarderías: extintores ABC y K, detector por aula, botiquín y simulacros. CDMX y Edomex."
+seoDescription: "Protección Civil para guarderías y estancias infantiles: lo que pide la NOM-009-SSPC-2015, detectores de humo y extintores para guardería."
+seoModulos: ["Protección Civil para guarderías", "NOM-009-SSPC-2015", "extintores para guardería"]
+seoH2: {"normas": 2, "servicios": 3}
 kwPrincipal: "requisitos de protección civil para guarderías"
 kwSecundarias:
   - "nom-009-sspc-2015"

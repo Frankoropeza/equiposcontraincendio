@@ -34,7 +34,9 @@ image: "/images/general/inventario-proveedor-equipo-contra-incendio.avif"
 imageAlt: "Inventario de equipo contra incendio listo para entrega en el Estado de México"
 verifiedAt: 2026-09-09
 seoTitle: "Programa de Protección Civil Estado de México"
-seoDescription: "Requisitos, plazo y fundamento del trámite estatal para inscribir o revalidar un Programa Específico de Protección Civil en el Estado de México."
+seoDescription: "Programa de Protección Civil Edomex: requisitos, plazo y fundamento para inscribir el Programa Específico o pedir la revalidación del programa."
+seoModulos: ["Programa de Protección Civil Edomex", "Programa Específico", "revalidación del programa"]
+seoH2: {"datos": 2, "requisitos": 3}
 relatedServices: ["gestion-documental", "diagnostico-de-riesgo", "capacitacion-dc3"]
 relatedZones: ["edomex"]
 order: 2

@@ -16,7 +16,9 @@ ctaLabel: "Condominios"
 image: "/images/showcase/gabinete-manguera-hidrante.avif"
 imageAlt: "Gabinete con manguera e hidrante contra incendio"
 seoTitle: "Protección Civil para condominios | CDMX y Edomex"
-seoDescription: "Programa Interno, comité de Protección Civil, extintores de áreas comunes, alerta sísmica y señalización para condominios y edificios en CDMX y Edomex."
+seoDescription: "Protección Civil para condominios y edificios habitacionales: comité del condominio, programa interno, alerta sísmica y extintores para edificios."
+seoModulos: ["Protección Civil para condominios", "comité del condominio", "extintores para edificios"]
+seoH2: {"cambia": 2, "servicios": 3}
 kwPrincipal: "protección civil para condominios"
 kwSecundarias:
   - "programa interno de protección civil condominio"

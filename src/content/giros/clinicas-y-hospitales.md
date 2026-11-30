@@ -16,7 +16,9 @@ ctaLabel: "Clínicas y hospitales"
 image: "/images/servicios/inspeccion-tablero-alarma-gabinete-manguera.avif"
 imageAlt: "Inspección de tablero de alarma y gabinete con manguera"
 seoTitle: "Protección Civil para clínicas y hospitales | CDMX y Edomex"
-seoDescription: "Términos de referencia hospitalarios, dictamen de Bomberos, detección, rociadores y extintores para equipo médico: lo que revisa Protección Civil en salud."
+seoDescription: "Protección Civil para hospitales y clínicas: requisitos para clínicas, programa interno, términos de referencia y extintores para hospitales."
+seoModulos: ["Protección Civil para hospitales", "requisitos para clínicas", "extintores para hospitales"]
+seoH2: {"aplica": 2, "servicios": 3}
 kwPrincipal: "protección civil para hospitales y clínicas"
 kwSecundarias:
   - "programa interno de protección civil hospitales"
