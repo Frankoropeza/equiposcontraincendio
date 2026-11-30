@@ -11,8 +11,8 @@ Rama `seo/tres-modulos` (desde `origin/main` 5e5abbe). **Sin publicar.**
 
 | Estado | URLs |
 |---|---|
-| Migradas y verificadas en compilación | 87 (lote 1: 6 · lote 2: 13 · lote 3: 68) |
-| Pendientes (indexables sin módulos) | 107 |
+| Migradas y verificadas en compilación | 88 (lote 1: 6 · lote 2: 13 · lote 3: 68 · Edomex) |
+| Pendientes (indexables sin módulos) | 106 |
 | Utilitarias indexables (privacidad, términos, cookies) | 3 — fuera del estándar, sin cambio de indexación |
 | noindex (paginación, archivos, 404, gracias) | 9 — excluidas |
 
@@ -107,6 +107,13 @@ ficha el singular con modificador. Por eso se ajustaron tres categorías del lot
 El gate rechazó dos módulos redundantes (detección por aspiración, sirena estroboscópica) y
 se corrigieron. 14 títulos quedan entre 81 y 90 car. (aviso, dentro del techo).
 
+## Edomex (2026-11-30)
+
+`/cobertura/edomex/`: Equipo contra incendio en Edomex · Extintores en Edomex · Servicio en 12
+municipios (83 car.). H2 «Extintores y equipo en el Estado de México: perfil de riesgo» y 5
+enlaces internos nuevos (diagnóstico, recarga, hidrantes, detección, capacitación DC-3).
+Con esto queda migrada toda la parte comercial: portada, categorías, fichas, servicios y cobertura.
+
 ## Decisiones (confirmadas por Frank el 2026-11-30)
 
 1. **Longitud del title — regla profesional.** El ejemplo de Frank era ilustrativo; el ajuste es
@@ -127,8 +134,8 @@ se corrigieron. 14 títulos quedan entre 81 y 90 car. (aviso, dentro del techo).
 ## Pendientes (lotes siguientes)
 
 - 107 URLs indexables sin módulos: 57 artículos, 26 trámites/giros, 4 herramientas,
-  4 plantillas, 8 archivos de categoría del blog, cobertura Edomex, índices y páginas
-  institucionales. Orden: Edomex → trámites/giros → artículos → herramientas/plantillas → índices.
+  4 plantillas, 8 archivos de categoría del blog, índices y páginas institucionales.
+  Orden: trámites/giros → artículos → herramientas/plantillas → índices.
 - Footer emite H2 («Teléfono y WhatsApp», «Oficinas», «Horario») en todas las páginas: no es del
   lote SEO-3M; documentado para revisar aparte.
 - `og:image:alt` usa el title completo de tres módulos: aceptable, revisar si se prefiere un alt
