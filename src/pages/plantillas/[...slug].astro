@@ -64,10 +64,18 @@ const relatedPlantilla = Array.from(new Map([
   { label: 'Contacto', href: '/contacto/', desc: 'Cotiza equipo y servicios.' },
 ].map((item) => [item.href, item])).values()).slice(0, 4)
 
+const mods = d.seoModulos;
+const capi = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
+const lowi = (t: string) => t.replace(/\p{L}/u, (c) => c.toLowerCase());
+const h2 = (key: string, title: string, accent: string) => {
+  const i = d.seoH2?.[key];
+  return mods && i ? { title: `${capi(mods[i - 1]!)}:`, titleAccent: lowi(`${title} ${accent}`) } : { title, titleAccent: accent };
+};
 ---
 
 <PageLayout
   title={d.seoTitle ?? d.title}
+  modulos={d.seoModulos}
   description={d.seoDescription ?? d.description}
   image={d.image}
   pageType="page"
@@ -97,8 +105,7 @@ const relatedPlantilla = Array.from(new Map([
       <SectionHeading
         layout="duo"
         eyebrow="Descarga"
-        title="Descarga el"
-        titleAccent="formato"
+        {...h2('descarga', 'Descarga el', 'formato')}
         desc="Elige el archivo que se adapte a tu forma de trabajo."
       />
       <div class="card-grid">
@@ -128,8 +135,7 @@ const relatedPlantilla = Array.from(new Map([
   {steps.length > 0 && (
     <ProcessSteps
       eyebrow="Cómo se llena"
-      title="Del archivo"
-      titleAccent="al expediente"
+      {...h2('expediente', 'Del archivo', 'al expediente')}
       desc="Sigue los pasos en el orden del formato y conserva la evidencia junto al resto de tu documentación."
       steps={steps}
     />
@@ -139,8 +145,7 @@ const relatedPlantilla = Array.from(new Map([
       <SectionHeading
         layout="duo"
         eyebrow="Contenido del formato"
-        title="Lo que debes"
-        titleAccent="tener presente"
+        {...h2('presente', 'Lo que debes', 'tener presente')}
         desc="Para qué sirve, qué no sustituye y cómo conservarlo."
       />
       <div class="guide-grid">

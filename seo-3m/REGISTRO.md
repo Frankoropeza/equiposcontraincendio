@@ -14,8 +14,9 @@ build-id verificado en equiposcontraincendio.com, HSTS y CSP presentes. Línea b
 
 | Estado | URLs |
 |---|---|
-| Migradas y verificadas en compilación | 114 (lote 1: 6 · lote 2: 13 · lote 3: 68 · Edomex · lote 5: 26) |
-| Pendientes (indexables sin módulos) | 80 |
+| Migradas y verificadas en compilación | 129 (lote 1: 6 · lote 2: 13 · lote 3: 68 · Edomex · lote 5: 26 · lote 6: 15) |
+| Pendientes (indexables sin módulos) | 57 artículos |
+| Archivos de categoría del blog (pendientes de decisión) | 8 |
 | Utilitarias indexables (privacidad, términos, cookies) | 3 — fuera del estándar, sin cambio de indexación |
 | noindex (paginación, archivos, 404, gracias) | 9 — excluidas |
 
@@ -135,6 +136,34 @@ Protección Civil por giro (sin cambiar H2: ya los cubrían). Trámite CDMX: Pro
 de Protección Civil CDMX · Trámite en línea · Quién firma el programa. Trámite Edomex:
 Programa de Protección Civil Edomex · Programa Específico · Revalidación del programa.
 
+## Lote 6 (2026-11-30): índices, herramientas, plantillas e institucionales (15)
+
+| URL | M1 · M2 · M3 |
+|---|---|
+| `/productos/` | Material contra incendios · Catálogo contra incendios · Equipo con ficha técnica |
+| `/servicios/` | Servicios contra incendio · Mantenimiento contra incendio · Servicio en CDMX y Edomex |
+| `/cobertura/` | Extintores cerca de mí · Venta y recarga de extintores · Cobertura en CDMX y Edomex |
+| `/blog/` | Prevención de incendios en empresas · Guías contra incendio · Normas contra incendio |
+| `/contacto/` | Contacto CONINC · Cotizar equipo contra incendio · Oficinas en Miguel Hidalgo |
+| `/nosotros/` | CONINC equipos contra incendios · Empresa contra incendios · Proveedor en CDMX |
+| `/recursos/` | Recursos de Protección Civil · Guías para negocios · Formatos y calculadoras |
+| `/herramientas/` | Herramientas de la NOM-002 · Calculadoras gratis · Centro de trabajo en regla |
+| `/herramientas/cuantos-extintores-necesito/` | ¿Cuántos extintores necesito? · Calculadora de extintores · Extintores según NOM-002 |
+| `/herramientas/riesgo-de-incendio/` | Riesgo de incendio ordinario o alto · Tabla 1 NOM-002 · Calculadora de riesgo |
+| `/herramientas/verifica-tu-extintor/` | Verifica tu extintor · Revisión en 12 puntos · Extintor vigente |
+| `/plantillas/` | Formatos de Protección Civil · Formatos STPS gratis · Formatos en Excel y Word |
+| `/plantillas/acta-simulacro-evacuacion/` | Acta de simulacro de evacuación · Formato de simulacro · Acta en Word |
+| `/plantillas/bitacora-revision-extintores/` | Bitácora de extintores · Check list de extintores · Revisión mensual de extintores |
+| `/plantillas/censo-brigada-emergencia/` | Censo de brigada de emergencia · Formato de brigada · Censo en Excel |
+
+La marca entra como módulo solo donde es la búsqueda (contacto, nosotros); nunca como 4.º módulo.
+
+**Archivos de categoría del blog (8) — pendientes de decisión, no migrados.** Son listados de
+artículos: sus intenciones posibles («guías de extintores», «costos de equipo…») ya las cubren
+artículos y categorías de producto, y añadir tres módulos los haría competir. Falta decidir:
+(a) darles una introducción editorial propia con su propio ángulo, o (b) `noindex,follow`
+(cambio de indexación: requiere autorización). El gate los cuenta aparte como «archivo».
+
 ## Decisiones (confirmadas por Frank el 2026-11-30)
 
 1. **Longitud del title — regla profesional.** El ejemplo de Frank era ilustrativo; el ajuste es
@@ -154,9 +183,7 @@ Programa de Protección Civil Edomex · Programa Específico · Revalidación de
 
 ## Pendientes (lotes siguientes)
 
-- 80 URLs indexables sin módulos: 57 artículos, 4 herramientas, 4 plantillas, 8 archivos de
-  categoría del blog, índices y páginas institucionales. Orden: herramientas, plantillas e
-  índices → artículos.
+- 57 artículos del blog sin módulos (lote 7).
 - Footer emite H2 («Teléfono y WhatsApp», «Oficinas», «Horario») en todas las páginas: no es del
   lote SEO-3M; documentado para revisar aparte.
 - `og:image:alt` usa el title completo de tres módulos: aceptable, revisar si se prefiere un alt

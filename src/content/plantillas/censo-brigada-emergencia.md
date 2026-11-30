@@ -23,7 +23,9 @@ steps:
   - "Fecha y constancia: registra cuándo fue el curso y si se emitió DC-3."
   - "Actualización: modifícalo cuando entre o salga personal de la brigada."
 seoTitle: "Censo de brigada de emergencia (descarga)"
-seoDescription: "Formato gratis para censar tu brigada: integrantes, rol, brigada asignada, contacto y capacitación con constancia. Excel y PDF."
+seoDescription: "Censo de brigada de emergencia gratis: formato de brigada con integrantes, rol, contacto y capacitación con constancia, y el censo en Excel o PDF."
+seoModulos: ["censo de brigada de emergencia", "formato de brigada", "censo en Excel"]
+seoH2: {"expediente": 2, "descarga": 3}
 relatedServices: ["capacitacion-dc3", "gestion-documental"]
 order: 3
 faqs:

@@ -35,6 +35,10 @@ const walk = (d) =>
 
 // Páginas utilitarias indexables (legales): se registran aparte, sin módulos.
 const UTILITARIAS = /^\/(privacidad|terminos|cookies)\/$/
+// Archivos de categoría del blog: listados sin tres intenciones propias que no
+// compitan con artículos o categorías de producto. Pendientes de decisión
+// (introducción editorial propia o noindex), registrados en seo-3m/REGISTRO.md.
+const ARCHIVOS = /^\/blog\/categoria\/[^/]+\/$/
 
 const filas = walk(DIST)
   .sort()
@@ -42,6 +46,7 @@ const filas = walk(DIST)
     const url = '/' + path.relative(DIST, f).replace(/\\/g, '/').replace(/index\.html$/, '')
     const r = evaluar(fs.readFileSync(f, 'utf8'))
     if (r.estado === 'pendiente' && UTILITARIAS.test(url)) r.estado = 'utilitaria'
+    if (r.estado === 'pendiente' && ARCHIVOS.test(url)) r.estado = 'archivo'
     return { url, ...r }
   })
 
@@ -54,9 +59,9 @@ if (csv) {
 }
 
 const por = (e) => filas.filter((r) => r.estado === e)
-const [ok, err, pend, excl, util] = ['ok', 'error', 'pendiente', 'excluida', 'utilitaria'].map(por)
+const [ok, err, pend, excl, util, arch] = ['ok', 'error', 'pendiente', 'excluida', 'utilitaria', 'archivo'].map(por)
 
-console.log(`audit:tres-modulos · ${filas.length} páginas · ${ok.length} ok · ${err.length} con error · ${pend.length} pendientes · ${excl.length} noindex · ${util.length} utilitarias`)
+console.log(`audit:tres-modulos · ${filas.length} páginas · ${ok.length} ok · ${err.length} con error · ${pend.length} pendientes · ${excl.length} noindex · ${util.length} utilitarias · ${arch.length} archivos de blog`)
 console.log('─'.repeat(100))
 for (const r of [...ok, ...err]) {
   const tag = r.estado === 'ok' ? 'OK  ' : 'FAIL'

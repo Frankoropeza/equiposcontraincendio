@@ -347,6 +347,8 @@ const plantillas = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/plantillas' }),
   schema: z
     .object({
+      /** SEO-3M: sección (descarga, expediente, presente) que desarrolla M2/M3. */
+      seoH2: z.record(z.string(), z.union([z.literal(2), z.literal(3)])).optional(),
       title: z.string().min(10).max(110),
       description: z.string().min(70).max(280),
       /** Texto de tarjeta (C2, 2026-09-16): el title/description completos se

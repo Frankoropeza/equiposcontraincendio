@@ -135,8 +135,8 @@ export const recursosCards = [
 export const recursosFeatures = [
   {
     eyebrow: 'Directorio · CDMX y Estado de México',
-    title: 'Qué necesita tu negocio',
-    titleAccent: 'según su giro',
+    title: 'Guías para negocios:',
+    titleAccent: 'qué necesita el tuyo según su giro',
     description:
       'Restaurantes, oficinas, locales, escuelas, guarderías, bodegas y más: cada ficha reúne los documentos que conviene revisar en cada entidad, el equipo contra incendio por área, la señalización, la capacitación y los errores que más observaciones generan, con la fuente de cada punto.',
     features: [
@@ -155,8 +155,8 @@ export const recursosFeatures = [
   },
   {
     eyebrow: 'Herramientas gratuitas · NOM-002-STPS-2010',
-    title: 'Calcula antes',
-    titleAccent: 'de cotizar',
+    title: 'Formatos y calculadoras:',
+    titleAccent: 'calcula antes de cotizar',
     description:
       'Clasifica tu riesgo de incendio, calcula cuántos extintores te pide la norma y comprueba si el servicio que recibiste fue real. Son las mismas cuentas que hacemos en un levantamiento, abiertas para que llegues a la cotización sabiendo qué pedir.',
     features: [

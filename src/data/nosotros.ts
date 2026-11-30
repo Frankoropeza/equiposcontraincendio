@@ -16,14 +16,15 @@ import { COMPANY, CONTACT, SERVICES } from '@config/site'
 
 export const nosotrosMeta = {
   title: 'CONINC | equipo contra incendio en CDMX',
+  modulos: ["CONINC equipos contra incendios", "empresa contra incendios", "proveedor en CDMX"] as const,
   description:
-    'CONINC vende, instala y da mantenimiento a equipos contra incendios en CDMX y Estado de México. Conoce la empresa.',
+    "CONINC equipos contra incendios: empresa contra incendios con más de 35 años que vende, instala y da mantenimiento; proveedor en CDMX y Edomex.",
 }
 
 export const nosotrosHero = {
   badge: 'Quiénes somos',
-  title: 'CONINC: más de 35 años en',
-  accent: 'equipos contra incendios',
+  title: 'CONINC, equipos contra incendios:',
+  accent: 'más de 35 años en México',
   subtitle:
     'Somos una empresa con sede en la Ciudad de México dedicada a la venta, instalación y mantenimiento de equipo contra incendio. Hoy atendemos toda la Ciudad de México y el Estado de México desde nuestras oficinas en Miguel Hidalgo.',
   descRight: [
@@ -35,8 +36,8 @@ export const nosotrosHero = {
 // ── Ficha de la empresa (DataTable: Dato | Detalle) ──────────────────────────
 export const fichaEmpresa = {
   eyebrow: 'Datos de la empresa',
-  title: 'La ficha de',
-  titleAccent: 'CONINC',
+  title: 'Empresa contra incendios:',
+  titleAccent: 'la ficha de CONINC',
   desc: 'Los datos oficiales de la empresa en un solo lugar, para que sepas con quién tratas antes de cotizar.',
   columns: ['Dato', 'Detalle'] as const,
   rows: [

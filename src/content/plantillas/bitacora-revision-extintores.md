@@ -3,7 +3,7 @@ title: "Bitácora de revisión mensual de extintores (formato descargable)"
 description: "Descarga gratis la bitácora para registrar la revisión mensual de tus extintores: una fila por equipo, una casilla por mes y el check list de qué se revisa cada vez."
 cardTitle: "Bitácora y check list de extintores"
 cardDescription: "Una fila por extintor, una casilla por mes y el check list de cada revisión."
-label: "Bitácora y check list de revisión mensual de extintores"
+label: "Bitácora de extintores y check list de revisión mensual"
 image: "/images/servicios/inspeccion-gabinete-manguera-contra-incendio.avif"
 imageAlt: "Revisión de gabinete y manguera contra incendio en sitio"
 norm: "NOM-002-STPS-2010"
@@ -24,7 +24,9 @@ steps:
   - "Observaciones: anota daños, faltantes o cualquier condición fuera de lugar."
   - "Comprobantes: corrige lo observado y archiva el servicio junto a la bitácora."
 seoTitle: "Bitácora y check list de extintores (descarga)"
-seoDescription: "Formato gratis de bitácora y check list de extintores para la revisión mensual que pide la NOM-002-STPS-2010, en Excel y en PDF para imprimir."
+seoDescription: "Bitácora de extintores gratis: check list de extintores para la revisión mensual de extintores que pide la NOM-002-STPS-2010, en Excel y en PDF."
+seoModulos: ["bitácora de extintores", "check list de extintores", "revisión mensual de extintores"]
+seoH2: {"descarga": 2, "expediente": 3}
 relatedServices: ["mantenimiento", "inspeccion"]
 relatedPosts: ["mantenimiento-recarga-extintores-nom"]
 order: 1
