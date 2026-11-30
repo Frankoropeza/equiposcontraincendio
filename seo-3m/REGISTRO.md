@@ -154,9 +154,9 @@ Programa de Protección Civil Edomex · Programa Específico · Revalidación de
 
 ## Pendientes (lotes siguientes)
 
-- 107 URLs indexables sin módulos: 57 artículos, 26 trámites/giros, 4 herramientas,
-  4 plantillas, 8 archivos de categoría del blog, índices y páginas institucionales.
-  Orden: trámites/giros → artículos → herramientas/plantillas → índices.
+- 80 URLs indexables sin módulos: 57 artículos, 4 herramientas, 4 plantillas, 8 archivos de
+  categoría del blog, índices y páginas institucionales. Orden: herramientas, plantillas e
+  índices → artículos.
 - Footer emite H2 («Teléfono y WhatsApp», «Oficinas», «Horario») en todas las páginas: no es del
   lote SEO-3M; documentado para revisar aparte.
 - `og:image:alt` usa el title completo de tres módulos: aceptable, revisar si se prefiere un alt
