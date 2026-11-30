@@ -146,7 +146,9 @@ export const homeHero = {
   badge: "Venta e instalación · CDMX y Estado de México",
   // 2026-11-20 — SEO on-page: el H1 no decía «venta» ni «extintor», los dos
   // términos con más peso de la SERP. La señal local se queda en el acento.
-  title: "Venta de equipo contra incendio y extintores en",
+  // 2026-11-30 — SEO-3M: el H1 lidera con M1 («equipo contra incendio»); la
+  // venta pasa al H2 del catálogo (M2) y la señal local se queda en el acento.
+  title: "Equipo contra incendio y extintores para empresas en",
   accent: "CDMX y Estado de México",
   subtitle: "Venta de equipos contra incendios, instalación y mantenimiento: extintores, detección, hidrantes y señalización — con respaldo de norma, para empresas que necesitan estar protegidas y en regla.",
   descRight: [

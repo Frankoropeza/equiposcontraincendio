@@ -8,8 +8,9 @@ image: /images/showcase/extintores-catalogo-profesional.avif
 price: "Cotizar"
 featured: true
 order: 1
+seoModulos: ["extintor PQS", "venta de extintores PQS ABC", "extintor PQS de 1 a 70 kg"]
 seoTitle: "Extintores PQS ABC de 1 a 70 kg | Cotización en CDMX"
-seoDescription: "Compara extintores PQS ABC portátiles y móviles de 1 a 70 kg. Cotiza capacidad, cantidad y accesorios con CONINC en CDMX y Estado de México."
+seoDescription: "Extintor PQS de polvo químico seco ABC: venta de extintores PQS portátiles y sobre ruedas. Compara el extintor PQS de 1 a 70 kg y cotiza en CDMX."
 variantes:
   - nombre: "Extintor PQS ABC de 1 kg"
     badge: "Compacto"
@@ -108,7 +109,7 @@ faqs:
     answer: Sí. Indica que necesitas servicio y comparte capacidad, ubicación y fotografías de la etiqueta y del estado del equipo. La revisión determina el servicio procedente; consulta la página de mantenimiento.
 ficha:
   heroBadge: PQS ABC · Portátiles y sobre ruedas
-  heroTitle: Extintores de polvo químico seco ABC
+  heroTitle: Extintores PQS de polvo químico seco ABC
   heroAccent: compara capacidades de 1 a 70 kg
   descRight:
     - Consulta las presentaciones portátiles y sobre ruedas. La capacidad corresponde al agente; el peso total y las dimensiones dependen del modelo.
@@ -123,13 +124,13 @@ ficha:
       value: Por confirmar en la cotización
     - label: Clasificación y documentos
       value: Según el modelo propuesto
-  showcaseTitle: Información para comparar
-  showcaseAccent: y solicitar tu equipo
+  showcaseTitle: "Extintor PQS de 1 a 70 kg:"
+  showcaseAccent: información para comparar y solicitar
   showcaseDesc: Revisa capacidad y formato; confirma los datos técnicos del modelo antes de comprar.
   faqAccent: sobre extintores PQS
   guia:
-    title: Cómo comparar
-    titleAccent: extintores PQS ABC
+    title: "Venta de extintores PQS ABC:"
+    titleAccent: cómo compararlos antes de comprar
     desc: "Agente, clasificación, manejo y documentación: los puntos que conviene revisar antes de comprar."
 fichaHeads:
   vitrina:

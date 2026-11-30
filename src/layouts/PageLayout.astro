@@ -26,12 +26,14 @@ import Header from "@components/Header.astro";
 import Footer from "@components/Footer.astro";
 import Breadcrumbs from "@components/Breadcrumbs.astro";
 import WhatsAppFloat from "@components/WhatsAppFloat.astro";
-import type { PageType, SchemaData } from "@lib/seo";
+import type { PageType, SchemaData, SeoModulos } from "@lib/seo";
 
 export interface Props {
   title?: string;
   /** Tripleta de keywords [kw1, kw2, kw3] (regla de metas). Ver KEYWORDS en site.ts. */
   keywords?: readonly string[];
+  /** Estándar SEO-3M [M1, M2, M3] → title «M1 | M2 | M3». Ver BaseLayout. */
+  modulos?: SeoModulos;
   description?: string;
   canonical?: string;
   image?: string;

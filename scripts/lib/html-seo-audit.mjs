@@ -1,4 +1,13 @@
 export const TITLE_MAX = 60
+// Estándar SEO-3M (2026-11-30): un title «M1 | M2 | M3» no se recorta a 60;
+// conserva sus tres módulos completos. Solo se rechaza por encima de este techo
+// (audit-tres-modulos avisa desde los 70).
+export const TITLE_3M_MAX = 100
+export const SEPARADOR_3M = ' | '
+export function esTituloTresModulos(title) {
+  const mods = String(title ?? '').split(SEPARADOR_3M)
+  return mods.length === 3 && mods.every((m) => m.trim().length > 0)
+}
 export const DESC_MAX = 155
 export const NON_PAGE_HTML_FILE = /^google[0-9a-f]+\.html$/
 
@@ -106,7 +115,10 @@ export function auditHtmlPages(
       problems.push(
         `${seo.titleCount} elementos <title> (debe existir exactamente 1)`,
       )
-    else if (seo.title.length > TITLE_MAX)
+    else if (esTituloTresModulos(seo.title)) {
+      if (seo.title.length > TITLE_3M_MAX)
+        problems.push(`title 3M ${seo.title.length} > ${TITLE_3M_MAX}`)
+    } else if (seo.title.length > TITLE_MAX)
       problems.push(`title ${seo.title.length} > ${TITLE_MAX}`)
 
     if (!seo.description) problems.push('sin meta description')

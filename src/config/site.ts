@@ -136,6 +136,20 @@ export const KEYWORDS = [
   'equipo certificado NOM',            // kw3 · ángulo diferencial; no cabe en el title
 ] as const;
 
+// ── SEO-3M — módulos de la portada (estándar de tres módulos, 2026-11-30) ─────
+// Title «M1 | M2 | M3» sin recorte (tituloTresModulos en lib/seo.ts). M1 = kw1
+// (Ahrefs MX: «equipo contra incendio» 350/mes); M2 = intención de compra en
+// plural; M3 = el diferencial de cumplimiento (kw3, que con el tope de 60 nunca
+// llegaba al title). La señal geográfica NO va aquí: «equipo contra incendio en
+// CDMX» es de /cobertura/cdmx/ y no debe competir con la portada.
+export const MODULOS_HOME = [
+  'equipo contra incendio',
+  'venta de equipos contra incendios',
+  'equipo certificado NOM',
+] as const;
+export const DESCRIPCION_HOME =
+  'Equipo contra incendio para empresas en CDMX y Edomex: venta de equipos contra incendios, instalación, mantenimiento y equipo certificado NOM.';
+
 // ── CONTACT — NAP (Name, Address, Phone) + geo + horario ─────────────────────
 export const CONTACT = {
   phone: '55 3934 0581',          // Línea de contacto del negocio (2026-09-09).

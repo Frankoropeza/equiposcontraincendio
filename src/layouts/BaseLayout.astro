@@ -24,7 +24,7 @@
 // ============================================================================
 
 import { SITE } from "@config/site";
-import { buildMeta, buildSchema, buildKeywordTitle, buildKeywordDescription, type PageType, type SchemaData } from "@lib/seo";
+import { buildMeta, buildSchema, buildKeywordTitle, buildKeywordDescription, tituloTresModulos, type PageType, type SchemaData, type SeoModulos } from "@lib/seo";
 
 // Tokens de diseño (FUENTE ÚNICA, C2). Se importa UNA sola vez aquí — todo el
 // sitio cuelga de BaseLayout, así que basta este import para exponer las
@@ -45,6 +45,12 @@ export interface Props {
    * description se obliga a abrir con kw1. Ver KEYWORDS en src/config/site.ts.
    */
   keywords?: readonly string[];
+  /**
+   * Estándar SEO-3M: [M1, M2, M3]. Si se pasa, el <title> es exactamente
+   * «M1 | M2 | M3» (sin recorte ni marca) y `description` debe venir redactada
+   * a mano: abre con M1 e incluye M2 y M3. Tiene prioridad sobre `keywords`.
+   */
+  modulos?: SeoModulos;
   /** Meta description 140–160 chars. Default: SITE.seo.description. */
   description?: string;
   /** Override del canonical. Default: ruta de la página actual (se absolutiza). */
@@ -67,6 +73,7 @@ export interface Props {
 const {
   title,
   keywords,
+  modulos,
   description,
   canonical,
   image,
@@ -85,9 +92,12 @@ const ogType = pageType === "article" ? "article" : "website";
 // Regla de metas keyword-first: si la página declara `keywords`, el title se
 // genera con la tripleta (kw1 | kw2 | kw3, sin marca) y la description se obliga
 // a abrir con kw1. Si no, se usan title/description tal cual (compatibilidad).
-const hasKw = Array.isArray(keywords) && keywords.length > 0;
-const resolvedTitle = hasKw ? buildKeywordTitle(keywords!) : title;
-const resolvedDescription = hasKw
+const has3m = Array.isArray(modulos) && modulos.length === 3;
+const hasKw = !has3m && Array.isArray(keywords) && keywords.length > 0;
+const resolvedTitle = has3m ? tituloTresModulos(modulos!) : hasKw ? buildKeywordTitle(keywords!) : title;
+const resolvedDescription = has3m
+  ? description
+  : hasKw
   ? buildKeywordDescription(keywords!, description ?? SITE.seo?.description ?? "")
   : description;
 
@@ -100,6 +110,7 @@ const meta = buildMeta({
   type: ogType,
   noindex,
   follow,
+  titleFinal: has3m,
   publishedTime: schemaData.article?.datePublished,
   modifiedTime: schemaData.article?.dateModified,
 });

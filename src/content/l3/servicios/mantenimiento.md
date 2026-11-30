@@ -388,16 +388,36 @@ detalleAparte:
   label: Recarga por tipo de extintor
   breadcrumb: Recarga por tipo de extintor
   seo:
+    # SEO-3M 2026-11-30: «mantenimiento de extintores» es de la madre
+    # (/servicios/mantenimiento/); esta URL se queda con recarga, costo y CDMX.
+    modulos: ["recarga de extintores", "costo de recarga de extintor", "recarga de extintores en CDMX"]
     title: Recarga y mantenimiento de extintores en CDMX y Edomex
-    description: "Servicio de recarga y mantenimiento de extintores PQS, CO₂, clase K, agua y agente limpio: qué incluye, qué define el costo y cuándo no conviene recargar."
+    description: "Recarga de extintores PQS, CO₂, clase K y agente limpio: qué define el costo de recarga de extintor y cómo pedir la recarga de extintores en CDMX."
   hero:
     badge: Servicio de recarga · agente por agente
-    title: Mantenimiento y recarga de extintores
+    title: Recarga de extintores y mantenimiento
     accent: agente por agente
     subtitle: "El procedimiento cambia con el agente extintor que lleva dentro el cilindro —polvo, gas, químico húmedo, agua o agente limpio—, y la NOM-154-SCFI-2005 lo fija para cada uno."
     descRight:
       - Un PQS se vacía y se presuriza con nitrógeno; un CO₂ se comprueba en báscula porque no tiene manómetro; un clase K se revisa por la grasa que acumula en la boquilla. Por eso el servicio de recarga se cotiza por tipo de extintor y por capacidad en kilogramos, no «por extintor».
       - Recargar no es lo mismo que dar mantenimiento. La recarga repone el agente extintor; el mantenimiento abre el extintor, revisa el cilindro por dentro, cambia lo desgastado y comprueba que no tenga fugas. La NOM-154-SCFI-2005 fija ese procedimiento; la NOM-002-STPS-2010 es la que obliga a realizar el mantenimiento al menos una vez al año y a recargar el extintor después de usarlo.
+  cobertura:
+    eyebrow: Cobertura del servicio
+    title: Recarga de extintores en CDMX y Estado de México
+    desc: Coordinamos día y hora del servicio en tu inmueble, en las 16 alcaldías y en la zona conurbada.
+    body:
+      - "Para cotizar la recarga de extintores en CDMX nos basta el tipo de agente, la capacidad en kilogramos y la cantidad de equipos. Con eso te decimos qué corresponde a cada extintor —recarga, mantenimiento, prueba hidrostática o reemplazo— antes de agendar."
+      - "Cada extintor atendido regresa con su etiqueta y su collarín de servicio, que es lo que revisa una verificación de Protección Civil o de la STPS."
+    links:
+      - label: Equipo contra incendio en CDMX
+        href: /cobertura/cdmx/
+        desc: Alcaldías con servicio en sitio.
+      - label: Equipo contra incendio en el Estado de México
+        href: /cobertura/edomex/
+        desc: Municipios de la zona conurbada.
+      - label: Prueba hidrostática de extintores
+        href: /servicios/prueba-hidrostatica/
+        desc: Cuando el cilindro cumple 5 años.
 decision:
   id: recargar-o-reemplazar
   eyebrow: Recargar o reemplazar

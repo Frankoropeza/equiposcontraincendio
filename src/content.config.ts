@@ -64,6 +64,10 @@ const heroSchema = z
 // seoSchema — campos SEO comunes. Origen: EVENTECH/SEGURIDADPRIVADA (seoTitle/seoDescription/noindex).
 // max(60)/max(160) alineados a la convención de títulos del Master System (≤60) y meta (≤160).
 const seoFields = {
+  // Estándar SEO-3M (2026-11-30): [M1, M2, M3]. Si existe, el <title> es
+  // «M1 | M2 | M3» (tituloTresModulos) y seoTitle se ignora. seoDescription
+  // debe abrir con M1 e incluir M2 y M3 (lo verifica audit-tres-modulos).
+  seoModulos: z.tuple([z.string().min(3), z.string().min(3), z.string().min(3)]).optional(),
   seoTitle: z.string().max(60).optional(),
   seoDescription: z.string().max(160).optional(),
   keywords: z.array(z.string()).max(15).optional(),

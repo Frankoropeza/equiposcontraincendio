@@ -246,6 +246,34 @@ export function buildKeywordTitle(keywords: readonly string[]): string {
   return formatTitle(cased); // aplica política de marca (appendBrand) + cap final
 }
 
+/* ════════════════════════════════════════════════════════════════════════════
+ * 1c) TÍTULO DE TRES MÓDULOS  (estándar SEO-3M, decisión de Frank 2026-11-30)
+ * ════════════════════════════════════════════════════════════════════════════
+ * Cada página indexable declara tres módulos de palabra clave:
+ *   M1 · búsqueda principal (lidera title, description y H1)
+ *   M2 · variante con otra intención (venta, recarga, precio, instalación…)
+ *   M3 · especificidad útil (ubicación respaldada, capacidad, sector…)
+ * El <title> es EXACTAMENTE «M1 | M2 | M3»: nunca se descarta un módulo ni se
+ * corta a media frase para cumplir los 60 caracteres (a diferencia de
+ * buildKeywordTitle). Si queda largo se acortan M2/M3 en la fuente, a mano.
+ * La repetición de palabras entre módulos es intencional y está permitida.
+ * La description NO se genera: se redacta por página (abre con M1 y contiene
+ * M2 y M3). scripts/audit-tres-modulos.mjs lo verifica sobre dist/.
+ */
+export type SeoModulos = readonly [string, string, string];
+
+/** Tope blando: por encima Google suele truncar el título en la SERP. */
+export const TITLE_3M_SOFT_MAX = 70;
+
+/** «M1 | M2 | M3» — primera letra de cada módulo en mayúscula, sin marca, sin recorte. */
+export function tituloTresModulos(modulos: readonly string[]): string {
+  const mods = modulos.map((m) => m.replace(/\s+/g, ' ').trim());
+  if (mods.length !== 3 || mods.some((m) => !m || m.includes('|'))) {
+    throw new Error(`SEO-3M: se esperaban 3 módulos sin «|», llegaron: ${JSON.stringify(modulos)}`);
+  }
+  return mods.map((m) => m.charAt(0).toUpperCase() + m.slice(1)).join(' | ');
+}
+
 /** Recorta la description a ≤160 sin sobreoptimizar. NO fuerza la kw1 al frente
  *  (inyectar «Kw1: …» producía un patrón robótico de keyword-stuffing, justo lo
  *  que el sistema predica evitar). metaAudit.opensWithK1 avisa si conviene
@@ -383,6 +411,8 @@ export type MetaInput = {
   follow?: boolean;
   publishedTime?: string;  // ISO — solo para type:'article'
   modifiedTime?: string;   // ISO — solo para type:'article'
+  /** true → `title` ya es «M1 | M2 | M3» (tituloTresModulos): no se recorta ni se le añade marca. */
+  titleFinal?: boolean;
 };
 
 export type MetaOutput = {
@@ -415,7 +445,7 @@ export function buildMeta(input: MetaInput): MetaOutput {
     absImage(input.image) ?? absImage(SITE.seo?.image) ?? `${SITE.url}/og.jpg`,
   );
   return {
-    title: formatTitle(input.title),
+    title: input.titleFinal && input.title ? input.title : formatTitle(input.title),
     description: truncateMetaDescription(input.description ?? SITE.seo?.description ?? ''),
     canonical: absUrl(input.canonical ?? '/'),
     image,

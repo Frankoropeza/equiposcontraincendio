@@ -98,6 +98,7 @@ const relatedLinks = [
 
 <PageLayout
   title={detalle.seo.title}
+  modulos={detalle.seo.modulos}
   description={detalle.seo.description}
   image={data.seo.image}
   pageType="service"
@@ -150,6 +151,16 @@ const relatedLinks = [
   {/* ─── Recargar o reemplazar ─── */}
   <DataTable {...data.decision} surface />
 
+  {detalle.cobertura && (
+    <RelatedLinks
+      eyebrow={detalle.cobertura.eyebrow}
+      title={detalle.cobertura.title}
+      desc={detalle.cobertura.desc}
+      body={detalle.cobertura.body}
+      links={detalle.cobertura.links}
+    />
+  )}
+
   <RelatedLinks
     title={data.related.title}
     desc={data.related.desc}
@@ -161,8 +172,8 @@ const relatedLinks = [
     items={faqs}
     waNumber={CONTACT.whatsapp}
     eyebrow="Preguntas frecuentes · NOM-154 y NOM-002"
-    title="Costo, norma y"
-    titleAccent="recarga de extintores en México"
+    title="Costo de recarga de extintores:"
+    titleAccent="norma y qué incluye"
     desc="Lo que más nos preguntan sobre el servicio de recarga: de qué depende el precio, qué exige cada norma y qué incluye el mantenimiento de cada equipo."
     body={[
       'No publicamos tarifas porque el costo cambia con el agente, la capacidad y el estado del cilindro. Aquí está lo que sí define el precio y lo que siempre incluye el servicio.',

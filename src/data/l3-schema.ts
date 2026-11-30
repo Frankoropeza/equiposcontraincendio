@@ -28,8 +28,10 @@ export const serviceL3Schema = z.object({
    */
   detalleAparte: z.object({
     path: z.string(), label: z.string(), breadcrumb: z.string(),
-    seo: z.object({ title: z.string(), description: z.string() }).strict(),
+    seo: z.object({ title: z.string(), description: z.string(), modulos: z.tuple([z.string().min(3), z.string().min(3), z.string().min(3)]).optional() }).strict(),
     hero: z.object({ badge: z.string(), title: z.string(), accent: z.string(), subtitle: z.string(), descRight: z.array(z.string()) }).strict(),
+    // SEO-3M: bloque que desarrolla el módulo geográfico (M3) con enlaces a la cobertura real.
+    cobertura: z.object({ eyebrow: z.string(), title: z.string(), desc: z.string(), body: z.array(z.string()), links: z.array(z.object({ label: z.string(), href: z.string(), desc: z.string() }).strict()) }).strict().optional(),
   }).strict().optional(),
   proceso: headingSchema.extend({ steps: z.array(stepSchema) }).strict(),
   normas: headingSchema.extend({ columns: z.tuple([z.string(), z.string(), z.string()]), rows: z.array(normRowSchema), note: z.string().optional() }).strict(),
