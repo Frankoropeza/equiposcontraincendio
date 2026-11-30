@@ -7,8 +7,9 @@ seccion:
   href: /productos/
 categoriaProductos: deteccion-alarmas
 seo:
+  modulos: ["alarma contra incendio", "detectores de humo", "panel de alarma contra incendio"]
   title: Sistema de alarma contra incendio y detección en CDMX
-  description: "Sistema de alarma contra incendio y detección: detectores de humo, temperatura y gas, paneles, estaciones manuales y sirenas en CDMX y Edomex."
+  description: "Alarma contra incendio para tu inmueble en CDMX y Edomex: detectores de humo, temperatura y gas, panel de alarma contra incendio, estaciones y sirenas."
   serviceName: Detección y alarmas contra incendio
   serviceType: Suministro e instalación de sistemas de detección y alarma contra incendio
   image: /images/servicios/instalacion-deteccion-alarma.avif
@@ -17,8 +18,8 @@ wa: "Hola, quiero cotizar detección y alarma contra incendio. Mi inmueble es (g
 menuCtaSub: Giro y superficie
 hero:
   badge: Detección y alarma · CDMX y Estado de México
-  title: Sistema de detección
-  accent: y alarma contra incendio
+  title: "Alarma contra incendio"
+  accent: "y sistema de detección"
   subtitle: "Detectores de humo, temperatura y gas, paneles de alarma, estaciones manuales, sirenas y estrobos: el dispositivo correcto para cada área de tu inmueble, suministrado, instalado y probado."
   descRight:
     - Un sistema de detección y alarma no se arma con el mismo detector en todas partes. En una oficina conviene el de humo; en una cocina, ese mismo detector se dispara con el vapor y termina desconectado. Cada área lleva el dispositivo de lo que ahí puede pasar.

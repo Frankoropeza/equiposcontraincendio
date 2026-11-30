@@ -7,8 +7,9 @@ seccion:
   href: /productos/
 categoriaProductos: senalizacion
 seo:
+  modulos: ["señales de protección civil", "señales de evacuación", "señalización NOM-003-SSPC"]
   title: Señales de protección civil y señalamientos de extintor
-  description: "Señales de protección civil y señalamientos de emergencia: rutas, salidas, equipo contra incendio, punto de reunión, luces y croquis en CDMX y Edomex."
+  description: "Señales de protección civil en CDMX y Edomex: señales de evacuación, de equipo contra incendio y punto de reunión, con señalización NOM-003-SSPC."
   serviceName: Señalización de protección civil y emergencia
   serviceType: Suministro e instalación de señalización de protección civil y emergencia
   image: /images/productos/senalizacion-luces-emergencia.avif
@@ -516,8 +517,8 @@ proceso:
       desc: Croquis, listado de señales y recomendaciones de revisión.
 normas:
   eyebrow: Normatividad
-  title: Normas de señalización
-  titleAccent: de protección civil y seguridad
+  title: "Señalización NOM-003-SSPC:"
+  titleAccent: "normas de protección civil y seguridad"
   desc: Dos normas federales fijan colores, formas y símbolos; en la Ciudad de México, dos leyes locales fijan el mínimo.
   body:
     - La NOM-003-SSPC-2011 (antes NOM-003-SEGOB-2011) regula las señales y avisos de protección civil en cualquier inmueble. La NOM-026-STPS-2008 regula los colores y señales de seguridad en los centros de trabajo, incluida la fórmula del tamaño.

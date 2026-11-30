@@ -3,8 +3,9 @@ kind: service
 id: prueba-hidrostatica
 path: /servicios/prueba-hidrostatica/
 seo:
+  modulos: ["prueba hidrostática", "retimbrado de extintores", "prueba hidrostática en CDMX"]
   title: Prueba hidrostática de extintores en CDMX | NOM-154
-  description: "Prueba hidrostática de extintores en CDMX y Edomex cada 5 años según la NOM-154: cilindro marcado, recarga y constancia para tu equipo contra incendio."
+  description: "Prueba hidrostática de extintores cada 5 años según la NOM-154: retimbrado de extintores, cilindro marcado y recarga. Prueba hidrostática en CDMX y Edomex."
   serviceName: Prueba hidrostática de extintores
   serviceType: Prueba hidrostática de cilindros de extintor
   image: /images/servicios/prueba-hidrostatica-extintor.avif
@@ -23,8 +24,8 @@ hero:
 vitrina:
   id: por-tipo
   eyebrow: Prueba por tipo de cilindro
-  title: Cada cilindro
-  titleAccent: tiene su propia prueba
+  title: "Retimbrado de extintores:"
+  titleAccent: "cada cilindro tiene su propia prueba"
   desc: La presión de trabajo cambia el equipo que se usa, quién puede hacer la prueba y qué criterio aplica.
   body:
     - Un PQS o un extintor de agua trabajan a baja presión y se prueban con la bomba del taller. Un CO₂ es de alta presión y pide bomba específica. En clase K y agente limpio, la NOM-154 no fija un plazo propio y manda el manual del fabricante.
@@ -388,8 +389,8 @@ decision:
   ctaHref: /productos/extintores/
 proceso:
   eyebrow: Cómo es la prueba
-  title: De la inspección previa
-  titleAccent: al cilindro marcado
+  title: "Prueba hidrostática en CDMX:"
+  titleAccent: "de la inspección previa al cilindro marcado"
   desc: Lo que le pasa a cada extintor entre que sale de tu inmueble y regresa.
   body:
     - "El paso que más distingue a un taller serio no es la prueba, es el cuarto: un cilindro que no se seca por completo se corroe por dentro o arruina el agente que se le recarga."

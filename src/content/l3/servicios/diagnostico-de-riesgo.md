@@ -3,8 +3,9 @@ kind: service
 id: diagnostico-de-riesgo
 path: /servicios/diagnostico-de-riesgo/
 seo:
+  modulos: ["diagnóstico de riesgo de incendio", "estudio de riesgo", "diagnóstico en CDMX"]
   title: Diagnóstico de riesgo de incendio | NOM-002-STPS Tabla 1
-  description: "Estudio de riesgo de incendio en CDMX y Edomex: clasificamos tu inmueble en ordinario o alto con la Tabla 1 de la NOM-002 y te decimos qué equipo te toca."
+  description: "Diagnóstico de riesgo de incendio: estudio de riesgo con la Tabla 1 de la NOM-002, ordinario o alto, y el equipo que te toca. Diagnóstico en CDMX y Edomex."
   serviceName: Diagnóstico de riesgo de incendio
   serviceType: Clasificación del riesgo de incendio conforme a la NOM-002-STPS-2010
   image: /images/servicios/auditoria-seguridad-contra-incendio.avif
@@ -412,8 +413,8 @@ decision:
   ctaHref: /servicios/instalacion/
 proceso:
   eyebrow: Cómo es el diagnóstico
-  title: Del recorrido
-  titleAccent: a la propuesta de equipo
+  title: "Diagnóstico en CDMX y Edomex:"
+  titleAccent: "del recorrido a la propuesta de equipo"
   desc: La misma secuencia para un local que para una nave; lo que cambia es el inventario.
   body:
     - "El paso que más cambia el resultado es el segundo: inventariar lo que se guarda en todo el inmueble, no solo en el área que se ve desde la entrada."
@@ -483,8 +484,8 @@ normas:
   note: La clasificación debe quedar documentada en el centro de trabajo. Puedes orientarte tú mismo con la Tabla 1, pero el documento que se presenta en una verificación describe el inmueble y aplica los criterios con el detalle que exige la norma.
 empresa:
   eyebrow: Por qué con nosotros
-  title: Un diagnóstico que te dice
-  titleAccent: qué sí y qué no te toca
+  title: "Un estudio de riesgo que te dice"
+  titleAccent: "qué sí y qué no te toca"
   desc: Clasificamos con el inventario real, aunque el resultado sea que necesitas menos equipo.
   body:
     - "Hacer el diagnóstico antes de cotizar evita los dos errores caros: quedarse corto y equipar de más. El documento es tuyo y te sirve con cualquier proveedor."

@@ -7,8 +7,9 @@ seccion:
   href: /productos/
 categoriaProductos: accesorios
 seo:
+  modulos: ["accesorios para extintor", "soporte para extintor", "gabinete para extintor"]
   title: Soportes, gabinetes y refacciones para extintor en CDMX
-  description: "Soportes de pared y vehiculares, gabinetes para extintor y refacciones de servicio en CDMX y Edomex: qué pieza instalas tú y cuál cambia el taller."
+  description: "Accesorios para extintor en CDMX y Edomex: soporte para extintor de pared o vehicular, gabinete para extintor y refacciones de servicio."
   serviceName: Accesorios y refacciones para extintor
   serviceType: Suministro e instalación de soportes, gabinetes y refacciones para extintor
   image: /images/showcase/refacciones-equipo-contra-incendio.avif
@@ -17,8 +18,8 @@ wa: "Hola, quiero cotizar soportes, gabinetes o accesorios para extintor. Mi ext
 menuCtaSub: Capacidad y lugar
 hero:
   badge: Accesorios y refacciones · CDMX y Estado de México
-  title: Soportes, gabinetes
-  accent: y refacciones para extintor
+  title: "Accesorios para extintor:"
+  accent: "soportes, gabinetes y refacciones"
   subtitle: "Soportes de pared y vehiculares, gabinetes de sobreponer o empotrables y las refacciones del servicio: lo que mantiene tu extintor fijo, visible, protegido y en condiciones de descargar."
   descRight:
     - Un extintor bien elegido pero tirado en el piso, colgado a dos metros o suelto en la cabina de una camioneta no sirve en una emergencia. El accesorio correcto depende del diámetro, el peso cargado y el lugar, no del catálogo.
@@ -283,8 +284,8 @@ tabla2:
 modulos:
   - id: soportes-pared
     eyebrow: Soportes de pared · NOM-002-STPS-2010, 7.17
-    title: Soportes de pared
-    titleAccent: a la altura correcta
+    title: "Soportes para extintor de pared"
+    titleAccent: "a la altura correcta"
     description: El soporte mantiene el extintor separado del piso, visible y listo para descolgarse. Lo surtimos como gancho o como abrazadera mural con correa, y lo elegimos por el aro, el diámetro y el peso cargado del cilindro. Se instala para que la parte más alta del extintor quede a no más de 1.50 m del piso.
     features:
       - label: Gancho de pared

@@ -7,8 +7,9 @@ seccion:
   href: /productos/
 categoriaProductos: supresion-fija
 seo:
+  modulos: ["sistemas fijos contra incendio", "sistemas de supresión", "sistemas fijos en CDMX"]
   title: "Sistemas fijos contra incendio: rociadores y supresión"
-  description: "Sistemas fijos contra incendio en CDMX y Edomex: rociadores, supresión de cocina UL 300, agente limpio, CO2, niebla de agua, bombas y válvulas."
+  description: "Sistemas fijos contra incendio: rociadores y sistemas de supresión de cocina UL 300, agente limpio, CO₂ y niebla de agua. Sistemas fijos en CDMX y Edomex."
   serviceName: Sistemas fijos de supresión contra incendio
   serviceType: Proyecto, suministro e instalación de sistemas fijos de supresión contra incendio
   image: /images/showcase/sistema-rociadores-industrial.avif
@@ -222,8 +223,8 @@ guia:
 tabla2:
   id: comparativa-agentes
   eyebrow: Comparativa
-  title: Qué hace cada agente
-  titleAccent: y qué deja detrás
+  title: "Sistemas de supresión:"
+  titleAccent: "qué hace cada agente y qué deja detrás"
   desc: Lo que de verdad decide la compra es el residuo, la ocupación del área y el costo de reponer.
   body:
     - Ningún agente es mejor en abstracto. El agua es insuperable en costo y pésima sobre un tablero; el CO2 es barato y descartado donde hay gente.
@@ -391,8 +392,8 @@ decision:
   ctaHref: /servicios/diagnostico-de-riesgo/
 proceso:
   eyebrow: Cómo se instala
-  title: Del levantamiento
-  titleAccent: al sistema probado
+  title: "Sistemas fijos en CDMX y Edomex:"
+  titleAccent: "del levantamiento al sistema probado"
   desc: Un sistema fijo se diseña para el inmueble; no se cotiza por pieza.
   body:
     - La propuesta dice qué sistema, con qué agente y con qué cantidad, antes de comprar nada.

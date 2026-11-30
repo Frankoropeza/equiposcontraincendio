@@ -3,8 +3,9 @@ kind: service
 id: gestion-documental
 path: /servicios/gestion-documental/
 seo:
+  modulos: ["gestión documental contra incendio", "expediente STPS", "carpeta de protección civil"]
   title: Gestión documental contra incendio | Protección Civil y STPS
-  description: "Integramos el expediente contra incendio de tu inmueble en CDMX y Edomex: evidencia de servicio, bitácora, programa anual y constancias verificables."
+  description: "Gestión documental contra incendio en CDMX y Edomex: expediente STPS con evidencia de servicio, bitácora y programa anual, y carpeta de protección civil."
   serviceName: Gestión documental de protección contra incendio
   serviceType: Integración del expediente de equipo contra incendio
   image: /images/servicios/etiquetado-inspeccion-extintor.avif
@@ -454,8 +455,8 @@ proceso:
       desc: Integramos la bitácora para mantener el expediente actualizado.
 normas:
   eyebrow: Normatividad
-  title: Qué norma pide
-  titleAccent: cada documento
+  title: "Expediente STPS y Protección Civil:"
+  titleAccent: "qué norma pide cada documento"
   desc: El índice del expediente sigue la misma estructura que las normas que lo exigen.
   body:
     - La NOM-002 pide los registros del patrón; la NOM-154, la evidencia del taller; la STPS, el formato de capacitación. La ley local de protección civil agrega el Programa Interno.

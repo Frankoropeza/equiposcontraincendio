@@ -3,8 +3,9 @@ kind: service
 id: mantenimiento
 path: /servicios/mantenimiento/
 seo:
+  modulos: ["mantenimiento de extintores", "mantenimiento NOM-154", "mantenimiento en CDMX"]
   title: Mantenimiento de extintores en CDMX y Edomex | NOM-154
-  description: "Mantenimiento de extintores en CDMX y Edomex conforme a la NOM-154: revisión de extintores, apertura, recarga, prueba hidrostática, etiqueta y collarín."
+  description: "Mantenimiento de extintores en CDMX y Edomex: mantenimiento NOM-154 con apertura, recarga, prueba hidrostática, etiqueta y collarín de servicio."
   serviceName: Mantenimiento de extintores
   serviceType: Mantenimiento y recarga de extintores
   image: /images/servicios/inspeccion-recarga-extintores.avif
@@ -455,8 +456,8 @@ decision:
       - El mantenimiento conserva el extintor, pero no corrige una mala elección
 proceso:
   eyebrow: Cómo es el servicio
-  title: En qué consiste el mantenimiento
-  titleAccent: del inventario a la etiqueta nueva
+  title: "Mantenimiento en CDMX y Edomex:"
+  titleAccent: "del inventario a la etiqueta nueva"
   desc: Lo que le pasa a cada extintor entre que lo recogemos y te lo devolvemos.
   body:
     - "El paso que separa un mantenimiento de una recarga rápida es el tercero: abrir el equipo y revisarlo por dentro. Sin eso, nadie sabe en qué estado está el cilindro."
@@ -488,8 +489,8 @@ proceso:
       desc: Entregamos el equipo e indicamos la fecha del siguiente servicio.
 normas:
   eyebrow: Normatividad
-  title: Qué le exige la norma
-  titleAccent: al taller que da servicio
+  title: "Mantenimiento NOM-154:"
+  titleAccent: "qué le exige la norma al taller"
   desc: La NOM-154 dice cómo se hace el servicio; la NOM-002, cada cuándo y qué revisas tú.
   body:
     - La confusión más común es atribuir el plazo anual a la NOM-154. Ese plazo sale de la NOM-002-STPS-2010; la NOM-154 regula el procedimiento, la etiqueta, el collarín, la garantía y la verificación del taller.

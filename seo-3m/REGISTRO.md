@@ -11,8 +11,8 @@ Rama `seo/tres-modulos` (desde `origin/main` 5e5abbe). **Sin publicar.**
 
 | Estado | URLs |
 |---|---|
-| Migradas y verificadas en compilación | 6 |
-| Pendientes (indexables sin módulos) | 188 |
+| Migradas y verificadas en compilación | 19 (lote 1: 6 · lote 2: 13) |
+| Pendientes (indexables sin módulos) | 175 |
 | Utilitarias indexables (privacidad, términos, cookies) | 3 — fuera del estándar, sin cambio de indexación |
 | noindex (paginación, archivos, 404, gracias) | 9 — excluidas |
 
@@ -52,6 +52,34 @@ inventados. Las marcadas «hipótesis» deben contrastarse con GSC antes de esca
   alcaldías de …» (data-driven; en Edomex dice «Servicio en los 12 municipios de …»).
 - **Artículo:** H2 «Tipos de extintores y su uso según la clase de fuego» (M2).
 
+## Lote 2 (2026-11-30): 6 categorías + 7 servicios (`ServiceL3`, colección `l3`)
+
+Campo `seo.modulos` en `l3-schema.ts`; `ServiceL3` lo pasa al layout. Un H2 existente por
+módulo se reescribe para desarrollar M2/M3 (no se añadieron secciones vacías).
+
+| URL | M1 · M2 · M3 | Car. |
+|---|---|---|
+| `/productos/accesorios/` | Accesorios para extintor · Soporte para extintor · Gabinete para extintor | 73 |
+| `/productos/deteccion-alarmas/` | Alarma contra incendio · Detectores de humo · Panel de alarma contra incendio | 77 |
+| `/productos/equipo-bombero/` | Equipo para bomberos · Traje de bombero · EPP para brigada contra incendio | 74 |
+| `/productos/hidrantes-mangueras/` | Hidrantes contra incendio · Mangueras contra incendio · Gabinetes con manguera | 78 |
+| `/productos/senalizacion/` | Señales de protección civil · Señales de evacuación · Señalización NOM-003-SSPC | 79 |
+| `/productos/supresion-fija/` | Sistemas fijos contra incendio · Sistemas de supresión · Sistemas fijos en CDMX | 79 |
+| `/servicios/capacitacion-dc3/` | Capacitación de brigada contra incendios · Constancia DC-3 · Curso de extintores | 80 |
+| `/servicios/diagnostico-de-riesgo/` | Diagnóstico de riesgo de incendio · Estudio de riesgo · Diagnóstico en CDMX | 75 |
+| `/servicios/gestion-documental/` | Gestión documental contra incendio · Expediente STPS · Carpeta de protección civil | 82 ⚠︎ |
+| `/servicios/inspeccion/` | Inspección de equipo contra incendio · Revisión de extintor · Inspección en CDMX | 80 |
+| `/servicios/instalacion/` | Instalación contra incendio · Instalación de extintores · Instalación en CDMX | 77 |
+| `/servicios/mantenimiento/` | Mantenimiento de extintores · Mantenimiento NOM-154 · Mantenimiento en CDMX | 75 |
+| `/servicios/prueba-hidrostatica/` | Prueba hidrostática · Retimbrado de extintores · Prueba hidrostática en CDMX | 76 |
+
+Criterios de reparto: fichas de producto conservan su término exacto (rociadores, supresión de
+cocina, lámparas, señalamiento de extintor), así que las categorías toman la familia y, si
+hace falta, geo; «riesgo ordinario o alto» queda para `/herramientas/riesgo-de-incendio/`;
+«bitácora de extintores» para la plantilla. Todas las asignaciones son hipótesis sin GSC.
+⚠︎ 82 car.: pasa del aviso de 80, dentro del techo de 90; no hay M3 más corto sin perder
+la frase completa.
+
 ## Decisiones (confirmadas por Frank el 2026-11-30)
 
 1. **Longitud del title — regla profesional.** El ejemplo de Frank era ilustrativo; el ajuste es
@@ -71,10 +99,9 @@ inventados. Las marcadas «hipótesis» deben contrastarse con GSC antes de esca
 
 ## Pendientes (lotes siguientes)
 
-- 188 URLs indexables sin módulos: 68 fichas de producto, 57 artículos, 26 trámites/giros,
-  6 categorías, 7 servicios, 4 herramientas, 4 plantillas, 8 archivos de categoría del blog,
-  índices y páginas institucionales. Orden propuesto: categorías y servicios → fichas →
-  cobertura Edomex → trámites/giros → artículos → índices.
+- 175 URLs indexables sin módulos: 68 fichas de producto, 57 artículos, 26 trámites/giros,
+  4 herramientas, 4 plantillas, 8 archivos de categoría del blog, cobertura Edomex, índices y
+  páginas institucionales. Orden: fichas → Edomex → trámites/giros → artículos → índices.
 - Footer emite H2 («Teléfono y WhatsApp», «Oficinas», «Horario») en todas las páginas: no es del
   lote SEO-3M; documentado para revisar aparte.
 - `og:image:alt` usa el title completo de tres módulos: aceptable, revisar si se prefiere un alt
