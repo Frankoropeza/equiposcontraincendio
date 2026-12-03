@@ -27,6 +27,7 @@ seoTitle: "Bitácora y check list de extintores (descarga)"
 seoDescription: "Formato gratis de bitácora y check list de extintores para la revisión mensual que pide la NOM-002-STPS-2010, en Excel y en PDF para imprimir."
 relatedServices: ["mantenimiento", "inspeccion"]
 relatedPosts: ["mantenimiento-recarga-extintores-nom"]
+relatedProducts: ["extintor-pqs", "etiqueta-collarin-mantenimiento-extintor"]
 order: 1
 faqs:
   - question: "¿Es obligatorio llevar bitácora de los extintores?"

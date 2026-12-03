@@ -224,7 +224,11 @@ const cta = CTA_BY_FUNNEL[funnel] ?? CTA_BY_FUNNEL.mofu;
         {commercial.length > 0 && (
           <div class="post__widget">
             <h2>Lo que resuelve tu caso</h2>
-            <RelatedLinks title="" links={commercial.map((r) => ({ label: r.label, href: r.href, desc: r.description }))} />
+            {/* AUDITORÍA 2026-12-03 (C2): `limit` explícito. El default de
+                RelatedLinks es 4 y recortaba la ruta comercial aunque el
+                generador del blog ya hubiera resuelto hasta 5 destinos
+                (2 servicios + 3 productos). */}
+            <RelatedLinks title="" limit={commercial.length} links={commercial.map((r) => ({ label: r.label, href: r.href, desc: r.description }))} />
           </div>
         )}
         {related.length > 0 && (

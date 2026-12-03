@@ -25,6 +25,7 @@ steps:
 seoTitle: "Censo de brigada de emergencia (descarga)"
 seoDescription: "Formato gratis para censar tu brigada: integrantes, rol, brigada asignada, contacto y capacitación con constancia. Excel y PDF."
 relatedServices: ["capacitacion-dc3", "gestion-documental"]
+relatedProducts: ["tablero-brigada-emergencia-acrilico", "botiquin-primeros-auxilios"]
 order: 3
 faqs:
   - question: "¿Qué brigadas se suelen integrar?"

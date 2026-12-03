@@ -25,6 +25,7 @@ steps:
 seoTitle: "Acta de simulacro de evacuación (descarga)"
 seoDescription: "Formato gratis para documentar un simulacro: tiempos, puntos observados, acciones correctivas y firmas. En Word editable y en PDF."
 relatedServices: ["capacitacion-dc3", "gestion-documental"]
+relatedProducts: ["senalizacion-fotoluminiscente", "lamparas-de-emergencia"]
 order: 2
 faqs:
   - question: "¿Qué debe quedar registrado de un simulacro?"

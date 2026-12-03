@@ -7,8 +7,15 @@ seccion:
   href: /productos/
 categoriaProductos: senalizacion
 seo:
-  title: Señales de protección civil y señalamientos de extintor
-  description: "Señales de protección civil y señalamientos de emergencia: rutas, salidas, equipo contra incendio, punto de reunión, luces y croquis en CDMX y Edomex."
+  # AUDITORÍA 2026-12-03 (hallazgo C4a): este title era «Señales de protección
+  # civil y señalamientos de extintor», es decir, el hub competía al mismo
+  # tiempo contra /blog/senales-proteccion-civil-significado/ (5.4K/mes, pos 21)
+  # y contra su propia ficha /productos/senalamiento-de-extintor/ (1.3K, pos 13).
+  # La canibalización estaba escrita en esta línea. El hub se queda con la
+  # intención COMERCIAL de categoría (venta e instalación); «significado, color
+  # y forma» pasa al artículo y «señalamiento de extintor» a su ficha.
+  title: "Señalización de protección civil: venta e instalación"
+  description: "Señalización de protección civil y de emergencia: rutas, salidas, equipo contra incendio, punto de reunión, luces y croquis. Venta e instalación en CDMX."
   serviceName: Señalización de protección civil y emergencia
   serviceType: Suministro e instalación de señalización de protección civil y emergencia
   image: /images/productos/senalizacion-luces-emergencia.avif
@@ -17,8 +24,10 @@ wa: "Hola, quiero cotizar señalización de protección civil y emergencia. Mi i
 menuCtaSub: Giro y superficie
 hero:
   badge: Señalización · CDMX y Estado de México
-  title: Señales de protección civil
-  accent: "y de emergencia: color, forma y símbolo"
+  # AUDITORÍA 2026-12-03 (C4a): el H1 decía «color, forma y símbolo», que es la
+  # intención informacional del artículo de significado. Aquí va la comercial.
+  title: Señalización de protección civil
+  accent: "y de emergencia: venta e instalación"
   subtitle: "Señales de ruta de evacuación, salida, equipo contra incendio, punto de reunión y primeros auxilios, luces de emergencia y croquis: lo que guía a las personas fuera del inmueble, suministrado e instalado."
   descRight:
     - "En una evacuación la gente no piensa: sigue señales. Con humo, sin luz y con prisa, una señal del color equivocado, demasiado chica para la distancia o tapada por mercancía es como no tener ninguna."
