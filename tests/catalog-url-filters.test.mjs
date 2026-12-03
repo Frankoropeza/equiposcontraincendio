@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 import { stripTypeScriptTypes } from 'node:module';
 import vm from 'node:vm';
 const source = readFileSync(new URL('../src/components/ExtintorCatalog.astro', import.meta.url), 'utf8');
-const readUrl = source.match(/const readUrl = \([^\n]*\) => \{([\s\S]*?)\n    \};/)[0];
+const readUrl = source.match(/const readUrl = \([^\n]*\) => \{([\s\S]*?)\n {4}\};/)[0];
 const allowed = { agente: ['', 'pqs'], formato: ['', 'portatil'], uso: ['', 'oficina'], clase: ['', 'D'] };
 function read(search) {
   const state = { agente: '', formato: '', uso: '', clase: '' };
@@ -25,7 +25,7 @@ test('un filtro inválido no elimina los filtros válidos restantes', () => {
   assert.deepEqual(read('?agente=%22&clase=D&uso=oficina'), {agente:'',formato:'',uso:'oficina',clase:'D'});
 });
 
-const onClick = source.match(/document\.addEventListener\('click', \(event\) => \{([\s\S]*?)\n    \}\);/)[0];
+const onClick = source.match(/document\.addEventListener\('click', \(event\) => \{([\s\S]*?)\n {4}\}\);/)[0];
 function click(overrides = {}, href = 'https://example.test/productos/extintores/?uso=oficina', target = '', initial = {}) {
   const state = { agente: '', formato: '', uso: '', clase: '', ...initial };
   let focused = false;

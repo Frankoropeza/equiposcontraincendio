@@ -34,7 +34,8 @@ test('la ficha conserva la marca al cotizar y enlaza guías existentes', async (
 }) => {
   await page.goto('/marcas/amerex/')
   await expect(page.getByRole('heading', { level: 1 })).toContainText('Amerex')
-  await expect(page).toHaveTitle(/Extintores Amerex/)
+  // SEO-3M: el title es «M1 | M2 | M3» y M1 lo fija marcas-editorial.ts (campo m1).
+  await expect(page).toHaveTitle(/^Amerex extintores portátiles \| /)
   await page.getByRole('link', { name: 'Antes de elegir', exact: true }).click()
   await expect(page).toHaveURL(/#seleccion$/)
   await expect(
