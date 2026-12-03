@@ -129,4 +129,4 @@ En un taller arden trapos y cartón (clase A), gasolina, aceite y solventes (cla
 
 ## El orden también es equipo
 
-Los trapos con aceite se guardan en contenedor metálico con tapa, los solventes en su anaquel con hoja de seguridad y los tambos de aceite usado lejos de la salida. Es la parte más barata del cumplimiento y la que más observaciones evita. Si los extintores ya tienen tiempo, revisa si su [mantenimiento](/servicios/mantenimiento/) está al día con la herramienta [Verifica tu extintor](/herramientas/verifica-tu-extintor/).
+Los trapos con aceite se guardan en contenedor metálico con tapa, los solventes en su anaquel con hoja de seguridad y los tambos de aceite usado lejos de la salida. Es la parte más barata del cumplimiento y la que más observaciones evita. Si los extintores ya tienen tiempo, revisa si su [mantenimiento de extintores](/servicios/mantenimiento/) está al día con la herramienta [Verifica tu extintor](/herramientas/verifica-tu-extintor/).

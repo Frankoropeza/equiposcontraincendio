@@ -2,6 +2,7 @@
 // BrandGrid.astro — retícula tipográfica de marcas del mercado.
 // Contrato: recibe extMarcas, su nota informativa y extSecciones.marcas.
 import SectionHeading from './SectionHeading.astro';
+import { marcas as catalogBrands, normalizeBrandSearch } from '@data/marcas';
 
 interface Marca { nombre: string; tipo: string; origen: string; productos: string; nota?: string; }
 interface Copy { eyebrow: string; title: string; titleAccent: string; desc: string; body: string[]; }
@@ -16,7 +17,9 @@ const { marcas, nota, copy } = Astro.props as { marcas: Marca[]; nota: string; c
       <p>{nota}</p>
     </div>
     <div class="card-grid brands__grid">
-      {marcas.map((marca) => (
+      {marcas.map((marca) => {
+        const brand = catalogBrands.find((item) => normalizeBrandSearch(item.name) === normalizeBrandSearch(marca.nombre));
+        return (
         <article class="brands__card">
           <div class="brands__top">
             <h3>{marca.nombre}</h3>
@@ -25,9 +28,11 @@ const { marcas, nota, copy } = Astro.props as { marcas: Marca[]; nota: string; c
           <p class="brands__origin">{marca.origen}</p>
           <p>{marca.productos}</p>
           {marca.nota && <small>{marca.nota}</small>}
+          {brand && <p><a href={`/marcas/${brand.slug}/`}>Consultar {brand.name} →</a></p>}
         </article>
-      ))}
+      ); })}
     </div>
+    <p><a href="/marcas/">Explorar todas las marcas del directorio →</a></p>
   </div>
 </section>
 

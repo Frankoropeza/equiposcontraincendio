@@ -1,8 +1,8 @@
 ---
 title: "Señalización fotoluminiscente de evacuación y emergencia"
-description: "Familia de señales fotoluminiscentes para rutas, salidas, equipos contra incendio, puntos de reunión y primeros auxilios, con diseño según su función y ubicación."
+description: Señalización fotoluminiscente para rutas y equipos. Evalúa carga luminosa, visibilidad, mensaje y montaje sin sustituir la iluminación de emergencia.
 cardTitle: "Señalización fotoluminiscente"
-cardDescription: "Rutas, salidas, equipo contra incendio y punto de reunión visibles sin luz."
+cardDescription: 'Carga luminosa previa: continuidad del recorrido.'
 category: senalizacion
 image: /images/productos/senalizacion-luces-emergencia.avif
 price: "Cotizar"
@@ -12,26 +12,12 @@ seoTitle: "Señalización fotoluminiscente de emergencia"
 seoModulos: ["señalización fotoluminiscente", "ruta de evacuación", "señal que se ve sin luz"]
 seoDescription: "Señalización fotoluminiscente de emergencia: señales de ruta de evacuación, salida y equipo contra incendio, una señal que se ve sin luz. Cotiza en CDMX."
 faqs:
-  - question: "¿Qué señales puedo pedir para mi inmueble?"
-    answer: "Puedes pedir señales para rutas, salidas, extintores, hidrantes, puntos de reunión y primeros auxilios. Cada mensaje orienta, identifica un equipo o marca una condición segura durante una emergencia."
-  - question: "¿Qué color corresponde a cada función?"
-    answer: "Usa fondo verde para condición segura y evacuación; el fondo rojo identifica equipo contra incendio. Así distingues rutas y salidas de los puntos donde están extintores o hidrantes."
-  - question: "¿Qué define el tamaño y la ubicación?"
-    answer: "El levantamiento del inmueble define el mensaje, tamaño, orientación y cantidad de cada señal. La distancia de observación y la función del punto ayudan a determinar esa configuración."
-  - question: "¿Qué debo considerar para que las señales se vean durante una evacuación?"
-    answer: "Que respeten colores, formas y símbolos de la NOM-003-SSPC-2011 y que el material fotoluminiscente reciba luz suficiente para cargarse. En el levantamiento confirmamos mensaje, tamaño y altura de cada señal."
-  - question: "¿Cuánto tiempo permanece visible una señal fotoluminiscente?"
-    answer: "El tiempo depende de cuánta luz haya acumulado antes: una señal que trabaja en un pasillo bien iluminado sigue legible durante la evacuación. Por eso no conviene instalarlas en rincones oscuros donde nunca cargan, ni taparlas con mobiliario."
-  - question: "¿Es lo mismo fotoluminiscente que reflejante?"
-    answer: "No. La reflejante necesita que una luz la ilumine para devolver el brillo, como la de una señal de carretera con los faros del coche. La fotoluminiscente emite por sí sola tras cargarse, que es justo lo que hace falta cuando se corta la energía."
-  - question: "¿Qué señales pide una ruta de evacuación completa?"
-    answer: "Sentido de circulación en cada tramo y en cada cambio de dirección, identificación de salida de emergencia, ubicación de escaleras, punto de reunión y las señales de equipo contra incendio y primeros auxilios del recorrido. Si un tramo queda sin sentido marcado, la ruta se rompe ahí."
-  - question: "¿A qué altura se colocan las señales de evacuación?"
-    answer: "A la altura de visión en muro para las de sentido y salida, y en bandera cuando el pasillo es largo y hay que verlas de frente. En recintos con humo conviene reforzar a baja altura, porque el humo baja y tapa primero la señalización alta."
-  - question: "¿Cada cuándo se revisa la señalización fotoluminiscente?"
-    answer: "Conviene revisarla con la misma periodicidad que el resto del equipo de emergencia y reponer la que esté despegada, decolorada o tapada. Una prueba simple es apagar la luz del área y comprobar que la ruta completa sigue legible."
-  - question: "¿La señalización sustituye a las lámparas de emergencia?"
-    answer: "No. La señal dice a dónde ir; la lámpara permite ver el piso, los escalones y los obstáculos. En escaleras y pasillos sin luz natural se necesitan las dos, y Protección Civil las revisa como parte del mismo esquema de evacuación."
+- question: ¿Brilla aunque nunca reciba luz?
+  answer: No debe esperarse ese comportamiento. La fotoluminiscencia depende de la carga previa y de las características declaradas del material.
+- question: ¿La señal reflejante hace lo mismo?
+  answer: No. La reflejante necesita iluminación incidente para devolverla; la fotoluminiscente emite luz después de haber recibido energía luminosa.
+- question: ¿Sustituye una lámpara de emergencia?
+  answer: No. La señal comunica orientación o ubicación; la iluminación del recorrido debe evaluarse por separado.
 variantes:
   - nombre: "Señal de ruta de evacuación"
     badge: "Orientación"
@@ -60,13 +46,13 @@ variantes:
     specs: "Condición segura · Fondo verde · Cruz de primeros auxilios · Sustrato fotoluminiscente"
     waText: "Hola, necesito cotizar señales fotoluminiscentes para primeros auxilios"
 ficha:
-  heroBadge: Evacuación · Equipo contra incendio · NOM-003-SSPC-2011
+  heroBadge: Rutas y equipos · Carga luminosa previa
   heroTitle: Señalización fotoluminiscente
-  heroAccent: que se ve sin luz
+  heroAccent: continuidad visual durante un apagón
   descRight:
-    - Encuentra señales para rutas, salidas, extintores, hidrantes, puntos de reunión y primeros auxilios.
-    - El levantamiento de tu inmueble define mensaje, tamaño, orientación y cantidad según la distancia de observación.
-  norma: NOM-003-SSPC-2011
+  - Señalización fotoluminiscente para rutas y equipos. Evalúa carga luminosa, visibilidad, mensaje y montaje sin sustituir la iluminación de emergencia.
+  - Comienza por identificar los puntos donde una persona necesita decidir hacia dónde continuar.
+  norma: 'Señales de protección civil y seguridad: requisitos aplicables al inmueble'
   claves:
     - label: Evacuación
       value: Ruta y salida de emergencia
@@ -86,36 +72,37 @@ ficha:
     desc: Define mensaje, color, tamaño y ubicación para orientar a las personas y localizar equipos.
 fichaHeads:
   vitrina:
-    - La señalización fotoluminiscente carga luz durante el día y sigue visible cuando se corta la energía, que es justo el momento en que la gente tiene que encontrar la salida.
-    - Cubre rutas de evacuación, salidas, equipo contra incendio, punto de reunión y primeros auxilios, con el diseño que corresponde a cada función.
+  - La señalización fotoluminiscente emite luz después de recibir iluminación previa.
+  - Comienza por identificar los puntos donde una persona necesita decidir hacia dónde continuar.
   presentaciones:
-    - "Las presentaciones se organizan por función: ruta y sentido de evacuación, salida de emergencia, ubicación de extintor e hidrante, punto de reunión y botiquín."
-    - El material y la altura de montaje cambian si la señal va a muro, a bandera o a nivel de piso en un pasillo largo.
-  comparativa:
-    - La tabla compara las señales fotoluminiscentes por función, forma y ubicación típica, para armar una ruta continua en lugar de señales sueltas.
-    - "Una ruta se evalúa completa: si un tramo queda sin señal de sentido, la evacuación se rompe ahí."
+  - 'Distingue la orientación de personas de la identificación de equipos: una señal de salida y una de extintor no cumplen la misma función.'
+  - Un pasillo que normalmente permanece oscuro puede limitar el desempeño esperado.
   guia:
-    - "Aquí está el criterio: cómo trazar la ruta de evacuación, qué señal va en cada punto, a qué altura se coloca y cómo se combina con lámparas de emergencia."
-    - Te ayudamos a levantar el recorrido y a dejar el juego instalado y documentado.
-  giros:
-    - Escuelas, hoteles, oficinas, plazas, hospitales y naves son los giros donde la ficha de Protección Civil revisa la ruta de evacuación señalizada de principio a fin.
-    - Abre la ficha de tu actividad y checa qué más va junto con la señalización.
-  relacionados:
-    - La señalización fotoluminiscente trabaja con las lámparas de emergencia, la señalización de seguridad NOM-026 y la ubicación visible de extintores e hidrantes.
-    - Cotízalo como conjunto y la ruta queda coherente en una sola visita.
+  - Para cotizar, prepara una relación por nivel con mensaje, sentido, distancia de observación y tipo de montaje.
+  - Una vez instaladas, revisa que sigan descubiertas y que las flechas mantengan correspondencia con el plan.
   faq:
-    - "Contestamos lo típico: diferencia entre fotoluminiscente y reflejante, cuánto tiempo permanece visible, qué señales son obligatorias y cada cuándo se reponen."
-    - Dinos cuántos niveles y salidas tiene el inmueble y te armamos la propuesta.
+  - No debe esperarse ese comportamiento. La fotoluminiscencia depende de la carga previa y de las características declaradas del material.
+  - No. La reflejante necesita iluminación incidente para devolverla; la fotoluminiscente emite luz después de haber recibido energía luminosa.
 ---
 
-La **señalización fotoluminiscente** almacena energía de la iluminación ambiental y emite luz durante un tiempo al quedar a oscuras. Su desempeño depende del material, la carga luminosa previa, la instalación y las condiciones del lugar.
+La señalización fotoluminiscente emite luz después de recibir iluminación previa. Puede ayudar a conservar referencias de orientación cuando se interrumpe el suministro, pero su desempeño depende del producto y de las condiciones donde se instala. Elegirla requiere revisar tanto el mensaje como la luz que llega al material durante la operación normal.
 
-### Tipos
+## Una ruta se entiende como secuencia
 
-- Condición segura y evacuación: fondo verde.
-- Ubicación de equipo contra incendio: fondo rojo.
-- Mensajes, flechas y dimensiones definidos por distancia de observación.
+Comienza por identificar los puntos donde una persona necesita decidir hacia dónde continuar. Revisa accesos, cambios de dirección y salidas previstas en el plan del inmueble. La dirección de cada flecha debe corresponder al recorrido real y no conducir hacia puertas que no formen parte de la evacuación.
 
-### Cumplimiento
+Distingue la orientación de personas de la identificación de equipos: una señal de salida y una de extintor no cumplen la misma función. La [norma de señales de protección civil](https://sidof.segob.gob.mx/notas/docFuente/5226545) es la referencia para sus colores, formas y símbolos. El material fotoluminiscente no cambia esos significados.
 
-La **NOM-003-SSPC-2011** (antes NOM-003-SEGOB-2011) establece colores, formas, símbolos, materiales y criterios de visibilidad para señales de protección civil. El levantamiento del inmueble permite definir mensaje, tamaño, orientación y cantidad antes de producirlas.
+## Comprueba la iluminación que carga la señal
+
+Un pasillo que normalmente permanece oscuro puede limitar el desempeño esperado. Pide al proveedor la documentación sobre condiciones de carga y comportamiento del material; no uses un tiempo genérico de brillo para todas las referencias. Considera también sombras, mobiliario, limpieza y cambios de luminarias del área.
+
+Una revisión visual ayuda a detectar faltantes o daños, pero no reemplaza la información técnica del producto. El material reflejante funciona de manera distinta: devuelve la luz que recibe y no debe confundirse con una señal que emite luz tras la carga.
+
+## Señales e iluminación tienen trabajos diferentes
+
+Las señales muestran destinos y ubicación de equipo. Las [lámparas de emergencia](/productos/lamparas-de-emergencia/) permiten revisar la iluminación del piso y de los obstáculos del recorrido. Seleccionar uno de estos elementos no elimina la necesidad de evaluar el otro.
+
+Para cotizar, prepara una relación por nivel con mensaje, sentido, distancia de observación y tipo de montaje. Incluye fotografías y señala áreas que reciben poca luz. El formato de muro, doble vista o cualquier refuerzo de ruta debe definirse con la distribución del inmueble.
+
+Una vez instaladas, revisa que sigan descubiertas y que las flechas mantengan correspondencia con el plan. Si cambias una salida, divides un local o colocas nuevos estantes, vuelve a recorrer la secuencia antes de reutilizar las señales existentes.

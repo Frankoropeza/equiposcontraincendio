@@ -2,7 +2,7 @@
 # robots.txt — Directivas de rastreo de CONINC
 # PROPÓSITO: permitir indexación de buscadores y motores de IA (GEO), permitir
 #   bots de redes sociales (OG/cards), bloquear scrapers SEO abusivos, y declarar
-#   el/los sitemap(s). Copiar a `public/robots.txt` y reemplazar el dominio.
+#   el/los sitemap(s). Dominio ya configurado: equiposcontraincendio.com.
 # ORIGEN: BOMBERO/public/robots.txt (allowlist de bots IA/GEO + bloqueo de
 #   scrapers) + EVENTECH/public/robots.txt (esquema mínimo) + INFLAPY/PROYECTORED
 #   (páginas auxiliares sin valor SEO). Los assets /_astro/ quedan rastreables
@@ -139,7 +139,7 @@ Disallow: /
 User-agent: DataForSeoBot
 Disallow: /
 
-# ─── Sitemaps (REEMPLAZA el dominio) ───
+# ─── Sitemaps ───
 # @astrojs/sitemap genera sitemap-index.xml. Si hay sitemap de directorio
 # programático (arquetipo D), declararlo también (origen BOMBERO).
 Sitemap: https://equiposcontraincendio.com/sitemap-index.xml

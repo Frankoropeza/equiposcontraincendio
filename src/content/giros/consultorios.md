@@ -133,7 +133,7 @@ Ese equipamiento mínimo es también el que revisa la ventanilla en el Estado de
 
 ## El extintor que no daña el equipo
 
-El consultorio concentra equipo eléctrico y electrónico caro: sillón dental, rayos X, esterilizador, compresor, computadoras. El polvo químico seco apaga, pero deja un residuo que llega al equipo que no se quemó. Por eso el criterio técnico es poner un [extintor de CO₂](/productos/extintor-co2/) o de [agente limpio](/productos/extintor-agente-limpio/) junto al equipo, y dejar el de polvo químico en recepción y pasillo. No es una obligación por norma; es la diferencia entre apagar un conato y perder el consultorio.
+El consultorio concentra equipo eléctrico y electrónico caro: sillón dental, rayos X, esterilizador, compresor, computadoras. El polvo químico seco apaga, pero deja un residuo que llega al equipo que no se quemó. Por eso el criterio técnico es poner un [extintor de CO₂](/productos/extintor-co2/) o de [extintores de agente limpio](/productos/extintor-agente-limpio/) junto al equipo, y dejar el de polvo químico en recepción y pasillo. No es una obligación por norma; es la diferencia entre apagar un conato y perder el consultorio.
 
 Si el autoclave o el compresor son recipientes a presión, la NOM-020-STPS-2011 pide clasificarlos y llevar su expediente; el extintor no lo sustituye.
 

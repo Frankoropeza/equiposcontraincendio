@@ -1,81 +1,85 @@
 ---
-title: "Válvula angular de bronce para hidrante y gabinete"
-description: "Válvula angular de bronce para toma de hidrante y gabinete de manguera: medidas de 1½ y 2½ pulgadas, con tapa y cadena, de globo o de compuerta, y la revisión que pide la red contra incendio."
-cardTitle: "Válvula angular"
-cardDescription: "La llave del gabinete: bronce, 1½ y 2½, con tapa y cadena."
+title: 'Válvula angular para hidrante: medidas y conexiones'
+description: Consulta válvulas angulares para gabinete e hidrante. Revisa entrada, salida, presión y accesorios antes de cotizar suministro o sustitución
+  con CONINC.
+cardTitle: Válvula angular
+cardDescription: Entrada, salida y presión de servicio para la toma de manguera.
 category: hidrantes-mangueras
 image: /images/productos/valvula-angular-hidrante-bronce.avif
-price: "Cotizar"
-brand: "CONINC"
+price: Cotizar
+brand: CONINC
 order: 24
 seoTitle: "Válvula angular de bronce para hidrante"
 seoModulos: ["válvula angular para hidrante", "válvula de bronce", "válvula de 1½ y 2½"]
 seoDescription: "Válvula angular para hidrante y gabinete: válvula de bronce con tapa y cadena, en válvula de 1½ y 2½ pulgadas. Cotiza en CDMX y Edomex."
 faqs:
-  - question: "¿Qué es la válvula angular de un gabinete?"
-    answer: "Es la llave que abre el paso del agua de la red a la manguera. Se llama angular porque gira el flujo 90 grados: entra por la tubería vertical del montante y sale hacia el frente, que es donde se conecta la manguera. Es la pieza que se opera en la emergencia, así que su estado importa tanto como el de la manguera."
-  - question: "¿De qué medida la necesito?"
-    answer: "De la del diámetro de la toma: 1½ pulgada para las tomas Clase II, pensadas para los ocupantes del inmueble, y 2½ pulgadas para las Clase I, de cuerpo de bomberos. Un sistema Clase III lleva las dos, a veces en el mismo gabinete."
-  - question: "¿Por qué de bronce?"
-    answer: "Porque es la pieza que pasa años cerrada y tiene que abrir a la primera. El bronce resiste la corrosión del agua estancada mucho mejor que el acero común, y permite rehabilitar el asiento y el empaque en vez de reemplazar todo el cuerpo. En una red contra incendio esa durabilidad es el punto."
-  - question: "¿Para qué sirve la tapa con cadena?"
-    answer: "La tapa protege la rosca de la salida de golpes, polvo y corrosión, que es lo que después impide acoplar la manguera. La cadena evita que la tapa se pierda, que es exactamente lo que ocurre sin ella. Es un detalle barato que decide si la toma sirve el día que se necesita."
-  - question: "¿Qué pasa si está dura o gotea?"
-    answer: "Una válvula dura es una válvula que alguien no va a poder abrir con prisa, y un goteo constante hace arrancar a la bomba jockey una y otra vez. Las dos cosas se corrigen con mantenimiento del asiento y el empaque; no son fallas que se puedan dejar para después."
-  - question: "¿Cada cuándo se revisa?"
-    answer: "Entra en la inspección periódica de la red con la NFPA 25 como referencia: verificar que opere, que no gotee, que la tapa y la cadena estén completas y que la rosca esté limpia. En el centro de trabajo, la obligación del programa de revisión nace de la NOM-002-STPS-2010."
-  - question: "¿Qué necesito para cotizar?"
-    answer: "La medida de la toma, el tipo de rosca, cuántos gabinetes vas a atender y si necesitas también las tapas con cadena. Con una foto de la válvula instalada se identifica la medida y la rosca."
+- question: ¿Cuánto cuesta una válvula angular para hidrante?
+  answer: "El rango es amplio y conviene saber por qué. La válvula angular de globo de bronce nacional de 2 pulgadas se ofrece desde unos 700 pesos, y los proveedores que cotizan en dólares la ubican entre 65 y 109 dólares según medida y conexión. Para la de 2½ pulgadas ranurada de marca aparecen precios cercanos a los 5,000 pesos. Pide la medida exacta, el tipo de rosca y la marca, porque sin eso dos cotizaciones no son comparables."
+- question: ¿Una válvula angular regula automáticamente la presión?
+  answer: No debe suponerse. Una válvula de cierre y una válvula diseñada para reducir o regular presión tienen funciones diferentes. La especificación
+    del proyecto debe identificar cuál se requiere.
+- question: ¿Se puede reparar cualquier válvula que gotea?
+  answer: Depende del modelo, daño, estado del cuerpo y disponibilidad de piezas aprobadas. Se necesita evaluación para decidir reparación o reemplazo.
+    Una fuga no permite concluir que basta cambiar un empaque.
+- question: ¿La entrada y salida usan la misma rosca?
+  answer: Pueden tener conexiones distintas. Indica ambas en la solicitud y confirma la interfaz de la tubería y la manguera; la medida nominal no
+    identifica todo el roscado.
+- question: ¿Cómo solicito una válvula con tapa?
+  answer: Incluye la tapa y cadena como accesorios de la referencia elegida. Si solo reemplazas la tapa, identifica la conexión de salida y revisa
+    su compatibilidad antes de comprar.
 variantes:
-  - nombre: "Válvula angular de 1½ pulgada"
-    badge: "Gabinete"
-    desc: "La medida del gabinete de manguera para ocupantes del inmueble. Cuerpo de bronce, volante y salida roscada hacia el frente para acoplar la manguera de 1½."
-    specs: "1½ pulgada · Cuerpo de bronce · Salida roscada al frente · Toma Clase II"
-    resumen: "La medida del gabinete para ocupantes: cuerpo de bronce y salida al frente."
-    waText: "Hola, quiero cotizar válvulas angulares de 1½ pulgada para gabinete"
-  - nombre: "Válvula angular de 2½ pulgadas"
-    badge: "Bomberos"
-    desc: "La medida de la toma de cuerpo de bomberos, de mayor caudal. Es la que se instala en el montante de los sistemas Clase I y la que acompaña a la de 1½ en los Clase III."
-    specs: "2½ pulgadas · Cuerpo de bronce · Mayor caudal · Toma Clase I"
-    resumen: "La medida de la toma de bomberos, para sistemas Clase I y III."
-    waText: "Hola, quiero cotizar válvulas angulares de 2½ pulgadas"
-  - nombre: "Válvula con tapa y cadena"
-    desc: "Conjunto con la tapa roscada que protege la salida y su cadena de sujeción. Sin tapa, la rosca se golpea y se corroe, y es lo que después impide acoplar la manguera."
-    specs: "Tapa roscada incluida · Cadena de sujeción · Protege la rosca de salida"
-    resumen: "Con tapa y cadena: protege la rosca, que es lo que impide acoplar después."
-    waText: "Hola, quiero cotizar válvulas angulares con tapa y cadena"
-  - nombre: "Válvula de globo"
-    desc: "Mecanismo de globo, el más común en toma de manguera. Permite regular el paso además de abrir y cerrar, y su asiento se puede rehabilitar sin cambiar el cuerpo."
-    specs: "Mecanismo de globo · Permite regular · Asiento rehabilitable"
-    resumen: "El mecanismo más común en toma de manguera; permite regular y se rehabilita."
-    waText: "Hola, quiero cotizar válvulas angulares de globo"
-  - nombre: "Válvula de compuerta angular"
-    desc: "Mecanismo de compuerta para donde se busca paso pleno con mínima pérdida de carga. Abre y cierra, sin la función de regulación del globo."
-    specs: "Mecanismo de compuerta · Paso pleno · Menor pérdida de carga"
-    resumen: "Paso pleno y mínima pérdida de carga, para donde el caudal es la prioridad."
-    waText: "Hola, quiero cotizar válvulas angulares de compuerta"
-  - nombre: "Cambio y rehabilitación"
-    badge: "Servicio"
-    desc: "Sustitución de la válvula o rehabilitación de asiento y empaque cuando está dura o gotea, con prueba de operación, verificación de la rosca y registro en la bitácora de la red."
-    specs: "Sustitución o rehabilitación · Prueba de operación · Verificación de rosca · Bitácora"
-    resumen: "Cambio o rehabilitación de asiento y empaque, con prueba y registro."
-    waText: "Hola, quiero cotizar el cambio o la rehabilitación de válvulas angulares"
+- nombre: Válvula angular de 1½ pulgada
+  badge: Gabinete
+  desc: Válvula de 1½ para una toma definida por el proyecto. Identifica entrada, salida y presión de servicio del modelo antes de comprar.
+  specs: 1½ pulgada · Entrada y salida por definir · Presión según modelo
+  resumen: Válvula de 1½ para una toma definida por el proyecto.
+  waText: Hola, quiero cotizar válvulas angulares de 1½ pulgada para gabinete
+- nombre: Válvula angular de 2½ pulgadas
+  badge: Bomberos
+  desc: Opción de 2½ para la conexión prevista en la red. La selección debe confirmar función, roscas y características de servicio.
+  specs: 2½ pulgadas · Conexiones según proyecto · Servicio documentado
+  resumen: Opción de 2½ para la conexión prevista en la red.
+  waText: Hola, quiero cotizar válvulas angulares de 2½ pulgadas
+- nombre: Válvula con tapa y cadena
+  desc: Conjunto que contempla tapa y cadena de la referencia elegida. Especifica la conexión de salida y los accesorios incluidos en la propuesta.
+  specs: Tapa roscada incluida · Cadena de sujeción · Protege la rosca de salida
+  resumen: Conjunto que contempla tapa y cadena de la referencia elegida.
+  waText: Hola, quiero cotizar válvulas angulares con tapa y cadena
+- nombre: Válvula de globo
+  desc: Configuración de globo para revisar según la función requerida. No debe confundirse con una válvula reductora automática de presión.
+  specs: Mecanismo de globo · Función y conexiones a confirmar
+  resumen: Configuración de globo para revisar según la función requerida.
+  waText: Hola, quiero cotizar válvulas angulares de globo
+- nombre: Válvula de compuerta angular
+  desc: Configuración de compuerta a confirmar por referencia técnica. Revisa diseño del cuerpo, conexiones y función de cierre prevista.
+  specs: Configuración de compuerta · Referencia y conexión según proyecto
+  resumen: Configuración de compuerta a confirmar por referencia técnica.
+  waText: Hola, quiero cotizar válvulas angulares de compuerta
+- nombre: Cambio y rehabilitación
+  badge: Servicio
+  desc: Evaluación para definir reparación o sustitución. El estado del cuerpo y las piezas disponibles determinan el alcance; no toda fuga se resuelve
+    cambiando un empaque.
+  specs: Sustitución o rehabilitación · Prueba de operación · Verificación de rosca · Bitácora
+  resumen: Evaluación para definir reparación o sustitución.
+  waText: Hola, quiero cotizar el cambio o la rehabilitación de válvulas angulares
 relatedProducts:
-  - gabinete-manguera-contra-incendio
-  - manguera-contra-incendio-1-5
-  - valvulas-de-control-y-diluvio
+- gabinete-manguera-contra-incendio
+- manguera-contra-incendio-1-5
+- valvulas-de-control-y-diluvio
 relatedServices:
-  - inspeccion
-  - mantenimiento
-  - instalacion
+- inspeccion
+- mantenimiento
+- instalacion
 ficha:
-  heroBadge: Bronce · 1½ y 2½ pulgadas · Con tapa y cadena
+  heroBadge: Selección de equipo hidráulico
   heroTitle: Válvula angular
   heroAccent: para hidrante y gabinete
   descRight:
-    - La llave que abre el paso del agua de la red a la manguera, y la pieza que alguien tiene que poder operar con prisa.
-    - En bronce, porque pasa años cerrada y tiene que abrir a la primera, y con tapa y cadena para que la rosca siga sirviendo.
-  norma: NFPA 14 y 25 como referencia · NOM-002-STPS-2010
+  - La válvula angular conecta la red con la línea de manguera. Su entrada y salida pueden requerir conexiones distintas, aunque compartan diámetro
+    nominal.
+  - Para reemplazarla, reúne la referencia instalada y los datos del proyecto. Una válvula con fuga necesita evaluación, no un diagnóstico basado únicamente
+    en una foto.
+  norma: Especificación del proyecto y documentación del fabricante
   claves:
     - label: Material
       value: Cuerpo de bronce
@@ -95,58 +99,53 @@ ficha:
     desc: Medida por clase de toma, mecanismo, estado del asiento y la rosca.
 fichaHeads:
   vitrina:
-    - "La válvula angular es la pieza que de verdad se opera en la emergencia, y la que más veces encontramos dura, goteando o sin tapa."
-    - Se elige por la clase de toma —1½ para ocupantes, 2½ para bomberos— y por el mecanismo que pide la red.
+  - La válvula debe corresponder a la presión de la red.
+  - El diámetro no describe toda la pieza.
   presentaciones:
-    - Las presentaciones van por medida y por mecanismo, más el conjunto con tapa y cadena.
-    - "El cambio y la rehabilitación van aparte: una válvula dura casi siempre se arregla sin reemplazar el cuerpo."
+  - Compara mecanismo y conexiones.
+  - Tapa y cadena deben aparecer en el alcance cuando se soliciten.
   comparativa:
-    - La tabla ordena medidas y mecanismos por clase de toma, que es como se decide qué pedir.
-    - "Si no sabes qué tienes instalado, una foto de la válvula identifica la medida y la rosca."
+  - Una válvula de cierre no equivale a una reductora de presión.
+  - La función requerida la define el proyecto.
   guia:
-    - "Lo que conviene entender: por qué de bronce, qué cambia entre globo y compuerta y por qué la tapa con cadena no es un adorno."
-    - Mándanos una foto de tu gabinete y te decimos qué entra.
+  - La revisión comienza en la conexión instalada.
+  - Registra la placa o marcado disponible.
   giros:
-    - Edificios, hoteles, hospitales, plazas, naves, bodegas y estacionamientos con red de hidrantes y gabinetes.
-    - Revisa la ficha de tu actividad para ver qué pide tu inmueble.
+  - El acceso al volante importa dentro del gabinete.
+  - Confirma la separación respecto de manguera y puerta.
   relacionados:
-    - Vive en el gabinete junto a la manguera y el pitón, y pertenece a la misma red que las válvulas de control del montante.
-    - Te ayudamos a completar el gabinete entero en una sola ruta.
+  - La manguera necesita un racor compatible con la salida.
+  - El gabinete debe permitir operar el conjunto.
   faq:
-    - "Contestamos lo esencial: qué medida te toca, por qué de bronce, para qué la tapa y qué hacer si está dura."
-    - Cuéntanos cuántos gabinetes tienes y en qué estado están.
+  - Aclaramos selección, accesorios y reposición.
+  - El estado de una válvula requiere evaluación técnica.
 ---
 
-La válvula angular es **la llave que abre el paso del agua de la red a la manguera**. Se llama angular porque gira el flujo 90 grados: entra por el montante vertical y sale hacia el frente, donde se acopla la manguera.
+La **válvula angular para hidrante** controla la conexión entre la red y la manguera. Elegirla exige revisar entrada, salida, condiciones de presión y función prevista. En una sustitución, el espacio disponible para operar el volante también forma parte de la revisión.
 
-Es la pieza que alguien va a operar con prisa. Por eso su estado importa tanto como el de la manguera, y es la que más veces encontramos **dura, goteando o sin tapa**.
+## Diferencia cierre y control de presión
 
-## Qué medida va en cada toma
+No todas las válvulas angulares realizan la misma función. Una pieza de cierre no debe tratarse como regulador automático de presión. Cuando el proyecto exige reducción o regulación, necesita una referencia diseñada y documentada para ese servicio.
 
-| Medida | Clase de toma | Para quién |
-|---|---|---|
-| 1½" | Clase II | Ocupantes del inmueble |
-| 2½" | Clase I | Cuerpo de bomberos |
-| Las dos | Clase III | Ambos, a veces en el mismo gabinete |
+El fabricante [Elkhart Brass distingue conexiones y características en sus válvulas angulares](https://elkhartbrass.com/products/standpipe-valves/u-angle-hose-valves/). Los valores de una línea específica no se atribuyen a cualquier válvula del catálogo: deben comprobarse para el modelo ofertado.
 
-## Por qué de bronce
+## La requisición necesita dos conexiones
 
-Porque es una pieza que **pasa años cerrada y tiene que abrir a la primera**. El bronce resiste la corrosión del agua estancada mucho mejor que el acero común, y permite rehabilitar asiento y empaque en lugar de reemplazar el cuerpo entero.
-
-## Globo o compuerta
-
-| Mecanismo | Qué aporta |
+| Extremo | Información necesaria |
 |---|---|
-| Globo | El más común en toma de manguera; permite regular además de abrir |
-| Compuerta | Paso pleno con mínima pérdida de carga; solo abre y cierra |
+| Entrada | Diámetro y conexión con la tubería |
+| Salida | Diámetro y tipo de acoplamiento de la manguera |
+| Accesorios | Tapa, cadena y piezas que acompañan la referencia |
+| Cuerpo | Modelo, material y presión documentada |
 
-## Dos fallas que no se dejan para después
+Si no hay ficha disponible, fotografía el marcado y la instalación. Puede requerirse una verificación adicional para identificar la rosca; una imagen aislada no siempre permite hacerlo con certeza.
 
-| Falla | Por qué importa |
-|---|---|
-| Válvula **dura** | Alguien no va a poder abrirla con prisa |
-| **Goteo** constante | Hace arrancar a la [bomba jockey](/productos/bomba-jockey-presurizadora/) una y otra vez |
+## Reponer una pieza también afecta la operación del punto
 
-Las dos se corrigen rehabilitando asiento y empaque. Y la **tapa con cadena** no es un adorno: protege la rosca de golpes y corrosión, que es justo lo que después impide acoplar la manguera.
+Antes de pedir el cambio, indica si se trata de una fuga, daño en el volante, conexión deteriorada u otra condición. El responsable técnico debe definir la intervención y cómo se gestionará la indisponibilidad del tramo. Evita forzar una válvula trabada o desarmarla como parte de una revisión improvisada.
 
-La revisión entra en la [inspección](/servicios/inspeccion/) de la red, junto con la [manguera](/productos/manguera-contra-incendio-1-5/) y el resto del gabinete.
+La elección de reparar o sustituir depende del estado y de las instrucciones del fabricante. No todas las fallas se resuelven reemplazando el asiento o el empaque.
+
+## Revisa el conjunto después de la selección
+
+La [manguera](/productos/manguera-contra-incendio-1-5/), su racor y el espacio del [gabinete](/productos/gabinete-manguera-contra-incendio/) deben corresponder a la válvula elegida. Pide que la propuesta distinga suministro, accesorios y trabajo de sustitución. Para cotizar, comparte referencia, conexiones, cantidad y datos de la red disponibles.

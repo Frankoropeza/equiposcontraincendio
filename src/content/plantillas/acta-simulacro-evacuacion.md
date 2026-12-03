@@ -27,6 +27,7 @@ seoDescription: "Acta de simulacro de evacuación gratis: formato de simulacro c
 seoModulos: ["acta de simulacro de evacuación", "formato de simulacro", "acta en Word"]
 seoH2: {"expediente": 2, "descarga": 3}
 relatedServices: ["capacitacion-dc3", "gestion-documental"]
+relatedProducts: ["senalizacion-fotoluminiscente", "lamparas-de-emergencia"]
 order: 2
 faqs:
   - question: "¿Qué debe quedar registrado de un simulacro?"

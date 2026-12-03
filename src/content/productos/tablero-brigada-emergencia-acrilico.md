@@ -1,8 +1,8 @@
 ---
 title: "Tablero acrílico para brigada de emergencia"
-description: "Tablero para concentrar en un punto visible la información que una organización defina para su brigada de emergencia. Contenido, formato y montaje se confirman antes de cotizar."
+description: 'Tablero acrílico para información de brigada: organiza contenido aprobado, actualización de responsables y montaje según el punto de consulta.'
 cardTitle: "Tablero para brigada"
-cardDescription: "Organiza información visible; contenido, formato y montaje se definen por proyecto."
+cardDescription: 'Contenido aprobado: actualización y montaje.'
 category: accesorios
 image: /images/productos/tablero-brigada-emergencia-acrilico.avif
 price: "Cotizar"
@@ -11,12 +11,12 @@ seoTitle: "Tablero acrílico para brigada de emergencia"
 seoModulos: ["tablero acrílico para brigada", "tablero de emergencia", "información de brigada"]
 seoDescription: "Tablero acrílico para brigada de emergencia: tablero de emergencia con la información de brigada a la vista del personal. Cotiza en CDMX y Edomex."
 faqs:
-  - question: "¿Qué información incluye el tablero?"
-    answer: "No publicamos un paquete universal. La organización debe definir qué información necesita mostrar y compartir los archivos aprobados antes de producir el tablero."
-  - question: "¿Se puede cotizar con una fotografía de referencia?"
-    answer: "Sí. Envía la referencia, las medidas disponibles, la cantidad y una lista del contenido requerido para delimitar el alcance."
-  - question: "¿Incluye instalación?"
-    answer: "El tipo de montaje y la instalación deben confirmarse en la cotización según el muro, la ubicación y el formato finalmente aprobado."
+- question: ¿Incluye nombres y directorio de emergencia?
+  answer: Solo los datos que entregue y apruebe la organización. La composición se define por proyecto; no se completan con información ficticia.
+- question: ¿Conviene imprimir todo de manera permanente?
+  answer: Depende de la frecuencia de cambio. Identifica responsables y documentos que se actualizan para definir el formato antes de producir.
+- question: ¿El tablero sustituye el plan de emergencia?
+  answer: No. Apoya la consulta de información aprobada; no reemplaza el plan, la organización de la brigada ni su capacitación.
 variantes:
   - nombre: "Tablero acrílico para información de brigada"
     badge: "Por proyecto"
@@ -25,12 +25,12 @@ variantes:
     imagen: /images/productos/tablero-brigada-emergencia-acrilico.avif
     waText: "Hola, necesito cotizar un tablero para brigada y definir contenido, medidas y montaje"
 ficha:
-  heroBadge: Información visible · Configuración por proyecto
+  heroBadge: Consulta de información · Contenido aprobado
   heroTitle: Tablero acrílico
-  heroAccent: para brigada
+  heroAccent: "para brigada: información vigente para cada turno"
   descRight:
-    - Un punto visual para organizar la información que la empresa haya definido para su brigada de emergencia.
-    - El contenido, las medidas, la cantidad y el montaje se confirman antes de cotizar; no ofrecemos un paquete genérico como obligatorio.
+  - 'Tablero acrílico para información de brigada: organiza contenido aprobado, actualización de responsables y montaje según el punto de consulta.'
+  - Antes de elegir medidas, prepara la información aprobada por la organización.
   norma: Alcance definido por proyecto
   claves:
     - label: Material de referencia
@@ -49,30 +49,37 @@ ficha:
     desc: Reúne archivos, medidas y fotografías del punto de montaje.
 fichaHeads:
   vitrina:
-    - La imagen identifica un tablero acrílico de referencia; no atribuimos medidas, número de espacios o contenido que no estén confirmados.
-    - Comparte el material aprobado por tu organización para delimitar la producción.
+  - Un tablero de brigada reúne información que las personas necesitan consultar en un punto visible.
+  - Antes de elegir medidas, prepara la información aprobada por la organización.
   presentaciones:
-    - Publicamos una sola presentación verificada y la tratamos como configuración por proyecto.
-    - Las dimensiones, perforaciones, impresión y fijación se confirman expresamente en la cotización.
+  - No existe en esta ficha un paquete universal de nombres, teléfonos, fotografías o espacios.
+  - Mide la superficie disponible y fotografía el entorno.
   guia:
-    - Prepara los archivos finales, la medida disponible, la cantidad y fotografías del muro o superficie.
-    - Define quién aprobará el contenido antes de producción para evitar información desactualizada o incompleta.
-  giros:
-    - Puede evaluarse en centros de trabajo que decidan concentrar información visible de su brigada.
-    - El contenido depende de la organización y de sus documentos internos; no se presupone por giro.
-  relacionados:
-    - Coordina el tablero con la señalización, la capacitación y la documentación que ya utiliza la brigada.
-    - Para revisar el programa completo consulta los servicios de capacitación y gestión documental.
+  - La NOM-002-STPS-2010 contempla organización y preparación ante incendios; un tablero no reemplaza el plan de atención ni la capacitación.
+  - Para cotizar, comparte archivos finales, cantidad, medida disponible y fotos del montaje.
   faq:
-    - Respondemos qué información se necesita para cotizar y qué partes del alcance deben confirmarse.
-    - Envíanos una referencia visual y los archivos aprobados para revisar viabilidad.
+  - Solo los datos que entregue y apruebe la organización. La composición se define por proyecto; no se completan con información ficticia.
+  - Depende de la frecuencia de cambio. Identifica responsables y documentos que se actualizan para definir el formato antes de producir.
 ---
 
-### Información para cotizar
+Un tablero de brigada reúne información que las personas necesitan consultar en un punto visible. Su valor depende de la claridad y vigencia del contenido: un formato bien producido pierde utilidad si conserva integrantes que ya cambiaron de turno o instrucciones que no corresponden a la distribución actual del inmueble.
 
-- Medida disponible y cantidad de tableros.
-- Fotografías del punto de montaje.
-- Archivos y textos aprobados por la organización.
-- Necesidad de impresión, espacios documentales o fijaciones, por confirmar.
+## Define primero qué necesita consultar el personal
 
-El contenido no se inventa ni se toma de una plantilla genérica: debe entregarlo y aprobarlo la organización responsable.
+Antes de elegir medidas, prepara la información aprobada por la organización. Puede tratarse de responsables, funciones, referencias de comunicación o documentos de consulta, según lo que el centro de trabajo haya definido. Distingue lo permanente de lo que cambia con frecuencia para decidir qué conviene imprimir y qué necesita una solución actualizable.
+
+No existe en esta ficha un paquete universal de nombres, teléfonos, fotografías o espacios. Esos datos deben proporcionarse y aprobarse antes de producción. Evita llenar el tablero con información de ejemplo que pueda confundirse con instrucciones reales durante una emergencia.
+
+## Diseña para el punto de lectura
+
+Mide la superficie disponible y fotografía el entorno. Un tablero pensado para lectura cercana puede resultar difícil de consultar desde una circulación; la altura, los reflejos y la iluminación también influyen. Define si se revisará detenido frente al muro o si su contenido principal debe reconocerse al pasar.
+
+El acrílico, la impresión, las perforaciones y las fijaciones forman parte del alcance a confirmar. No supongas resistencia a intemperie o un número de compartimentos por la fotografía de referencia. La propuesta debe indicar dimensiones y configuración antes de aprobar la fabricación.
+
+## Control de versiones y responsable
+
+Asigna una persona para autorizar el arte y otra, si corresponde, para mantener la información actualizada. Revisa cambios de turno, sustitución de integrantes y modificaciones al inmueble. Una fecha de revisión interna puede facilitar el seguimiento cuando la organización decida incluirla.
+
+La [NOM-002-STPS-2010](https://dof.gob.mx/normasOficiales/4228/stps.htm) contempla organización y preparación ante incendios; un tablero no reemplaza el plan de atención ni la capacitación. Su función es apoyar la consulta de información que ya fue definida.
+
+Para cotizar, comparte archivos finales, cantidad, medida disponible y fotos del montaje. Aclara si necesitas impresión, espacios para documentos o instalación. Coordina su contenido con la [capacitación de brigadas](/servicios/capacitacion-dc3/) y la señalización del inmueble para evitar mensajes contradictorios.

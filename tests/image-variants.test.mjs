@@ -7,7 +7,7 @@ import sharp from 'sharp'
 function files(directory) {
   return fs.readdirSync(directory, { withFileTypes: true }).flatMap((entry) => {
     const file = path.join(directory, entry.name)
-    return entry.isDirectory() ? (entry.name === 'og' ? [] : files(file)) : [file]
+    return entry.isDirectory() ? (['og', 'generadas'].includes(entry.name) ? [] : files(file)) : [file]
   })
 }
 

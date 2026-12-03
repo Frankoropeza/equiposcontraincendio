@@ -57,7 +57,7 @@ test('etiqueta, collarín, pin y sello se presentan como evidencia del servicio,
   assert.match(layout, /Solicitar mantenimiento/);
   assert.match(showcase, /ctaLabel/);
   assert.match(showcase, /statusLabel/);
-  assert.match(variantCard, /ctaLabel/);
+  assert.doesNotMatch(variantCard, /waUrl\(|Cotizar/);
 });
 
 test('la L3 enlaza a las siete fichas y elimina autoanclas sin destino', () => {

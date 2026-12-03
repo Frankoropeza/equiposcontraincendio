@@ -27,6 +27,7 @@ seoDescription: "Censo de brigada de emergencia gratis: formato de brigada con i
 seoModulos: ["censo de brigada de emergencia", "formato de brigada", "censo en Excel"]
 seoH2: {"expediente": 2, "descarga": 3}
 relatedServices: ["capacitacion-dc3", "gestion-documental"]
+relatedProducts: ["tablero-brigada-emergencia-acrilico", "botiquin-primeros-auxilios"]
 order: 3
 faqs:
   - question: "¿Qué brigadas se suelen integrar?"

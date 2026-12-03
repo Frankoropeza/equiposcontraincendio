@@ -1,11 +1,12 @@
 ---
-title: "Toma siamesa para bomberos: conexión de la red contra incendio"
-description: "Toma siamesa para bomberos que permite alimentar desde la fachada la red contra incendio del inmueble, con retención, tapones y configuración definida por proyecto hidráulico."
-cardTitle: "Toma siamesa"
-cardDescription: "Conexión de fachada para que bomberos alimenten la red, con retención y tapones."
+title: 'Toma siamesa para bomberos: conexiones y montaje'
+description: Cotiza una toma siamesa según entradas, salida y montaje de fachada. Revisa compatibilidad, accesorios y conexión a la red contra incendio
+  con CONINC.
+cardTitle: Toma siamesa
+cardDescription: Conexión de bomberos definida por entradas, salida y montaje.
 category: hidrantes-mangueras
 image: /images/productos/toma-siamesa-fachada-edificio.avif
-price: "Cotizar"
+price: Cotizar
 order: 13
 seoTitle: "Toma siamesa para bomberos: qué es, medidas y venta"
 seoModulos: ["toma siamesa", "venta de tomas siamesas", "toma siamesa de bronce"]
@@ -13,65 +14,60 @@ seoDescription: "Toma siamesa para bomberos en la fachada: venta de tomas siames
 relatedProducts: ["gabinete-manguera-contra-incendio", "rociadores-contra-incendio"]
 relatedServices: ["instalacion", "inspeccion"]
 faqs:
-  - question: "¿Qué es una toma siamesa?"
-    answer: "Es la conexión exterior por la que bomberos inyectan agua desde su unidad a la red contra incendio del inmueble. Va en fachada, identificada y con acceso libre; se conecta a la red mediante válvula de retención para evitar que el agua regrese hacia las entradas."
-  - question: "¿Para qué sirve una toma siamesa?"
-    answer: "Sirve para que bomberos alimenten la red interna cuando la presión disponible no alcanza o la reserva de agua se terminó. No es un punto de uso cotidiano del inmueble: permite sumar el suministro de la unidad de bomberos durante la atención de una emergencia."
-  - question: "¿Cómo se llama la toma de agua de los bomberos?"
-    answer: "En este contexto se conoce como toma siamesa o conexión de bomberos. Es el punto exterior donde se conectan las mangueras de la unidad para alimentar la red del inmueble. El nombre puede variar en planos o especificaciones, pero su función es la misma."
-  - question: "¿Qué diámetro tiene una toma siamesa?"
-    answer: "La configuración comercial común tiene salida de 4 pulgadas con rosca NPT hacia la red y entradas de 2½ pulgadas con rosca NST para mangueras de bomberos. La medida definitiva, sin embargo, la establece el proyecto hidráulico y la conexión existente del inmueble."
-  - question: "¿Dónde se instala una toma siamesa?"
-    answer: "Se instala en una fachada accesible e identificada, sin obstáculos que impidan la conexión de bomberos. La especificación de obra de la UNAM la ubica donde no transiten personas y permite empotrarla en muro o ahogarla en una base de concreto, según la obra."
-  - question: "¿Cuántas tomas siamesas lleva un edificio?"
-    answer: "La cantidad final la fija el proyecto hidráulico y la normatividad local aplicable. Como referencia de buena práctica, una especificación de obra de la UNAM indica al menos una toma por fachada o cada 90 metros; no sustituye el diseño específico del inmueble."
-  - question: "¿Qué diferencia hay entre una toma siamesa y un gabinete contra incendio?"
-    answer: "El gabinete con manguera permite atacar un fuego desde dentro del inmueble mediante su conexión de manguera. La toma siamesa se usa desde fuera: bomberos conectan su unidad para alimentar la red interna. Son componentes distintos que pueden formar parte del mismo sistema hidráulico."
-  - question: "¿Cuánto cuesta una toma siamesa?"
-    answer: "Se cotiza según material, medidas, acabado y si requiere instalación. También cambia si se adapta a una red existente, se empotra o se monta en base. Para una propuesta útil se revisan el proyecto hidráulico, la fachada y las conexiones disponibles antes de definir el alcance."
-  - question: "¿Cómo se revisa una toma siamesa?"
-    answer: "Conviene verificar que los tapones, cadenas, roscas y elementos de retención estén completos, y que el acceso permanezca libre. El Reglamento de Construcciones de la CDMX exige conservar operables los equipos contra incendio y llevar bitácora de pruebas; la NOM-002-STPS-2010 pide un programa anual de revisión y pruebas."
-  - question: "¿Qué norma aplica a la toma siamesa?"
-    answer: "La ubicación, cantidad, diámetro y conexión se definen con el proyecto hidráulico y la normatividad local aplicable. La NFPA 14 es una referencia técnica habitual para conexiones de bomberos, pero no es ley en México. En CDMX conviene revisar la NTC para el Proyecto Arquitectónico vigente."
+- question: ¿Cuánto cuesta una toma siamesa?
+  answer: "En el mercado mexicano la toma siamesa de bronce cromado de 4 pulgadas NPT a dos salidas de 2½ se ofrece aproximadamente entre 3,900 y 4,300 pesos. El precio lo mueven el material, el acabado, el número de entradas y si incluye tapones, cadena y chapetón. La instalación y el ramal no están en ese precio: se cotizan con el proyecto."
+- question: ¿La toma siamesa y el hidrante exterior son lo mismo?
+  answer: No. La toma siamesa permite alimentar la red desde una fuente exterior mediante la conexión prevista; el hidrante ofrece una salida de la
+    red para conectar equipo de respuesta. Identifica la función antes de solicitar una pieza.
+- question: ¿Todas las tomas tienen salida de cuatro pulgadas?
+  answer: No debe asumirse. La salida, número de entradas y conexiones se seleccionan según el proyecto y modelo. Incluye la configuración completa
+    en tu requisición.
+- question: ¿Qué cambia en una toma empotrada?
+  answer: Cambian la preparación del muro, la posición del cuerpo y los elementos que quedan visibles. Revisa placa, extensiones y orientación de salida
+    para que el alcance de suministro corresponda al montaje.
+- question: ¿Puedo pedir solo tapas o accesorios de la toma?
+  answer: Sí se puede iniciar la solicitud por refacción. Comparte la referencia y dimensiones de conexión; una tapa debe corresponder a la entrada
+    existente. Indica también si requieres cadenas u otros elementos de sujeción.
 variantes:
-  - nombre: "Toma siamesa de bronce cromado 4 × 2½ × 2½ pulg"
-    badge: "Configuración común"
-    desc: "Configuración comercial común con cuerpo de bronce cromado, salida de 4 pulgadas hacia la red y entradas de 2½ pulgadas para mangueras de bomberos, con retención y tapones con cadena."
-    specs: "Bronce cromado · Salida 4 pulg NPT · Entradas 2½ pulg NST · Retención y tapones"
-    waText: "Hola, quiero cotizar una toma siamesa de bronce cromado para bomberos"
-  - nombre: "Toma siamesa de chapaleta sencilla 4 × 2½ × 2½ pulg"
-    badge: "Dos entradas"
-    desc: "Cuerpo de latón fundido con dos entradas de 2½ pulgadas rosca NST y salida de 4 pulgadas NPT, con una sola chapaleta oscilante que deja el paso de agua libre. Es la configuración más simple de retención para dos mangueras."
-    specs: "Latón fundido · 2 entradas 2½ pulg NST · Salida 4 pulg NPT · Chapaleta sencilla oscilante"
-    waText: "Hola, quiero cotizar una toma siamesa de chapaleta sencilla de dos entradas"
-  - nombre: "Toma siamesa de triple chapaleta con tres entradas"
-    badge: "Tres entradas"
-    desc: "Versión de latón fundido con tres entradas de 2½ pulgadas rosca NST y salida de 4 pulgadas NPT, con retención independiente en cada entrada. Se especifica cuando el proyecto requiere más mangueras alimentando la red a la vez."
-    specs: "Latón fundido · 3 entradas 2½ pulg NST · Salida 4 pulg NPT · Retención por entrada"
-    waText: "Hola, quiero cotizar una toma siamesa de tres entradas para bomberos"
-  - nombre: "Toma siamesa con salida por fondo a 90 grados"
-    badge: "Salida a 90°"
-    desc: "La misma conexión de entradas, pero con la salida girada 90 grados hacia el fondo en lugar de salir por detrás. Resuelve el trazo cuando la red sube o baja justo detrás del punto de conexión en la fachada."
-    specs: "Salida por fondo a 90° · Entradas 2½ pulg NST · Salida 4 pulg NPT · Alternativa a salida trasera"
-    waText: "Hola, quiero cotizar una toma siamesa con salida por fondo a 90 grados"
-  - nombre: "Ensamble de toma siamesa empotrada con placa de muro"
-    badge: "Empotrada"
-    desc: "Conjunto que integra el cuerpo siamés a 90 grados, el tramo de tubo y la placa de muro para quedar empotrado en fachada o banqueta, con las entradas y la placa a la vista. Se arma para red de rociadores o para tubo vertical."
-    specs: "Cuerpo a 90° con tubo y placa de muro · Montaje empotrado · Versión rociadores o tubo vertical"
-    waText: "Hola, quiero cotizar un ensamble de toma siamesa empotrada con placa de muro"
-  - nombre: "Toma siamesa con instalación en fachada"
-    badge: "Según proyecto"
-    desc: "Suministro e instalación con conexión a la red, montaje empotrado o en base, prueba y señalamiento. La ubicación, el diámetro y los accesorios se definen con el proyecto hidráulico y las condiciones de la fachada."
-    specs: "Conexión a red · Empotrada o en base · Prueba y señalamiento · Alcance por proyecto"
-    waText: "Hola, quiero cotizar una toma siamesa con instalación en la fachada de mi inmueble"
+- nombre: Toma siamesa de bronce cromado 4 × 2½ × 2½ pulg
+  badge: Configuración común
+  desc: Configuración nominal 4 × 2½ × 2½ para revisar con el proyecto. Confirma conexiones, cuerpo y accesorios incluidos en el modelo ofertado.
+  specs: Bronce cromado · Salida 4 pulg NPT · Entradas 2½ pulg NST · Retención y tapones
+  waText: Hola, quiero cotizar una toma siamesa de bronce cromado para bomberos
+- nombre: Toma siamesa de chapaleta sencilla 4 × 2½ × 2½ pulg
+  badge: Dos entradas
+  desc: Opción de chapaleta sencilla con entradas y salida especificadas. Solicita el plano del cuerpo y verifica la orientación de conexión a la red.
+  specs: Latón fundido · 2 entradas 2½ pulg NST · Salida 4 pulg NPT · Chapaleta sencilla oscilante
+  waText: Hola, quiero cotizar una toma siamesa de chapaleta sencilla de dos entradas
+- nombre: Toma siamesa de triple chapaleta con tres entradas
+  badge: Tres entradas
+  desc: Configuración de tres entradas con conjunto de retención por referencia. Compara el cuerpo y accesorios completos, no únicamente el número
+    de conexiones.
+  specs: Latón fundido · 3 entradas 2½ pulg NST · Salida 4 pulg NPT · Retención por entrada
+  waText: Hola, quiero cotizar una toma siamesa de tres entradas para bomberos
+- nombre: Toma siamesa con salida por fondo a 90 grados
+  badge: Salida a 90°
+  desc: Salida orientada a 90 grados para el trazo previsto. Revisa dimensiones y conexiones con el plano de instalación antes de elegir la pieza.
+  specs: Salida por fondo a 90° · Entradas 2½ pulg NST · Salida 4 pulg NPT · Alternativa a salida trasera
+  waText: Hola, quiero cotizar una toma siamesa con salida por fondo a 90 grados
+- nombre: Ensamble de toma siamesa empotrada con placa de muro
+  badge: Empotrada
+  desc: Conjunto para empotrar con elementos de muro identificados. La placa, extensiones y cuerpo deben corresponder al espacio y proyecto de fachada.
+  specs: Cuerpo a 90° con tubo y placa de muro · Montaje empotrado · Versión rociadores o tubo vertical
+  waText: Hola, quiero cotizar un ensamble de toma siamesa empotrada con placa de muro
+- nombre: Toma siamesa con instalación en fachada
+  badge: Según proyecto
+  desc: Suministro y montaje dentro de un alcance de obra definido. Separa conexión a la red, accesorios, señalamiento y pruebas en la propuesta.
+  specs: Conexión a red · Empotrada o en base · Prueba y señalamiento · Alcance por proyecto
+  waText: Hola, quiero cotizar una toma siamesa con instalación en la fachada de mi inmueble
 ficha:
-  heroBadge: Conexión exterior para bomberos
-  heroTitle: "Toma siamesa"
-  heroAccent: "para bomberos"
+  heroBadge: Selección de equipo hidráulico
+  heroTitle: Toma siamesa
+  heroAccent: para bomberos
   descRight:
-    - "La toma siamesa permite que bomberos conecten su unidad a la red contra incendio desde la fachada cuando el suministro propio del inmueble no es suficiente."
-    - "La configuración, ubicación y conexión se definen con el proyecto hidráulico; debe mantenerse identificada, libre de obstáculos y con sus componentes completos."
-  norma: "Especificación del proyecto hidráulico; NFPA 14 como referencia técnica"
+  - La toma siamesa es el punto de conexión para alimentar la red desde el exterior. Debe revisarse junto con el sistema al que sirve y el acceso previsto.
+  - Indica entradas, salida, orientación y montaje. Una fotografía de la fachada ayuda a revisar espacio, identificación y posibles obstáculos.
+  norma: Especificación del proyecto y documentación del fabricante
   claves:
     - label: Función
       value: Alimentar la red desde la unidad de bomberos
@@ -91,36 +87,54 @@ ficha:
     desc: "Revisa proyecto hidráulico, conexión existente, fachada y acceso para bomberos antes de cotizar."
 fichaHeads:
   vitrina:
-    - "La toma siamesa es la conexión de fachada que permite a bomberos inyectar agua a la red contra incendio desde su unidad. Sirve cuando la presión o la reserva del inmueble no alcanzan durante la emergencia."
-    - "Debe quedar identificada y libre de obstáculos para que la conexión sea accesible. La válvula de retención evita que el agua regrese hacia las entradas mientras se alimenta la red."
+  - La conexión exterior debe corresponder a la red que alimenta.
+  - Identifica el sistema al que pertenece.
   presentaciones:
-    - "Una configuración comercial común integra cuerpo de bronce cromado, salida hacia la red, entradas para mangueras de bomberos, retención y tapones con cadena. No constituye una medida normativa: se confirma contra el proyecto."
-    - "También se cotiza con instalación en fachada, empotrada en muro o en base. El montaje depende de la obra, el acceso y el trazo de la red hidráulica."
+  - Las opciones cambian entradas y dirección de salida.
+  - El montaje puede requerir piezas adicionales.
   comparativa:
-    - "La comparativa distingue una configuración de suministro de una solución instalada. En ambos casos, las roscas, la conexión y los accesorios se deben validar con la red existente."
-    - "No se elige solo por apariencia o acabado: el proyecto define la compatibilidad hidráulica y la ubicación. Así se evita comprar una conexión que no corresponda al sistema del inmueble."
+  - Una toma empotrada y una expuesta tienen alcances distintos.
+  - Compara el conjunto completo.
   guia:
-    - "Antes de elegir, revisa dónde llegará la conexión de bomberos, cómo se enlaza a la red y si la fachada permite empotrar o montar en base. También confirma el señalamiento y que no haya tránsito u obstáculos."
-    - "La especificación final considera el proyecto hidráulico y la normatividad local aplicable. La NFPA 14 puede consultarse como referencia técnica, sin sustituir esas definiciones."
+  - La fachada debe permitir localizar y conectar la toma.
+  - Confirma el espacio con el proyecto.
   giros:
-    - "Edificios, naves, bodegas, plazas y otros inmuebles con red hidráulica contra incendio pueden requerir una conexión exterior para bomberos. La necesidad concreta depende del sistema y del proyecto de cada inmueble."
-    - "Una visita permite revisar la fachada, la red y el acceso antes de proponer suministro o instalación. Con eso se evita definir una toma aislada del resto del sistema."
+  - La ubicación depende del acceso operativo al inmueble.
+  - El acabado exterior es una decisión posterior a la conexión.
   relacionados:
-    - "La toma siamesa trabaja junto con la red hidráulica, rociadores, hidrantes y gabinetes con manguera. Cada elemento cumple una función distinta durante la atención del incendio."
-    - "También conviene integrar su revisión a la bitácora del inmueble. Tapones, cadenas, roscas, retención y acceso libre son puntos básicos de verificación."
+  - La toma siamesa complementa el abastecimiento de la red.
+  - El hidrante exterior cumple otra función.
   faq:
-    - "Aquí resolvemos qué es la toma siamesa, para qué sirve, dónde va y cómo se diferencia de un gabinete. También explicamos qué define el proyecto y por qué se cotiza según las condiciones de la obra."
-    - "Si compartes datos de la red y una imagen de la fachada, se puede revisar qué información falta para una cotización. La definición final debe respetar el proyecto hidráulico del inmueble."
+  - Revisamos entradas, salidas y montaje.
+  - Las medidas comerciales deben confirmarse para la instalación.
 ---
 
-La **toma siamesa** es la conexión exterior por la que bomberos alimentan la red contra incendio desde su unidad. Se ubica en fachada, identificada y libre de obstáculos; no sustituye la red del inmueble, sino que permite reforzarla durante una emergencia. Consulta también los [hidrantes contra incendio](/productos/hidrantes-mangueras/).
+La **toma siamesa** permite conectar una fuente exterior de alimentación a la red contra incendio. Su selección exige identificar qué sistema abastece, cómo se enlaza a la tubería y qué conexiones se requieren para la operación prevista. El acabado de la fachada no sustituye esos datos.
 
-### Incluye
+## Entradas y salida deben describirse por separado
 
-- Configuración comercial común con cuerpo de bronce cromado, entradas para mangueras de bomberos y salida hacia la red.
-- Retención en las entradas, tapones con cadena y placa o chapetón con la leyenda «BOMBEROS», según el fabricante.
-- Definición de conexión, ubicación y accesorios conforme al proyecto hidráulico.
+Una requisición completa distingue la cantidad de entradas, su diámetro y conexión, así como la medida y orientación de la salida hacia la red. Dos cuerpos similares pueden resolver trazos diferentes. Si la propuesta utiliza otra configuración, compara el plano del fabricante con el espacio disponible.
 
-### Instalación
+La información técnica de [conexiones para edificios de Elkhart Brass](https://old.elkhartbrass.com/files/aa/downloads/catalog/catalog-building-systems-2022-full.pdf) permite reconocer distintas disposiciones de montaje. La referencia que se compre debe verificarse con el proyecto del inmueble.
 
-La toma puede empotrarse en muro o instalarse en base, según las condiciones de la fachada y el proyecto. Coordinamos la [instalación de sistemas contra incendio](/servicios/instalacion/) con la red existente y verificamos que complemente el [gabinete contra incendio](/productos/gabinete-manguera-contra-incendio/) cuando el sistema lo contempla.
+## Qué revisar en la fachada
+
+- Ubicación e identificación del sistema atendido.
+- Espacio para conectar las líneas previstas.
+- Condiciones de acceso y posibles obstáculos.
+- Recorrido de la salida hacia la red.
+- Alcance de obra para empotrar o fijar el conjunto.
+
+No conviene decidir el punto únicamente porque existe un hueco en el muro. Comparte fotografías amplias y un croquis que muestre tanto la fachada como la conexión interior.
+
+## Compara conjuntos equivalentes en alcance
+
+Una propuesta puede incluir cuerpo, tapas y placa; otra puede añadir extensiones o trabajos de conexión. Solicita el desglose para saber qué falta. También debe precisarse la configuración de retención y los accesorios correspondientes al modelo.
+
+La toma siamesa se diferencia del [hidrante de columna](/productos/hidrante-de-columna-exterior/) y del [gabinete con manguera](/productos/gabinete-manguera-contra-incendio/). Identificar estas funciones evita pedir una conexión por el nombre equivocado.
+
+## Conserva el acceso después de instalarla
+
+La revisión del punto debe contemplar marcado, tapas, conexiones y condiciones de acceso, conforme al programa de la instalación. Si la fachada cambia por una remodelación, vuelve a revisar que la toma pueda localizarse y utilizarse en las condiciones previstas.
+
+Para cotizar, envía la configuración solicitada, cantidad, ubicación y alcance de instalación. Si solo necesitas reposición de accesorios, incluye el modelo existente para revisar la correspondencia.

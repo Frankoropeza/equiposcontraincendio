@@ -1,8 +1,9 @@
 ---
 title: "Extintores de polvo químico seco PQS ABC"
-description: "Compara extintores PQS ABC de 1 a 70 kg, portátiles y sobre ruedas. Solicita modelo, clasificación, accesorios y disponibilidad en tu cotización."
+description: Extintores de polvo químico seco ABC para riesgos de sólidos, líquidos y equipo energizado. Compara portátiles y móviles de 1 a 70 kg por clasificación
+  y manejo.
 cardTitle: "Extintores PQS ABC"
-cardDescription: "Compara capacidad y formato; confirma modelo y accesorios en la cotización."
+cardDescription: 'PQS ABC para riesgos mixtos: compara clasificación, carga y formato de 1 a 70 kg.'
 category: extintores
 image: /images/showcase/extintores-catalogo-profesional.avif
 price: "Cotizar"
@@ -12,109 +13,152 @@ seoModulos: ["extintor PQS", "venta de extintores PQS ABC", "extintor PQS de 1 a
 seoTitle: "Extintores PQS ABC de 1 a 70 kg | Cotización en CDMX"
 seoDescription: "Extintor PQS de polvo químico seco ABC: venta de extintores PQS portátiles y sobre ruedas. Compara el extintor PQS de 1 a 70 kg y cotiza en CDMX."
 variantes:
-  - nombre: "Extintor PQS ABC de 1 kg"
-    badge: "Compacto"
-    desc: "Presentación compacta. Confirma su clasificación y el soporte compatible antes de elegirla. La marca, el modelo y la disponibilidad se confirman al cotizar."
-    specs: "PQS ABC · 1 kg de agente · Portátil · Modelo por confirmar"
-    waText: "Hola, quiero cotizar un extintor PQS ABC de 1 kg. Cantidad: __. Ubicación: __. Solicito marca, modelo, ficha técnica, accesorios y plazo de entrega."
-    resumen: "Presentación compacta. Confirma su clasificación y el soporte compatible antes de elegirla."
-    agente: "pqs"
-    capacidad: "1 kg"
-    formato: "portatil"
-    clases: [ A, B, C ]
-    usos: [ vehiculo ]
-  - nombre: "Extintor PQS ABC de 2 kg"
-    desc: "Formato portátil de carga reducida. Revisa el peso total y el sistema de sujeción. La marca, el modelo y la disponibilidad se confirman al cotizar."
-    specs: "PQS ABC · 2 kg de agente · Portátil · Modelo por confirmar"
-    waText: "Hola, quiero cotizar un extintor PQS ABC de 2 kg. Cantidad: __. Ubicación: __. Solicito marca, modelo, ficha técnica, accesorios y plazo de entrega."
-    resumen: "Formato portátil de carga reducida. Revisa el peso total y el sistema de sujeción."
-    agente: "pqs"
-    capacidad: "2 kg"
-    formato: "portatil"
-    clases: [ A, B, C ]
-    usos: [ vehiculo, comercio ]
-  - nombre: "Extintor PQS ABC de 4.5 kg"
-    desc: "Capacidad intermedia. Compara clasificación, dimensiones y accesorios del modelo propuesto. La marca, el modelo y la disponibilidad se confirman al cotizar."
-    specs: "PQS ABC · 4.5 kg de agente · Portátil · Modelo por confirmar"
-    waText: "Hola, quiero cotizar un extintor PQS ABC de 4.5 kg. Cantidad: __. Ubicación: __. Solicito marca, modelo, ficha técnica, accesorios y plazo de entrega."
-    resumen: "Capacidad intermedia. Compara clasificación, dimensiones y accesorios del modelo propuesto."
-    agente: "pqs"
-    capacidad: "4.5 kg"
-    formato: "portatil"
-    clases: [ A, B, C ]
-    usos: [ oficina, comercio ]
-  - nombre: "Extintor PQS ABC de 6 kg"
-    badge: "Uso general"
-    desc: "Presentación portátil de 6 kg. Solicita la ficha del modelo para comparar su desempeño. La marca, el modelo y la disponibilidad se confirman al cotizar."
-    specs: "PQS ABC · 6 kg de agente · Portátil · Modelo por confirmar"
-    waText: "Hola, quiero cotizar un extintor PQS ABC de 6 kg. Cantidad: __. Ubicación: __. Solicito marca, modelo, ficha técnica, accesorios y plazo de entrega."
-    resumen: "Presentación portátil de 6 kg. Solicita la ficha del modelo para comparar su desempeño."
-    agente: "pqs"
-    capacidad: "6 kg"
-    formato: "portatil"
-    clases: [ A, B, C ]
-    usos: [ oficina, comercio, hotel, bodega ]
-  - nombre: "Extintor PQS ABC de 9 kg"
-    desc: "Mayor carga que las presentaciones anteriores. Verifica peso total y facilidad de manejo. La marca, el modelo y la disponibilidad se confirman al cotizar."
-    specs: "PQS ABC · 9 kg de agente · Portátil · Modelo por confirmar"
-    waText: "Hola, quiero cotizar un extintor PQS ABC de 9 kg. Cantidad: __. Ubicación: __. Solicito marca, modelo, ficha técnica, accesorios y plazo de entrega."
-    resumen: "Mayor carga que las presentaciones anteriores. Verifica peso total y facilidad de manejo."
-    agente: "pqs"
-    capacidad: "9 kg"
-    formato: "portatil"
-    clases: [ A, B, C ]
-    usos: [ bodega, industria ]
-  - nombre: "Extintor móvil PQS ABC de 35 kg"
-    badge: "Sobre ruedas"
-    desc: "Unidad sobre ruedas de 35 kg. Revisa dimensiones, manguera y ruta de desplazamiento. La marca, el modelo y la disponibilidad se confirman al cotizar."
-    specs: "PQS ABC · 35 kg de agente · Sobre ruedas · Modelo por confirmar"
-    waText: "Hola, quiero cotizar un extintor PQS ABC de 35 kg. Cantidad: __. Ubicación: __. Solicito marca, modelo, ficha técnica, accesorios y plazo de entrega."
-    resumen: "Unidad sobre ruedas de 35 kg. Revisa dimensiones, manguera y ruta de desplazamiento."
-    agente: "pqs"
-    capacidad: "35 kg"
-    formato: "movil"
-    clases: [ A, B, C ]
-    usos: [ industria, bodega ]
-  - nombre: "Extintor móvil PQS ABC de 50 kg"
-    badge: "Sobre ruedas"
-    desc: "Unidad móvil de 50 kg. Confirma el sistema de presurización y los accesorios incluidos. La marca, el modelo y la disponibilidad se confirman al cotizar."
-    specs: "PQS ABC · 50 kg de agente · Sobre ruedas · Modelo por confirmar"
-    waText: "Hola, quiero cotizar un extintor PQS ABC de 50 kg. Cantidad: __. Ubicación: __. Solicito marca, modelo, ficha técnica, accesorios y plazo de entrega."
-    resumen: "Unidad móvil de 50 kg. Confirma el sistema de presurización y los accesorios incluidos."
-    agente: "pqs"
-    capacidad: "50 kg"
-    formato: "movil"
-    clases: [ A, B, C ]
-    usos: [ industria, bodega ]
-  - nombre: "Extintor móvil PQS ABC de 70 kg"
-    desc: "Unidad móvil de 70 kg. La selección requiere revisar el riesgo y las condiciones de operación. La marca, el modelo y la disponibilidad se confirman al cotizar."
-    specs: "PQS ABC · 70 kg de agente · Sobre ruedas · Modelo por confirmar"
-    waText: "Hola, quiero cotizar un extintor PQS ABC de 70 kg. Cantidad: __. Ubicación: __. Solicito marca, modelo, ficha técnica, accesorios y plazo de entrega."
-    resumen: "Unidad móvil de 70 kg. La selección requiere revisar el riesgo y las condiciones de operación."
-    agente: "pqs"
-    capacidad: "70 kg"
-    formato: "movil"
-    clases: [ A, B, C ]
-    usos: [ industria ]
+- nombre: Extintor PQS ABC de 1 kg
+  badge: Compacto
+  desc: Carga de 1 kg para comparar montaje y clasificación en espacios reducidos. Verifica el soporte correspondiente al uso previsto.
+  specs: PQS ABC · 1 kg de agente · Portátil · Clasificación según modelo
+  waText: 'Hola, quiero cotizar un extintor PQS ABC de 1 kg. Cantidad: __. Ubicación: __. Solicito marca, modelo, ficha técnica, accesorios y plazo de entrega.'
+  resumen: ABC de 1 kg con revisión de clasificación y espacio de montaje.
+  agente: pqs
+  capacidad: 1 kg
+  formato: portatil
+  clases:
+  - A
+  - B
+  - C
+  usos:
+  - vehiculo
+- nombre: Extintor PQS ABC de 2 kg
+  desc: 'Portátil de 2 kg: revisa el peso cargado y la forma de sujeción antes de asignarlo a un punto del inmueble o vehículo.'
+  specs: PQS ABC · 2 kg de agente · Portátil · Clasificación según modelo
+  waText: 'Hola, quiero cotizar un extintor PQS ABC de 2 kg. Cantidad: __. Ubicación: __. Solicito marca, modelo, ficha técnica, accesorios y plazo de entrega.'
+  resumen: PQS portátil de 2 kg para comparar fijación y peso del conjunto.
+  agente: pqs
+  capacidad: 2 kg
+  formato: portatil
+  clases:
+  - A
+  - B
+  - C
+  usos:
+  - vehiculo
+  - comercio
+- nombre: Extintor PQS ABC de 4.5 kg
+  desc: Presentación de 4.5 kg para contrastar clasificación y dimensiones entre modelos. La carga no define por sí sola el número de equipos.
+  specs: PQS ABC · 4.5 kg de agente · Portátil · Clasificación según modelo
+  waText: 'Hola, quiero cotizar un extintor PQS ABC de 4.5 kg. Cantidad: __. Ubicación: __. Solicito marca, modelo, ficha técnica, accesorios y plazo de entrega.'
+  resumen: 'ABC de 4.5 kg: dimensiones y desempeño se verifican por modelo.'
+  agente: pqs
+  capacidad: 4.5 kg
+  formato: portatil
+  clases:
+  - A
+  - B
+  - C
+  usos:
+  - oficina
+  - comercio
+- nombre: Extintor PQS ABC de 6 kg
+  badge: Uso general
+  desc: PQS de 6 kg para preparar compras por punto de instalación. Solicita clasificación del modelo y peso total, además de los accesorios.
+  specs: PQS ABC · 6 kg de agente · Portátil · Clasificación según modelo
+  waText: 'Hola, quiero cotizar un extintor PQS ABC de 6 kg. Cantidad: __. Ubicación: __. Solicito marca, modelo, ficha técnica, accesorios y plazo de entrega.'
+  resumen: PQS de 6 kg para compras por punto, con clasificación identificada.
+  agente: pqs
+  capacidad: 6 kg
+  formato: portatil
+  clases:
+  - A
+  - B
+  - C
+  usos:
+  - oficina
+  - comercio
+  - hotel
+  - bodega
+- nombre: Extintor PQS ABC de 9 kg
+  desc: 'Carga de 9 kg: comprueba manejo, soporte y acceso. El incremento de polvo no permite deducir alcance o duración.'
+  specs: PQS ABC · 9 kg de agente · Portátil · Clasificación según modelo
+  waText: 'Hola, quiero cotizar un extintor PQS ABC de 9 kg. Cantidad: __. Ubicación: __. Solicito marca, modelo, ficha técnica, accesorios y plazo de entrega.'
+  resumen: Portátil de 9 kg con revisión de peso, soporte y facilidad de acceso.
+  agente: pqs
+  capacidad: 9 kg
+  formato: portatil
+  clases:
+  - A
+  - B
+  - C
+  usos:
+  - bodega
+  - industria
+- nombre: Extintor móvil PQS ABC de 35 kg
+  badge: Sobre ruedas
+  desc: Unidad de 35 kg sobre ruedas. Revisa ancho total, giros y manguera para confirmar compatibilidad con la ruta prevista.
+  specs: PQS ABC · 35 kg de agente · Sobre ruedas · Clasificación según modelo
+  waText: 'Hola, quiero cotizar un extintor PQS ABC de 35 kg. Cantidad: __. Ubicación: __. Solicito marca, modelo, ficha técnica, accesorios y plazo de entrega.'
+  resumen: PQS móvil de 35 kg; comprobar ancho, manguera y ruta de maniobra.
+  agente: pqs
+  capacidad: 35 kg
+  formato: movil
+  clases:
+  - A
+  - B
+  - C
+  usos:
+  - industria
+  - bodega
+- nombre: Extintor móvil PQS ABC de 50 kg
+  badge: Sobre ruedas
+  desc: 'Móvil de 50 kg: identifica presurización, ruedas y equipo de descarga en la propuesta, junto con la clasificación.'
+  specs: PQS ABC · 50 kg de agente · Sobre ruedas · Clasificación según modelo
+  waText: 'Hola, quiero cotizar un extintor PQS ABC de 50 kg. Cantidad: __. Ubicación: __. Solicito marca, modelo, ficha técnica, accesorios y plazo de entrega.'
+  resumen: Unidad de 50 kg con configuración de descarga y ruedas por confirmar.
+  agente: pqs
+  capacidad: 50 kg
+  formato: movil
+  clases:
+  - A
+  - B
+  - C
+  usos:
+  - industria
+  - bodega
+- nombre: Extintor móvil PQS ABC de 70 kg
+  desc: Presentación de 70 kg para evaluación industrial. Solicita peso completo y procedimiento de operación antes de definir su ubicación.
+  specs: PQS ABC · 70 kg de agente · Sobre ruedas · Clasificación según modelo
+  waText: 'Hola, quiero cotizar un extintor PQS ABC de 70 kg. Cantidad: __. Ubicación: __. Solicito marca, modelo, ficha técnica, accesorios y plazo de entrega.'
+  resumen: PQS de 70 kg para comparar maniobra y procedimiento industrial.
+  agente: pqs
+  capacidad: 70 kg
+  formato: movil
+  clases:
+  - A
+  - B
+  - C
+  usos:
+  - industria
 faqs:
-  - question: ¿Los kilogramos indican el peso total del extintor?
-    answer: No. La capacidad indica la carga de agente. El peso total incluye cilindro, válvula y accesorios; solicita ese dato en la ficha técnica del modelo para revisar su manejo y soporte.
-  - question: ¿Dos extintores de 6 kg ofrecen el mismo desempeño?
-    answer: No se puede deducir solo por la capacidad. Compara la clasificación documentada, el agente, las dimensiones y los accesorios del modelo. La cotización debe identificar fabricante y modelo.
-  - question: ¿Qué incluye la cotización de un extintor PQS?
-    answer: Solicita que se indiquen marca, modelo, capacidad, cantidad, accesorios, impuestos, entrega y vigencia de la propuesta. El soporte, señalamiento, instalación y mantenimiento deben especificarse cuando se incluyan.
-  - question: ¿Cuándo conviene revisar una unidad sobre ruedas?
-    answer: Cuando el análisis del riesgo requiere evaluar una unidad móvil. Además de la carga de agente, deben revisarse la ruta de desplazamiento, dimensiones, manguera y capacitación del personal.
-  - question: ¿Puedo solicitar recarga en lugar de equipo nuevo?
-    answer: Sí. Indica que necesitas servicio y comparte capacidad, ubicación y fotografías de la etiqueta y del estado del equipo. La revisión determina el servicio procedente; consulta la página de mantenimiento.
+- question: ¿Qué significa PQS ABC?
+  answer: Polvo químico seco para equipos clasificados en fuegos A, B y C. Describe una familia de agente y aplicaciones; la clasificación numérica de desempeño debe
+    verificarse en cada modelo.
+- question: ¿Dos equipos de 6 kg son equivalentes?
+  answer: No necesariamente. Compara clasificación, agente, peso cargado, dimensiones y accesorios. La carga nominal no permite deducir todas esas características.
+- question: ¿Sirve para aceite de freidora o metales combustibles?
+  answer: No debe asignarse a esos riesgos por ser multipropósito. Revisa equipos clase K para cocción y clase D compatibles con el metal cuando corresponda.
+- question: ¿Qué considerar si hay equipos electrónicos?
+  answer: El polvo deja residuo y puede complicar limpieza y revisión. Evalúa el riesgo y las consecuencias de descarga, y compara alternativas compatibles como CO2
+    o agente limpio.
+- question: ¿Puedo cotizar recarga en vez de compra nueva?
+  answer: Sí. Envía etiqueta, capacidad, ubicación y estado del equipo e indica si se descargó. La revisión define el servicio procedente y evita sustituir un recipiente
+    sin evaluar su condición.
 ficha:
   heroBadge: PQS ABC · Portátiles y sobre ruedas
   heroTitle: Extintores PQS de polvo químico seco ABC
   heroAccent: compara capacidades de 1 a 70 kg
   descRight:
-    - Consulta las presentaciones portátiles y sobre ruedas. La capacidad corresponde al agente; el peso total y las dimensiones dependen del modelo.
-    - Para una propuesta precisa, indica cantidad, ubicación y uso previsto. Confirmamos marca, modelo, accesorios y disponibilidad en la cotización.
-  norma: NOM-100-STPS-1994
+  - El PQS ABC permite evaluar un mismo equipo para distintas clases de fuego. Identifica sólidos, líquidos y equipo energizado antes de distribuir los extintores.
+  - Compara capacidades de 1 a 70 kg con clasificación y peso cargado. Una carga idéntica no asegura el mismo desempeño entre modelos.
+  norma: Selección y servicio según equipo y riesgo
   claves:
     - label: Agente
       value: Polvo químico seco ABC
@@ -134,29 +178,35 @@ ficha:
     desc: "Agente, clasificación, manejo y documentación: los puntos que conviene revisar antes de comprar."
 fichaHeads:
   vitrina:
-    - El PQS ABC es una opción para riesgos de sólidos combustibles, líquidos inflamables y equipos eléctricos energizados. La selección debe corresponder al riesgo del área.
-    - Esta página organiza presentaciones por capacidad. La clasificación, las dimensiones y los documentos deben corresponder al modelo que se cotice.
+  - Polvo multipropósito para revisar riesgos mixtos del inmueble.
+  - La clasificación debe corresponder al modelo ofrecido.
   presentaciones:
-    - Elige una presentación para solicitar precio y disponibilidad. La cantidad de agente no equivale al peso total del equipo ni permite deducir su alcance de descarga.
-    - Para equipos sobre ruedas, revisa también la ruta de desplazamiento, el tipo de ruedas y la manguera. La operación requiere personal capacitado.
+  - Capacidades portátiles y móviles para una solicitud por punto de instalación.
+  - Para móviles revisa también la ruta de desplazamiento.
   comparativa:
-    - Compara aquí capacidad de agente y formato. No asignamos una clasificación de desempeño sin identificar el modelo y su documentación.
-    - "Si necesitas comparar dos marcas, solicita sus fichas: un mismo peso de agente no garantiza dimensiones, accesorios o desempeño equivalentes."
+  - Separa carga de agente, clasificación y peso cargado.
+  - Dos equipos de igual capacidad pueden tener características distintas.
   guia:
-    - La selección comienza con el riesgo del área y continúa con la clasificación del equipo, su ubicación y las condiciones de manejo.
-    - "La cotización debe identificar el equipo y especificar qué incluye: soporte, señalamiento, entrega, instalación o servicio, según lo solicitado."
+  - La distribución depende del riesgo y de los recorridos reales.
+  - La herramienta de estimación sirve para preparar la revisión.
   giros:
-    - Oficinas, comercios e industria pueden tener riesgos diferentes dentro de un mismo inmueble. Revisa cada área antes de seleccionar el equipo.
-    - Las guías por giro ayudan a preparar la consulta; la elección final depende de las condiciones del lugar.
+  - Un comercio puede reunir necesidades distintas entre almacén y área de venta.
+  - Identifica también aceites de cocción y metales combustibles.
   relacionados:
-    - Consulta soportes, señalización y mantenimiento como conceptos complementarios a la compra del equipo.
-    - Para una unidad industrial, revisa también la ficha de extintores móviles PQS y confirma sus condiciones de manejo.
+  - Completa el PQS con agentes especiales cuando el proceso lo requiera.
+  - El residuo de polvo importa al proteger electrónica sensible.
   faq:
-    - Estas respuestas te ayudan a preparar una solicitud de cotización con datos comparables.
-    - Si ya tienes un equipo, comparte una fotografía legible de su etiqueta para identificar sus características.
+  - Dudas de compra, equivalencia entre modelos y servicio del polvo ABC.
+  - Una foto de la etiqueta facilita evaluar la reposición.
 ---
 
 Los **extintores PQS ABC** se comparan por agente, clasificación y formato, además de su capacidad. Las presentaciones de esta página sirven para preparar tu solicitud; la propuesta comercial debe identificar el fabricante y el modelo ofrecido.
+
+### Qué significa PQS ABC
+
+PQS significa polvo químico seco. La formulación ABC permite considerar sólidos combustibles, líquidos inflamables y equipo eléctrico energizado según la clasificación del extintor. [Amerex explica la acción de su polvo multipropósito](https://www.amerex-fire.com/products/fire-extinguishers/portable-fire-extinguishers/abc/) a base de fosfato monoamónico; esa referencia técnica no identifica la marca de los equipos de esta página.
+
+La clasificación de fuego y la carga nominal son datos distintos. Un extintor de 6 kg no recibe automáticamente la misma clasificación numérica que otro de igual peso. Para una compra de varios puntos, conserva el modelo de cada equipo en el inventario y evita sustituciones basadas únicamente en el tamaño del cilindro.
 
 ### Datos que debes revisar antes de comprar
 
@@ -174,7 +224,7 @@ La capacidad por sí sola no determina cuántos equipos necesita un inmueble. Us
 
 ### Aplicaciones y límites del polvo ABC
 
-El polvo ABC se utiliza en equipos clasificados para sólidos combustibles, líquidos inflamables y riesgos eléctricos. Deja residuo después de la descarga: si necesitas proteger equipo sensible, compara las alternativas y limitaciones del [CO₂](/productos/extintor-co2/) y del [agente limpio](/productos/extintor-agente-limpio/).
+El polvo ABC se utiliza en equipos clasificados para sólidos combustibles, líquidos inflamables y riesgos eléctricos. Deja residuo después de la descarga: si necesitas proteger equipo sensible, compara las alternativas y limitaciones del [CO₂](/productos/extintor-co2/) y del [agentes limpios](/productos/extintor-agente-limpio/).
 
 Los riesgos de aceites de cocina y metales combustibles requieren una selección específica. Consulta [extintores clase K](/productos/extintor-clase-k/) y [extintores clase D](/productos/extintor-clase-d-metales/), respectivamente.
 

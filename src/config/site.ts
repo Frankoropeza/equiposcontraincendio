@@ -228,6 +228,14 @@ export const TAXONOMY = {
     { slug: 'accesorios',          label: 'Accesorios y refacciones',  badge: undefined, href: '/productos/accesorios/' },
     { slug: 'equipo-bombero',      label: 'Equipo para bomberos',      badge: undefined, href: '/productos/equipo-bombero/' },
     { slug: 'supresion-fija',      label: 'Sistemas fijos',            badge: undefined, href: '/productos/supresion-fija/' },
+    // Expansión de catálogo 2026-12-03 (outputs/demanda-2026-12-03/). Ya tienen
+    // L3 propia, así que el href apunta a ella y ProductLayout sí pinta la miga
+    // de categoría. `rescate-primeros-auxilios` ya estaba en el enum de
+    // content.config.ts pero fuera del menú: su única ficha (botiquín) quedaba
+    // sin familia visible, y es la keyword de más volumen medido del sitio
+    // (13,000/mes, KD 0).
+    { slug: 'rescate-primeros-auxilios', label: 'Rescate y primeros auxilios', badge: undefined, href: '/productos/rescate-primeros-auxilios/' },
+    { slug: 'proteccion-pasiva',   label: 'Protección pasiva',         badge: undefined, href: '/productos/proteccion-pasiva/' },
   ],
   // Los `id` DEBEN coincidir con los nombres de archivo de src/content/servicios/
   // (lo vigila tests/taxonomy-collections.test.mjs). Orden = orden del dropdown.
@@ -361,6 +369,7 @@ export const NAV: readonly NavItem[] = [
   {
     label: 'Productos',
     href: '/productos/',
+    match: ['/marcas/'],
     sub: 'Extintores, detección, hidrantes y señalización',
     panel: 'mega',
     allLabel: 'Ver todos los productos',
@@ -376,6 +385,10 @@ export const NAV: readonly NavItem[] = [
           { label: 'Accesorios y refacciones',  href: '/productos/accesorios/',                          desc: 'Soportes, gabinetes y accesorios para extintor' },
           { label: 'Equipo para bombero',       href: '/productos/equipo-bombero/',                      desc: 'EPP de brigada por riesgo, con expediente para STPS' },
           { label: 'Sistemas fijos',            href: '/productos/supresion-fija/',                      desc: 'Rociadores, cocina UL 300, agente limpio y CO2' },
+          // Expansión de catálogo 2026-12-03 (outputs/demanda-2026-12-03/).
+          { label: 'Protección pasiva',         href: '/productos/proteccion-pasiva/',                   desc: 'Puerta y cortina cortafuego y pintura intumescente' },
+          { label: 'Rescate y primeros auxilios', href: '/productos/rescate-primeros-auxilios/',         desc: 'Botiquín, camilla rígida, manta ignífuga y DEA' },
+          { label: 'Marcas de equipo',          href: '/marcas/', desc: 'Busca por fabricante y línea de producto' },
         ],
       },
       {
@@ -559,7 +572,8 @@ export const FOOTER_NAV: readonly NavGroup[] = [
     title: 'Productos',
     href: '/productos/',
     links: [
-      { label: 'Catálogo completo',         href: '/productos/' },
+      { label: 'Catálogo de equipos contra incendio',         href: '/productos/' },
+      { label: 'Marcas de equipo contra incendio', href: '/marcas/' },
       { label: 'Sistemas fijos',            href: '/productos/supresion-fija/' },
       { label: 'Extintores portátiles',     href: '/productos/extintores/' },
       { label: 'Extintor PQS',              href: '/productos/extintor-pqs/' },
@@ -725,16 +739,22 @@ export const SHOWCASE: readonly ShowcaseCategory[] = [
   {
     slug: 'proteccion-primeros-auxilios',
     label: 'Protección y primeros auxilios',
-    href: '/productos/#proteccion-primeros-auxilios',
+    // 2026-12-03: la familia ya tiene L3 propia (/productos/rescate-primeros-auxilios/),
+    // así que deja de ser un ancla dentro del catálogo. El href no empieza por
+    // `/productos/#`, con lo que sale de `featuresSinPagina` en el índice y su
+    // módulo pasa a vivir en la L3. Origen: outputs/demanda-2026-12-03/.
+    href: '/productos/rescate-primeros-auxilios/',
     image: '/images/servicios/auditoria-seguridad-contra-incendio.avif',
     imageAlt: 'Brigada revisando el equipo contra incendio de la planta',
     badge: 'Brigadas y botiquines',
     blurb:
       'Botiquines y equipo de apoyo para que tu brigada responda a tiempo.',
     subcategories: [
+      // 2026-12-03: antes las tres apuntaban al ancla del catálogo porque no
+      // había fichas. Ahora cada una tiene su destino real.
       { label: 'Botiquines', href: '/productos/botiquin-primeros-auxilios/' },
-      { label: 'Equipo de brigada', href: '/productos/#proteccion-primeros-auxilios' },
-      { label: 'Mantas y camillas', href: '/productos/#proteccion-primeros-auxilios' },
+      { label: 'Camilla de rescate', href: '/productos/camilla-rigida-de-rescate/' },
+      { label: 'Manta ignífuga', href: '/productos/manta-ignifuga/' },
     ],
     ctaLabel: 'Botiquines y brigada',
   },

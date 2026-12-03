@@ -1,8 +1,8 @@
 ---
 title: "Base trípode porta extintor de piso"
-description: "Base autoportante para colocar un extintor portátil en un punto visible cuando el espacio no permite fijarlo directamente al muro. La compatibilidad se confirma antes de cotizar."
+description: Base trípode para ubicar un extintor sin fijación al muro. Revisa estabilidad, dimensiones del cilindro y espacio de circulación antes de elegirla.
 cardTitle: "Base trípode porta extintor"
-cardDescription: "Base de piso; la compatibilidad se confirma con las medidas del extintor."
+cardDescription: 'Diámetro y peso cargado: estabilidad y extracción.'
 category: accesorios
 image: /images/productos/base-tripie-porta-extintor-piso.avif
 price: "Cotizar"
@@ -11,12 +11,12 @@ seoTitle: "Base trípode porta extintor de piso"
 seoModulos: ["base trípode para extintor", "venta de bases porta extintor", "porta extintor de piso"]
 seoDescription: "Base trípode para extintor autoportante: venta de bases porta extintor para colocar un porta extintor de piso en tu inmueble. Cotiza en CDMX y Edomex."
 faqs:
-  - question: "¿La base trípode sirve para cualquier extintor?"
-    answer: "No se debe asumir. Comparte las medidas y la capacidad del extintor para confirmar que la base lo sujete de forma estable antes de pedirla."
-  - question: "¿Sustituye a un soporte de pared?"
-    answer: "Es una alternativa de colocación cuando el sitio no permite perforar o fijar el equipo al muro. La ubicación todavía debe permanecer visible, accesible y sin obstáculos."
-  - question: "¿Qué datos necesitan para cotizarla?"
-    answer: "Capacidad y medidas del extintor, una foto del equipo, cantidad de bases y una imagen del lugar donde se pretende colocar."
+- question: ¿Una base de piso sirve para cualquier capacidad?
+  answer: No. Deben coincidir apoyo, diámetro, altura y peso cargado del extintor; la capacidad de agente por sí sola no confirma compatibilidad.
+- question: ¿Puedo cambiarla de lugar cuando reacomodo el local?
+  answer: La nueva ubicación debe revisarse junto con acceso y señalización. Moverla por comodidad puede dejar un área sin el punto de equipo previsto.
+- question: ¿Qué necesito para pedir una base?
+  answer: Foto y dimensiones del extintor, cantidad requerida y una imagen del piso y la circulación donde se colocará.
 variantes:
   - nombre: "Base trípode autoportante para extintor"
     badge: "Piso"
@@ -25,12 +25,12 @@ variantes:
     imagen: /images/productos/base-tripie-porta-extintor-piso.avif
     waText: "Hola, necesito cotizar una base trípode para mi extintor y confirmar compatibilidad"
 ficha:
-  heroBadge: Base autoportante · Compatibilidad por confirmar
+  heroBadge: Piso sin fijación al muro · Diámetro y peso cargado
   heroTitle: Base trípode
-  heroAccent: porta extintor de piso
+  heroAccent: "para extintor, sin perforar el muro"
   descRight:
-    - Una alternativa para definir el lugar del extintor cuando no es posible fijarlo directamente al muro.
-    - Antes de cotizar se revisan las medidas del cilindro, la estabilidad y el espacio libre alrededor del equipo.
+  - Base trípode para ubicar un extintor sin fijación al muro. Revisa estabilidad, dimensiones del cilindro y espacio de circulación antes de elegirla.
+  - La capacidad de agente indicada en la etiqueta no describe todas las dimensiones ni el peso del equipo cargado.
   norma: Selección por medidas y ubicación
   claves:
     - label: Formato
@@ -49,30 +49,35 @@ ficha:
     desc: Confirma el cilindro real y el punto donde se colocará.
 fichaHeads:
   vitrina:
-    - La fotografía identifica una base trípode de piso; no publicamos capacidades universales ni medidas que no estén confirmadas.
-    - Envíanos las dimensiones del extintor y una foto de la ubicación para revisar compatibilidad antes de cotizar.
+  - Una base trípode permite establecer un punto para el extintor cuando una fachada de vidrio, un acabado delicado o la distribución del local dificultan el montaje mural.
+  - La capacidad de agente indicada en la etiqueta no describe todas las dimensiones ni el peso del equipo cargado.
   presentaciones:
-    - Publicamos una sola presentación verificada. El tamaño final se confirma con el equipo que se va a colocar.
-    - Si necesitas otro tipo de montaje, consulta la guía general de soportes de pared, vehiculares y gabinetes.
+  - 'Comprueba también cómo se retira el cilindro: debe existir espacio para sujetarlo y levantarlo sin mover muebles o desmontar elementos.'
+  - En recepciones, salas de exhibición y locales con mobiliario móvil, el principal reto es conservar la ubicación.
   guia:
-    - Revisa diámetro, altura y peso cargado del extintor, además del espacio disponible alrededor de la base.
-    - La ubicación debe conservar el acceso al equipo y no convertirse en un obstáculo para la circulación.
-  giros:
-    - La elección depende del espacio físico y del extintor, no del giro comercial por sí solo.
-    - Comparte una foto del punto de instalación para revisar si conviene base, soporte de pared o gabinete.
-  relacionados:
-    - La base debe coordinarse con el extintor, su señal de ubicación y el servicio de mantenimiento correspondiente.
-    - Revisa también los soportes y gabinetes si el equipo puede fijarse o necesita protección adicional.
+  - Envía una foto del extintor completo, sus medidas, la cantidad de bases y una vista amplia del lugar.
+  - Cuando hay golpes frecuentes, tránsito de maquinaria o necesidad de retención durante el movimiento, conviene revisar otro sistema de montaje.
   faq:
-    - Respondemos compatibilidad, datos para cotizar y diferencia frente a un soporte fijado al muro.
-    - Si aún no tienes el extintor, comparte el riesgo que necesitas cubrir antes de elegir el accesorio.
+  - No. Deben coincidir apoyo, diámetro, altura y peso cargado del extintor; la capacidad de agente por sí sola no confirma compatibilidad.
+  - La nueva ubicación debe revisarse junto con acceso y señalización. Moverla por comodidad puede dejar un área sin el punto de equipo previsto.
 ---
 
-### Datos necesarios
+Una base trípode permite establecer un punto para el extintor cuando una fachada de vidrio, un acabado delicado o la distribución del local dificultan el montaje mural. Su utilidad depende de que el conjunto permanezca estable y sea fácil de reconocer. Conviene evaluar el espacio con el extintor que realmente se va a colocar, incluyendo manguera y válvula.
 
-- Medidas y capacidad del extintor.
-- Fotografía del cilindro y de su base actual.
-- Imagen del punto donde se colocará.
-- Cantidad requerida.
+## La base y el cilindro se revisan juntos
 
-No publicamos una capacidad universal: la compatibilidad debe revisarse con el equipo real antes de confirmar el pedido.
+La capacidad de agente indicada en la etiqueta no describe todas las dimensiones ni el peso del equipo cargado. Para comparar una base, reúne diámetro, altura total y peso de servicio. Una fotografía lateral ayuda a identificar salientes que podrían interferir con el apoyo o con la extracción.
+
+Comprueba también cómo se retira el cilindro: debe existir espacio para sujetarlo y levantarlo sin mover muebles o desmontar elementos. Si todavía no has elegido el extintor, define primero el equipo para el riesgo del inmueble y después su base; comprar ambos por separado puede dejar un conjunto incompatible.
+
+## Un punto fijo dentro de una distribución cambiante
+
+En recepciones, salas de exhibición y locales con mobiliario móvil, el principal reto es conservar la ubicación. Considera el recorrido de personas, puertas abiertas, carros de limpieza y zonas de carga. Una base que invade el paso puede convertirse en obstáculo; una ubicada detrás de mercancía pierde visibilidad.
+
+La [NOM-002-STPS-2010](https://dof.gob.mx/normasOficiales/4228/stps.htm) contempla visibilidad y acceso a los extintores. El uso de una base no elimina esa revisión. Coordina el punto con su [señalamiento de extintor](/productos/senalamiento-de-extintor/) y evita que la facilidad de moverla termine cambiando la distribución prevista.
+
+## Alcance de la cotización
+
+Envía una foto del extintor completo, sus medidas, la cantidad de bases y una vista amplia del lugar. Indica si el piso presenta desniveles o si el montaje es para una instalación temporal. La propuesta debe identificar la base compatible y cualquier condición pendiente de confirmar.
+
+Cuando hay golpes frecuentes, tránsito de maquinaria o necesidad de retención durante el movimiento, conviene revisar otro sistema de montaje. Puedes comparar [soportes y gabinetes](/productos/soportes-accesorios-extintor/) para definir una solución que corresponda al uso del espacio.

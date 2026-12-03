@@ -652,9 +652,6 @@ related:
   title: Productos, servicios y guías relacionados
   desc: Lo que suele hacer falta junto con la detección y la alarma.
   links:
-    - label: Detector de humo
-      href: /productos/detector-humo-fotoelectrico/
-      desc: Seis modelos fotoeléctricos.
     - label: Instalación de sistemas
       href: /servicios/instalacion/
       desc: Proyecto, montaje y pruebas.
@@ -676,6 +673,9 @@ related:
     - label: Riesgo de incendio
       href: /herramientas/riesgo-de-incendio/
       desc: Calcula tu grado de riesgo.
+    - label: Campana de alarma
+      href: /productos/campana-de-alarma-contra-incendio/
+      desc: Notificación audible para nave, patio y bodega con ruido de fondo constante.
 faq:
   eyebrow: Preguntas frecuentes
   titleAccent: sobre detección y alarmas

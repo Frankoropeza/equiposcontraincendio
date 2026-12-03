@@ -1,8 +1,9 @@
 ---
 title: "Extintor clase D para fuegos de metales combustibles"
-description: "Extintor clase D con polvo especial para fuegos de metales combustibles —magnesio, aluminio en viruta, titanio, sodio y litio metálico—: aplicador de baja velocidad, presentaciones portátiles para taller y planta."
+description: Extintor clase D para procesos con metales combustibles. Compara presentaciones de 13 kg y 30 lb y solicita el agente compatible con el metal y su forma
+  física.
 cardTitle: "Extintor clase D"
-cardDescription: "Metales combustibles: magnesio, aluminio en viruta, titanio, sodio."
+cardDescription: Polvo especial para metales combustibles; la formulación se elige por metal y proceso.
 category: extintores
 image: /images/productos/extintor-clase-d-metales.avif
 price: "Cotizar"
@@ -11,42 +12,47 @@ seoTitle: "Extintor clase D para fuegos de metales"
 seoModulos: ["extintor clase D", "venta de extintores clase D", "extintor para metales"]
 seoDescription: "Extintor clase D para fuegos de metales combustibles: venta de extintores clase D de 13 kg o 30 lb, el extintor para metales que pide la metalmecánica."
 faqs:
-  - question: "¿Qué es un fuego clase D?"
-    answer: "El de metales combustibles: magnesio, aluminio y titanio en forma de viruta o polvo, sodio, potasio y litio metálico. Arden a temperaturas muy altas y reaccionan con el agua, así que ningún agente común sirve. Es la clase que más se ignora en los inventarios de extintores, y la que menos perdona equivocarse."
-  - question: "¿Qué pasa si uso agua o PQS sobre un fuego de metal?"
-    answer: "El agua puede descomponerse por el calor y liberar hidrógeno, lo que agrava el incendio en vez de apagarlo, y puede provocar proyección violenta del metal fundido. El polvo común tampoco está formulado para esto. Usar el extintor equivocado en clase D no solo no apaga: empeora el escenario y pone en peligro a quien lo intenta."
-  - question: "¿Por qué el aplicador es de baja velocidad?"
-    answer: "Porque el agente tiene que depositarse formando una costra sobre el metal, no dispersarlo. Una descarga a presión alta levantaría el polvo metálico ardiendo y extendería el fuego. Por eso estos equipos llevan una lanza o aplicador que entrega el agente con poca energía."
-  - question: "¿Un solo agente sirve para todos los metales?"
-    answer: "No necesariamente. Existen formulaciones distintas según el metal, y la ficha de listado del equipo dice para cuáles está aprobado. Es el punto donde más conviene verificar: comprar un clase D genérico sin confirmar que cubre el metal de tu proceso es comprar una falsa tranquilidad."
-  - question: "¿Dónde se necesita?"
-    answer: "Talleres de maquinado de magnesio o titanio, fundiciones, plantas con aluminio en viruta, laboratorios con sodio o potasio metálico, y áreas de manejo o almacenamiento de litio metálico. Si tu proceso genera viruta fina de metal ligero, probablemente lo necesitas."
-  - question: "¿Qué mantenimiento pide?"
-    answer: "Mantenimiento conforme a la NOM-154-SCFI-2005 como cualquier extintor, con atención especial a que el agente no haya absorbido humedad ni se haya compactado, porque eso arruina su capacidad de formar la costra."
-  - question: "¿Qué necesito para cotizar?"
-    answer: "Qué metal maneja tu proceso y en qué forma —viruta, polvo, pieza sólida, baño fundido—, y qué cantidad. Ese dato define la formulación y la presentación, y es el que no se puede suponer."
+- question: ¿Cualquier polvo clase D sirve para litio metálico?
+  answer: No. La compatibilidad con litio debe estar expresamente documentada. Hay formulaciones de cobre destinadas a ese riesgo y otros polvos para metales diferentes;
+    la letra D no los vuelve intercambiables.
+- question: ¿Es lo mismo litio metálico que una batería de ion litio?
+  answer: No. Son riesgos distintos. No selecciones un clase D para una batería únicamente porque su nombre contenga litio; solicita una evaluación específica del
+    tipo de batería y de su instalación.
+- question: ¿Por qué importa si el metal está en polvo o en viruta?
+  answer: La forma física modifica la facilidad de ignición y dispersión. Informa también cantidad, aleación, lubricantes y condiciones del proceso para revisar la
+    compatibilidad del agente.
+- question: ¿Qué función tiene el aplicador suave?
+  answer: Permite depositar el polvo con menor dispersión del material que arde. Debe utilizarse conforme al manual del modelo y con capacitación para el proceso,
+    sin improvisar boquillas.
+- question: ¿13 kg y 30 lb son la misma presentación?
+  answer: No son conversiones exactas. Se conservan como presentaciones distintas y deben compararse con la carga nominal, el peso total y el agente declarados por
+    el fabricante.
 variantes:
-  - nombre: "Extintor clase D portátil de 13 kg"
-    badge: "Portátil"
-    desc: "Presentación portátil con lanza aplicadora de baja velocidad, para puestos de maquinado y áreas de taller donde la viruta de metal ligero es el riesgo previsible."
-    specs: "Polvo clase D · 13 kg · Lanza de baja velocidad · Para viruta de metal"
-    resumen: "Portátil con lanza aplicadora para puesto de maquinado y taller."
-    waText: "Hola, quiero cotizar un extintor clase D portátil"
-    agente: "polvo-d"
-    capacidad: "13 kg"
-    formato: "portatil"
-    clases: [D]
-    usos: [industria]
-  - nombre: "Extintor clase D portátil de 30 lb"
-    desc: "Capacidad mayor en formato portátil para áreas con más material expuesto, conservando la lanza de aplicación suave que exige este tipo de fuego."
-    specs: "Polvo clase D · 30 lb · Lanza aplicadora · Mayor cantidad de agente"
-    resumen: "Más agente en formato portátil, con la misma aplicación suave."
-    waText: "Hola, quiero cotizar un extintor clase D de 30 libras"
-    agente: "polvo-d"
-    capacidad: "30 lb"
-    formato: "portatil"
-    clases: [D]
-    usos: [industria]
+- nombre: Extintor clase D portátil de 13 kg
+  badge: Portátil
+  desc: Carga nominal de 13 kg para comparar con la cantidad de metal del proceso. Confirma formulación, metales autorizados y aplicador antes de seleccionarla.
+  specs: Polvo clase D · 13 kg de agente · Portátil · Clasificación según modelo
+  resumen: 'Polvo de 13 kg: confirmar compatibilidad con el metal y su forma física.'
+  waText: Hola, quiero cotizar un extintor clase D portátil
+  agente: polvo-d
+  capacidad: 13 kg
+  formato: portatil
+  clases:
+  - D
+  usos:
+  - industria
+- nombre: Extintor clase D portátil de 30 lb
+  desc: Presentación de 30 lb; solicita el peso cargado y la compatibilidad del polvo. No debe tratarse como equivalente exacto de 13 kg ni como agente universal.
+  specs: Polvo clase D · 30 lb de agente · Portátil · Clasificación según modelo
+  resumen: Carga de 30 lb con formulación y aplicador seleccionados para el proceso.
+  waText: Hola, quiero cotizar un extintor clase D de 30 libras
+  agente: polvo-d
+  capacidad: 30 lb
+  formato: portatil
+  clases:
+  - D
+  usos:
+  - industria
 relatedProducts:
   - extintor-pqs
   - extintor-polvo-quimico-bc
@@ -60,9 +66,9 @@ ficha:
   heroTitle: Extintor clase D
   heroAccent: para metales
   descRight:
-    - "Para magnesio, aluminio y titanio en viruta, sodio, potasio y litio metálico: fuegos que arden altísimo y reaccionan con el agua."
-    - Es la clase que más se ignora en los inventarios de extintores y la que menos perdona equivocarse de agente.
-  norma: NOM-154-SCFI-2005 · NOM-002-STPS-2010
+  - 'La protección de un proceso con magnesio, titanio o litio metálico comienza por identificar el metal y su forma: polvo, viruta, pieza o material fundido.'
+  - La clase D reúne formulaciones diferentes. Solicita compatibilidad documentada con tu proceso antes de comparar capacidad o precio.
+  norma: Selección y servicio según equipo y riesgo
   claves:
     - label: Clase
       value: D, metales combustibles
@@ -82,55 +88,55 @@ ficha:
     desc: Qué metales lo piden, por qué el agua empeora y qué verificar antes de comprar.
 fichaHeads:
   vitrina:
-    - "Si tu proceso genera viruta fina de metal ligero, ningún extintor común de tu inventario sirve para ese fuego."
-    - Es la clase que más se omite y la que más daño causa cuando alguien intenta apagarla con lo que tenía a la mano.
+  - Identifica el metal antes de seleccionar el polvo extintor.
+  - No confundas litio metálico con baterías de ion litio.
   presentaciones:
-    - "Las presentaciones portátiles se distinguen por capacidad: 13 kg y 30 lb."
-    - "La verificación de compatibilidad va aparte porque es el paso que casi nadie da y el que decide si el equipo sirve."
+  - 13 kg y 30 lb son cargas nominales distintas; no equivalencias exactas.
+  - La carga se compara después de confirmar la formulación.
   comparativa:
-    - La tabla explica por qué los agentes comunes no solo no apagan, sino que empeoran el escenario.
-    - Las formulaciones aprobadas por metal las declara la ficha de listado del agente, no una tabla general.
+  - Compara metales autorizados, aplicador y peso cargado.
+  - Una aleación o un cambio de proceso puede modificar la selección.
   guia:
-    - "Lo que conviene entender: qué metales piden clase D, por qué el agua agrava y por qué la aplicación es suave."
-    - Cuéntanos qué metal maneja tu proceso y en qué forma.
+  - La forma y cantidad del metal cambian la evaluación del riesgo.
+  - Incluye lubricantes y residuos mezclados en la consulta.
   giros:
-    - Talleres de maquinado, fundiciones, plantas con aluminio en viruta, laboratorios con metales alcalinos y manejo de litio.
-    - Revisa la ficha de tu actividad para ver qué extintores te pide tu inmueble.
+  - Maquinado, laboratorio y manejo de metales requieren revisar procesos específicos.
+  - Documenta forma física y cantidad de material presente.
   relacionados:
-    - Convive con los extintores comunes del resto del inmueble y con la señalización que advierte qué agente NO usar en esa área.
-    - Te ayudamos a definir el parque completo de extintores en una sola ruta.
+  - El polvo clase D complementa la protección del resto de la planta.
+  - La señalización debe ayudar a distinguir los agentes del área.
   faq:
-    - "Contestamos lo esencial: qué es clase D, qué pasa si usas agua, por qué el aplicador es suave y si un agente sirve para todo metal."
-    - Cuéntanos qué metal manejas y te decimos qué entra.
+  - Resolvemos dudas sobre formulaciones y compatibilidad con el proceso.
+  - Envía la hoja de seguridad del material que manejas.
 ---
 
-Los fuegos **clase D** son los de metales combustibles: magnesio, aluminio y titanio en viruta o polvo, sodio, potasio, litio metálico. Arden a temperaturas muy altas y **reaccionan con el agua**.
+Un **extintor clase D** se selecciona a partir del metal combustible que interviene en el proceso. El nombre del taller o la superficie de la nave no bastan: una máquina que genera viruta, un depósito de polvo y un recipiente con metal fundido pueden exigir evaluaciones diferentes.
 
-Es la clase que más se ignora en los inventarios de extintores, y la que menos perdona equivocarse.
+## La compatibilidad depende del metal
 
-## Lo que pasa si usas el agente equivocado
+Existen polvos de formulación específica. El [catálogo técnico de Amerex](https://mcwane-documents-amerex.s3.us-east-2.amazonaws.com/import-amerex-portable-fire-extinguisher-catalog/en/a2202461-5b32-4bbe-ba13-831fb879c4af/portable-fire-extinguisher-catalog-english.pdf) diferencia equipos con base de cloruro de sodio y equipos con polvo de cobre para aplicaciones de litio metálico. Esa distinción explica por qué no conviene pedir simplemente un extintor “para todos los metales”. La referencia describe productos del fabricante; no acredita la marca de las presentaciones cotizadas aquí.
 
-| Agente | Qué ocurre sobre metal ardiendo |
-|---|---|
-| **Agua** | Puede descomponerse por el calor y liberar hidrógeno; proyección violenta de metal fundido |
-| **Polvo común** | No está formulado para esto; no forma costra |
+Antes de comprar, entrega el nombre del metal o aleación, su hoja de seguridad y una descripción de la operación. Incluye si hay aceites de corte, residuos mezclados o almacenamiento temporal de viruta. La propuesta debe señalar para qué metal y condiciones está documentado el agente.
 
-No es que "no apague": **empeora el escenario** y pone en peligro a quien lo intenta.
+## Un aplicador que no disperse el material
 
-## Por qué el aplicador es de baja velocidad
+El equipo clase D puede incorporar un aplicador de flujo suave para depositar el agente sobre el material. Su función difiere de una boquilla diseñada para proyectar polvo convencional: dispersar partículas calientes puede ampliar el problema. La técnica, distancia y cantidad de agente deben aprenderse con las instrucciones del modelo y la capacitación correspondiente.
 
-Porque el agente tiene que **depositarse formando una costra** sobre el metal, no dispersarlo. Una descarga a presión alta levantaría el polvo metálico ardiendo y **extendería el fuego**.
+No sustituyas el polvo especial por agua, espuma o PQS común. La respuesta depende de la química del metal; una descarga incompatible puede agravar el incidente. El [diagnóstico de riesgo](/servicios/diagnostico-de-riesgo/) debe contemplar también qué agentes deben mantenerse separados del proceso.
 
-Por eso estos equipos llevan lanza o aplicador que entrega el agente con poca energía — y por eso existe también la presentación a granel con cucharón, para conatos pequeños junto a la máquina.
+## Cómo comparar 13 kg y 30 lb
 
-## El paso que casi nadie da
+Estas presentaciones permiten preparar una consulta, pero no representan una equivalencia exacta ni una cobertura universal. Revisa:
 
-**Verificar que el agente esté aprobado para tu metal.** Existen formulaciones distintas según el metal, y la ficha de listado del equipo dice para cuáles aplica.
+- Metales y formas físicas contemplados en la documentación.
+- Cantidad de agente requerida para el riesgo evaluado.
+- Peso cargado, dimensiones y facilidad de acceso al aplicador.
+- Instrucciones de almacenamiento, inspección y reposición del polvo.
 
-Comprar un clase D genérico sin confirmarlo es comprar una falsa tranquilidad. Ese dato —qué metal y en qué forma: viruta, polvo, pieza sólida, baño fundido— es el que no se puede suponer, y es por donde empieza un [diagnóstico de riesgo](/servicios/diagnostico-de-riesgo/) honesto.
+La compatibilidad tiene prioridad sobre una pequeña diferencia de carga nominal. Un recipiente con más agente inadecuado no resuelve la selección.
 
-## En el mantenimiento
+## Conservación y solicitud de equipo
 
-Que el agente **no haya absorbido humedad** ni se haya compactado: las dos cosas arruinan su capacidad de formar la costra.
+Mantén identificado el extintor por área y proceso. Al solicitar [mantenimiento](/servicios/mantenimiento/), comparte etiqueta, historial y cualquier evidencia de humedad, daño o descarga. El servicio debe conservar la formulación autorizada y comprobar el sistema de aplicación.
 
-Consulta el servicio de [mantenimiento de extintores](/servicios/mantenimiento/) para la revisión del agente y del equipo.
+Para cotizar en CDMX o Edomex, indica metal, forma física, cantidad presente, presentación requerida y ubicación. Si el área también contiene cartón, líquidos u otros combustibles, deben revisarse por separado: la protección clase D no reemplaza los equipos correspondientes al resto del inmueble.

@@ -1,80 +1,74 @@
 ---
-title: "Detector de monóxido de carbono para estacionamiento y caldera"
-description: "Detector de monóxido de carbono para estacionamiento cerrado, cuarto de calderas y áreas con combustión: fijo con señal al panel o al control de ventilación, direccionable y portátil, con la advertencia de que no es un detector de incendio."
-cardTitle: "Detector de CO"
-cardDescription: "Gas que no se ve ni se huele. No sustituye al detector de humo."
+title: Detector de monóxido de carbono para estacionamiento y caldera
+description: 'El monóxido de carbono requiere detección específica: no se reconoce por olor ni por color y puede generarse durante una combustión deficiente.'
+cardTitle: Detector de CO
+cardDescription: CO en estacionamientos y cuartos de combustión, con integración a ventilación y alarma.
 category: deteccion-alarmas
 image: /images/productos/detector-monoxido-estacionamiento.avif
-price: "Cotizar"
-brand: "CONINC"
+price: Cotizar
+brand: CONINC
 order: 38
 seoTitle: "Detector de monóxido de carbono CO"
 seoModulos: ["detector de monóxido de carbono", "venta de detectores de CO", "CO en estacionamientos"]
 seoDescription: "Detector de monóxido de carbono para estacionamiento y caldera: venta de detectores de CO fijos para medir CO en estacionamientos y calderas."
 faqs:
-  - question: "¿Un detector de CO detecta incendios?"
-    answer: "No, y confundirlos es peligroso. El detector de monóxido de carbono vigila un gas tóxico producido por combustión incompleta, que puede acumularse sin que haya ningún incendio. El detector de humo vigila el producto de un fuego. Son equipos distintos, para riesgos distintos, y un inmueble puede necesitar los dos."
-  - question: "¿Por qué es tan peligroso el monóxido?"
-    answer: "Porque no se ve, no huele y no irrita: una persona expuesta no percibe nada hasta que ya tiene síntomas, y los síntomas iniciales se confunden con cansancio o gripe. Es exactamente lo contrario del humo, que avisa por sí mismo. Por eso la detección es la única defensa real."
-  - question: "¿Dónde se instala?"
-    answer: "En estacionamientos cerrados y semicerrados, cuartos de calderas y calentadores, cocinas con equipo de gas sin ventilación adecuada, cuartos de generadores y talleres con motores en marcha. La altura de montaje y el número de puntos salen del proyecto según la geometría del área."
-  - question: "¿Puede encender la ventilación del estacionamiento?"
-    answer: "Sí, y es su aplicación más frecuente. El sistema vigila la concentración y arranca los extractores cuando sube, antes de llegar a niveles peligrosos, además de dar alarma si sigue subiendo. Eso además reduce el consumo eléctrico frente a mantener la ventilación encendida todo el día."
-  - question: "¿Los sensores duran para siempre?"
-    answer: "No. El sensor electroquímico de CO tiene una vida útil limitada y se agota aunque nunca haya detectado nada, así que el equipo debe reemplazarse o recalibrarse según lo indique su fabricante. Es el error más común: dar por buena una red de detectores de CO de diez años porque nunca dio alarma."
-  - question: "¿Qué diferencia hay entre el fijo y el portátil?"
-    answer: "El fijo vigila un área de forma permanente y acciona ventilación o alarma. El portátil lo carga una persona que entra a un espacio confinado o a un área sospechosa, y la protege a ella. En un inmueble con brigada que entra a cuartos de máquinas, conviene tener los dos."
-  - question: "¿Qué mantenimiento pide?"
-    answer: "Prueba con gas patrón y calibración según el fabricante, verificación de la señal al panel y al control de ventilación, y reemplazo del sensor al final de su vida útil. La prueba con gas es la única forma de saber que el sensor todavía responde."
+- question: ¿Una lectura de CO en cero confirma que un espacio confinado es seguro?
+  answer: No. Un detector de CO no mide necesariamente oxígeno, gases combustibles ni otros tóxicos. El ingreso requiere su evaluación y procedimiento específicos.
+- question: ¿Calibrar prolonga indefinidamente la vida del sensor?
+  answer: No. La calibración verifica o ajusta respuesta dentro de las condiciones admitidas; un sensor agotado debe reemplazarse según el fabricante.
+- question: ¿El relevador activado demuestra que el extractor funciona?
+  answer: No. Demuestra una orden de control. La puesta en marcha debe comprobar la respuesta del equipo y la realimentación que contemple el proyecto.
+- question: ¿El CO sustituye al detector de gas LP?
+  answer: No. Vigila un gas diferente. Una fuga de combustible puede existir sin generar CO y requiere detección seleccionada para ese combustible.
 variantes:
-  - nombre: "Detector fijo de CO para estacionamiento"
-    badge: "El más pedido"
-    desc: "Equipo de montaje en muro con carcasa robusta para estacionamiento cerrado, que vigila la concentración de forma permanente y manda señal al control de ventilación y al panel."
-    specs: "Montaje en muro · Carcasa robusta · Señal a ventilación y panel"
-    resumen: "Vigila el estacionamiento cerrado y manda señal a ventilación y panel."
-    waText: "Hola, quiero cotizar detectores de monóxido de carbono para estacionamiento"
-  - nombre: "Detector de CO direccionable"
-    desc: "Con dirección propia en el lazo del panel, para que el sistema identifique el punto exacto y supervise el estado de cada sensor de forma individual."
-    specs: "Dirección propia en el lazo · Identificación por punto · Supervisión individual"
-    resumen: "Con dirección propia: el panel identifica el punto y supervisa cada sensor."
-    waText: "Hola, quiero cotizar detectores de CO direccionables"
-  - nombre: "Detector para cuarto de calderas"
-    desc: "Para cuartos de calderas, calentadores y generadores, donde la combustión incompleta de un equipo mal ajustado es el escenario típico de acumulación."
-    specs: "Para cuarto de combustión · Señal de alarma local y remota · Montaje según proyecto"
-    resumen: "Para caldera, calentador y generador: el escenario típico de acumulación."
-    waText: "Hola, quiero cotizar detectores de CO para cuarto de calderas"
-  - nombre: "Central de control de ventilación"
-    badge: "Ahorra energía"
-    desc: "Unidad que recibe la señal de los sensores y arranca los extractores por etapas según la concentración, además de dar alarma. Evita mantener la ventilación encendida todo el día."
-    specs: "Arranque de extractores por etapas · Alarma por nivel · Varios sensores"
-    resumen: "Arranca extractores por etapas según concentración, en vez de ventilar todo el día."
-    waText: "Hola, quiero cotizar una central de control de ventilación por CO"
-  - nombre: "Detector portátil de CO"
-    desc: "Equipo personal para quien entra a un cuarto de máquinas, un espacio confinado o un área sospechosa. Protege a la persona, no al área."
-    specs: "Portátil personal · Para espacio confinado · Alarma audible y vibratoria"
-    resumen: "Equipo personal para entrar a cuarto de máquinas o espacio confinado."
-    waText: "Hola, quiero cotizar detectores portátiles de monóxido de carbono"
-  - nombre: "Calibración y reemplazo de sensor"
-    badge: "Servicio"
-    desc: "Prueba con gas patrón, calibración según el fabricante, verificación de la señal a ventilación y panel, y reemplazo del sensor cuando llega al final de su vida útil."
-    specs: "Prueba con gas patrón · Calibración · Verificación de señales · Reemplazo de sensor"
-    resumen: "Prueba con gas patrón, calibración y reemplazo del sensor agotado."
-    waText: "Hola, quiero cotizar la calibración de mis detectores de CO"
+- nombre: Detector fijo de CO para estacionamiento
+  badge: Montaje fijo
+  desc: Equipo de montaje en muro con carcasa robusta para estacionamiento cerrado, que vigila la concentración de forma permanente y manda señal al control de ventilación y al panel.
+  specs: Montaje en muro · Carcasa robusta · Señal a ventilación y panel
+  resumen: Vigila el estacionamiento cerrado y manda señal a ventilación y panel.
+  waText: Hola, quiero cotizar detectores de monóxido de carbono para estacionamiento
+- nombre: Detector de CO direccionable
+  desc: Con dirección propia en el lazo del panel, para que el sistema identifique el punto exacto y supervise el estado de cada sensor de forma individual.
+  specs: Dirección propia en el lazo · Identificación por punto · Supervisión individual
+  resumen: 'Con dirección propia: el panel identifica el punto y supervisa cada sensor.'
+  waText: Hola, quiero cotizar detectores de CO direccionables
+- nombre: Detector para cuarto de calderas
+  desc: Para cuartos de calderas, calentadores y generadores, donde la combustión incompleta de un equipo mal ajustado es el escenario típico de acumulación.
+  specs: Para cuarto de combustión · Señal de alarma local y remota · Montaje según proyecto
+  resumen: 'Para caldera, calentador y generador: el escenario típico de acumulación.'
+  waText: Hola, quiero cotizar detectores de CO para cuarto de calderas
+- nombre: Central de control de ventilación
+  badge: Control de ventilación
+  desc: Recibe sensores compatibles y ordena ventilación según la secuencia diseñada, con avisos por concentración. Su desempeño se comprueba con los extractores.
+  specs: Sensores compatibles · Secuencia de ventilación · Alarmas configuradas
+  resumen: 'Configuración: Sensores compatibles; Secuencia de ventilación; Alarmas configuradas.'
+  waText: Hola, quiero cotizar una central de control de ventilación por CO
+- nombre: Detector portátil de CO
+  desc: Medidor personal de CO con pruebas y mantenimiento propios. No verifica por sí solo oxígeno u otros gases ni autoriza ingreso a un espacio confinado.
+  specs: Medición de CO · Uso personal · Funciones según modelo
+  resumen: 'Configuración: Medición de CO; Uso personal; Funciones según modelo.'
+  waText: Hola, quiero cotizar detectores portátiles de monóxido de carbono
+- nombre: Calibración y reemplazo de sensor
+  badge: Servicio
+  desc: Prueba con gas patrón, calibración según el fabricante, verificación de la señal a ventilación y panel, y reemplazo del sensor cuando llega al final de su vida útil.
+  specs: Prueba con gas patrón · Calibración · Verificación de señales · Reemplazo de sensor
+  resumen: Prueba con gas patrón, calibración y reemplazo del sensor agotado.
+  waText: Hola, quiero cotizar la calibración de mis detectores de CO
 relatedProducts:
-  - detector-de-gas
-  - panel-alarma-direccionable
-  - detector-termico
+- detector-de-gas
+- panel-alarma-direccionable
+- detector-termico
 relatedServices:
-  - instalacion
-  - inspeccion
-  - mantenimiento
+- instalacion
+- inspeccion
+- mantenimiento
 ficha:
-  heroBadge: Monóxido · Estacionamiento y caldera · No es de incendio
+  heroBadge: Monitoreo de CO para estacionamientos y cuartos de combustión, con señales de alarma y ventilación
   heroTitle: Detector de monóxido
   heroAccent: de carbono
   descRight:
-    - "Vigila un gas tóxico que no se ve, no huele y no irrita: una persona expuesta no percibe nada hasta que ya tiene síntomas."
-    - No sustituye al detector de humo ni al contrario. Son riesgos distintos y un inmueble puede necesitar los dos.
+  - Monitoreo de CO para estacionamientos y cuartos de combustión, con señales de alarma y ventilación.
+  - En un estacionamiento, la distribución de vehículos, rampas, niveles y extracción influye en dónde se mide.
   norma: NFPA 72 como referencia · NOM-002-STPS-2010
   claves:
     - label: Detecta
@@ -95,56 +89,50 @@ ficha:
     desc: Por qué no es de incendio, dónde se instala y por qué el sensor caduca.
 fichaHeads:
   vitrina:
-    - "El monóxido es el riesgo que no avisa por sí mismo: no se ve, no huele y no irrita, así que la detección es la única defensa."
-    - En estacionamiento cerrado, el mismo sistema que avisa también arranca la ventilación, y eso lo paga en consumo eléctrico.
+  - 'El monóxido de carbono requiere detección específica: no se reconoce por olor ni por color y puede generarse durante una combustión deficiente.'
+  - Un sensor de CO vigila ese gas; no sustituye la detección de humo ni un sensor de fuga de gas LP o natural. En un edificio con estacionamiento y calderas pueden coexistir los tres riesgos y necesitar equipos distintos.
   presentaciones:
-    - Las presentaciones van por tipo de montaje y por aplicación, más la central de ventilación y el equipo portátil.
-    - "La calibración va aparte porque es la única forma de saber que el sensor todavía responde."
+  - Para el levantamiento conviene identificar el funcionamiento de los extractores, horarios y cambios de ocupación.
+  - El proyecto define la cantidad de puntos y el rango ambiental requerido, evitando trasladar una cobertura de catálogo sin revisar el recinto.
   comparativa:
-    - La tabla deslinda el detector de CO del detector de humo y ordena las aplicaciones por tipo de área.
-    - Las concentraciones de alarma y la altura de montaje salen del proyecto, no de una tabla de catálogo.
+  - Son funciones relacionadas, pero diferentes.
+  - Un transmisor puede entregar una lectura a un controlador; un detector con relevadores puede solicitar ventilación o activar un aviso. Como referencia, el Macurco CM-6/CM-12 documenta salidas de control de ventilador, alarma y señal analógica. La presencia de esas funciones debe verificarse en la referencia elegida.
   guia:
-    - "Lo que conviene entender: por qué no es un detector de incendio, dónde se instala y por qué un sensor de diez años no sirve aunque nunca haya sonado."
-    - Cuéntanos si tienes estacionamiento cerrado, caldera o cuarto de generador.
+  - La orden eléctrica tampoco confirma que el extractor esté moviendo aire.
+  - La prueba del sistema debe comprobar la secuencia completa y, cuando el proyecto lo requiera, la realimentación de funcionamiento. El control por concentración puede ajustar la operación de ventilación, pero el ahorro depende de las condiciones del edificio y no se promete como resultado universal.
   giros:
-    - Estacionamientos cerrados, edificios con caldera o calentadores, hoteles, hospitales, talleres y cuartos de generador.
-    - Revisa la ficha de tu actividad para ver qué detección pide tu inmueble.
+  - En un estacionamiento, la distribución de vehículos, rampas, niveles y extracción influye en dónde se mide.
+  - En un cuarto de calderas importa la relación entre el equipo de combustión, la ventilación y los posibles recorridos del contaminante. No basta colocar un sensor en el centro geométrico de cada área.
   relacionados:
-    - Convive con el detector de gas combustible, que vigila otro riesgo distinto, y con la detección de incendio del inmueble.
-    - Te ayudamos a ordenar la detección completa en una sola ruta.
+  - Un detector personal acompaña al usuario y necesita su propio programa de verificación.
+  - Un medidor exclusivo de CO no mide oxígeno ni todos los gases combustibles o tóxicos, por lo que no basta para autorizar ingreso a un espacio confinado.
   faq:
-    - "Contestamos lo esencial: si detecta incendios, por qué es tan peligroso el CO, si enciende la ventilación y si el sensor caduca."
-    - Cuéntanos qué áreas tienes con combustión o con motores.
+  - La detección complementa el mantenimiento de combustión y la ventilación; no reemplaza esas medidas.
+  - Ante una alarma, se sigue el procedimiento de emergencia del inmueble y se evita reingresar hasta la evaluación correspondiente. Para cotizar, comparte plano, fuentes de combustión y control de extracción existente, e indica si necesitas aviso local, integración a central o ambos.
 ---
 
-Primero el deslinde, porque confundirlos es peligroso:
+El monóxido de carbono requiere detección específica: no se reconoce por olor ni por color y puede generarse durante una combustión deficiente. Un sensor de CO vigila ese gas; no sustituye la detección de humo ni un sensor de fuga de gas LP o natural. En un edificio con estacionamiento y calderas pueden coexistir los tres riesgos y necesitar equipos distintos.
 
-| | Detector de **CO** | Detector de **humo** |
-|---|---|---|
-| Qué vigila | Gas tóxico de combustión incompleta | Producto de un fuego |
-| Puede haber riesgo sin… | Ningún incendio | — |
-| Sustituye al otro | **No** | **No** |
+## Estacionamiento y cuarto de calderas no son el mismo caso
 
-Un inmueble puede necesitar los dos, y necesitarlos en áreas distintas.
+En un estacionamiento, la distribución de vehículos, rampas, niveles y extracción influye en dónde se mide. En un cuarto de calderas importa la relación entre el equipo de combustión, la ventilación y los posibles recorridos del contaminante. No basta colocar un sensor en el centro geométrico de cada área.
 
-## Por qué el monóxido es distinto a todo lo demás
+Para el levantamiento conviene identificar el funcionamiento de los extractores, horarios y cambios de ocupación. El proyecto define la cantidad de puntos y el rango ambiental requerido, evitando trasladar una cobertura de catálogo sin revisar el recinto.
 
-**No se ve, no huele y no irrita.** Una persona expuesta no percibe nada hasta que ya tiene síntomas, y los síntomas iniciales se confunden con cansancio o gripe.
+## Medir, ordenar ventilación y emitir alarma
 
-Es exactamente lo contrario del humo, que avisa por sí mismo. Por eso aquí la detección no es una mejora: es la única defensa.
+Son funciones relacionadas, pero diferentes. Un transmisor puede entregar una lectura a un controlador; un detector con relevadores puede solicitar ventilación o activar un aviso. Como referencia, el [Macurco CM-6/CM-12](https://macurco.com/product/cm-6/) documenta salidas de control de ventilador, alarma y señal analógica. La presencia de esas funciones debe verificarse en la referencia elegida.
 
-## Dónde se instala
+La orden eléctrica tampoco confirma que el extractor esté moviendo aire. La prueba del sistema debe comprobar la secuencia completa y, cuando el proyecto lo requiera, la realimentación de funcionamiento. El control por concentración puede ajustar la operación de ventilación, pero el ahorro depende de las condiciones del edificio y no se promete como resultado universal.
 
-Estacionamientos cerrados y semicerrados, cuartos de calderas y calentadores, cocinas con equipo de gas sin ventilación adecuada, cuartos de generadores y talleres con motores en marcha.
+## Un sensor envejece aunque no haya alarmado
 
-## La aplicación que se paga sola
+La ausencia de eventos no demuestra sensibilidad. Deben distinguirse prueba de respuesta con gas de ensayo, calibración y sustitución por fin de vida. Calibrar no recupera necesariamente un sensor agotado o dañado, y algunos equipos se reemplazan completos.
 
-En estacionamiento cerrado, el sistema **arranca los extractores por etapas** según la concentración, antes de llegar a niveles peligrosos, y da alarma si sigue subiendo. Frente a mantener la ventilación encendida todo el día, el ahorro eléctrico es real.
+Registra modelo, ubicación, fecha de instalación y servicio realizado. Las pruebas se programan conforme al manual y al uso; no se aplica una periodicidad genérica a cualquier tecnología o ambiente.
 
-## El error más común
+## Qué cambia en un portátil
 
-**Dar por buena una red de detectores de CO de diez años porque nunca dio alarma.** El sensor electroquímico tiene vida útil limitada y **se agota aunque nunca haya detectado nada**.
+Un detector personal acompaña al usuario y necesita su propio programa de verificación. Un medidor exclusivo de CO no mide oxígeno ni todos los gases combustibles o tóxicos, por lo que no basta para autorizar ingreso a un espacio confinado.
 
-La única forma de saber que todavía responde es la prueba con **gas patrón**, con calibración y reemplazo según el fabricante. Entra en la [inspección](/servicios/inspeccion/) del sistema.
-
-Para el gas combustible —otro riesgo distinto— está el [detector de gas](/productos/detector-de-gas/).
+La detección complementa el mantenimiento de combustión y la ventilación; no reemplaza esas medidas. Ante una alarma, se sigue el procedimiento de emergencia del inmueble y se evita reingresar hasta la evaluación correspondiente. Para cotizar, comparte plano, fuentes de combustión y control de extracción existente, e indica si necesitas aviso local, integración a central o ambos.

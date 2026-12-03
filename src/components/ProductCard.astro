@@ -36,7 +36,7 @@ interface Props {
   priority?: boolean
   external?: boolean
 }
-const { title, href, image, imageAlt, badge, description, ctaLabel = 'Ficha técnica', index = 99, priority = false, external = false } = Astro.props
+const { title, href, image, imageAlt, badge, description, ctaLabel = title, index = 99, priority = false, external = false } = Astro.props
 const eager = priority || index < 4
 ---
 
@@ -91,9 +91,8 @@ const eager = priority || index < 4
   }
 
   .pcard__cta > span {
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
+    white-space: normal;
+    overflow-wrap: anywhere;
   }
 
   .pcard__link:hover .pcard__cta {

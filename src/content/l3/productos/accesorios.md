@@ -48,7 +48,7 @@ vitrina:
           value: Se confirma
         - label: Ubicación
           value: Sin obstrucciones
-      ctaLabel: Ver base trípode
+      ctaLabel: Base trípode para extintor
     - title: Soportes vehiculares
       href: /productos/soporte-vehicular-montacargas-extintor/
       image: /images/productos/soporte-vehicular-montacargas-extintor.avif
@@ -62,7 +62,7 @@ vitrina:
           value: Correa o bastidor
         - label: Liberación
           value: Sin herramientas
-      ctaLabel: Ver soporte vehicular
+      ctaLabel: Soporte vehicular para extintor
     - title: Gabinetes para extintor
       href: /productos/gabinete-para-extintor-empotrado/
       image: /images/productos/gabinete-para-extintor-empotrado.avif
@@ -76,7 +76,7 @@ vitrina:
           value: Con visor
         - label: Medida
           value: Según extintor
-      ctaLabel: Ver gabinetes
+      ctaLabel: Gabinetes para extintores
     - title: Refacciones de servicio
       href: /productos/refacciones-manometro-valvula-extintor/
       image: /images/productos/refacciones-manometro-valvula-extintor.avif
@@ -90,7 +90,7 @@ vitrina:
           value: El taller
         - label: Regla
           value: Mismo modelo
-      ctaLabel: Ver refacciones
+      ctaLabel: Refacciones para extintores
     - title: Pin y sello de seguridad
       href: /productos/sello-seguridad-pin-extintor/
       image: /images/productos/sello-seguridad-pin-extintor.avif
@@ -132,7 +132,7 @@ vitrina:
           value: A definir
         - label: Montaje
           value: Según ubicación
-      ctaLabel: Ver tablero
+      ctaLabel: Tablero para brigada contra incendio
     - title: Soportes y accesorios
       href: /productos/soportes-accesorios-extintor/
       image: /images/servicios/instalacion-equipo-almacen.avif
@@ -146,7 +146,7 @@ vitrina:
           value: Por cilindro
         - label: Antes de pedir
           value: Medir y revisar
-      ctaLabel: Ver guía general
+      ctaLabel: Soportes y accesorios para extintores
 tablaPrincipal:
   id: quien-pone-cada-pieza
   eyebrow: Quién pone cada pieza

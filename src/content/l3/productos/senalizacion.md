@@ -18,8 +18,10 @@ wa: "Hola, quiero cotizar señalización de protección civil y emergencia. Mi i
 menuCtaSub: Giro y superficie
 hero:
   badge: Señalización · CDMX y Estado de México
-  title: Señales de protección civil
-  accent: "y de emergencia: color, forma y símbolo"
+  # AUDITORÍA 2026-12-03 (C4a): el H1 decía «color, forma y símbolo», que es la
+  # intención informacional del artículo de significado. Aquí va la comercial.
+  title: Señalización de protección civil
+  accent: "y de emergencia: venta e instalación"
   subtitle: "Señales de ruta de evacuación, salida, equipo contra incendio, punto de reunión y primeros auxilios, luces de emergencia y croquis: lo que guía a las personas fuera del inmueble, suministrado e instalado."
   descRight:
     - "En una evacuación la gente no piensa: sigue señales. Con humo, sin luz y con prisa, una señal del color equivocado, demasiado chica para la distancia o tapada por mercancía es como no tener ninguna."

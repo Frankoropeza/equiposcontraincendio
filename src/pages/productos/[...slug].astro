@@ -9,20 +9,20 @@ import { getCollection, render } from 'astro:content';
 import ProductLayout from '@layouts/ProductLayout.astro';
 
 export async function getStaticPaths() {
-  const productos = await getCollection('productos', ({ data }) => !data.draft);
+  const [productos, servicios] = await Promise.all([
+    getCollection('productos', ({ data }) => !data.draft),
+    getCollection('servicios', ({ data }) => !data.draft),
+  ]);
 
   return productos.map((producto) => {
-    // Interlinking (B6): relacionados = primero los hermanos de la MISMA
-    // categoría (las otras fichas de su L3), luego el resto; excluye el actual.
-    const related = productos
-      .filter((p) => p.id !== producto.id)
-      .sort(
-        (a, b) =>
-          Number(b.data.category === producto.data.category) -
-            Number(a.data.category === producto.data.category) ||
-          a.data.order - b.data.order,
-      )
-      .slice(0, 3)
+    // Prioriza relaciones editoriales y completa únicamente con la misma familia.
+    const declared = (producto.data.relatedProducts ?? [])
+      .flatMap((ref) => productos.filter((p) => p.id === ref.id && p.id !== producto.id));
+    const siblings = productos
+      .filter((p) => p.id !== producto.id && p.data.category === producto.data.category)
+      .sort((a, b) => a.data.order - b.data.order);
+    const related = Array.from(new Map([...declared, ...siblings].map((p) => [p.id, p])).values())
+      .slice(0, 4)
       // Texto de tarjeta (2026-09-16): título corto y, si la descripción corta
       // no cabe en dos líneas (~56 car.), la familia del producto; nunca «…».
       .map((p) => ({
@@ -33,6 +33,15 @@ export async function getStaticPaths() {
             ? p.data.cardDescription
             : (TAXONOMY.categories.find((c) => c.slug === p.data.category)?.label ?? undefined),
       }));
+
+    related.push(...(producto.data.relatedServices ?? []).flatMap((ref) => {
+      const service = servicios.find((entry) => entry.id === ref.id);
+      return service ? [{
+        label: service.data.cardTitle ?? service.data.title,
+        href: `/servicios/${service.id}/`,
+        description: service.data.cardDescription ?? service.data.description,
+      }] : [];
+    }));
 
     // `relatedProducts` es la relación editorial explícita. Para JSON-LD basta
     // la ruta: así no se reconsulta la colección ni se fabrica el nombre ajeno.

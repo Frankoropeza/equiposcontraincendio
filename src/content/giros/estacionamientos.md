@@ -122,4 +122,4 @@ En un estacionamiento de varios niveles, el personal está en la caseta y el inc
 
 ## El robo también es un riesgo
 
-El problema más común no es la falta de compra, es el equipo que desaparece. Un gabinete con protección y una revisión mensual con responsable evitan descubrir en una emergencia que el extintor ya no está. Si tu equipo tiene tiempo sin servicio, revisa si su [mantenimiento](/servicios/mantenimiento/) está al día.
+El problema más común no es la falta de compra, es el equipo que desaparece. Un gabinete con protección y una revisión mensual con responsable evitan descubrir en una emergencia que el extintor ya no está. Si tu equipo tiene tiempo sin servicio, revisa si su [mantenimiento de extintores](/servicios/mantenimiento/) está al día.

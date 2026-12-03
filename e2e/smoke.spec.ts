@@ -44,10 +44,7 @@ test('una evidencia de servicio no se presenta como venta independiente', async 
       .getByRole('link', { name: 'Solicitar mantenimiento' })
       .first(),
   ).toBeVisible()
-  await expect(page.locator('.pvcard__cta')).toHaveText([
-    'Solicitar servicio',
-    'Solicitar servicio',
-  ])
+  await expect(page.locator('.pvcard a[href*="wa.me"]')).toHaveCount(0)
 
   const jsonLd = await page
     .locator('script[type="application/ld+json"]')
@@ -113,6 +110,13 @@ test('el catálogo permite filtrar clase D y anuncia los resultados', async ({
   const cards = catalog.locator('.ecard')
   const total = await cards.count()
   const results = catalog.getByRole('status')
+  for (const card of await cards.all()) {
+    const name = await card.locator('h3').innerText()
+    await expect(card.getByRole('link')).toHaveCount(1)
+    await expect(card.getByRole('link')).toContainText(name)
+    await expect(card.getByRole('link')).toHaveAttribute('href', /^\/productos\/[^#]+\/#.+/)
+  }
+  await expect(catalog.locator('a[href*="wa.me"]')).toHaveCount(0)
 
   await expect(results).toHaveText(`${total} de ${total} presentaciones`)
   await catalog

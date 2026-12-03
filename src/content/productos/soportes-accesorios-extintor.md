@@ -1,8 +1,8 @@
 ---
 title: "Soportes, gabinetes y accesorios para extintor"
-description: "Accesorios para montar, proteger y señalizar extintores portátiles: soportes de pared, abrazaderas, bases vehiculares y gabinetes de sobreponer o empotrar."
+description: Selecciona soportes, abrazaderas y gabinetes por cilindro, peso cargado y punto de montaje. Compara accesorios para muro, piso y vehículo.
 cardTitle: "Soportes y accesorios para extintor"
-cardDescription: "Soportes de pared, abrazaderas, bases vehiculares y gabinetes para extintor."
+cardDescription: 'Geometría y peso cargado: accesorio y anclaje.'
 category: accesorios
 image: /images/showcase/refacciones-equipo-contra-incendio.avif
 price: "Cotizar"
@@ -12,26 +12,14 @@ seoTitle: "Soporte y base para extintor, porta extintor y gabinetes"
 seoModulos: ["soporte para extintor", "porta extintor", "soporte de pared tipo gancho"]
 seoDescription: "Soporte para extintor, base y porta extintor para cada equipo: soporte de pared tipo gancho, abrazadera mural y gabinetes. Cotiza en CDMX y Edomex."
 faqs:
-  - question: "¿Qué accesorio necesito para un extintor de pared?"
-    answer: "Para un extintor de pared puedes usar un gancho o una abrazadera mural con correa. La compatibilidad depende del aro, diámetro, peso cargado y geometría del cilindro."
-  - question: "¿Hay soportes para vehículos y maquinaria?"
-    answer: "Sí, hay un soporte vehicular con correa y otro de uso pesado para vehículos o maquinaria. El segundo se adapta mejor a ambientes con vibración más exigente y trabajo continuo."
-  - question: "¿Qué datos debo compartir antes de comprar?"
-    answer: "Comparte capacidad, marca o medidas del extintor antes de pedir un soporte o gabinete. Indica también si irá en muro, vehículo, maquinaria o dentro de un gabinete."
-  - question: "¿Qué debe revisarse en un ambiente húmedo o corrosivo?"
-    answer: "En ambientes húmedos o corrosivos, define primero el material y acabado que necesitas. También conviene confirmar anclaje, diámetro y peso para evitar una selección incompatible con el equipo instalado."
-  - question: "¿A qué altura se monta el soporte del extintor?"
-    answer: "De modo que la parte superior del extintor no quede a más de 1.50 m del piso, con el equipo visible y sin obstáculos. En zonas de tránsito de montacargas conviene subirlo lo permitido o protegerlo con gabinete para que no lo golpeen."
-  - question: "¿Qué soporte corresponde a cada capacidad de extintor?"
-    answer: "El soporte se elige por el peso y el diámetro del cilindro: el de 4.5 kg no usa la misma pieza que el de 9 kg, y los equipos de CO₂ suelen requerir abrazadera más robusta. Dinos agente y capacidad y te decimos el accesorio exacto."
-  - question: "¿Cuándo conviene gabinete en lugar de soporte?"
-    answer: "En intemperie, andenes, patios, cocinas con grasa en el aire y pasillos donde el equipo recibe golpes. El gabinete protege el extintor, lo mantiene visible y evita que el manómetro y la etiqueta se arruinen antes del siguiente servicio."
-  - question: "¿Puedo montar un extintor en un vehículo?"
-    answer: "Sí, con base vehicular de liberación rápida, no con la abrazadera de pared. La base tiene que sujetar el equipo ante frenadas y vibración y permitir soltarlo con una mano. Es lo habitual en unidades de reparto, montacargas y transporte de personal."
-  - question: "¿El extintor puede ir en el piso?"
-    answer: "No conviene y en una inspección se marca: el equipo debe estar montado, visible y señalizado. Un extintor en el piso se mueve, se tapa con mercancía y termina sin que nadie sepa dónde está el día que hace falta."
-  - question: "¿Qué señalamiento acompaña al extintor?"
-    answer: "La señal de ubicación de extintor, colocada por encima del equipo para que se vea a distancia y por encima del mobiliario. En pasillos largos conviene la versión en bandera, perpendicular al muro."
+- question: ¿Cuánto cuesta un soporte para extintor?
+  answer: "Es de los accesorios más económicos del catálogo: en el mercado mexicano el soporte de pared se ofrece aproximadamente entre 40 y 160 pesos según material y capacidad del extintor, y las fundas protectoras rondan los 150. Conviene cotizarlo junto con el extintor y su señalamiento, porque el envío de una pieza de ese precio pesa más que la pieza."
+- question: ¿La capacidad del extintor determina el soporte?
+  answer: Es un dato inicial. También se requieren diámetro, geometría, peso cargado y sistema de apoyo; equipos de igual capacidad pueden necesitar accesorios distintos.
+- question: ¿Qué accesorio conviene si no puedo perforar?
+  answer: Puede evaluarse una base de piso estable, compatible con el cilindro y fuera de la circulación. La ubicación se revisa junto con el señalamiento.
+- question: ¿Qué debe incluir una cotización de montaje?
+  answer: Identificación del accesorio, compatibilidad, fijaciones y alcance de instalación. En gabinetes conviene aclarar también el soporte interior y las medidas útiles.
 variantes:
   - nombre: "Soporte de pared tipo gancho"
     badge: "Instalación interior"
@@ -61,12 +49,12 @@ variantes:
     specs: "Montaje empotrable · Marco perimetral · Puerta con visor · Medida según extintor"
     waText: "Hola, necesito cotizar un gabinete empotrable para extintor"
 ficha:
-  heroBadge: Soportes · Gabinetes · Abrazaderas · Montaje mural y vehicular
+  heroBadge: Muro, piso o vehículo · Geometría y peso cargado
   heroTitle: Soporte y base
-  heroAccent: para extintor
+  heroAccent: "para extintor: el montaje que necesita cada punto"
   descRight:
-    - Encuentra soportes de pared, abrazaderas, bases vehiculares y gabinetes de sobreponer o empotrables.
-    - Comparte las medidas del extintor y el lugar de montaje para revisar diámetro, peso, ambiente y anclaje.
+  - Selecciona soportes, abrazaderas y gabinetes por cilindro, peso cargado y punto de montaje. Compara accesorios para muro, piso y vehículo.
+  - Un gancho mural necesita corresponder al sistema de apoyo del extintor y a su peso cargado.
   norma: Compatibilidad con tu extintor
   claves:
     - label: Montaje
@@ -87,36 +75,35 @@ ficha:
     desc: Compara diámetro, peso, ambiente y anclaje antes de montar o proteger tu extintor.
 fichaHeads:
   vitrina:
-    - "El soporte para extintor no es un accesorio opcional: la norma pide el equipo montado, visible y señalizado, con la parte superior a no más de 1.50 m del piso. Un extintor en el suelo es observación segura."
-    - Aquí están los soportes de pared, abrazaderas, bases vehiculares y gabinetes para proteger el equipo en exterior o en zona de tránsito.
+  - Elegir el soporte de un extintor es resolver cómo permanecerá en su lugar y cómo podrá retirarse.
+  - Un gancho mural necesita corresponder al sistema de apoyo del extintor y a su peso cargado.
   presentaciones:
-    - Las presentaciones cubren soporte de pared, abrazadera, base de piso, montaje vehicular y gabinete de sobreponer o empotrar, cada uno para un tipo de extintor y de ubicación.
-    - "El soporte se elige por el peso y el diámetro del cilindro: el de 4.5 kg y el de 9 kg no usan la misma pieza."
-  comparativa:
-    - La tabla compara los accesorios por tipo de montaje, extintor compatible y ubicación recomendada, para que el pedido salga completo a la primera.
-    - "En exterior, patio o pasillo de montacargas, conviene gabinete en vez de soporte descubierto: el equipo dura y sigue siendo visible."
+  - Para vehículos y maquinaria, consulta el soporte vehicular.
+  - El gabinete para extintor permite estudiar un recinto de sobreponer o empotrar.
   guia:
-    - "Aquí va lo que hay que decidir: qué soporte por capacidad de extintor, a qué altura se monta, cuándo conviene gabinete y qué señalamiento lo acompaña."
-    - Con eso resuelto, tu extintor queda montado como pide la norma y localizable a distancia.
-  giros:
-    - Todo inmueble con extintores necesita montarlos bien; la ficha de Protección Civil de tu giro indica dónde deben estar y cómo se señalizan.
-    - Revisa tu actividad y compárala con lo que hoy tienes instalado.
-  relacionados:
-    - Los soportes y gabinetes se cotizan junto con el extintor, su señalamiento de ubicación y el servicio anual de recarga y mantenimiento.
-    - Un solo pedido y una sola visita de instalación para todo el inmueble.
+  - Prepara una relación por punto con modelo, dimensiones, peso cargado y fotografía del extintor.
+  - La NOM-002-STPS-2010 establece criterios de ubicación y revisión de extintores.
   faq:
-    - "Resolvemos lo frecuente: a qué altura va el extintor, qué soporte corresponde a cada capacidad, cuándo se necesita gabinete y cómo se monta en vehículo."
-    - Dinos qué extintores tienes y dónde van y te decimos qué accesorios llevas.
+  - Es un dato inicial. También se requieren diámetro, geometría, peso cargado y sistema de apoyo; equipos de igual capacidad pueden necesitar accesorios distintos.
+  - Puede evaluarse una base de piso estable, compatible con el cilindro y fuera de la circulación. La ubicación se revisa junto con el señalamiento.
 ---
 
-El montaje correcto mantiene el extintor visible, accesible y protegido de golpes o movimientos. Un accesorio no es universal: debe seleccionarse por **diámetro, peso cargado, geometría del cilindro, ambiente y tipo de anclaje**.
+Elegir el soporte de un extintor es resolver cómo permanecerá en su lugar y cómo podrá retirarse. Una oficina, un patio y una unidad móvil plantean condiciones distintas. Esta guía reúne las familias de accesorios para comenzar la selección con el equipo y su ubicación, en lugar de pedir una pieza únicamente por los kilogramos de agente.
 
-### Compatibilidad antes de comprar
+## Empieza por el tipo de instalación
 
-- Comparte la capacidad, marca o medidas del extintor.
-- Indica si se instalará en muro, vehículo, maquinaria o gabinete.
-- Para ambientes húmedos o corrosivos, define el material y acabado necesarios.
+Un gancho mural necesita corresponder al sistema de apoyo del extintor y a su peso cargado. Una abrazadera sujeta el cuerpo del cilindro y requiere revisar diámetro, cierre y liberación. En ambos casos, la superficie y las fijaciones forman parte del montaje: una pieza compatible con el extintor todavía puede necesitar otro anclaje para el muro.
 
-### Instalación
+Para vehículos y maquinaria, consulta el [soporte vehicular](/productos/soporte-vehicular-montacargas-extintor/). La retención durante el movimiento y la vibración cambian la revisión. Si no es posible fijar al muro, una [base trípode](/productos/base-tripie-porta-extintor-piso/) puede evaluarse por estabilidad y espacio de circulación.
 
-La altura, señalización y acceso forman parte de la ubicación del equipo. En vehículos y maquinaria también deben revisarse vibración, retención y liberación manual sin herramientas.
+## Cuándo revisar un gabinete
+
+El [gabinete para extintor](/productos/gabinete-para-extintor-empotrado/) permite estudiar un recinto de sobreponer o empotrar. Antes de seleccionarlo, define qué condición se pretende resolver: exposición ambiental, integración al acabado o delimitación del punto. El material y la construcción deben respaldar la protección requerida; un gabinete no evita por sí solo cualquier golpe o ingreso de agua.
+
+Deja espacio interior para válvula y manguera, y espacio exterior para abrir. Cuando existe tráfico de montacargas, revisa la ubicación y las medidas de protección del área; encerrar el extintor no elimina el riesgo de colisión.
+
+## Un inventario que facilite la compra
+
+Prepara una relación por punto con modelo, dimensiones, peso cargado y fotografía del extintor. Añade el tipo de superficie, ambiente y montaje actual. Esta información permite separar accesorios reutilizables de piezas incompatibles o deterioradas, sin asumir que todos deben cambiarse.
+
+La [NOM-002-STPS-2010](https://dof.gob.mx/normasOficiales/4228/stps.htm) establece criterios de ubicación y revisión de extintores. Coordina el accesorio con el acceso y su señal de ubicación. Al recibir la propuesta, confirma qué incluye: pieza, fijaciones, gabinete, soporte interior o instalación. Así comparas el montaje completo y conservas una referencia útil para futuras reposiciones del equipo.

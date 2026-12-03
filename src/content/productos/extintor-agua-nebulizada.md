@@ -1,8 +1,9 @@
 ---
 title: "Extintor de agua nebulizada para hospital, museo y site"
-description: "Extintor de agua nebulizada de acero inoxidable: gota muy fina que enfría sin conducir por el chorro ni dejar residuo, para hospitales, museos, archivos y áreas donde el agua a chorro y el polvo serían un problema."
+description: Extintor de agua nebulizada de 6 y 9 L para evaluar riesgos de sólidos combustibles en áreas sensibles al polvo. Confirma clasificación y condiciones
+  de uso del modelo.
 cardTitle: "Agua nebulizada"
-cardDescription: "Enfría con gota fina, sin el chorro conductor ni el polvo del PQS."
+cardDescription: Descarga de agua en niebla para sólidos combustibles; aptitud eléctrica según modelo.
 category: extintores
 image: /images/productos/extintor-agua-nebulizada-inoxidable.avif
 price: "Cotizar"
@@ -11,45 +12,48 @@ seoTitle: "Extintor de agua nebulizada para hospital"
 seoModulos: ["extintor de agua nebulizada", "extintor para hospital", "extintor de 6 y 9 litros"]
 seoDescription: "Extintor de agua nebulizada para hospital, museo y site: extintor para hospital y áreas sensibles, en extintor de 6 y 9 litros. Cotiza en CDMX."
 faqs:
-  - question: "¿Qué diferencia hay con un extintor de agua común?"
-    answer: "La boquilla. El de agua a presión lanza un chorro; el de agua nebulizada produce una niebla de gota muy fina. Esa gota ofrece mucha más superficie de enfriamiento con la misma cantidad de agua, moja mucho menos lo que hay alrededor y, por su forma de descarga, no establece un camino continuo de agua hacia quien lo opera."
-  - question: "¿Puedo usarlo cerca de equipo eléctrico?"
-    answer: "Hay equipos probados para uso cercano a instalaciones energizadas gracias a esa descarga discontinua, pero el valor exacto de distancia y tensión lo fija la ficha de listado del extintor y hay que respetarlo. No es un agente clase C genérico: si el riesgo principal es eléctrico, lo que entra es CO2 o agente limpio."
-  - question: "¿Dónde conviene?"
-    answer: "En hospitales, quirófanos, museos, archivos, bibliotecas, laboratorios y oficinas con equipo delicado: lugares donde un chorro de agua o una nube de polvo causarían un daño difícil de reparar, y donde además importa la limpieza posterior al evento."
-  - question: "¿Sirve para aceite de cocina?"
-    answer: "No. El fuego de aceite de cocina es clase K y pide un extintor de acetato de potasio. Hay equipos de agua nebulizada con aditivo listados para clase K, pero eso depende del listado específico del equipo; no se debe asumir por el solo hecho de ser nebulizada."
-  - question: "¿Por qué son de acero inoxidable?"
-    answer: "Porque el agente es agua sin los aditivos del polvo, y el inoxidable evita la corrosión interna y la contaminación del agua con óxido, que taparía los orificios finos de la boquilla. Además es lo que pide el ambiente de un hospital o un museo en términos de acabado."
-  - question: "¿Qué mantenimiento pide?"
-    answer: "Mantenimiento conforme a la NOM-154-SCFI-2005, de forma anual como práctica habitual, más la revisión mensual del personal que exige la NOM-002-STPS-2010. En estos equipos conviene verificar la boquilla: sus orificios son finos y es por donde se arruina el desempeño."
-  - question: "¿Cada cuándo la prueba hidrostática?"
-    answer: "Cada 5 años para extintores de agua conforme a la NOM-154-SCFI-2005, o antes si el cilindro se golpea o pierde su contraseña."
-  - question: "¿Qué necesito para cotizar?"
-    answer: "El giro y el área que quieres cubrir, qué hay dentro que no deba mojarse ni ensuciarse, y si hay equipo energizado cerca. Con eso se define capacidad y si conviene combinarlo con CO2 o agente limpio."
+- question: ¿El agua nebulizada deja completamente secos los objetos?
+  answer: No. Descarga agua y puede humedecer materiales. Debe revisarse la sensibilidad del contenido del área; evitar residuo de polvo no equivale a garantizar
+    que los bienes no se mojen.
+- question: ¿Cualquier modelo puede utilizarse con electricidad?
+  answer: No. La aptitud debe estar documentada en la clasificación e instrucciones del modelo, incluidas sus condiciones de operación. No basta el nombre nebulizada.
+- question: ¿Puedo recargarlo con agua de la llave?
+  answer: No debes sustituir la carga prescrita. Algunos modelos utilizan agua desionizada y componentes específicos; el servicio debe seguir el manual del fabricante.
+- question: ¿Es apto para una sala de resonancia magnética?
+  answer: Solo puede afirmarse para un conjunto evaluado y documentado para ese entorno. Deben revisarse extintor, accesorios y condiciones de uso; el acero inoxidable
+    por sí solo no acredita compatibilidad.
+- question: ¿Sustituye a un clase K en la cocina?
+  answer: No debe asumirse. Para aceites y grasas de cocción se requiere clasificación adecuada al riesgo y documentación específica; la descarga en niebla no acredita
+    clase K.
 variantes:
-  - nombre: "Extintor de agua nebulizada de 6 litros"
-    badge: "Portátil"
-    desc: "La presentación compacta para consultorios, salas de archivo y oficinas con equipo delicado, donde el conato previsible es pequeño y la limpieza posterior importa tanto como apagar."
-    specs: "Agua nebulizada · 6 L · Clase A · Portátil · Acero inoxidable"
-    resumen: "Compacto para consultorio, archivo y oficina con equipo delicado."
-    waText: "Hola, quiero cotizar extintores de agua nebulizada de 6 litros"
-    agente: "agua-nebulizada"
-    capacidad: "6 L"
-    formato: "portatil"
-    clases: [A]
-    usos: [oficina, comercio]
-  - nombre: "Extintor de agua nebulizada de 9 litros"
-    badge: "El más usado"
-    desc: "La capacidad habitual en hospital, museo y biblioteca: más agente conservando el formato portátil, con la misma descarga de niebla fina que limita el daño colateral."
-    specs: "Agua nebulizada · 9 L · Clase A · Portátil · Acero inoxidable"
-    resumen: "La capacidad habitual en hospital, museo y biblioteca."
-    waText: "Hola, quiero cotizar extintores de agua nebulizada de 9 litros"
-    agente: "agua-nebulizada"
-    capacidad: "9 L"
-    formato: "portatil"
-    clases: [A]
-    usos: [oficina, hotel]
+- nombre: Extintor de agua nebulizada de 6 litros
+  badge: Portátil
+  desc: Presentación de 6 L para comparar peso cargado y espacio de instalación. Solicita ficha de clasificación y especificación del agua antes de elegir el modelo.
+  specs: Agua nebulizada · 6 L de agente · Portátil · Clasificación según modelo
+  resumen: 'Niebla de 6 L: confirmar agua prescrita, clasificación y dimensiones.'
+  waText: Hola, quiero cotizar extintores de agua nebulizada de 6 litros
+  agente: agua-nebulizada
+  capacidad: 6 L
+  formato: portatil
+  clases:
+  - A
+  usos:
+  - oficina
+  - comercio
+- nombre: Extintor de agua nebulizada de 9 litros
+  badge: Portátil
+  desc: 'Carga nominal de 9 L: revisa dimensiones de recipiente y lanza, soporte y procedimiento de recarga. No equivale automáticamente a modelos de 9.46 L.'
+  specs: Agua nebulizada · 9 L de agente · Portátil · Clasificación según modelo
+  resumen: Agua nebulizada de 9 L con boquilla y soporte compatibles con el modelo.
+  waText: Hola, quiero cotizar extintores de agua nebulizada de 9 litros
+  agente: agua-nebulizada
+  capacidad: 9 L
+  formato: portatil
+  clases:
+  - A
+  usos:
+  - oficina
+  - hotel
 relatedProducts:
   - extintor-agua
   - extintor-agente-limpio
@@ -63,9 +67,9 @@ ficha:
   heroTitle: Extintor de agua
   heroAccent: nebulizada
   descRight:
-    - "Gota muy fina en vez de chorro: mucha más superficie de enfriamiento con la misma agua, y mucho menos daño colateral alrededor del foco."
-    - Es el extintor del hospital, el museo y el archivo, donde el chorro de agua o la nube de polvo costarían más que el propio conato.
-  norma: NOM-154-SCFI-2005 · NOM-002-STPS-2010
+  - La boquilla produce una descarga fina de agua para evaluar riesgos de sólidos combustibles donde interesa evitar polvo químico. La humedad sigue siendo un factor.
+  - El uso junto a instalaciones energizadas o en resonancia magnética requiere documentación específica del modelo. El cilindro inoxidable no acredita esas condiciones.
+  norma: Selección y servicio según equipo y riesgo
   claves:
     - label: Clase
       value: A, y K solo con listado
@@ -85,48 +89,50 @@ ficha:
     desc: Qué cambia frente al agua a chorro, dónde encaja y qué no cubre.
 fichaHeads:
   vitrina:
-    - "Hay inmuebles donde el daño del remedio importa tanto como el del fuego: un quirófano, un archivo histórico, una sala con obra."
-    - La niebla fina enfría igual con mucha menos agua y sin la nube de polvo que obliga a limpiar todo después.
+  - Niebla fina y ausencia de polvo no significan ausencia de humedad.
+  - La sensibilidad al agua sigue formando parte de la decisión.
   presentaciones:
-    - "Las presentaciones se distinguen por capacidad: 6 y 9 litros."
-    - "El mantenimiento va aparte porque aquí hay un punto propio: la boquilla de orificios finos."
+  - Compara 6 y 9 L con dimensiones y peso cargado.
+  - Una presentación de 9 L no es idéntica a una de 2.5 galones.
   comparativa:
-    - La tabla compara el agua nebulizada con el agua a chorro y con los agentes para equipo energizado.
-    - Las distancias de uso cerca de instalaciones energizadas las fija la ficha de listado de cada equipo, no una regla general.
+  - La boquilla y la calidad del agua forman parte del equipo.
+  - No sustituyas el agua prescrita ni improvises aditivos.
   guia:
-    - "Lo que conviene entender: qué cambia la gota fina, qué dice y qué no dice sobre riesgo eléctrico y por qué no sustituye al clase K."
-    - Cuéntanos qué hay en el área que no deba mojarse ni ensuciarse.
+  - Revisa la clasificación antes de considerar un riesgo eléctrico.
+  - El acabado inoxidable no acredita compatibilidad con resonancia magnética.
   giros:
-    - Hospitales y clínicas, consultorios, museos, archivos y bibliotecas, laboratorios y oficinas con equipo delicado.
-    - Revisa la ficha de tu actividad para ver qué extintores te pide tu inmueble.
+  - Hospitales, archivos y museos tienen restricciones propias de cada área.
+  - Consulta requisitos del área antes de instalar el soporte.
   relacionados:
-    - Convive con el CO2 y el agente limpio de las áreas eléctricas y con el PQS del resto del inmueble.
-    - Te ayudamos a definir el parque completo de extintores en una sola ruta.
+  - Agua a presión, CO2 y agente limpio resuelven necesidades diferentes.
+  - Aceites de cocción requieren una selección específica.
   faq:
-    - "Contestamos lo esencial: qué cambia frente al agua común, si va cerca de equipo eléctrico, dónde conviene y qué mantenimiento pide."
-    - Cuéntanos tu giro y qué quieres proteger.
+  - Preguntas sobre humedad, recarga y documentación especializada.
+  - La documentación del fabricante debe coincidir con el modelo.
 ---
 
-La diferencia con un extintor de agua común **está en la boquilla**. El de agua a presión lanza un chorro; este produce una **niebla de gota muy fina**.
+El **extintor de agua nebulizada** utiliza un sistema de descarga que divide el agua en gotas finas. Se evalúa en áreas con sólidos combustibles donde interesa evitar una nube de polvo químico, como ciertos espacios de atención médica, conservación documental o trabajo de laboratorio. La selección requiere conocer tanto el fuego previsto como la sensibilidad de los materiales al agua.
 
-Con la misma cantidad de agua, esa gota ofrece muchísima más superficie de enfriamiento, moja mucho menos lo que hay alrededor y, por su descarga discontinua, no establece un camino continuo de agua hacia quien opera.
+## Qué cambia respecto al agua a presión
 
-## Dónde encaja
+La diferencia no consiste en añadir una boquilla cualquiera a un cilindro. El conjunto de recipiente, carga, presión y descarga debe corresponder al diseño del fabricante. Una niebla fina distribuye el agua de manera distinta al chorro del [extintor de agua a presión](/productos/extintor-agua/), pero continúa introduciendo humedad en el área.
 
-Hospitales y quirófanos, museos, archivos, bibliotecas, laboratorios y oficinas con equipo delicado: **lugares donde el daño del remedio importa tanto como el del fuego**.
+En un archivo, por ejemplo, deben revisarse documentos, mobiliario, condiciones eléctricas y procedimientos de recuperación. En un hospital también importan los equipos presentes y las restricciones del área. Ninguno de estos giros convierte automáticamente a toda su instalación en una aplicación de agua nebulizada.
 
-## Lo que dice y lo que no dice sobre riesgo eléctrico
+## Clasificación eléctrica y ambientes especiales
 
-Hay equipos probados para uso cercano a instalaciones energizadas, precisamente por esa descarga discontinua. **Pero el valor exacto de distancia y tensión lo fija la ficha de listado de cada extintor**, y hay que respetarlo.
+La [documentación de Amerex para instalaciones médicas](https://mcwane-documents-amerex.s3.us-east-2.amazonaws.com/import-amerex-medical-cut-sheet/en/2cfd59a31a3de55d213a9c35f3b1fe07/medical-cut-sheet.pdf) describe modelos de niebla con agua desionizada, clasificación A:C y condiciones específicas para resonancia magnética. Es evidencia de modelos identificados, no una propiedad que pueda atribuirse a cualquier equipo de 6 o 9 litros.
 
-No es un agente clase C genérico. Si el riesgo principal es eléctrico, lo que entra es [CO2](/productos/extintor-co2/) o [agente limpio](/productos/extintor-agente-limpio/).
+Por eso se debe pedir la ficha del producto ofrecido. Confirma clases de fuego, distancias e instrucciones aplicables y, si existe resonancia magnética, la documentación del conjunto y sus accesorios. No basta observar un acabado inoxidable o un color similar al de otro equipo.
 
-## Tampoco sustituye al clase K
+## Comparar las presentaciones
 
-El aceite de cocina pide [acetato de potasio](/productos/extintor-clase-k/). Existen equipos de agua nebulizada **con aditivo** listados también para clase K, pero eso depende del listado específico del equipo: no se asume por ser nebulizada, y en ningún caso sustituye al [sistema de campana](/productos/sistema-supresion-cocina-ul300/).
+Los **6 y 9 L** indican volumen nominal de agente. Antes de elegir, solicita peso cargado, altura total, dimensiones de la lanza y soporte compatible. El espacio de instalación debe permitir retirar el extintor y desplegar el sistema de descarga sin obstáculos.
 
-## Por qué el cilindro es inoxidable
+Para electrónica sensible, compara también [CO2](/productos/extintor-co2/) y [agente limpio](/productos/extintor-agente-limpio/) con base en clasificación, ocupación y condiciones del recinto. Para aceites de cocción, revisa el [extintor clase K](/productos/extintor-clase-k/) y el [sistema de campana](/productos/sistema-supresion-cocina-ul300/); no extiendas las aplicaciones de la niebla por semejanza visual.
 
-Porque el agente es agua sin los aditivos del polvo. El inoxidable evita la corrosión interna y que el óxido contamine el agua — que es lo que terminaría **tapando los orificios finos de la boquilla**.
+## Recarga y conservación de la descarga
 
-Ese es justamente el punto a revisar en el [mantenimiento](/servicios/mantenimiento/): la boquilla es donde se arruina el desempeño del equipo.
+La calidad del agua y el estado de la boquilla deben conservarse según el fabricante. No agregues aditivos ni sustituyas el agente prescrito. Durante el [mantenimiento](/servicios/mantenimiento/) se deben revisar carga, sellos, conexiones y obstrucciones que puedan modificar la descarga.
+
+Para cotizar, describe el área, sus materiales, la presencia de equipo energizado y cualquier requisito especial. Indica capacidad, cantidad y ubicación, y solicita modelo, clasificación, accesorios y plazo de entrega. Así se puede comparar la propuesta con las condiciones reales de instalación.

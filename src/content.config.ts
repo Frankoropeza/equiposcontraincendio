@@ -94,6 +94,13 @@ export const PRODUCT_CATEGORIES = [
   // queda con `botiquin-primeros-auxilios`, que estaba en `senalizacion`.
   'supresion-fija',
   'rescate-primeros-auxilios',
+  // Añadida en la expansión de catálogo 2026-12-03 (investigación de demanda:
+  // outputs/demanda-2026-12-03/). `proteccion-pasiva` recoge el equipo que
+  // compartimenta el inmueble en vez de descargar un agente: puerta y cortina
+  // cortafuego y pintura intumescente. El hueco se detectó en la SERP MX: un
+  // vendedor de puertas (agrpuertas) rankea dentro del cluster de «extintores»
+  // porque el catálogo no nombraba esta familia.
+  'proteccion-pasiva',
   'general',
 ] as const;
 
@@ -379,6 +386,13 @@ const plantillas = defineCollection({
       faqs: faqSchema,
       relatedServices: z.array(reference('servicios')).optional(),
       relatedPosts: z.array(reference('articulos')).optional(),
+      /** AUDITORÍA 2026-12-03 (hallazgo C3): la colección no tenía forma de
+       *  declarar producto, así que las tres plantillas —que concentran ~19 %
+       *  del tráfico orgánico— no tenían NINGUNA ruta a una ficha de catálogo.
+       *  El caso extremo era la bitácora de revisión de extintores, que no
+       *  conducía a ningún extintor. Solo se declara cuando la relación es real
+       *  y específica de la tarea que documenta el formato. */
+      relatedProducts: z.array(reference('productos')).optional(),
       order: z.number().default(0),
       draft: z.boolean().default(false),
       ...seoFields,

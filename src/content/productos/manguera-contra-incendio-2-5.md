@@ -1,84 +1,82 @@
 ---
-title: "Manguera contra incendio de 2½ pulgadas para hidrante"
-description: "Manguera contra incendio de 2½ pulgadas para toma de hidrante y uso del cuerpo de bomberos: longitudes de 15, 22.5 y 30 metros, cubierta de poliéster o caucho, racores de bronce y compatibilidad de rosca."
-cardTitle: "Manguera de 2½ pulgadas"
-cardDescription: "La de la toma del cuerpo de bomberos: caudal alto y racor compatible."
+title: 'Manguera contra incendio de 2½: tramos y racores'
+description: Manguera contra incendio de 2½ pulgadas para líneas de hidrante. Compara tramos, conexiones y condiciones de suministro por modelo con
+  CONINC.
+cardTitle: Manguera de 2½ pulgadas
+cardDescription: Tramos de 2½ con racores definidos para la red.
 category: hidrantes-mangueras
 image: /images/productos/manguera-contra-incendio-2-5-conexion.avif
-price: "Cotizar"
-brand: "CONINC"
+price: Cotizar
+brand: CONINC
 order: 23
 seoTitle: "Manguera contra incendio de 2½ pulgadas"
 seoModulos: ["manguera de 2½ pulgadas", "manguera para hidrante", "manguera de 2½ de 15 a 30 m"]
 seoDescription: "Manguera de 2½ pulgadas contra incendio: manguera para hidrante y toma exterior, en manguera de 2½ de 15 a 30 m con racores. Cotiza en CDMX y Edomex."
 faqs:
-  - question: "¿Para qué sirve la manguera de 2½ pulgadas?"
-    answer: "Para las tomas pensadas para el cuerpo de bomberos y para los puntos del inmueble que necesitan caudal alto. En la clasificación de la NFPA 14 corresponde a la Clase I, mientras que la de 1½ es la Clase II, la que usa el personal del inmueble. Un sistema Clase III tiene las dos."
-  - question: "¿La puede usar el personal del inmueble?"
-    answer: "No es lo recomendable y por eso existe la de 1½. A plena presión, una manguera de 2½ pulgadas exige varias personas entrenadas para controlarla; en manos de alguien sin práctica es peligrosa. Si lo que quieres es que tu brigada pueda atacar un conato, lo que necesitas es la toma de 1½."
-  - question: "¿Qué longitud y cuántos tramos?"
-    answer: "Las longitudes habituales son 15, 22.5 y 30 metros, y los tramos se acoplan entre sí para cubrir distancias mayores desde el hidrante. El número de tramos se define por la distancia desde la toma hasta el punto más lejano del área que debe cubrir."
-  - question: "¿Qué pasa con la compatibilidad de rosca?"
-    answer: "Es el punto que más problemas da en la práctica y conviene resolverlo antes y no durante la emergencia. La norma de conexiones hoy es la NFPA 1960, que consolidó lo que antes eran NFPA 1961 y 1963. Lo útil es verificar la rosca de las tomas del inmueble contra la que usa el cuerpo de bomberos de tu zona, y tener los adaptadores si no coinciden."
-  - question: "¿Qué diferencia hay entre poliéster y caucho?"
-    answer: "El poliéster es ligero y flexible; el caucho resiste mejor la abrasión, el aceite y la intemperie. En 2½ pulgadas, donde la manguera se arrastra por patio y banqueta, el caucho suele justificarse más que en el gabinete interior."
-  - question: "¿Cada cuándo se prueba?"
-    answer: "La referencia de un inmueble es la NFPA 25, que la trata como parte del sistema de tubería vertical: inspección visual periódica y prueba de presión del tramo. Como la de 2½ se usa menos, es la que más tiempo pasa sin que nadie la desenrolle, y el pliegue marcado es el modo de falla típico."
-  - question: "¿Va dentro de un gabinete?"
-    answer: "Puede ir en gabinete, en rack o en canastilla junto a la toma, según el proyecto. Lo importante es que esté en el punto de la toma, accesible y acomodada de forma que se pueda tender sin pelearse con ella."
-  - question: "¿Qué necesito para cotizar?"
-    answer: "La longitud y el número de tramos, el tipo de rosca de tus tomas, si la manguera va a interior o a la intemperie y si necesitas también los racores y adaptadores. Con una foto del racor identificamos la rosca."
+- question: ¿Puedo unir varios tramos de 2½?
+  answer: El tendido debe estar previsto y revisado para el sistema. Se necesitan conexiones compatibles y evaluación de las condiciones hidráulicas;
+    sumar metros no conserva automáticamente el desempeño del tramo original.
+- question: ¿Sirve cualquier racor de 2½ para la toma del predio?
+  answer: No se confirma únicamente con el diámetro. Identifica tipo de rosca o acoplamiento y consulta la interfaz requerida para la operación del
+    inmueble. Documenta los adaptadores cuando formen parte del conjunto.
+- question: ¿La manguera incluye boquilla y llave?
+  answer: Depende del alcance ofertado. Solicita partidas separadas para manguera, racores, boquilla y herramienta de conexión. Así puedes revisar
+    qué elementos recibirás y cuáles ya existen.
+- question: ¿Qué reviso al recibir varios tramos?
+  answer: Contrasta longitudes, marcado, conexiones, cantidades y documentación con la propuesta aprobada. Registra cada tramo para relacionarlo con
+    su ubicación y programa de inspección.
 variantes:
-  - nombre: "Manguera de 2½ × 15 metros"
-    badge: "Tramo corto"
-    desc: "El tramo corto, pensado para acoplarse con otros o para cubrir el área inmediata a la toma en patios y andenes de maniobra."
-    specs: "2½ pulgadas · 15 m · Acoplable entre tramos · Racores incluidos"
-    resumen: "Tramo corto, para acoplar con otros o cubrir el área inmediata a la toma."
-    waText: "Hola, quiero cotizar manguera contra incendio de 2½ por 15 metros"
-  - nombre: "Manguera de 2½ × 22.5 metros"
-    badge: "La más usada"
-    desc: "La longitud estándar de tramo para toma de hidrante en edificio y nave: suficiente para cubrir desde la toma sin volverse inmanejable al tenderla."
-    specs: "2½ pulgadas · 22.5 m · Longitud estándar de tramo · Racores incluidos"
-    resumen: "La longitud estándar de tramo para toma de hidrante en edificio y nave."
-    waText: "Hola, quiero cotizar manguera contra incendio de 2½ por 22.5 metros"
-  - nombre: "Manguera de 2½ × 30 metros"
-    desc: "Para hidrante exterior y patios grandes donde la distancia desde la toma al punto de ataque es larga y conviene reducir el número de acoples."
-    specs: "2½ pulgadas · 30 m · Hidrante exterior y patios · Menos acoples"
-    resumen: "Para hidrante exterior y patio grande: menos acoples en recorridos largos."
-    waText: "Hola, quiero cotizar manguera contra incendio de 2½ por 30 metros"
-  - nombre: "Manguera con cubierta de caucho"
-    badge: "Exterior"
-    desc: "Cubierta de caucho para la manguera que se arrastra por patio, banqueta y pavimento. En este diámetro es donde más se justifica frente al poliéster."
-    specs: "Cubierta de caucho · Resiste abrasión y aceite · Patio y exterior"
-    resumen: "Cubierta de caucho para la que se arrastra por patio, banqueta y pavimento."
-    waText: "Hola, quiero cotizar manguera de 2½ con cubierta de caucho"
-  - nombre: "Manguera con racores y adaptadores"
-    desc: "Tramo con sus racores montados y probados, más los adaptadores necesarios para que la rosca coincida con la del cuerpo de bomberos de la zona si no es la misma."
-    specs: "Racores montados y probados · Adaptadores de rosca · Verificación de compatibilidad"
-    resumen: "Racores montados y probados, con los adaptadores de rosca que hagan falta."
-    waText: "Hola, quiero cotizar manguera de 2½ con racores y adaptadores"
-  - nombre: "Revisión y prueba de manguera"
-    badge: "Servicio"
-    desc: "Desenrollado, inspección de cubierta y racores, prueba de presión del tramo y reacomodo con pliegue distinto, con registro en bitácora del inmueble."
-    specs: "Inspección de cubierta y racores · Prueba de presión · Reacomodo · Bitácora"
-    resumen: "Inspección, prueba de presión, reacomodo y registro en bitácora."
-    waText: "Hola, quiero cotizar la revisión y prueba de mangueras de 2½"
+- nombre: Manguera de 2½ × 15 metros
+  badge: Tramo corto
+  desc: Tramo de 15 m para integrar a la línea de 2½ indicada en el proyecto. Confirma las conexiones de ambos extremos y el suministro de racores.
+  specs: 2½ pulgadas · 15 m · Acoplable entre tramos · Racores incluidos
+  resumen: Tramo de 15 m para integrar a la línea de 2½ indicada en el proyecto.
+  waText: Hola, quiero cotizar manguera contra incendio de 2½ por 15 metros
+- nombre: Manguera de 2½ × 22.5 metros
+  badge: La más usada
+  desc: Longitud de 22.5 m para una línea cuya configuración esté definida. Identifica construcción y presión de trabajo de la referencia propuesta.
+  specs: 2½ pulgadas · 22.5 m · Longitud estándar de tramo · Racores incluidos
+  resumen: Longitud de 22.5 m para una línea cuya configuración esté definida.
+  waText: Hola, quiero cotizar manguera contra incendio de 2½ por 22.5 metros
+- nombre: Manguera de 2½ × 30 metros
+  desc: Tramo de 30 m que debe revisarse dentro del tendido completo. La longitud no constituye una garantía de alcance ni de caudal disponible.
+  specs: 2½ pulgadas · 30 m · Hidrante exterior y patios · Menos acoples
+  resumen: Tramo de 30 m que debe revisarse dentro del tendido completo.
+  waText: Hola, quiero cotizar manguera contra incendio de 2½ por 30 metros
+- nombre: Manguera con cubierta de caucho
+  badge: Exterior
+  desc: Alternativa de cubierta de caucho para condiciones de servicio específicas. Consulta su ficha antes de atribuir resistencia a aceite, intemperie
+    o abrasión.
+  specs: Cubierta de caucho · Resistencia según ficha · Patio y exterior
+  resumen: Alternativa de cubierta de caucho para condiciones de servicio específicas.
+  waText: Hola, quiero cotizar manguera de 2½ con cubierta de caucho
+- nombre: Manguera con racores y adaptadores
+  desc: Conjunto de conexiones y adaptadores para interfaces identificadas. Desglosa qué piezas van montadas y cuáles se suministran por separado.
+  specs: Racores montados y probados · Adaptadores de rosca · Verificación de compatibilidad
+  resumen: Conjunto de conexiones y adaptadores para interfaces identificadas.
+  waText: Hola, quiero cotizar manguera de 2½ con racores y adaptadores
+- nombre: Revisión y prueba de manguera
+  badge: Servicio
+  desc: Servicio para revisar el estado de manguera y conexiones. Define procedimiento, alcance de pruebas y registros requeridos antes de la intervención.
+  specs: Inspección de cubierta y racores · Prueba de presión · Reacomodo · Bitácora
+  resumen: Servicio para revisar el estado de manguera y conexiones.
+  waText: Hola, quiero cotizar la revisión y prueba de mangueras de 2½
 relatedProducts:
-  - manguera-contra-incendio-1-5
-  - toma-siamesa
-  - hidrante-de-columna-exterior
+- manguera-contra-incendio-1-5
+- toma-siamesa
+- hidrante-de-columna-exterior
 relatedServices:
-  - inspeccion
-  - mantenimiento
-  - instalacion
+- inspeccion
+- mantenimiento
+- instalacion
 ficha:
-  heroBadge: 2½ pulgadas · Clase I NFPA 14 · Caudal alto
+  heroBadge: Selección de equipo hidráulico
   heroTitle: Manguera contra incendio
   heroAccent: de 2½ pulgadas
   descRight:
-    - La manguera de las tomas pensadas para el cuerpo de bomberos y para los puntos del inmueble que necesitan caudal alto.
-    - Exige personal entrenado para manejarla, y exige que su rosca coincida con la del cuerpo de bomberos de tu zona.
-  norma: NFPA 14 y 25 como referencia · NFPA 1960 para conexiones
+  - Una línea de 2½ requiere revisar su integración con la toma, el equipo de descarga y el personal que la operará.
+  - Si buscas varios tramos, prepara una lista de longitudes y conexiones. La medida nominal no confirma por sí sola la compatibilidad de los acoples.
+  norma: Especificación del proyecto y documentación del fabricante
   claves:
     - label: Diámetro
       value: 2½ pulgadas
@@ -98,56 +96,53 @@ ficha:
     desc: Clase I contra Clase II, longitud por tramos y el tema de la rosca.
 fichaHeads:
   vitrina:
-    - "La de 2½ es la manguera del caudal alto: la que tiende el cuerpo de bomberos, no la que debería usar tu brigada."
-    - "Su punto crítico no es la longitud sino la rosca: si no coincide con la del cuerpo de bomberos de tu zona, se descubre en el peor momento."
+  - La línea de 2½ se revisa como parte de la red.
+  - Caudal y presión dependen de la instalación completa.
   presentaciones:
-    - Las presentaciones van por longitud de tramo y por cubierta, más el juego con racores y adaptadores de rosca.
-    - "La revisión va aparte y en este diámetro importa más: como se usa menos, es la que más tiempo pasa sin que nadie la desenrolle."
+  - Las longitudes determinan cuántos tramos se solicitan.
+  - Identifica los racores de cada extremo.
   comparativa:
-    - La tabla ordena longitudes y cubiertas por tipo de toma, que es como se arma el pedido de un inmueble con hidrantes.
-    - "Las presiones de trabajo salen del cálculo hidráulico del sistema, no de una tabla de catálogo."
+  - Acoplar tramos amplía el tendido físico.
+  - Su efecto hidráulico debe revisarse en el proyecto.
   guia:
-    - "Lo que conviene entender: por qué no es para la brigada, cómo se cuentan los tramos y por qué la rosca se verifica antes."
-    - Mándanos una foto del racor de tu toma y te decimos qué rosca tienes.
+  - La compra empieza en la toma existente.
+  - Conserva las referencias de conexión antes de elegir la manguera.
   giros:
-    - Naves industriales, bodegas, plantas, plazas comerciales, hospitales y edificios con red de hidrantes Clase I o III.
-    - Revisa la ficha de tu actividad para ver qué sistema pide tu inmueble.
+  - Patios y áreas industriales presentan recorridos distintos.
+  - El tránsito y almacenamiento también condicionan el equipo.
   relacionados:
-    - Trabaja con el hidrante de columna, con la toma siamesa de fachada y con la manguera de 1½ del gabinete.
-    - Te ayudamos a ordenar la red completa en una sola ruta.
+  - La toma exterior y los adaptadores forman parte de la misma revisión.
+  - Incluye las herramientas que requiere la conexión.
   faq:
-    - "Contestamos lo esencial: para qué sirve, si la puede usar tu personal, cuántos tramos y el tema de la compatibilidad."
-    - Cuéntanos cuántas tomas tienes y de qué rosca.
+  - Estas respuestas ayudan a describir una línea de 2½.
+  - La configuración final corresponde a la operación prevista.
 ---
 
-La manguera de 2½ pulgadas es la de **caudal alto**: la de las tomas pensadas para el cuerpo de bomberos. En la clasificación de la **NFPA 14** corresponde a la Clase I.
+Una **manguera de 2½ pulgadas** se compra para una línea definida, no como sustitución automática de una manguera menor. El diámetro forma parte de la especificación, junto con la presión de trabajo, longitud, construcción y acoplamientos. La capacidad de entrega depende del conjunto y de la fuente de agua.
 
-## Clase I, II o III
+## Empieza en la toma del predio
 
-| Clase | Diámetro | Para quién |
-|---|---|---|
-| Clase I | **2½"** | Cuerpo de bomberos |
-| Clase II | 1½" | Ocupantes del inmueble |
-| Clase III | Ambos | Las dos cosas en el mismo sistema |
+Identifica la salida donde se conectará la línea y el equipo previsto en el extremo de descarga. Si la operación contempla conexión con bomberos, la interfaz requerida debe quedar documentada. Una fotografía ayuda a iniciar la consulta, pero la confirmación de la rosca puede requerir marcado, ficha o medición.
 
-Si lo que quieres es que tu brigada pueda atacar un conato, lo que necesitas es la [manguera de 1½](/productos/manguera-contra-incendio-1-5/). A plena presión, una de 2½ exige varias personas entrenadas; en manos sin práctica es peligrosa.
+La selección de [adaptadores](/productos/racores-coples-y-adaptadores/) debe aparecer en la lista de materiales. Evita dejar esa partida para después de recibir las mangueras.
 
-## El problema real: la rosca
+## Organiza la compra por tramos
 
-Es lo que más problemas da en la práctica, y se descubre en el peor momento posible. Las conexiones de manguera están cubiertas hoy por la **NFPA 1960**, que consolidó lo que antes eran la NFPA 1961 y la 1963 — muchas especificaciones siguen citando los números viejos.
-
-Lo útil es concreto: **verificar la rosca de las tomas del inmueble contra la que usa el cuerpo de bomberos de tu zona**, y tener los adaptadores listos si no coinciden. Eso se resuelve con una visita, no con un catálogo.
-
-## Longitudes y tramos
-
-| Longitud | Dónde suele ir |
+| Partida | Información útil |
 |---|---|
-| 15 m | Tramo corto para acoplar, área inmediata a la toma |
-| 22.5 m | Tramo estándar de toma de hidrante |
-| 30 m | Hidrante exterior y patios grandes, menos acoples |
+| Manguera | Longitud de cada tramo, construcción y presión de trabajo |
+| Extremos | Tipo de racor en ambos lados y condición de montaje |
+| Descarga | Referencia de boquilla y requisitos de operación |
+| Almacenamiento | Espacio, protección y sistema de acomodo |
 
-Los tramos se acoplan entre sí para cubrir distancias mayores desde la toma.
+Las presentaciones de 15, 22.5 y 30 metros no representan coberturas garantizadas. El recorrido, los cambios de nivel y los tramos acoplados deben evaluarse con el proyecto. Si una propuesta cambia la longitud original, pide que se identifique ese cambio.
 
-## La que más tiempo pasa sin tocarse
+## Revisa el equipo para la operación prevista
 
-Como la de 2½ se usa menos que la del gabinete, es **la que más años pasa en el mismo pliegue** — y el pliegue marcado es el modo de falla típico cuando por fin se presuriza. Su revisión entra en la [inspección](/servicios/inspeccion/) del sistema junto con la [toma siamesa](/productos/toma-siamesa/) y el resto de la red.
+La selección de boquilla y línea debe considerar las prácticas y capacitación de quienes las utilizarán. El fabricante TFT describe estas variables en su [guía de selección de equipo para instalaciones industriales](https://tft.com/industrial-firefighting-equipment/). Esa orientación no sustituye el diseño del sistema del inmueble.
+
+## Deja trazabilidad desde la entrega
+
+Asigna identificación a los tramos y conserva la ficha del fabricante junto con el registro de recepción. Una inspección posterior necesita relacionar cada unidad con sus condiciones de servicio, pruebas y reparaciones; una lista que solo diga «mangueras» pierde esa información.
+
+Para cotizar con CONINC, envía cantidad de tramos, longitudes, conexiones y destino. Si la compra acompaña un [hidrante exterior](/productos/hidrante-de-columna-exterior/), incluye también su referencia y las piezas que ya tienes.

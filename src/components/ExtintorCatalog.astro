@@ -13,7 +13,6 @@ import {
   EXT_CLASE_LABEL,
   extCatalogoCierre,
 } from '@data/extintores-catalogo';
-import { waUrl } from '@config/site';
 
 interface Item {
   id: string;
@@ -79,15 +78,15 @@ const groups: FilterGroup[] = [
 ];
 ---
 
-<section class="catalog section" id="catalogo">
+<section class="catalog section" id="catalogo" tabindex="-1">
   <div class="container">
     <SectionHeading layout="duo" {...copy} />
 
     <div class="catalog__interactive" hidden>
       <div class="catalog__filters">
         {groups.map((group) => (
-          <div class="catalog__group" data-filter-group={group.key}>
-            <strong>{group.label}</strong>
+          <div class="catalog__group" data-filter-group={group.key} role="group" aria-labelledby={`catalog-filter-${group.key}`}>
+            <strong id={`catalog-filter-${group.key}`}>{group.label}</strong>
             <div class="catalog__scroll">
             <div class="catalog__chips" data-scroll-hint>
               <button type="button" data-value="" aria-pressed="true">Todos</button>
@@ -121,14 +120,7 @@ const groups: FilterGroup[] = [
 
     <div class="catalog__empty" hidden>
       <p>No encontramos una presentación con esos filtros.</p>
-      <a
-        class="btn btn--primary"
-        href={waUrl('Hola, busco un extintor que no encontré en el catálogo. ¿Me ayudan?')}
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Cotizar a medida
-      </a>
+      <a class="btn btn--primary" href="/productos/extintores/">Tipos de extintores contra incendio</a>
     </div>
   </div>
 </section>
@@ -161,10 +153,13 @@ const groups: FilterGroup[] = [
       });
     };
 
-    const readUrl = () => {
-      const params = new URLSearchParams(window.location.search);
+    const readUrl = (search = window.location.search) => {
+      const params = new URLSearchParams(search);
       (Object.keys(state) as FilterKey[]).forEach((key) => {
-        state[key] = params.get(key) ?? '';
+        const requested = params.get(key) ?? '';
+        const group = groups.find((group) => group.dataset.filterGroup === key);
+        const options = [...(group?.querySelectorAll<HTMLButtonElement>('button') ?? [])];
+        state[key] = options.some((button) => button.dataset.value === requested) ? requested : '';
       });
     };
 
@@ -179,9 +174,9 @@ const groups: FilterGroup[] = [
     };
 
     const apply = () => {
-      const agentButton = groups[0]?.querySelector<HTMLButtonElement>(
-        `[data-value="${state.agente}"]`,
-      );
+      const agentGroup = groups.find((group) => group.dataset.filterGroup === 'agente');
+      const agentButton = [...(agentGroup?.querySelectorAll<HTMLButtonElement>('button') ?? [])]
+        .find((button) => button.dataset.value === state.agente);
       const agents = agentButton?.dataset.agentes?.split(',') ?? [];
       let visible = 0;
 
@@ -229,11 +224,17 @@ const groups: FilterGroup[] = [
     });
 
     document.addEventListener('click', (event) => {
+      if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       const link = (event.target as HTMLElement).closest<HTMLAnchorElement>('a[href^="?uso="]');
-      if (!link) return;
+      if (!link || (link.target && link.target !== '_self') || link.hasAttribute('download')) return;
       const url = new URL(link.href);
-      state.uso = url.searchParams.get('uso') ?? '';
+      const requested = url.searchParams.get('uso') ?? '';
+      const usageGroup = groups.find((group) => group.dataset.filterGroup === 'uso');
+      const options = [...(usageGroup?.querySelectorAll<HTMLButtonElement>('button') ?? [])];
+      if (!options.some((button) => button.dataset.value === requested)) return;
+      readUrl(url.search);
       refresh();
+      root.focus({ preventScroll: true });
       root.scrollIntoView();
       event.preventDefault();
     });
@@ -351,13 +352,15 @@ const groups: FilterGroup[] = [
 
   .catalog__meta {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
-    justify-content: flex-end;
+    justify-content: space-between;
     gap: var(--sp-4);
     margin-bottom: var(--sp-4);
   }
 
   .catalog__clear {
+    min-height: 44px;
     font-size: var(--text-sm);
   }
 

@@ -24,6 +24,7 @@ export async function getStaticPaths() {
   const plantillas = await getCollection('plantillas', ({ data }) => !data.draft)
   const servicios = await getCollection('servicios', ({ data }) => !data.draft)
   const articulos = await getCollection('articulos', ({ data }) => !data.draft)
+  const productos = await getCollection('productos', ({ data }) => !data.draft)
 
   return plantillas.map((entry) => {
     const otras = plantillas
@@ -39,12 +40,20 @@ export async function getStaticPaths() {
         .filter(Boolean)
         .map((a) => ({ label: a!.data.title, href: `/blog/${a!.id}/`, desc: relDesc('articulos', a!.id) })),
     ]
+    // AUDITORÍA 2026-12-03 (C3): ruta a catálogo, en su propia lista para que
+    // tenga cupo garantizado en `relatedPlantilla` y no compita contra las
+    // otras plantillas ni contra los servicios, que antes llenaban las cuatro
+    // casillas y dejaban el producto fuera siempre.
+    const productosRel = (entry.data.relatedProducts ?? [])
+      .map((r) => productos.find((p) => p.id === r.id))
+      .filter(Boolean)
+      .map((p) => ({ label: p!.data.cardTitle ?? p!.data.title, href: `/productos/${p!.id}/`, desc: p!.data.cardDescription ?? p!.data.description }))
 
-    return { params: { slug: entry.id }, props: { entry, otras, comerciales } }
+    return { params: { slug: entry.id }, props: { entry, otras, comerciales, productosRel } }
   })
 }
 
-const { entry, otras, comerciales } = Astro.props
+const { entry, otras, comerciales, productosRel } = Astro.props
 const { Content } = await render(entry)
 const d = entry.data
 const cierreArchivos = cierrePlantillas.slice(0, faltanParaCuatro(d.files.length))
@@ -57,12 +66,21 @@ const steps = (d.steps ?? []).map((step, index) => {
     desc: match?.[2] || 'Completa este paso y continúa con el siguiente.',
   }
 })
+// AUDITORÍA 2026-12-03 (C3): antes era `[...otras, ...comerciales, Productos,
+// Contacto].slice(0, 4)`. Con dos plantillas hermanas y dos servicios
+// declarados, el cupo de cuatro se agotaba ahí y la ruta a catálogo —tanto la
+// ficha concreta como el genérico /productos/— quedaba descartada SIEMPRE. Por
+// eso las tres plantillas, que valen ~19 % del tráfico orgánico, no empujaban
+// a producto. Ahora las fichas declaradas van primero y el bloque admite seis
+// destinos (`limit` explícito en el RelatedLinks de abajo).
+const RELATED_PLANTILLA_MAX = 6
 const relatedPlantilla = Array.from(new Map([
+  ...productosRel,
   ...otras,
   ...comerciales,
   { label: 'Productos', href: '/productos/', desc: 'Equipo contra incendio para tu inmueble.' },
   { label: 'Contacto', href: '/contacto/', desc: 'Cotiza equipo y servicios.' },
-].map((item) => [item.href, item])).values()).slice(0, 4)
+].map((item) => [item.href, item])).values()).slice(0, RELATED_PLANTILLA_MAX)
 
 const mods = d.seoModulos;
 const capi = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
@@ -166,7 +184,7 @@ const h2 = (key: string, title: string, accent: string) => {
     title="Sigue por aquí"
     desc="Otras plantillas y enlaces comerciales relacionados."
     links={relatedPlantilla}
-    limit={4}
+    limit={RELATED_PLANTILLA_MAX}
   />
 
   {d.faqs && d.faqs.length > 0 && (

@@ -1,8 +1,8 @@
 ---
 title: "Extintor móvil de CO2 sobre ruedas para subestación"
-description: "Extintor móvil de bióxido de carbono sobre carretilla: capacidades de 20, 25 y 45 kg con corneta de descarga y manguera de alta presión, para subestaciones, cuartos eléctricos y procesos donde no debe quedar residuo."
+description: Extintor móvil de CO2 de 20, 25 y 45 kg para evaluar riesgos B y C sin residuo de polvo. Revisa ventilación, conjunto de descarga y maniobra de la carretilla.
 cardTitle: "Extintor móvil de CO2"
-cardDescription: "Sin residuo y sobre ruedas: subestación y cuarto eléctrico grande."
+cardDescription: 'CO2 sobre ruedas: selección para industria con atención a ventilación y traslado.'
 category: extintores
 image: /images/productos/extintor-movil-co2-ruedas.avif
 price: "Cotizar"
@@ -11,53 +11,65 @@ seoTitle: "Extintor móvil de CO2 sobre ruedas"
 seoModulos: ["extintor móvil de CO2", "CO2 sobre ruedas", "extintor para subestación"]
 seoDescription: "Extintor móvil de CO2 sobre ruedas de 20 a 45 kg: CO2 sobre ruedas para riesgo eléctrico y extintor para subestación y cuarto eléctrico. Cotiza en CDMX."
 faqs:
-  - question: "¿Cuándo conviene un CO2 móvil en vez de portátil?"
-    answer: "Cuando el riesgo eléctrico es grande y concentrado: una subestación, un cuarto de transformadores, un tablero de distribución principal. Un portátil de CO2 se agota muy rápido, y en estos equipos el tiempo de descarga es justo lo que permite actuar sobre un riesgo de ese tamaño."
-  - question: "¿Por qué CO2 y no PQS en un cuarto eléctrico?"
-    answer: "Porque el polvo se mete en todo: tableros, contactos, tarjetas. Después de una descarga de PQS sobre un tablero hay que limpiarlo y revisarlo pieza por pieza, y a veces reemplazarlo. El CO2 no deja residuo, así que el daño queda limitado a lo que ya había quemado el fuego."
-  - question: "¿Es peligroso para quien lo opera?"
-    answer: "En un recinto cerrado y pequeño, el CO2 desplaza el oxígeno, así que la ventilación importa. También la corneta se enfría muchísimo durante la descarga y debe tomarse por su mango aislante. Las dos cosas son tema de la capacitación de brigada, no de una etiqueta en el cilindro."
-  - question: "¿Qué capacidad necesito?"
-    answer: "Las capacidades móviles habituales van de 20 a 45 kg. La elección sale del tamaño del riesgo eléctrico concentrado y de la distancia desde el punto donde quedará estacionado el equipo hasta ese riesgo."
-  - question: "¿Qué mantenimiento pide?"
-    answer: "Mantenimiento conforme a la NOM-154-SCFI-2005 y revisión mensual del personal según la NOM-002-STPS-2010. En CO2 la verificación es por peso, porque el cilindro no lleva manómetro: la única forma de saber cuánto agente queda es pesarlo."
-  - question: "¿Y la prueba hidrostática?"
-    answer: "Cada 5 años conforme a la NOM-154-SCFI-2005 para los extintores de CO2, o antes si el cilindro se golpea o pierde su contraseña."
-  - question: "¿Qué necesito para cotizar?"
-    answer: "Qué riesgo eléctrico quieres cubrir y su tamaño, dónde quedaría estacionado el equipo y cómo es el piso del recorrido. Con eso se define capacidad y tipo de ruedas."
+- question: ¿Un CO2 móvil protege cualquier subestación?
+  answer: No. La selección depende de combustibles, configuración eléctrica, condiciones ambientales y plan de respuesta. El nombre subestación no determina una capacidad
+    ni autoriza la aproximación a equipos energizados.
+- question: ¿Cómo se comprueba la carga?
+  answer: Mediante el procedimiento de pesaje y tolerancias del fabricante. La apariencia del cilindro o la presión por sí solas no indican la masa disponible de
+    CO2.
+- question: ¿Puede descargarse en un cuarto ocupado?
+  answer: La evaluación debe considerar concentración de CO2, ventilación, ocupación y evacuación. No debe suponerse que una descarga de gran capacidad es segura
+    en cualquier recinto.
+- question: ¿Por qué importa la corneta?
+  answer: Es parte del sistema de descarga y puede enfriarse intensamente durante el uso. Deben respetarse puntos de agarre e instrucciones del fabricante, con piezas
+    compatibles.
+- question: ¿20 kg equivale a 50 lb?
+  answer: No. Son cargas diferentes. Esta ficha conserva presentaciones en kilogramos; si necesitas un equipo expresado en libras, solicita la capacidad nominal exacta
+    y evita redondeos al comparar.
 variantes:
-  - nombre: "Extintor móvil de CO2 de 20 kg"
-    badge: "Entrada"
-    desc: "La capacidad de entrada al formato móvil en CO2, para cuartos eléctricos medianos donde un portátil ya resulta corto de tiempo de descarga."
-    specs: "CO2 · 20 kg · Sobre ruedas · Fuegos B y C · Sin residuo"
-    resumen: "Entrada al formato móvil, para cuarto eléctrico mediano."
-    waText: "Hola, quiero cotizar un extintor móvil de CO2 de 20 kg"
-    agente: "co2"
-    capacidad: "20 kg"
-    formato: "movil"
-    clases: [B, C]
-    usos: [industria, site]
-  - nombre: "Extintor móvil de CO2 de 25 kg"
-    badge: "El más usado"
-    desc: "La capacidad habitual para subestación y tablero principal: tiempo de descarga suficiente para un riesgo eléctrico concentrado sin volverse inmanejable."
-    specs: "CO2 · 25 kg · Sobre ruedas · Corneta y manguera de alta presión"
-    resumen: "La habitual para subestación y tablero principal."
-    waText: "Hola, quiero cotizar un extintor móvil de CO2 de 25 kg"
-    agente: "co2"
-    capacidad: "25 kg"
-    formato: "movil"
-    clases: [B, C]
-    usos: [industria, site]
-  - nombre: "Extintor móvil de CO2 de 45 kg"
-    desc: "La mayor capacidad móvil, para cuartos de transformadores y riesgos eléctricos de planta donde se requiere el máximo tiempo de descarga sin residuo."
-    specs: "CO2 · 45 kg · Sobre ruedas · Máximo tiempo de descarga · Sin residuo"
-    resumen: "La mayor capacidad, para cuarto de transformadores y riesgo de planta."
-    waText: "Hola, quiero cotizar un extintor móvil de CO2 de 45 kg"
-    agente: "co2"
-    capacidad: "45 kg"
-    formato: "movil"
-    clases: [B, C]
-    usos: [industria]
+- nombre: Extintor móvil de CO2 de 20 kg
+  badge: Sobre ruedas
+  desc: Unidad de 20 kg de CO2 para comparar peso completo, configuración y facilidad de traslado. Confirma desempeño sin asumir una equivalencia con 50 lb.
+  specs: CO2 · 20 kg de agente · Sobre ruedas · Clasificación según modelo
+  resumen: 'CO2 móvil de 20 kg: configuración y peso total deben documentarse.'
+  waText: Hola, quiero cotizar un extintor móvil de CO2 de 20 kg
+  agente: co2
+  capacidad: 20 kg
+  formato: movil
+  clases:
+  - B
+  - C
+  usos:
+  - industria
+  - site
+- nombre: Extintor móvil de CO2 de 25 kg
+  badge: Sobre ruedas
+  desc: Carga de 25 kg sobre ruedas. Revisa espacio de maniobra, características de manguera y corneta y condiciones de ventilación del área.
+  specs: CO2 · 25 kg de agente · Sobre ruedas · Clasificación según modelo
+  resumen: CO2 de 25 kg con revisión de maniobra, descarga y ventilación.
+  waText: Hola, quiero cotizar un extintor móvil de CO2 de 25 kg
+  agente: co2
+  capacidad: 25 kg
+  formato: movil
+  clases:
+  - B
+  - C
+  usos:
+  - industria
+  - site
+- nombre: Extintor móvil de CO2 de 45 kg
+  desc: 'Presentación de 45 kg: solicita configuración de cilindros, procedimiento de operación y restricciones del recinto. La mayor carga no garantiza mayor alcance.'
+  specs: CO2 · 45 kg de agente · Sobre ruedas · Clasificación según modelo
+  resumen: Unidad de 45 kg para evaluar configuración y condiciones del recinto.
+  waText: Hola, quiero cotizar un extintor móvil de CO2 de 45 kg
+  agente: co2
+  capacidad: 45 kg
+  formato: movil
+  clases:
+  - B
+  - C
+  usos:
+  - industria
 relatedProducts:
   - extintor-co2
   - extintor-movil-pqs
@@ -71,9 +83,9 @@ ficha:
   heroTitle: Extintor móvil
   heroAccent: de CO2
   descRight:
-    - Para el riesgo eléctrico grande y concentrado donde un portátil de CO2 se agota antes de poder hacer algo.
-    - No deja residuo, así que el daño queda limitado a lo que ya quemó el fuego y no a lo que ensució el agente.
-  norma: NOM-154-SCFI-2005 · NOM-002-STPS-2010
+  - Una unidad móvil de CO2 permite evaluar una carga mayor sin residuo de polvo. Su elección requiere revisar el riesgo, la ventilación y la ruta de maniobra.
+  - La corneta, manguera y válvulas forman un conjunto específico. Confirma configuración, peso cargado y procedimiento de operación del modelo ofrecido.
+  norma: Selección y servicio según equipo y riesgo
   claves:
     - label: Capacidades
       value: 20, 25 y 45 kg
@@ -93,49 +105,52 @@ ficha:
     desc: Frente al portátil y al PQS, y qué cuidados pide al operarlo.
 fichaHeads:
   vitrina:
-    - "Después de una descarga de polvo sobre un tablero hay que limpiarlo y revisarlo pieza por pieza. El CO2 evita exactamente ese costo."
-    - El formato móvil aparece cuando el riesgo eléctrico es grande y concentrado, no cuando el área es grande.
+  - La descarga de CO2 exige revisar el recinto y su ocupación.
+  - El mayor volumen de descarga requiere revisar las condiciones del lugar.
   presentaciones:
-    - "Las presentaciones se distinguen por capacidad: 20, 25 y 45 kg."
-    - "El mantenimiento va aparte porque el CO2 no tiene manómetro: la verificación es por peso."
+  - 20, 25 y 45 kg son cargas de agente; solicita el peso del conjunto.
+  - No redondees presentaciones en libras al comparar kilogramos.
   comparativa:
-    - "La tabla compara el CO2 con el PQS en lo que decide un cuarto eléctrico: residuo y costo de limpieza posterior."
-    - Los tiempos de descarga concretos los declara la ficha de cada equipo.
+  - Compara configuración de cilindros y sistema de descarga.
+  - La carga puede distribuirse en más de un recipiente.
   guia:
-    - "Lo que conviene entender: por qué CO2 en eléctrico, qué cuidados pide al operarlo y por qué se pesa en vez de mirarlo."
-    - Cuéntanos qué riesgo eléctrico quieres cubrir y su tamaño.
+  - La maniobra y la evacuación deben planearse juntas.
+  - Mantén disponible la ruta de salida durante cualquier intervención.
   giros:
-    - Subestaciones, plantas industriales, cuartos de transformadores, centros de datos y procesos con tableros grandes.
-    - Revisa la ficha de tu actividad para ver qué extintores te pide tu inmueble.
+  - Un cuarto eléctrico requiere evaluar sus materiales y condiciones reales.
+  - La clasificación C no autoriza acercarse a una instalación energizada.
   relacionados:
-    - Convive con los portátiles de CO2 del área y, donde el riesgo lo justifica, con un sistema fijo de CO2.
-    - Te ayudamos a definir el parque completo de extintores en una sola ruta.
+  - Distingue el equipo móvil del portátil y del sistema fijo.
+  - El sistema fijo tiene controles y condiciones de seguridad propios.
   faq:
-    - "Contestamos lo esencial: cuándo móvil en vez de portátil, por qué no PQS, si es peligroso y cómo se verifica."
-    - Cuéntanos qué cuarto eléctrico hay que proteger.
+  - Respuestas sobre verificación de carga y selección industrial.
+  - Comparte etiqueta, configuración y fotografías del trayecto.
 ---
 
-El CO2 móvil aparece cuando el **riesgo eléctrico es grande y concentrado**: una subestación, un cuarto de transformadores, un tablero de distribución principal. Un portátil de CO2 se agota antes de poder hacer algo sobre un riesgo de ese tamaño.
+El **extintor móvil de CO2** se evalúa cuando interesa disponer de una carga de dióxido de carbono sobre ruedas y evitar el residuo del polvo químico. En áreas industriales, la decisión requiere integrar características del incendio previsto, condiciones del recinto y maniobra del equipo. La presencia de tableros por sí sola no determina que esta sea la alternativa adecuada.
 
-## Por qué CO2 y no PQS en un cuarto eléctrico
+## El conjunto completo, además del cilindro
 
-El polvo **se mete en todo**: tableros, contactos, tarjetas. Después de una descarga de PQS hay que limpiar y revisar pieza por pieza, y a veces reemplazar.
+Una carretilla de CO2 incluye componentes que condicionan su operación: recipiente o recipientes, bastidor, válvulas, manguera, corneta y sistema de sujeción. Dos unidades con carga semejante pueden tener dimensiones y procedimientos distintos.
 
-El CO2 no deja residuo, así que **el daño queda limitado a lo que ya quemó el fuego**.
+La [información de CO2 sobre ruedas de Amerex](https://amerex-fire.com/products/fire-extinguishers/wheeled-fire-extinguishers/co2-wheel) distingue configuraciones de 50 y 100 lb, incluida una con dos cilindros. Es una referencia sobre diseño, no una equivalencia con las presentaciones de **20, 25 y 45 kg** de esta página. La propuesta debe identificar la configuración exacta que se suministraría.
 
-## Dos cuidados al operarlo
+## Ausencia de polvo y límites de selección
 
-| Cuidado | Por qué |
-|---|---|
-| **Ventilación** | En recinto cerrado y pequeño, el CO2 desplaza el oxígeno |
-| **Mango aislante** | La corneta se enfría muchísimo durante la descarga |
+El CO2 no deja residuo de polvo. Esa propiedad puede reducir una fuente de contaminación posterior, pero no garantiza que los equipos eléctricos queden sin daños: humo, temperatura e incendio pueden afectar su condición y exigen revisión antes de restablecer la operación.
 
-Las dos cosas son tema de la [capacitación de brigada](/servicios/capacitacion-dc3/), no de una etiqueta en el cilindro.
+Verifica la clasificación B y C del modelo y considera otros combustibles del área. Si hay madera, cartón o materiales que puedan mantener brasas, revisa la protección para clase A. El [móvil de PQS](/productos/extintor-movil-pqs/) permite comparar otra familia, con sus propias implicaciones de limpieza y operación.
 
-## Lo que lo distingue en el mantenimiento
+## Ventilación y acceso
 
-**No lleva manómetro.** La única forma de saber cuánto agente queda es **pesarlo**. Por eso el [mantenimiento](/servicios/mantenimiento/) conforme a la NOM-154-SCFI-2005 se hace con verificación por peso, y por eso un CO2 "que se ve bien" no dice nada.
+Una descarga de CO2 puede crear una atmósfera peligrosa en un espacio cerrado. Evalúa ocupación, ventilación y evacuación; aumentar la carga exige revisar esas condiciones, no únicamente el tiempo disponible de descarga. La corneta y otros componentes pueden enfriarse durante el uso, por lo que se deben respetar los puntos de agarre del fabricante.
 
-Para el portátil está la ficha de [extintor de CO2](/productos/extintor-co2/); cuando el riesgo justifica protección permanente sin nadie presente, lo que entra es un [sistema fijo de CO2](/productos/sistema-de-supresion-por-co2/).
+El recorrido de la carretilla necesita piso y espacio compatibles. Registra puertas, desniveles y zonas que puedan bloquearse, y confirma cuántas personas requiere el procedimiento. La [capacitación de brigada](/servicios/capacitacion-dc3/) debe considerar esa unidad y los límites de intervención establecidos en el inmueble.
 
-Para la corneta y la manguera, consulta las [refacciones para extintores](/productos/refacciones-manometro-valvula-extintor/) y confirma la compatibilidad con tu equipo.
+## Inspección, refacciones y servicio
+
+La carga de CO2 se verifica mediante pesaje conforme a la documentación del equipo. Solicita que el [mantenimiento](/servicios/mantenimiento/) revise también manguera, conexiones, válvulas, ruedas y bastidor. Las [refacciones](/productos/refacciones-manometro-valvula-extintor/) deben corresponder al modelo y a sus condiciones de presión.
+
+Para una alternativa de menor carga consulta el [CO2 portátil](/productos/extintor-co2/). Un [sistema fijo de CO2](/productos/sistema-de-supresion-por-co2/) constituye otro proyecto, con diseño y medidas de protección propios.
+
+Al cotizar, envía riesgo, capacidad nominal, cantidad, ubicación y fotografías del trayecto. Pide clasificación, peso total, configuración, accesorios y plazo de entrega documentados.

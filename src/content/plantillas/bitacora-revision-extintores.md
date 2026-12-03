@@ -29,6 +29,7 @@ seoModulos: ["bitácora de extintores", "check list de extintores", "revisión m
 seoH2: {"descarga": 2, "expediente": 3}
 relatedServices: ["mantenimiento", "inspeccion"]
 relatedPosts: ["mantenimiento-recarga-extintores-nom"]
+relatedProducts: ["extintor-pqs", "etiqueta-collarin-mantenimiento-extintor"]
 order: 1
 faqs:
   - question: "¿Es obligatorio llevar bitácora de los extintores?"

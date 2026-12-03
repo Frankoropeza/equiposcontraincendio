@@ -61,6 +61,9 @@ const CAT_LABEL: Record<string, string> = {
   accesorios: 'Accesorios',
   'equipo-bombero': 'Bombero',
   'supresion-fija': 'Sistemas fijos',
+  // Expansión de catálogo 2026-12-03 (outputs/demanda-2026-12-03/): sin esta
+  // etiqueta las fichas de protección pasiva mostraban el slug crudo de badge.
+  'proteccion-pasiva': 'Protección pasiva',
   'rescate-primeros-auxilios': 'Primeros auxilios',
   general: 'General',
 };
@@ -116,13 +119,14 @@ const schemaData = {
     badge="Catálogo · CDMX y Estado de México"
     title="Material contra incendios:"
     accent="equipos y sistemas de protección"
-    subtitle="Extintores, detección y alarmas, hidrantes y mangueras, señalización, sistemas fijos y equipo de protección personal — con instalación, mantenimiento y documentación para Protección Civil y STPS."
+    subtitle="Encuentra extintores, detectores, mangueras, señalización y equipo para bomberos. Consulta cada familia o busca por la marca que pide tu proyecto."
     descRight={[
-      'Reunimos en un solo catálogo el material contra incendios que tu inmueble necesita para una protección contra incendios integral: extintores, detección y alarma, hidrantes y mangueras, señalización y sistemas fijos. Todo dimensionado al riesgo real del lugar y a sus ocupantes, no a un catálogo genérico.',
-      'Cada equipo se entrega con ficha técnica y la documentación de servicio lista para tu expediente ante Protección Civil y STPS. Cotiza por WhatsApp y recibe una recomendación honesta.',
+      'Si ya sabes qué necesitas, busca el equipo y revisa sus opciones. Si estás preparando una compra nueva, las guías de selección te ayudan a reunir los datos del inmueble y distinguir las características que debes confirmar.',
+      'Comparte tu lista de materiales o una fotografía de la etiqueta del equipo que quieres reemplazar. Indica cantidades y lugar de entrega; en la propuesta se deben precisar modelos, disponibilidad, documentación y alcance de los servicios solicitados.',
     ]}
     ctas={[
       { text: 'Material contra incendios', href: '#categorias', variant: 'outline' },
+      { text: 'Buscar por marca', href: '/marcas/', variant: 'outline' },
       { text: 'Cotizar por WhatsApp', href: waUrl(WA_MESSAGES.productos), variant: 'primary', whatsapp: true },
     ]}
   />
@@ -174,14 +178,20 @@ const schemaData = {
       ctaSecondaryExternal
     />
   ))}
-  {/* ─── Índice de fichas: filtro por familia + buscador ─── */}
+  {/* ─── Índice de fichas: filtro por familia + buscador ───
+       AUDITORÍA 2026-12-03 (C5): el H2 de este bloque decía «Equipos de
+       protección contra incendios», la misma frase genérica por la que la home
+       ya compite (SEMrush: home pos 73 vs /productos/ pos 77 en esa query). No
+       aportaba una subintención distinta, solo repetía el territorio de la
+       home. Reorientado al rol real de /productos/: el índice de fichas
+       técnicas del material. */}
   {fichasDirectorio.length > 0 && (
     <ProductDirectory
       items={fichasDirectorio}
       families={familiasFiltro}
       eyebrow="Fichas técnicas"
-      title="Equipos de protección contra incendios"
-      titleAccent="con ficha técnica"
+      title="Material contra incendios"
+      titleAccent="ficha técnica por equipo"
       desc="Filtra por familia o busca el equipo por su nombre para abrir su ficha técnica."
       body={[
         'Cada ficha incluye especificaciones técnicas, norma aplicable y el agente o uso recomendado. El precio varía según cantidad y si incluye servicio.',

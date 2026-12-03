@@ -164,4 +164,4 @@ Sobre el costo de un sistema contra incendios no publicamos cifras: se cotiza po
 
 ## El site: donde el extintor equivocado cuesta más que el fuego
 
-El cuarto de servidores concentra el valor de la operación en pocos metros. Un conato ahí se apaga con [bióxido de carbono](/productos/extintor-co2/) o con [agente limpio](/productos/extintor-agente-limpio/), que no dejan residuo. El polvo químico seco apaga igual, pero deja un polvo corrosivo que llega a los equipos que no se quemaron. Es la compra más barata de toda la oficina en relación con lo que protege.
+El cuarto de servidores concentra el valor de la operación en pocos metros. Un conato ahí se apaga con [bióxido de carbono](/productos/extintor-co2/) o con [extintores de agente limpio](/productos/extintor-agente-limpio/), que no dejan residuo. El polvo químico seco apaga igual, pero deja un polvo corrosivo que llega a los equipos que no se quemaron. Es la compra más barata de toda la oficina en relación con lo que protege.

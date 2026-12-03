@@ -1,8 +1,8 @@
 ---
 title: "Extintor móvil de PQS sobre ruedas para industria"
-description: "Extintor móvil de polvo químico seco sobre carretilla: capacidades de 25, 50, 70 y 125 kg con manguera larga y pitola de descarga, para naves, patios de maniobras, gasolineras y riesgos que un portátil no alcanza a cubrir."
+description: Extintores móviles PQS ABC de 25, 50, 70 y 125 kg para evaluar riesgos industriales concentrados. Compara carretilla, descarga y recorrido de traslado.
 cardTitle: "Extintor móvil de PQS"
-cardDescription: "Cuando el portátil no alcanza: 25 a 125 kg sobre carretilla."
+cardDescription: 'PQS sobre ruedas de 25 a 125 kg: capacidad, traslado y operación para industria.'
 category: extintores
 image: /images/productos/extintor-movil-pqs-carretilla.avif
 price: "Cotizar"
@@ -11,63 +11,83 @@ seoTitle: "Extintor móvil de PQS sobre ruedas 50 kg"
 seoModulos: ["extintor móvil de PQS", "PQS sobre ruedas", "extintor móvil de 25 a 125 kg"]
 seoDescription: "Extintor móvil de PQS para industria: PQS sobre ruedas para áreas amplias, en presentación de extintor móvil de 25 a 125 kg. Cotiza en CDMX y Edomex."
 faqs:
-  - question: "¿Cuándo hace falta un extintor móvil?"
-    answer: "Cuando el riesgo previsible supera lo que puede cubrir un portátil: un patio de maniobras, una zona de tanques, una nave con apilamiento alto o un área de carga de combustible. La regla práctica es el tiempo de descarga y el alcance: un portátil de 9 kg se agota en segundos y obliga a acercarse mucho más."
-  - question: "¿Sustituye a los extintores portátiles?"
-    answer: "No. La norma exige extintores distribuidos por el área, con recorridos de acceso cortos; el móvil cubre un riesgo concentrado, no reemplaza esa distribución. En la práctica se instalan los portátiles que marca el cálculo y el móvil se suma en el punto crítico."
-  - question: "¿Qué capacidad me toca?"
-    answer: "Depende del riesgo concentrado que quieres cubrir y de la distancia a la que hay que operarlo. Las capacidades habituales van de 25 a 125 kg; a mayor carga, más tiempo de descarga y más alcance, pero también más peso que mover en el momento."
-  - question: "¿Una persona puede moverlo?"
-    answer: "Las capacidades menores sí, sobre superficie firme y plana. En las mayores conviene planear la ubicación para que el recorrido hasta el riesgo sea corto y sin escalones, porque mover 125 kg con prisa por un patio irregular no es realista. La ubicación importa tanto como la capacidad."
-  - question: "¿Qué tipo de ruedas necesito?"
-    answer: "Para piso liso de nave, las ruedas estándar bastan. Para patio de terracería, andén o superficie irregular convienen ruedas neumáticas de mayor diámetro. Es un detalle que define si el equipo llega o no al punto donde se necesita."
-  - question: "¿Qué mantenimiento pide?"
-    answer: "Mantenimiento conforme a la NOM-154-SCFI-2005, de forma anual como práctica habitual, más la revisión mensual del personal según la NOM-002-STPS-2010. En los móviles se agrega la revisión de la manguera larga y de las ruedas: un equipo que no rueda es un equipo que no sirve."
-  - question: "¿Y la prueba hidrostática?"
-    answer: "Cada 5 años conforme a la NOM-154-SCFI-2005 para los extintores de PQS, o antes si el cilindro se golpea o pierde su contraseña."
+- question: ¿Más kilogramos significan más alcance?
+  answer: No necesariamente. Alcance y duración dependen del sistema de presurización, manguera, boquilla y diseño. Deben compararse en las fichas de los modelos,
+    no calcularse con la carga.
+- question: ¿Puede operarlo una sola persona?
+  answer: Depende del diseño, peso cargado, piso, pendientes y procedimiento del fabricante. Verifica el número de operadores requerido y realiza una revisión de
+    maniobra antes de asignarlo.
+- question: ¿El móvil sustituye todos los portátiles?
+  answer: No debe asumirse. La distribución y los recorridos de acceso del inmueble deben evaluarse de forma independiente; concentrar el agente en una sola carretilla
+    puede dejar otros puntos sin acceso adecuado.
+- question: ¿Qué cambia en un patio exterior?
+  answer: Debes revisar firmeza del piso, desniveles, drenajes, exposición ambiental y viento. Selecciona ruedas y condiciones de resguardo compatibles con el equipo
+    propuesto.
+- question: ¿Qué revisar además del cilindro?
+  answer: Manguera, conexiones, boquilla o pistola, válvulas, sistema de presurización, ruedas y bastidor. El alcance del servicio depende de la configuración concreta
+    del móvil.
 variantes:
-  - nombre: "Extintor móvil de PQS de 25 kg"
-    badge: "El más manejable"
-    desc: "La capacidad de entrada al formato móvil: más agente y más alcance que cualquier portátil, conservando un peso que una persona puede desplazar sin dificultad."
-    specs: "PQS ABC · 25 kg · Sobre ruedas · Manguera y pitola · Fuegos A, B y C"
-    resumen: "La entrada al formato móvil: más alcance que un portátil y aún manejable."
-    waText: "Hola, quiero cotizar un extintor móvil de PQS de 25 kg"
-    agente: "pqs"
-    capacidad: "25 kg"
-    formato: "movil"
-    clases: [A, B, C]
-    usos: [industria, bodega]
-  - nombre: "Extintor móvil de PQS de 50 kg"
-    badge: "El más pedido"
-    desc: "La capacidad más común en nave industrial y gasolinera: tiempo de descarga y alcance suficientes para un riesgo concentrado, con un peso que sigue siendo operable."
-    specs: "PQS ABC · 50 kg · Sobre ruedas · Manguera larga · Fuegos A, B y C"
-    resumen: "La más común en nave y gasolinera: alcance alto y peso todavía operable."
-    waText: "Hola, quiero cotizar un extintor móvil de PQS de 50 kg"
-    agente: "pqs"
-    capacidad: "50 kg"
-    formato: "movil"
-    clases: [A, B, C]
-    usos: [industria, bodega]
-  - nombre: "Extintor móvil de PQS de 70 kg"
-    desc: "Para riesgos mayores de almacenamiento o proceso, donde se requiere más tiempo de descarga del que da un equipo de 50 kg."
-    specs: "PQS ABC · 70 kg · Sobre ruedas · Mayor tiempo de descarga"
-    resumen: "Para riesgo mayor de almacenamiento o proceso, con más tiempo de descarga."
-    waText: "Hola, quiero cotizar un extintor móvil de PQS de 70 kg"
-    agente: "pqs"
-    capacidad: "70 kg"
-    formato: "movil"
-    clases: [A, B, C]
-    usos: [industria]
-  - nombre: "Extintor móvil de PQS de 125 kg"
-    desc: "La capacidad mayor, para zonas de tanques, carga de combustible y riesgos industriales concentrados. Exige planear su ubicación: el recorrido hasta el punto debe ser corto y sin escalones."
-    specs: "PQS ABC · 125 kg · Sobre ruedas · Riesgo concentrado · Ubicación planeada"
-    resumen: "La mayor, para zona de tanques y carga de combustible; ubicación planeada."
-    waText: "Hola, quiero cotizar un extintor móvil de PQS de 125 kg"
-    agente: "pqs"
-    capacidad: "125 kg"
-    formato: "movil"
-    clases: [A, B, C]
-    usos: [industria]
+- nombre: Extintor móvil de PQS de 25 kg
+  badge: Sobre ruedas
+  desc: Carga de 25 kg sobre carretilla. Revisa el peso total y la maniobra en puertas y pasillos antes de considerarla operable por una persona.
+  specs: PQS ABC · 25 kg de agente · Sobre ruedas · Clasificación según modelo
+  resumen: 'Móvil de 25 kg: comparar carga total y maniobra en el recorrido.'
+  waText: Hola, quiero cotizar un extintor móvil de PQS de 25 kg
+  agente: pqs
+  capacidad: 25 kg
+  formato: movil
+  clases:
+  - A
+  - B
+  - C
+  usos:
+  - industria
+  - bodega
+- nombre: Extintor móvil de PQS de 50 kg
+  badge: Sobre ruedas
+  desc: Presentación de 50 kg para comparar configuraciones de manguera, ruedas y presurización. La suficiencia depende del riesgo y de la clasificación del modelo.
+  specs: PQS ABC · 50 kg de agente · Sobre ruedas · Clasificación según modelo
+  resumen: PQS de 50 kg con revisión de manguera, presurización y ruedas.
+  waText: Hola, quiero cotizar un extintor móvil de PQS de 50 kg
+  agente: pqs
+  capacidad: 50 kg
+  formato: movil
+  clases:
+  - A
+  - B
+  - C
+  usos:
+  - industria
+  - bodega
+- nombre: Extintor móvil de PQS de 70 kg
+  desc: Unidad de 70 kg de agente. Solicita alcance y duración de descarga documentados, además del peso cargado y el recorrido de traslado.
+  specs: PQS ABC · 70 kg de agente · Sobre ruedas · Clasificación según modelo
+  resumen: 'Carretilla de 70 kg: alcance y duración sujetos al modelo ofrecido.'
+  waText: Hola, quiero cotizar un extintor móvil de PQS de 70 kg
+  agente: pqs
+  capacidad: 70 kg
+  formato: movil
+  clases:
+  - A
+  - B
+  - C
+  usos:
+  - industria
+- nombre: Extintor móvil de PQS de 125 kg
+  desc: 'Carga de 125 kg: requiere revisar dimensiones, pendientes, piso y número de operadores indicado por el fabricante. No se asigna cobertura por volumen de
+    agente.'
+  specs: PQS ABC · 125 kg de agente · Sobre ruedas · Clasificación según modelo
+  resumen: Carga de 125 kg con evaluación de piso, pendientes y operadores.
+  waText: Hola, quiero cotizar un extintor móvil de PQS de 125 kg
+  agente: pqs
+  capacidad: 125 kg
+  formato: movil
+  clases:
+  - A
+  - B
+  - C
+  usos:
+  - industria
 relatedProducts:
   - extintor-pqs
   - extintor-movil-co2
@@ -81,9 +101,9 @@ ficha:
   heroTitle: Extintor móvil
   heroAccent: de PQS
   descRight:
-    - "Para el riesgo concentrado que un portátil no alcanza a cubrir: patio de maniobras, zona de tanques, nave con apilamiento alto."
-    - Más agente, más tiempo de descarga y más alcance, a cambio de peso. Por eso la ubicación se planea igual que la capacidad.
-  norma: NOM-154-SCFI-2005 · NOM-002-STPS-2010
+  - El formato sobre ruedas reúne mayor carga de polvo y un sistema de descarga que debe seleccionarse junto con la ruta de traslado y el personal disponible.
+  - Compara unidades de 25, 50, 70 y 125 kg por datos del modelo. Más kilogramos no permiten deducir alcance, tiempo de descarga ni facilidad de manejo.
+  norma: Selección y servicio según equipo y riesgo
   claves:
     - label: Capacidades
       value: 25, 50, 70 y 125 kg
@@ -103,53 +123,54 @@ ficha:
     desc: Qué riesgo lo pide, qué capacidad y por qué la ubicación importa tanto.
 fichaHeads:
   vitrina:
-    - "Un portátil de 9 kg se agota en segundos y obliga a acercarse mucho. El móvil compra tiempo de descarga y distancia."
-    - Se suma al parque de portátiles que marca el cálculo; no viene a sustituirlos.
+  - Evalúa el recorrido antes de decidir la carga del móvil.
+  - Las puertas y pendientes pueden limitar el desplazamiento.
   presentaciones:
-    - "Las presentaciones se distinguen por capacidad: 25, 50, 70 y 125 kg."
-    - "El mantenimiento va aparte porque aquí se revisan manguera, pitola y ruedas además del cilindro."
+  - Cuatro capacidades para solicitar configuraciones industriales comparables.
+  - El bastidor y los accesorios agregan peso a la carga de agente.
   comparativa:
-    - La tabla ordena las capacidades por tipo de riesgo concentrado y por lo que implica moverlas.
-    - El tiempo de descarga y el alcance concretos los declara la ficha de cada equipo.
+  - Carretilla, presurización y descarga también distinguen los equipos.
+  - Pide alcance y duración documentados para la configuración ofrecida.
   guia:
-    - "Lo que conviene entender: cuándo se justifica, por qué no sustituye a los portátiles y por qué la ubicación decide si sirve."
-    - Cuéntanos qué riesgo concentrado tienes y cómo es el piso del área.
+  - Un punto de resguardo accesible forma parte de la selección.
+  - Evita trayectos que se bloqueen con vehículos o mercancía.
   giros:
-    - Naves industriales, bodegas de alto apilamiento, gasolineras, patios de maniobras, plantas y centros de distribución.
-    - Revisa la ficha de tu actividad para ver qué extintores te pide tu inmueble.
+  - Patios y naves presentan pisos, pendientes y obstáculos diferentes.
+  - La rueda debe corresponder al piso y a la carga del conjunto.
   relacionados:
-    - Convive con los portátiles distribuidos del área y con los móviles de CO2 o espuma según el riesgo.
-    - Te ayudamos a definir el parque completo de extintores en una sola ruta.
+  - Integra el móvil con la distribución de portátiles del inmueble.
+  - El móvil no resuelve automáticamente los recorridos de otras áreas.
   faq:
-    - "Contestamos lo esencial: cuándo hace falta, si sustituye a los portátiles, qué capacidad y qué ruedas."
-    - Cuéntanos qué área quieres cubrir.
+  - Preguntas sobre movilidad, alcance y requisitos de operación.
+  - Confirma cuántos operadores requiere el fabricante.
 ---
 
-Un portátil de 9 kg **se agota en segundos** y obliga a acercarse mucho al foco. El móvil compra las dos cosas que faltan: **tiempo de descarga y distancia**.
+La compra de un **extintor móvil de PQS** incluye una decisión de operación: cómo llevar una unidad cargada desde su punto de resguardo hasta el área prevista. En una nave con pasillos estrechos o un patio con juntas y pendientes, la carretilla puede ser tan determinante como la cantidad de polvo.
 
-## Cuándo se justifica
+## Primero, el riesgo concentrado
 
-Patio de maniobras, zona de tanques, nave con apilamiento alto, área de carga de combustible. Es decir: **riesgo concentrado**, no área general.
+El formato móvil puede evaluarse para áreas industriales donde el análisis justifique disponer de una carga mayor. Eso no significa que permita intervenir en cualquier incendio ni que un almacenamiento de gran altura quede protegido por colocar una carretilla junto a él. Deben identificarse combustibles, condiciones de propagación, protección fija y límites de intervención de la brigada.
 
-## No sustituye a los portátiles
+El [catálogo de unidades móviles de Amerex](https://amerex-fire.com/products/fire-extinguishers/wheeled-fire-extinguishers) muestra configuraciones diferentes de agentes y mecanismos de descarga. Sirve para entender la diversidad del formato; sus prestaciones no se trasladan a una unidad de otra marca o capacidad.
 
-La norma exige extintores **distribuidos** por el área con recorridos de acceso cortos. El móvil cubre un punto crítico y se **suma** a esa distribución; no la reemplaza.
+## Qué comparar entre 25, 50, 70 y 125 kg
 
-## Capacidad y peso van juntos
+Las cantidades publicadas expresan carga de agente. El peso que debe desplazarse también incluye recipiente, bastidor, ruedas, manguera y componentes de presurización. Solicita ambos datos de manera separada.
 
-| Capacidad | Dónde encaja |
-|---|---|
-| 25 kg | Entrada al formato: una persona lo desplaza sin dificultad |
-| **50 kg** | La más común: nave industrial, gasolinera |
-| 70 kg | Riesgo mayor de almacenamiento o proceso |
-| 125 kg | Zona de tanques, carga de combustible |
+Para una comparación útil, pide clasificación del equipo, dimensiones completas, tipo de ruedas, longitud de manguera, alcance y duración de descarga. Confirma si utiliza presión almacenada u otra configuración y qué maniobras exige antes de operar. No puede inferirse que duplicar el polvo duplica el alcance o el tiempo disponible.
 
-A mayor carga, más descarga y más alcance — **pero más peso que mover en el momento**. Por eso la ubicación se planea igual que la capacidad: el recorrido hasta el riesgo debe ser corto y sin escalones. Mover 125 kg con prisa por un patio irregular no es realista.
+## Recorrido y punto de resguardo
 
-## El detalle que decide si llega
+Revisa el trayecto real, incluyendo puertas, giros, rampas, rejillas, desniveles y zonas donde estacionan vehículos. Un lugar visible puede resultar inadecuado si el equipo queda bloqueado durante la operación habitual. La ruta debe mantenerse disponible y ser compatible con el tamaño y peso de la unidad.
 
-**Las ruedas.** Para piso liso de nave, las estándar bastan. Para terracería, andén o superficie irregular hacen falta neumáticas de mayor diámetro — sin ellas el equipo simplemente no avanza hasta donde se necesita.
+Las ruedas deben elegirse con información del fabricante y del piso. No todas las ruedas de mayor diámetro resuelven una superficie blanda ni todo equipo está preparado para permanecer expuesto a la intemperie. Solicita condiciones de almacenamiento y protección ambiental.
 
-Y es lo primero que se revisa en el [mantenimiento](/servicios/mantenimiento/), junto con la manguera y la pitola: **un equipo que no rueda es un equipo que no sirve**.
+## Integración con los portátiles
 
-Consulta el servicio de [mantenimiento de extintores](/servicios/mantenimiento/) para revisar el estado de las ruedas de tu equipo.
+La distribución del [PQS portátil](/productos/extintor-pqs/) atiende recorridos de acceso y riesgos distribuidos. La incorporación de un móvil exige revisar ese conjunto; no debe utilizarse como justificación automática para retirar equipos de otros puntos. Si la contaminación por polvo es relevante, compara también el [móvil de CO2](/productos/extintor-movil-co2/) según las clases de fuego y condiciones del recinto.
+
+## Servicio y propuesta
+
+El [mantenimiento](/servicios/mantenimiento/) debe abarcar el sistema completo, incluida la movilidad. Reporta conexiones dañadas, mangueras deterioradas, ruedas trabadas o pérdida de presión; un cilindro aparentemente íntegro no confirma que el conjunto esté disponible.
+
+Para cotizar, envía capacidad deseada, materiales presentes, fotografías del recorrido y ubicación. Solicita configuración, clasificación, peso cargado, accesorios y entrega. Incluye capacitación cuando sea necesaria para familiarizar a la brigada con la unidad específica.

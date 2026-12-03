@@ -27,6 +27,7 @@ import Footer from "@components/Footer.astro";
 import Breadcrumbs from "@components/Breadcrumbs.astro";
 import WhatsAppFloat from "@components/WhatsAppFloat.astro";
 import type { PageType, SchemaData, SeoModulos } from "@lib/seo";
+import RelatedGuides from "@components/RelatedGuides.astro";
 
 export interface Props {
   title?: string;
@@ -110,6 +111,7 @@ const schemaData: SchemaData = {
 
   <main id="main-content">
     <slot />
+    {!baseProps.noindex && <RelatedGuides />}
   </main>
 
   <Footer cta={footerContact} contactCells={footerContact} />

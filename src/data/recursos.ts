@@ -165,7 +165,7 @@ export const recursosFeatures = [
       { label: 'Verifica tu extintor', desc: 'Revisión guiada para detectar un servicio falso.' },
       { label: 'Orientan, no dictaminan', desc: 'El estudio formal lo firma quien está facultado.' },
     ],
-    ctaLabel: 'Ver herramientas',
+    ctaLabel: 'Herramientas de protección contra incendio',
     ctaHref: '/herramientas/',
     ctaSecondaryLabel: 'Riesgo de incendio',
     ctaSecondaryHref: '/herramientas/riesgo-de-incendio/',

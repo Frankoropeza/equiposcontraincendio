@@ -1,81 +1,80 @@
 ---
-title: "Carrete y soporte porta manguera para gabinete contra incendio"
-description: "Carrete giratorio, rack y canastilla porta manguera para gabinete contra incendio: acomodo que permite tender la manguera sin pelearse con ella, en acero pintado o inoxidable, para montaje en gabinete o en muro."
-cardTitle: "Carrete porta manguera"
-cardDescription: "Acomoda la manguera para que se pueda tender de un jalón."
+title: Carrete y soporte para manguera contra incendio
+description: Compara carretes, racks y soportes para manguera por espacio, longitud y montaje. Prepara medidas del gabinete y datos de la línea antes
+  de cotizar.
+cardTitle: Carrete porta manguera
+cardDescription: El acomodo de la manguera debe corresponder al gabinete.
 category: hidrantes-mangueras
 image: /images/productos/carrete-porta-manguera-gabinete.avif
-price: "Cotizar"
-brand: "CONINC"
+price: Cotizar
+brand: CONINC
 order: 28
 seoTitle: "Carrete y soporte porta manguera contra incendio"
 seoModulos: ["carrete porta manguera", "soporte porta manguera", "carrete para gabinete"]
 seoDescription: "Carrete porta manguera giratorio para gabinete contra incendio: soporte porta manguera y carrete para gabinete según tu manguera. Cotiza en CDMX."
 faqs:
-  - question: "¿Para qué sirve el carrete del gabinete?"
-    answer: "Para que la manguera se pueda tender sin pelearse con ella. Una manguera mal acomodada se traba, se enreda y obliga a sacarla entera antes de poder avanzar, que es exactamente lo que no sobra en un conato. El carrete o el rack definen cómo sale la manguera cuando alguien jala."
-  - question: "¿Carrete giratorio o rack?"
-    answer: "El carrete giratorio gira sobre su eje y deja salir la manguera conforme avanzas, sin tener que sacarla toda primero. El rack la acomoda plegada en zigzag y permite tender solo el tramo necesario. Los dos funcionan; el carrete es más intuitivo para personal con poca práctica, que es la mayoría."
-  - question: "¿Lo puedo instalar sin gabinete?"
-    answer: "Sí, en montaje directo a muro para naves y estacionamientos donde no hay gabinete o donde el equipo está a la vista. Lo importante es que la manguera quede protegida del sol y del polvo tanto como sea posible, porque ahí es donde envejece."
-  - question: "¿Acero pintado o inoxidable?"
-    answer: "El acero pintado es lo habitual en gabinete interior y es más económico. El inoxidable se justifica en ambientes húmedos, costeros, en cocinas industriales y en exteriores, donde la corrosión acabaría por trabar el giro del carrete."
-  - question: "¿Qué capacidad necesito?"
-    answer: "La que corresponda al diámetro y la longitud de tu manguera, porque un carrete chico para 30 metros obliga a apretar los pliegues y acelera el deterioro. Es el dato que más se omite al reponer solo el herraje sin considerar la manguera que va a cargar."
-  - question: "¿Qué mantenimiento pide?"
-    answer: "Verificar que el carrete gire libre, que no esté corroído ni trabado, y reacomodar la manguera con un pliegue distinto al de siempre. Ese reacomodo es parte de la revisión del gabinete y es lo que evita que la manguera reviente en el pliegue marcado."
-  - question: "¿Qué necesito para cotizar?"
-    answer: "El diámetro y la longitud de la manguera que va a cargar, si va dentro de gabinete o a muro, las medidas interiores del gabinete si ya existe y el ambiente donde se instala."
+- question: ¿Puedo poner cualquier manguera en un carrete?
+  answer: No debe asumirse. El carrete debe corresponder a la construcción, longitud y forma de almacenamiento prevista para la manguera. Solicita
+    la capacidad y compatibilidad documentadas del modelo.
+- question: ¿Qué medidas necesito para reemplazar un rack?
+  answer: Ancho, alto y fondo útiles del gabinete, espacio ocupado por válvula y pitón, fijaciones y datos de la manguera. Añade una fotografía del
+    conjunto abierto.
+- question: ¿El soporte incluye la manguera?
+  answer: Debe aclararse en la propuesta. Un herraje suelto y un conjunto equipado son partidas distintas; identifica también fijaciones y accesorios
+    incluidos.
+- question: ¿Un carrete evita capacitar a la brigada?
+  answer: No. El tipo de acomodo no sustituye el entrenamiento ni los procedimientos de despliegue del equipo. La dotación debe corresponder al plan
+    del inmueble.
 variantes:
-  - nombre: "Carrete giratorio para gabinete"
-    badge: "El más usado"
-    desc: "Gira sobre su eje y deja salir la manguera conforme se avanza, sin tener que sacarla completa antes. Es lo más intuitivo para personal con poca práctica, que es la mayoría."
-    specs: "Giro sobre eje · Salida progresiva · Montaje en gabinete · Acero pintado"
-    resumen: "Gira y deja salir la manguera conforme avanzas, sin sacarla completa antes."
-    waText: "Hola, quiero cotizar carretes giratorios porta manguera para gabinete"
-  - nombre: "Rack plegable de manguera"
-    desc: "Acomoda la manguera plegada en zigzag sobre un bastidor, de modo que se puede tender solo el tramo necesario. Ocupa menos fondo que el carrete en gabinetes poco profundos."
-    specs: "Plegado en zigzag · Tendido parcial · Menor fondo que el carrete"
-    resumen: "Plegado en zigzag: permite tender solo el tramo necesario y ocupa menos fondo."
-    waText: "Hola, quiero cotizar racks plegables para manguera contra incendio"
-  - nombre: "Canastilla porta manguera"
-    desc: "Soporte abierto tipo canastilla para alojar la manguera enrollada, la opción más simple y económica cuando el gabinete es chico o el equipo es de reposición."
-    specs: "Soporte abierto · Para manguera enrollada · Opción económica"
-    resumen: "La opción simple y económica para gabinete chico o equipo de reposición."
-    waText: "Hola, quiero cotizar canastillas porta manguera"
-  - nombre: "Soporte de montaje a muro"
-    badge: "Sin gabinete"
-    desc: "Montaje directo a muro para naves y estacionamientos sin gabinete, donde el equipo queda a la vista. Conviene ubicarlo fuera del sol directo para que la manguera no se reseque."
-    specs: "Montaje directo a muro · Para nave y estacionamiento · Sin gabinete"
-    resumen: "Montaje a muro para nave y estacionamiento, con el equipo a la vista."
-    waText: "Hola, quiero cotizar soportes porta manguera de montaje a muro"
-  - nombre: "Carrete de acero inoxidable"
-    desc: "Para ambientes húmedos, costeros, cocinas industriales y exteriores, donde la corrosión acabaría por trabar el giro de un carrete de acero pintado."
-    specs: "Acero inoxidable · Ambiente húmedo o corrosivo · Giro sin corrosión"
-    resumen: "Inoxidable para ambiente húmedo, costero o de cocina: el giro no se traba."
-    waText: "Hola, quiero cotizar carretes porta manguera de acero inoxidable"
-  - nombre: "Reacomodo de manguera en sitio"
-    badge: "Servicio"
-    desc: "Desenrollado, verificación del giro del carrete y reacomodo de la manguera con un pliegue distinto al de siempre, en todos los gabinetes del inmueble y con registro en bitácora."
-    specs: "Verificación del giro · Reacomodo con pliegue distinto · Todos los gabinetes · Bitácora"
-    resumen: "Verificamos el giro y reacomodamos con pliegue distinto, gabinete por gabinete."
-    waText: "Hola, quiero cotizar el reacomodo de las mangueras de mis gabinetes"
+- nombre: Carrete giratorio para gabinete
+  desc: Carrete para una manguera cuya construcción y longitud admitan ese acomodo. Confirma capacidad útil, giro y fijación dentro del gabinete.
+  specs: Carrete giratorio · Capacidad y fijación según referencia
+  resumen: Carrete para una manguera cuya construcción y longitud admitan ese acomodo.
+  waText: Hola, quiero cotizar carretes giratorios porta manguera para gabinete
+- nombre: Rack plegable de manguera
+  desc: Rack para plegado de una línea compatible. Revisa sus dimensiones y la posición de válvula y boquilla antes de sustituir el soporte.
+  specs: Rack plegable · Dimensiones y acomodo compatibles con la línea
+  resumen: Rack para plegado de una línea compatible.
+  waText: Hola, quiero cotizar racks plegables para manguera contra incendio
+- nombre: Canastilla porta manguera
+  desc: Canastilla de almacenamiento cuya capacidad debe corresponder al tramo. La forma de retirar y acomodar la manguera depende del conjunto.
+  specs: Soporte abierto · Capacidad útil según manguera
+  resumen: Canastilla de almacenamiento cuya capacidad debe corresponder al tramo.
+  waText: Hola, quiero cotizar canastillas porta manguera
+- nombre: Soporte de montaje a muro
+  badge: Sin gabinete
+  desc: Soporte para fijación directa en muro según el proyecto. Revisa anclajes, ambiente de instalación y protección prevista para la manguera.
+  specs: Montaje directo a muro · Para nave y estacionamiento · Sin gabinete
+  resumen: Soporte para fijación directa en muro según el proyecto.
+  waText: Hola, quiero cotizar soportes porta manguera de montaje a muro
+- nombre: Carrete de acero inoxidable
+  desc: Carrete de acero inoxidable para evaluar según las condiciones del sitio. El material no elimina la necesidad de revisar mecanismo y conservación.
+  specs: Acero inoxidable · Capacidad y mecanismo según modelo
+  resumen: Carrete de acero inoxidable para evaluar según las condiciones del sitio.
+  waText: Hola, quiero cotizar carretes porta manguera de acero inoxidable
+- nombre: Reacomodo de manguera en sitio
+  badge: Servicio
+  desc: Revisión de montaje, acceso y acomodo del tramo. El servicio debe seguir las indicaciones del fabricante del soporte y de la manguera.
+  specs: Revisión de acomodo · Acceso al equipo · Registro de intervención
+  resumen: Revisión de montaje, acceso y acomodo del tramo.
+  waText: Hola, quiero cotizar el reacomodo de las mangueras de mis gabinetes
 relatedProducts:
-  - gabinete-manguera-contra-incendio
-  - manguera-contra-incendio-1-5
-  - valvula-angular-para-hidrante
+- gabinete-manguera-contra-incendio
+- manguera-contra-incendio-1-5
+- valvula-angular-para-hidrante
 relatedServices:
-  - inspeccion
-  - mantenimiento
-  - instalacion
+- inspeccion
+- mantenimiento
+- instalacion
 ficha:
-  heroBadge: Carrete · Rack · Canastilla · Gabinete o muro
+  heroBadge: Selección de equipo hidráulico
   heroTitle: Carrete y soporte
   heroAccent: porta manguera
   descRight:
-    - El herraje que decide cómo sale la manguera cuando alguien jala, que es la diferencia entre tenderla de un movimiento o pelearse con ella.
-    - Se elige por el diámetro y la longitud que va a cargar, por el fondo del gabinete y por el ambiente donde vive.
-  norma: NFPA 14 y 25 como referencia
+  - El soporte debe alojar la manguera sin impedir el acceso a la válvula o la puerta. Su elección depende de la construcción y longitud del tramo.
+  - En una reposición, mide el interior del gabinete y registra cómo se sujeta el soporte actual. Aclara si necesitas solo el herraje o un conjunto
+    equipado.
+  norma: Especificación del proyecto y documentación del fabricante
   claves:
     - label: Tipos
       value: Carrete, rack y canastilla
@@ -95,48 +94,54 @@ ficha:
     desc: Carrete o rack, fondo del gabinete, material por ambiente y reacomodo.
 fichaHeads:
   vitrina:
-    - "Es el herraje que nadie cotiza con cuidado y el que define si la manguera se tiende de un movimiento o se enreda a los dos metros."
-    - La capacidad se elige por la manguera que va a cargar; un carrete chico para 30 metros aprieta los pliegues y acelera el deterioro.
+  - El herraje organiza la línea dentro del gabinete.
+  - Su geometría debe corresponder al tramo almacenado.
   presentaciones:
-    - Las presentaciones cubren los tres acomodos —carrete, rack y canastilla—, el montaje a muro y la versión inoxidable.
-    - "El reacomodo periódico va aparte porque es servicio, y es lo que evita que la manguera reviente en el pliegue de siempre."
+  - Carrete, rack y canastilla tienen acomodos diferentes.
+  - Revisa el espacio útil de cada opción.
   comparativa:
-    - La tabla ordena los acomodos por tipo de gabinete y por la práctica que tenga el personal que va a usarlos.
-    - Si el gabinete ya existe, el fondo interior es el dato que decide entre carrete y rack.
+  - La capacidad del soporte se confirma por modelo.
+  - No se deduce solo del diámetro de la manguera.
   guia:
-    - "Lo que conviene entender: en qué se diferencian carrete y rack, cuándo justifica el inoxidable y por qué la capacidad importa."
-    - Mándanos las medidas interiores de tu gabinete y la manguera que vas a montar.
+  - Mide fondo y ancho con la puerta abierta.
+  - Incluye válvula y pitón en el croquis interior.
   giros:
-    - Edificios, hoteles, hospitales, plazas, naves, bodegas y estacionamientos con gabinetes de manguera.
-    - Revisa la ficha de tu actividad para ver qué equipo pide tu inmueble.
+  - La humedad y exposición influyen en el acabado requerido.
+  - Consulta las condiciones de servicio del fabricante.
   relacionados:
-    - Vive dentro del gabinete, con la manguera, la válvula angular y el pitón.
-    - Te ayudamos a completar el gabinete entero en una sola ruta.
+  - Un soporte nuevo debe corresponder a la manguera existente.
+  - Revisa el gabinete como conjunto.
   faq:
-    - "Contestamos lo esencial: carrete o rack, si se puede sin gabinete, qué material y qué capacidad."
-    - Cuéntanos cuántos gabinetes tienes y qué manguera cargan.
+  - Aclaramos medidas y alcance de la reposición.
+  - El almacenamiento también forma parte del cuidado de la línea.
 ---
 
-Es el herraje que nadie cotiza con cuidado y el que decide **cómo sale la manguera cuando alguien jala**. Una manguera mal acomodada se traba, se enreda y obliga a sacarla entera antes de poder avanzar — justo lo que no sobra en un conato.
+El **soporte de manguera** aprovecha el espacio del gabinete y mantiene la línea organizada. Elegir entre carrete, rack o canastilla requiere conocer la manguera que se almacenará, no únicamente las medidas del herraje anterior.
 
-## Carrete, rack o canastilla
+## Parte del espacio útil del gabinete
 
-| Acomodo | Cómo sale la manguera | Cuándo conviene |
-|---|---|---|
-| **Carrete giratorio** | Progresiva, conforme avanzas | Personal con poca práctica: lo más intuitivo |
-| **Rack** plegado | Solo el tramo necesario | Gabinetes de poco fondo |
-| Canastilla | Enrollada, se saca completa | Gabinete chico o reposición económica |
+Mide el interior con la puerta abierta e identifica la posición de la válvula, el pitón y sus conexiones. Anota también las fijaciones disponibles. Un soporte que cabe vacío puede interferir con otros componentes cuando la manguera ya está acomodada.
 
-Si el gabinete ya existe, **el fondo interior** es el dato que decide entre carrete y rack.
+Si la reposición cambia la longitud del tramo, vuelve a revisar la capacidad del soporte. No conviene resolver la falta de espacio forzando un acomodo diferente del previsto para el equipo.
 
-## El dato que más se omite
+## Compara cómo se organiza cada opción
 
-**La longitud que va a cargar.** Un carrete chico para una manguera de 30 metros obliga a apretar los pliegues, y el pliegue apretado es exactamente donde la manguera revienta después. Pasa cuando se repone solo el herraje sin mirar la manguera.
+| Opción | Aspecto que debe revisarse |
+|---|---|
+| Carrete | Compatibilidad con la manguera y espacio de giro |
+| Rack | Sistema de plegado y dimensiones de la línea |
+| Canastilla | Capacidad útil y forma de retirar el tramo |
 
-## Acero pintado o inoxidable
+La elección depende del conjunto y de su operación prevista. No corresponde atribuir a un tipo de soporte una facilidad de uso universal: el personal necesita conocer el equipo y practicar conforme al programa de capacitación.
 
-El pintado es lo habitual en gabinete interior. El inoxidable se justifica en ambiente húmedo, costero, en cocina industrial y a la intemperie, donde la corrosión acaba **trabando el giro** del carrete — y un carrete trabado convierte el acomodo en un estorbo.
+## Material, fijación y suministro
 
-## El reacomodo que sí importa
+Describe las condiciones del gabinete: interior, humedad, exposición u otros factores del sitio. Solicita el acabado y las fijaciones adecuados a la referencia. Si la propuesta solo considera el herraje, confirma qué piezas se conservarán y cuáles hacen falta para el montaje.
 
-Verificar que el carrete gire libre y volver a acomodar la manguera **con un pliegue distinto al de siempre**. Es parte de la revisión del gabinete y es lo que evita que la [manguera](/productos/manguera-contra-incendio-1-5/) reviente en el doblez marcado. Entra en la [inspección](/servicios/inspeccion/) del equipo.
+La conservación del tramo debe seguir las instrucciones de su fabricante. Como referencia, [North American Fire Hose publica criterios de cuidado y almacenamiento](https://www.nafhc.com/hose-maintenance-and-care). El soporte debe permitir un acomodo compatible con esas indicaciones.
+
+## Revisión del conjunto armado
+
+Después de seleccionar el soporte, verifica que el [gabinete](/productos/gabinete-manguera-contra-incendio/) permita acceder a la válvula y al equipo. La [manguera de 1½](/productos/manguera-contra-incendio-1-5/) debe conservar sus datos de identificación para futuras inspecciones.
+
+Para cotizar, envía fotografías, medidas útiles, longitud y construcción de la manguera. Señala si buscas una reposición puntual o reorganizar el contenido completo del gabinete, porque esos alcances requieren revisar partidas diferentes.

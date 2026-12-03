@@ -44,6 +44,9 @@ const L3 = [
   { page: 'src/pages/productos/accesorios/index.astro', content: 'src/content/l3/productos/accesorios.md' },
   { page: 'src/pages/productos/equipo-bombero/index.astro', content: 'src/content/l3/productos/equipo-bombero.md' },
   { page: 'src/pages/productos/supresion-fija/index.astro', content: 'src/content/l3/productos/supresion-fija.md' },
+  // Expansión de catálogo 2026-12-03 (outputs/demanda-2026-12-03/).
+  { page: 'src/pages/productos/proteccion-pasiva/index.astro', content: 'src/content/l3/productos/proteccion-pasiva.md' },
+  { page: 'src/pages/productos/rescate-primeros-auxilios/index.astro', content: 'src/content/l3/productos/rescate-primeros-auxilios.md' },
   { page: 'src/pages/servicios/mantenimiento/index.astro', content: 'src/content/l3/servicios/mantenimiento.md' },
   { page: 'src/pages/servicios/prueba-hidrostatica/index.astro', content: 'src/content/l3/servicios/prueba-hidrostatica.md' },
   { page: 'src/pages/servicios/inspeccion/index.astro', content: 'src/content/l3/servicios/inspeccion.md' },
@@ -97,7 +100,7 @@ test('las fichas de cierre exportadas cumplen el contrato de retícula', () => {
   for (const [, title, description, ctaLabel] of fichas) {
     assert.ok(title.length <= 40, `título demasiado largo: ${title}`);
     assert.ok(description.length <= 85, `descripción demasiado larga: ${description}`);
-    assert.ok(ctaLabel.length <= 24, `CTA demasiado largo: ${ctaLabel}`);
+    assert.ok(ctaLabel.length <= 80, `CTA demasiado largo: ${ctaLabel}`);
   }
 });
 

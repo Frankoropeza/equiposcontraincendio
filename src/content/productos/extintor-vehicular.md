@@ -1,8 +1,8 @@
 ---
 title: "Extintor para vehículo, camión y flota de transporte"
-description: "Extintor vehicular para auto, camión, autobús y montacargas: capacidades de 1 a 4.5 kg con soporte de liberación rápida, para flotas, transporte de carga y la verificación que piden los permisos."
+description: Extintor vehicular PQS ABC de 1, 2.5 y 4.5 kg para comparar montaje, clasificación y servicio de flotas. La selección depende de la unidad y su operación.
 cardTitle: "Extintor vehicular"
-cardDescription: "Para auto, camión y montacargas, con soporte de liberación rápida."
+cardDescription: 'PQS ABC para vehículo y flota: capacidad, soporte compatible y control por unidad.'
 category: extintores
 image: /images/productos/extintor-vehicular-automotriz.avif
 price: "Cotizar"
@@ -11,53 +11,66 @@ seoTitle: "Extintor para vehículo, camión y flota"
 seoModulos: ["extintor para vehículo", "extintor para camión", "extintor para flota"]
 seoDescription: "Extintor para vehículo de 1, 2.5 o 4.5 kg: extintor para camión y unidad de carga, y extintor para flota de transporte con su soporte. Cotiza en CDMX."
 faqs:
-  - question: "¿Qué extintor lleva un vehículo?"
-    answer: "Por lo general un PQS ABC, que cubre los materiales del habitáculo, el combustible y la parte eléctrica. La capacidad depende del tipo de vehículo: en un auto particular se usan equipos de 1 a 2 kg, mientras que un camión de carga o un autobús piden capacidades mayores."
-  - question: "¿Qué capacidad exige la autoridad?"
-    answer: "Varía según el tipo de servicio y la autoridad que lo regula, y para transporte federal los requisitos son distintos a los de una flota local. Lo correcto es revisar el permiso y la reglamentación que aplica a tu operación antes de comprar; aquí no publicamos un número general porque daría una falsa seguridad."
-  - question: "¿Por qué el soporte importa tanto?"
-    answer: "Porque un extintor suelto en la cajuela o detrás del asiento no sirve y además es un proyectil en una frenada. El soporte de liberación rápida lo mantiene fijo, lo protege de la vibración constante del vehículo y permite sacarlo de un movimiento, que es lo único que importa en el momento."
-  - question: "¿La vibración del vehículo afecta al extintor?"
-    answer: "Sí, y es la diferencia principal con un extintor de pared. La vibración continua tiende a compactar el polvo en el fondo del cilindro, así que un extintor vehicular necesita revisión más atenta que uno estático, aunque su manómetro se vea perfecto."
-  - question: "¿Sirve el mismo extintor para un montacargas?"
-    answer: "El agente sí suele ser el mismo, pero el montaje cambia: en un montacargas el soporte va sujeto a la estructura y debe resistir impactos y maniobra constante. Conviene además ubicarlo donde el operador lo alcance sin bajarse, no en la parte trasera del equipo."
-  - question: "¿Qué mantenimiento pide?"
-    answer: "Mantenimiento conforme a la NOM-154-SCFI-2005 y revisión mensual del personal según la NOM-002-STPS-2010, con atención a la compactación del polvo y al estado del soporte y sus cinchos, que es lo que suele fallar primero en un vehículo."
-  - question: "¿Cómo se maneja una flota completa?"
-    answer: "Con un programa por unidad: inventario con número económico, fecha de servicio por extintor y revisión programada para que las unidades no queden fuera de norma al mismo tiempo. Es lo que evita que una verificación detenga media flota."
+- question: ¿Todos los automóviles necesitan la misma capacidad?
+  answer: No puede asignarse una capacidad universal. Considera tipo de unidad, combustible, carga transportada, uso y requisitos aplicables a la operación antes
+    de seleccionar el modelo.
+- question: ¿Un soporte de pared sirve en un vehículo?
+  answer: No debe suponerse. Solicita un soporte compatible aprobado para el uso previsto y sigue las instrucciones de montaje. El conjunto debe conservar sujeción
+    y acceso durante la operación.
+- question: ¿Dónde se instala?
+  answer: En un punto accesible y protegido que no interfiera con pedales, asientos, cinturones, bolsas de aire o maniobras. La ubicación concreta debe revisarse
+    con las instrucciones del vehículo y del soporte.
+- question: ¿Sirve para un vehículo eléctrico?
+  answer: No debe asumirse que un PQS ABC resuelva un incendio de batería de tracción. Distingue los combustibles habituales del vehículo del riesgo específico de
+    la batería y sigue los procedimientos del fabricante.
+- question: ¿Cómo se organiza el servicio de una flota?
+  answer: Relaciona extintor, número económico de unidad, modelo, serie, ubicación y fecha de servicio. Programa inspecciones y sustituciones temporales para conservar
+    la cobertura durante el mantenimiento.
 variantes:
-  - nombre: "Extintor vehicular de 1 kg"
-    badge: "Auto particular"
-    desc: "La presentación más compacta, para auto particular y vehículo utilitario ligero, con soporte para montaje bajo el asiento o en el costado del habitáculo."
-    specs: "PQS ABC · 1 kg · Portátil · Con soporte vehicular · Fuegos A, B y C"
-    resumen: "La más compacta, para auto particular y utilitario ligero."
-    waText: "Hola, quiero cotizar extintores vehiculares de 1 kg"
-    agente: "pqs"
-    capacidad: "1 kg"
-    formato: "portatil"
-    clases: [A, B, C]
-    usos: [vehiculo]
-  - nombre: "Extintor vehicular de 2.5 kg"
-    badge: "El más usado"
-    desc: "La capacidad habitual en camioneta de reparto, van y vehículo de servicio, con más agente que el compacto sin ocupar demasiado espacio en cabina."
-    specs: "PQS ABC · 2.5 kg · Con soporte de liberación rápida · Fuegos A, B y C"
-    resumen: "La habitual en camioneta de reparto, van y vehículo de servicio."
-    waText: "Hola, quiero cotizar extintores vehiculares de 2.5 kg"
-    agente: "pqs"
-    capacidad: "2.5 kg"
-    formato: "portatil"
-    clases: [A, B, C]
-    usos: [vehiculo]
-  - nombre: "Extintor vehicular de 4.5 kg"
-    desc: "Para camión de carga, autobús y unidades de transporte donde la carga y el tamaño del vehículo piden más agente disponible."
-    specs: "PQS ABC · 4.5 kg · Camión y autobús · Soporte reforzado"
-    resumen: "Para camión de carga, autobús y unidad de transporte."
-    waText: "Hola, quiero cotizar extintores vehiculares de 4.5 kg"
-    agente: "pqs"
-    capacidad: "4.5 kg"
-    formato: "portatil"
-    clases: [A, B, C]
-    usos: [vehiculo]
+- nombre: Extintor vehicular de 1 kg
+  badge: Portátil
+  desc: Carga de 1 kg para comparar dimensiones y clasificación cuando el espacio de montaje es limitado. No representa un requisito universal para auto particular.
+  specs: PQS ABC · 1 kg de agente · Portátil · Clasificación según modelo
+  resumen: 'PQS de 1 kg: selección con espacio y soporte vehicular compatibles.'
+  waText: Hola, quiero cotizar extintores vehiculares de 1 kg
+  agente: pqs
+  capacidad: 1 kg
+  formato: portatil
+  clases:
+  - A
+  - B
+  - C
+  usos:
+  - vehiculo
+- nombre: Extintor vehicular de 2.5 kg
+  badge: Portátil
+  desc: 'Presentación de 2.5 kg: verifica peso cargado, acceso y soporte compatible con la unidad. La selección depende del uso y riesgo del vehículo.'
+  specs: PQS ABC · 2.5 kg de agente · Portátil · Clasificación según modelo
+  resumen: Carga de 2.5 kg para revisar montaje y requisitos de la unidad.
+  waText: Hola, quiero cotizar extintores vehiculares de 2.5 kg
+  agente: pqs
+  capacidad: 2.5 kg
+  formato: portatil
+  clases:
+  - A
+  - B
+  - C
+  usos:
+  - vehiculo
+- nombre: Extintor vehicular de 4.5 kg
+  desc: Equipo de 4.5 kg para evaluar en unidades con espacio y fijación adecuados. Confirma requisitos de la operación y evita asignarlo solo por tamaño del vehículo.
+  specs: PQS ABC · 4.5 kg de agente · Portátil · Clasificación según modelo
+  resumen: PQS de 4.5 kg con fijación y acceso evaluados para la operación.
+  waText: Hola, quiero cotizar extintores vehiculares de 4.5 kg
+  agente: pqs
+  capacidad: 4.5 kg
+  formato: portatil
+  clases:
+  - A
+  - B
+  - C
+  usos:
+  - vehiculo
 relatedProducts:
   - extintor-pqs
   - soportes-accesorios-extintor
@@ -71,9 +84,9 @@ ficha:
   heroTitle: Extintor para
   heroAccent: vehículo y flota
   descRight:
-    - Para auto, camioneta de reparto, camión, autobús y montacargas, con el soporte que lo mantiene fijo y permite sacarlo de un movimiento.
-    - La vibración constante del vehículo compacta el polvo, así que estos equipos piden más atención que uno de pared, no menos.
-  norma: NOM-154-SCFI-2005 · NOM-002-STPS-2010
+  - 'En un vehículo, la selección incluye el extintor y su montaje: sujeción compatible, acceso y ubicación que no interfiera con los sistemas de la unidad.'
+  - Compara 1, 2.5 y 4.5 kg según el riesgo y los requisitos de la operación. La capacidad no se asigna únicamente por llamar auto, camión o autobús al vehículo.
+  norma: Selección y servicio según equipo y riesgo
   claves:
     - label: Agente
       value: PQS ABC, por lo general
@@ -93,52 +106,52 @@ ficha:
     desc: Capacidad por tipo de unidad, el soporte correcto y el servicio de flota.
 fichaHeads:
   vitrina:
-    - "Un extintor suelto en la cajuela no sirve, y en una frenada es un proyectil. El soporte no es el accesorio: es parte del equipo."
-    - La capacidad depende del tipo de unidad y de la reglamentación que aplica a tu operación, que conviene revisar antes de comprar.
+  - El conjunto de extintor y soporte debe revisarse para cada unidad.
+  - La fijación debe conservar acceso sin interferir con los sistemas del vehículo.
   presentaciones:
-    - "Las presentaciones se distinguen por capacidad: 1, 2.5 y 4.5 kg."
-    - "El programa de flota va aparte porque el problema real de una flota no es comprar, sino que no venzan todos a la vez."
+  - Tres capacidades para comparar espacio, carga y clasificación.
+  - Ninguna presentación constituye un requisito universal de transporte.
   comparativa:
-    - La tabla ordena capacidades por tipo de vehículo y señala qué cambia en el montaje de un montacargas.
-    - "Las capacidades exigidas por la autoridad no se publican aquí: cambian por tipo de servicio y conviene leer el permiso."
+  - El peso total y el montaje importan durante el movimiento.
+  - Confirma si el soporte está incluido en la propuesta.
   guia:
-    - "Lo que conviene entender: por qué el soporte decide, cómo afecta la vibración y cómo se ordena el servicio de una flota."
-    - Cuéntanos cuántas unidades tienes y de qué tipo.
+  - Define instalación, acceso y revisión dentro de la operación de la flota.
+  - Vibración, temperatura y golpes son condiciones de inspección.
   giros:
-    - Flotas de reparto, transportistas, autobuses, empresas con montacargas, centros de distribución y servicios a domicilio.
-    - Revisa la ficha de tu actividad para ver qué más te pide tu operación.
+  - Reparto, transporte y montacargas tienen condiciones distintas.
+  - Proporciona los requisitos específicos de tu operación.
   relacionados:
-    - Convive con los soportes y accesorios del catálogo y con el botiquín que suele acompañar al equipo de la unidad.
-    - Te ayudamos a ordenar el equipamiento completo de la flota en una sola ruta.
+  - Integra soporte, servicio e identificación por número económico.
+  - Relaciona el extintor con la serie y número económico de la unidad.
   faq:
-    - "Contestamos lo esencial: qué extintor lleva un vehículo, qué capacidad, por qué el soporte importa y cómo se maneja una flota."
-    - Cuéntanos qué unidades tienes y te armamos el programa.
+  - Dudas sobre capacidades, montaje y seguimiento de flotas.
+  - El riesgo de batería de tracción exige procedimientos propios.
 ---
 
-El extintor vehicular suele ser un **PQS ABC**: cubre los materiales del habitáculo, el combustible y la parte eléctrica.
+El **extintor vehicular** se compra como parte del equipamiento de una unidad en movimiento. Además del agente y la clasificación, importa que permanezca sujeto y que pueda retirarse sin desarmar el interior ni desplazar la carga. Por eso conviene evaluar el montaje al mismo tiempo que la capacidad.
 
-## Capacidad por tipo de unidad
+## Capacidad según la operación
 
-| Capacidad | Unidad |
-|---|---|
-| 1 kg | Auto particular, utilitario ligero |
-| **2.5 kg** | Camioneta de reparto, van, vehículo de servicio |
-| 4.5 kg | Camión de carga, autobús |
+Esta ficha reúne **1, 2.5 y 4.5 kg de PQS ABC**. Son presentaciones para comparar, no una tabla de requisitos por tipo de vehículo. La elección debe considerar combustible, materiales transportados, características de la unidad y condiciones del servicio.
 
-**Lo que exige la autoridad no lo publicamos como número general**: cambia según el tipo de servicio, y para transporte federal es distinto que para una flota local. Lo correcto es revisar el permiso y la reglamentación que aplica a tu operación antes de comprar — un número genérico aquí daría falsa seguridad.
+Una camioneta de herramientas, un autobús y un montacargas pueden compartir espacios limitados, pero presentan riesgos y requisitos diferentes. Si la compra responde a una verificación o permiso, proporciona ese requisito para revisar el equipo correspondiente. La ficha comercial no acredita por sí sola el cumplimiento de una operación de transporte.
 
-## El soporte no es un accesorio
+## El soporte debe corresponder al equipo
 
-Un extintor suelto en la cajuela o detrás del asiento **no sirve, y en una frenada es un proyectil**.
+El [manual de portátiles de Amerex](https://amerex-fire.com/upl/downloads/manuals/english/hand-portable-extinguishers-5a40ce44.pdf) distingue instrucciones de montaje y el uso de soportes vehiculares aprobados para sus equipos. Esa indicación ilustra por qué un gancho de pared o una abrazadera improvisada no deben considerarse equivalentes.
 
-El [soporte de liberación rápida](/productos/soportes-accesorios-extintor/) hace tres cosas: lo mantiene fijo, lo protege de la **vibración constante** y permite sacarlo de un movimiento — lo único que importa en el momento.
+Solicita un [soporte compatible](/productos/soportes-accesorios-extintor/) con diámetro, peso y modelo de extintor. Confirma qué incluye la propuesta y quién realizará la fijación. El punto de instalación debe evitar interferencias con pedales, bolsas de aire, cinturones, ajustes de asiento y accesos de emergencia.
 
-En montacargas cambia el montaje: va sujeto a la estructura, debe resistir impactos y maniobra constante, y conviene ubicarlo **donde el operador lo alcance sin bajarse**.
+En montacargas o maquinaria, revisa también la estructura de montaje y las instrucciones del fabricante. No se debe perforar o modificar una estructura de protección sin verificar que esa intervención esté permitida.
 
-## Lo que distingue a un extintor vehicular
+## Condiciones de uso que afectan la revisión
 
-**La vibración compacta el polvo** en el fondo del cilindro. Un equipo de vehículo necesita revisión más atenta que uno de pared, aunque su manómetro se vea perfecto.
+Vibración, golpes, temperatura, humedad y suciedad hacen necesario revisar el conjunto en su ambiente real. Observa sujeción, cierres, sellos, legibilidad y signos de deterioro, siguiendo las instrucciones de inspección del equipo. Un manómetro dentro de su intervalo no confirma por sí solo el estado de todos los componentes.
 
-## El problema real de una flota
+El PQS ABC tampoco debe anunciarse como solución general para baterías de tracción. En una unidad eléctrica o híbrida, el riesgo de batería necesita procedimientos propios del fabricante y de respuesta a emergencias.
 
-No es comprar: es **que no venzan todos al mismo tiempo**. Un programa por unidad —inventario con número económico, fecha de servicio por extintor, revisión escalonada— es lo que evita que una verificación detenga media flota. Eso se lleva con la [gestión documental](/servicios/gestion-documental/) y el [mantenimiento](/servicios/mantenimiento/) programado.
+## Control por unidad de flota
+
+Relaciona cada extintor con número económico, serie, modelo, ubicación y fecha de servicio. Esa identificación facilita detectar faltantes, sustituciones y equipos trasladados entre vehículos. La [gestión documental](/servicios/gestion-documental/) puede integrar ese registro con las inspecciones de la operación.
+
+Programa el [mantenimiento](/servicios/mantenimiento/) considerando disponibilidad de unidades y cobertura durante el servicio. Para cotizar, envía tipos de vehículo, cantidades, capacidades actuales, fotos del montaje y ubicación de la flota. Solicita extintor, soporte, instalación y documentación como conceptos claramente identificados.

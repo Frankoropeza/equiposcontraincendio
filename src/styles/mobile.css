@@ -23,6 +23,18 @@ Nada de overflow-x:hidden en body/html (rompería el position:sticky del
 topbar). Se contiene en el origen: medios al 100%, bloques anchos con scroll
 propio y palabras/URLs largas que se parten. */
 @media (max-width: 768px) {
+  .canales > .canal,
+  .canal__body,
+  .tool .panel,
+  .tool .step,
+  .tool .fld {
+    min-width: 0;
+  }
+
+  .canal__dato {
+    overflow-wrap: anywhere;
+  }
+
   img,
   picture,
   video,
@@ -56,9 +68,8 @@ propio y palabras/URLs largas que se parten. */
 }
 
 /* ── 2) CONTAINER · GUTTERS EN % + SAFE-AREA ────────────────────────────────
-El ancho del container pasa a 100% en móvil (tokens.css baja --container-max
-a 100% ≤768) para que el ÚNICO margen sea --container-px y no se pierda ~19%
-del ancho en gutters dobles. Aquí se respeta además el notch en horizontal. */
+El container ocupa el 100% en todas las pantallas; --container-px proporciona
+el espacio interior. Aquí se respeta además el notch en horizontal. */
 @supports (padding: max(0px)) {
   @media (max-width: 768px) {
     .container,
@@ -79,6 +90,11 @@ del ancho en gutters dobles. Aquí se respeta además el notch en horizontal. */
 .section/.band usan --sp-8 directo; se compactan en pantallas chicas para un
 ritmo más mobile sin tocar el desktop. */
 @media (max-width: 480px) {
+  .card-grid {
+    gap: var(--sp-4);
+    margin-top: var(--sp-5);
+  }
+
   .section {
     padding-block: 2.5rem !important;
   }
