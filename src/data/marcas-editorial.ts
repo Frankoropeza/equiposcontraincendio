@@ -2,6 +2,9 @@
 type BrandEditorial = {
   /** M1 del estándar SEO-3M: primer módulo del <title> y cabeza del H1 de la ficha. */
   m1: string;
+  /** Meta description de la ficha: abre con m1 e incluye M2 («guías por familia»)
+   *  y M3 («datos para cotizar»), que son los dos H2 fijos de la plantilla. */
+  metaDescription: string;
   title: string;
   description: string;
   specialty: string;
@@ -14,6 +17,8 @@ type BrandEditorial = {
 export const marcasEditorial: Record<string, BrandEditorial> = {
   amerex: {
     m1: 'Amerex extintores portátiles',
+    metaDescription:
+      'Amerex extintores portátiles y sobre ruedas: guías por familia para elegir agente y capacidad, con los datos para cotizar modelo y cantidad.',
     title: 'Extintores Amerex: tipos de equipo y cotización',
     description: 'Busca extintores Amerex por agente, capacidad y modelo. Revisa qué datos necesitas para una compra nueva o una reposición y solicita cotización en CONINC.',
     specialty: 'Extintores portátiles y sobre ruedas',
@@ -27,6 +32,8 @@ export const marcasEditorial: Record<string, BrandEditorial> = {
   },
   kidde: {
     m1: 'Kidde extintores comerciales',
+    metaDescription:
+      'Kidde extintores comerciales para locales y oficinas: guías por familia de equipo y los datos para cotizar código de producto y cantidad.',
     title: 'Extintores Kidde para comercio: consulta y cotización',
     description: 'Consulta extintores Kidde de uso comercial. Prepara modelo, capacidad y accesorios para solicitar una propuesta de suministro por equipo con CONINC.',
     specialty: 'Extintores de uso comercial',
@@ -40,6 +47,8 @@ export const marcasEditorial: Record<string, BrandEditorial> = {
   },
   badger: {
     m1: 'Badger extintores',
+    metaDescription:
+      'Badger extintores y supresión para cocina: guías por familia de equipo y los datos para cotizar serie, modelo y refacciones del sistema.',
     title: 'Extintores Badger: selección y solicitud por modelo',
     description: 'Explora la selección de extintores Badger. Identifica el agente, modelo y accesorios de tu pedido y consulta condiciones de suministro con CONINC.',
     specialty: 'Extintores para distintas necesidades de protección',
@@ -53,6 +62,8 @@ export const marcasEditorial: Record<string, BrandEditorial> = {
   },
   buckeye: {
     m1: 'Buckeye extintores portátiles',
+    metaDescription:
+      'Buckeye extintores portátiles y unidades móviles: guías por familia de equipo y los datos para cotizar agente, capacidad y resguardo.',
     title: 'Extintores Buckeye portátiles y móviles | CONINC',
     description: 'Consulta equipo Buckeye portátil y sobre ruedas. Reúne la referencia, capacidad y condiciones de uso para cotizar el alcance de tu pedido con CONINC.',
     specialty: 'Extintores portátiles y unidades móviles',
@@ -66,6 +77,8 @@ export const marcasEditorial: Record<string, BrandEditorial> = {
   },
   ansul: {
     m1: 'ANSUL extintores portátiles',
+    metaDescription:
+      'ANSUL extintores portátiles y equipo para cocina: guías por familia de equipo y los datos para cotizar línea, modelo y documentación.',
     title: 'Extintores ANSUL: portátiles, móviles y cotización',
     description: 'Consulta extintores ANSUL para tu proyecto. Distingue equipos portátiles, unidades móviles y solicitudes de cocina antes de cotizar por modelo en CONINC.',
     specialty: 'Extintores portátiles, móviles y para cocina',
@@ -79,6 +92,8 @@ export const marcasEditorial: Record<string, BrandEditorial> = {
   },
   extinguimex: {
     m1: 'ExtinguiMex extintores',
+    metaDescription:
+      'ExtinguiMex extintores de fabricación mexicana: guías por familia de equipo y los datos para cotizar tipo, capacidad y cantidad por inmueble.',
     title: 'Extintores ExtinguiMex: capacidades y cotización',
     description: 'Solicita extintores ExtinguiMex por tipo, capacidad y cantidad. Organiza tu pedido y revisa la ficha del modelo y el alcance de suministro con CONINC.',
     specialty: 'Extintores de fabricación mexicana',
@@ -92,6 +107,8 @@ export const marcasEditorial: Record<string, BrandEditorial> = {
   },
   notifier: {
     m1: 'Notifier paneles y dispositivos',
+    metaDescription:
+      'Notifier paneles y dispositivos de detección: guías por familia de equipo y los datos para cotizar panel, lazo y compatibilidad del proyecto.',
     title: 'Notifier: paneles y dispositivos de alarma de incendio',
     description: 'Consulta equipo Notifier para detección y alarma. Identifica panel, protocolo y referencia antes de pedir una ampliación o un reemplazo con CONINC.',
     specialty: 'Paneles y dispositivos de detección y alarma',
@@ -105,6 +122,8 @@ export const marcasEditorial: Record<string, BrandEditorial> = {
   },
   'fire-lite': {
     m1: 'Fire-Lite paneles de alarma',
+    metaDescription:
+      'Fire-Lite paneles de alarma y componentes: guías por familia de equipo y los datos para cotizar número de zonas, dispositivos y cableado.',
     title: 'Fire-Lite: paneles de alarma y componentes | CONINC',
     description: 'Busca paneles y componentes Fire-Lite para alarma de incendio. Consulta qué información reunir para un proyecto nuevo, una reposición o una ampliación.',
     specialty: 'Paneles y componentes de alarma',
@@ -118,6 +137,8 @@ export const marcasEditorial: Record<string, BrandEditorial> = {
   },
   'silent-knight': {
     m1: 'Silent Knight sistemas de detección',
+    metaDescription:
+      'Silent Knight sistemas de detección y notificación: guías por familia de equipo y los datos para cotizar panel, direcciones y accesorios.',
     title: 'Silent Knight: detección y notificación de incendio',
     description: 'Consulta equipo Silent Knight para detección y notificación. Prepara los datos del panel y los componentes que necesitas antes de cotizar con CONINC.',
     specialty: 'Sistemas de detección y notificación',
@@ -131,6 +152,8 @@ export const marcasEditorial: Record<string, BrandEditorial> = {
   },
   'system-sensor': {
     m1: 'System Sensor detección y notificación',
+    metaDescription:
+      'System Sensor detección y notificación: guías por familia de equipo y los datos para cotizar detectores, bases y dispositivos audiovisuales.',
     title: 'System Sensor: detectores y notificación de incendio',
     description: 'Consulta detectores y dispositivos de notificación System Sensor. Revisa modelo, base, montaje y alimentación para preparar tu solicitud con CONINC.',
     specialty: 'Detección y dispositivos de notificación',
@@ -144,6 +167,8 @@ export const marcasEditorial: Record<string, BrandEditorial> = {
   },
   'gamewell-fci': {
     m1: 'Gamewell-FCI detección y alarma',
+    metaDescription:
+      'Gamewell-FCI detección y alarma con evacuación por voz: guías por familia de equipo y los datos para cotizar panel, zonas y altavoces.',
     title: 'Gamewell-FCI: sistemas de detección y alarma',
     description: 'Prepara tu solicitud de equipo Gamewell-FCI. Identifica el panel, los dispositivos y el alcance de ampliación o reposición antes de cotizar con CONINC.',
     specialty: 'Detección, alarma y evacuación por voz',
@@ -157,6 +182,8 @@ export const marcasEditorial: Record<string, BrandEditorial> = {
   },
   xtralis: {
     m1: 'Xtralis detección de humo',
+    metaDescription:
+      'Xtralis detección de humo por aspiración: guías por familia de equipo y los datos para cotizar área protegida, tubería y puntos de muestreo.',
     title: 'Xtralis VESDA: detección de humo por aspiración',
     description: 'Consulta detección Xtralis VESDA por aspiración. Reúne planos, condiciones del recinto y referencias para revisar el alcance de tu solicitud con CONINC.',
     specialty: 'Detección de humo por aspiración',
@@ -170,6 +197,8 @@ export const marcasEditorial: Record<string, BrandEditorial> = {
   },
   hochiki: {
     m1: 'Hochiki detectores y sistemas',
+    metaDescription:
+      'Hochiki detectores y sistemas de alarma: guías por familia de equipo y los datos para cotizar protocolo del panel, bases y cantidad.',
     title: 'Hochiki: detectores y paneles de alarma de incendio',
     description: 'Consulta equipo Hochiki de detección y alarma. Identifica el protocolo, panel y dispositivos para solicitar una revisión de referencias con CONINC.',
     specialty: 'Detectores y sistemas de alarma',
@@ -183,6 +212,8 @@ export const marcasEditorial: Record<string, BrandEditorial> = {
   },
   edwards: {
     m1: 'Edwards sistemas de alarma',
+    metaDescription:
+      'Edwards sistemas de alarma y referencias EST: guías por familia de equipo y los datos para cotizar panel, módulos y dispositivos por piso.',
     title: 'Edwards EST: paneles y componentes de alarma',
     description: 'Consulta sistemas Edwards y referencias EST. Reúne datos del panel y componentes para revisar una reposición o ampliación de alarma con CONINC.',
     specialty: 'Sistemas de alarma Edwards y referencias EST',
@@ -196,6 +227,8 @@ export const marcasEditorial: Record<string, BrandEditorial> = {
   },
   simplex: {
     m1: 'Simplex paneles y componentes',
+    metaDescription:
+      'Simplex paneles y componentes de alarma: guías por familia de equipo y los datos para cotizar panel instalado, refacciones y ampliaciones.',
     title: 'Simplex: paneles y componentes contra incendio',
     description: 'Solicita equipo Simplex para alarma de incendio. Identifica serie, modelo y alcance de programación al preparar una reposición o ampliación con CONINC.',
     specialty: 'Paneles y componentes de alarma de incendio',
@@ -209,6 +242,8 @@ export const marcasEditorial: Record<string, BrandEditorial> = {
   },
   potter: {
     m1: 'Potter alarma y supervisión',
+    metaDescription:
+      'Potter alarma y supervisión de sistemas contra incendio: guías por familia de equipo y los datos para cotizar presostatos, flujo y campanas.',
     title: 'Potter: alarma y supervisión contra incendio',
     description: 'Consulta equipo Potter para alarma y supervisión de sistemas. Identifica la función del dispositivo, referencia y conexión antes de cotizar en CONINC.',
     specialty: 'Alarma y supervisión de sistemas contra incendio',
@@ -222,6 +257,8 @@ export const marcasEditorial: Record<string, BrandEditorial> = {
   },
   macurco: {
     m1: 'Macurco detección de gases',
+    metaDescription:
+      'Macurco detección de gases y controladores: guías por familia de equipo y los datos para cotizar gas por detectar, área y tipo de control.',
     title: 'Macurco: detectores de gases y controladores',
     description: 'Consulta detectores Macurco por gas y aplicación. Reúne modelo, salida y datos de integración para solicitar equipo o revisar reemplazos con CONINC.',
     specialty: 'Detección de gases y controladores',
@@ -235,6 +272,8 @@ export const marcasEditorial: Record<string, BrandEditorial> = {
   },
   viking: {
     m1: 'Viking rociadores y válvulas',
+    metaDescription:
+      'Viking rociadores y válvulas de protección contra incendio: guías por familia de equipo y los datos para cotizar temperatura y factor K.',
     title: 'Viking: rociadores y válvulas contra incendio',
     description: 'Consulta rociadores y válvulas Viking. Reúne modelo, SIN y datos del proyecto para preparar una solicitud de suministro por referencia con CONINC.',
     specialty: 'Rociadores y válvulas de protección contra incendio',
@@ -248,6 +287,8 @@ export const marcasEditorial: Record<string, BrandEditorial> = {
   },
   tyco: {
     m1: 'Tyco rociadores y válvulas',
+    metaDescription:
+      'Tyco rociadores y válvulas con accesorios hidráulicos: guías por familia de equipo y los datos para cotizar diámetro, acabado y cantidad.',
     title: 'Tyco: rociadores, válvulas y equipo contra incendio',
     description: 'Consulta equipo Tyco para sistemas hidráulicos. Identifica rociadores, válvulas y accesorios por referencia antes de preparar tu cotización con CONINC.',
     specialty: 'Rociadores, válvulas y accesorios hidráulicos',
@@ -261,6 +302,8 @@ export const marcasEditorial: Record<string, BrandEditorial> = {
   },
   victaulic: {
     m1: 'Victaulic uniones de tubería',
+    metaDescription:
+      'Victaulic uniones de tubería y componentes ranurados: guías por familia de equipo y los datos para cotizar diámetro, cédula y tipo de unión.',
     title: 'Victaulic: conexiones y protección contra incendio',
     description: 'Consulta equipo Victaulic para redes contra incendio. Identifica estilo, diámetro, tubería y accesorios para preparar una cotización precisa con CONINC.',
     specialty: 'Uniones de tubería y componentes de protección',
@@ -274,6 +317,8 @@ export const marcasEditorial: Record<string, BrandEditorial> = {
   },
   msa: {
     m1: 'MSA Safety protección respiratoria',
+    metaDescription:
+      'MSA Safety protección respiratoria y equipo para bomberos: guías por familia de equipo y los datos para cotizar talla, autonomía y accesorios.',
     title: 'MSA Safety: protección y equipo para bomberos',
     description: 'Consulta equipo MSA Safety para bomberos. Organiza plataforma, configuración y referencias para solicitar protección respiratoria o accesorios en CONINC.',
     specialty: 'Protección respiratoria y equipo para bomberos',
@@ -287,6 +332,8 @@ export const marcasEditorial: Record<string, BrandEditorial> = {
   },
   cairns: {
     m1: 'Cairns cascos de bombero',
+    metaDescription:
+      'Cairns cascos de bombero de la línea MSA: guías por familia de equipo y los datos para cotizar modelo, talla y accesorios de visor y barbiquejo.',
     title: 'Cascos Cairns de MSA: modelos y accesorios',
     description: 'Consulta cascos Cairns y accesorios por modelo. Prepara datos de ajuste, configuración y referencias para solicitar una dotación o reposición en CONINC.',
     specialty: 'Cascos de bombero MSA Cairns',
@@ -300,6 +347,8 @@ export const marcasEditorial: Record<string, BrandEditorial> = {
   },
   globe: {
     m1: 'Globe indumentaria y botas',
+    metaDescription:
+      'Globe indumentaria y botas de bombero MSA: guías por familia de equipo y los datos para cotizar tallas, conjunto estructural y plazo de entrega.',
     title: 'Globe de MSA: indumentaria y botas para bomberos',
     description: 'Consulta indumentaria y botas Globe de MSA. Organiza tallas, configuración y cantidades para solicitar una propuesta de equipo para bomberos en CONINC.',
     specialty: 'Indumentaria y botas de bombero MSA Globe',
@@ -313,6 +362,8 @@ export const marcasEditorial: Record<string, BrandEditorial> = {
   },
   draeger: {
     m1: 'Dräger protección respiratoria',
+    metaDescription:
+      'Dräger protección respiratoria y detección de gases: guías por familia de equipo y los datos para cotizar autonomía, sensores y calibración.',
     title: 'Dräger: protección respiratoria y detección de gases',
     description: 'Consulta equipo Dräger para respiración y detección de gases. Identifica plataforma, aplicación y referencias para cotizar equipo o consumibles en CONINC.',
     specialty: 'Protección respiratoria y detección de gases',
@@ -326,6 +377,8 @@ export const marcasEditorial: Record<string, BrandEditorial> = {
   },
   bullard: {
     m1: 'Bullard cascos e imagen térmica',
+    metaDescription:
+      'Bullard cascos e imagen térmica para bomberos: guías por familia de equipo y los datos para cotizar modelo de casco, cámara y accesorios.',
     title: 'Bullard: cascos y equipo para bomberos | CONINC',
     description: 'Consulta equipo Bullard para bomberos. Identifica cascos, accesorios o imagen térmica y prepara una solicitud por modelo y aplicación con CONINC.',
     specialty: 'Cascos e imagen térmica para bomberos',
@@ -339,6 +392,8 @@ export const marcasEditorial: Record<string, BrandEditorial> = {
   },
   tornatech: {
     m1: 'Tornatech controladores de bombas',
+    metaDescription:
+      'Tornatech controladores de bombas contra incendio: guías por familia de equipo y los datos para cotizar motor, tensión, arranque y accesorios.',
     title: 'Tornatech: controladores para bombas contra incendio',
     description: 'Consulta controladores Tornatech para bombas eléctricas, diésel y jockey. Reúne los datos del conjunto de bombeo y prepara tu cotización con CONINC.',
     specialty: 'Controladores para bombas contra incendio',

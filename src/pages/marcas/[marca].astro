@@ -24,7 +24,7 @@ const quote = waUrl(`Hola, quiero cotizar equipo ${brand.name}. Modelo o referen
 // dos H2 fijos de esta plantilla —las guías por familia y los datos de
 // cotización—, así que la página cumple el gate sin inventar intenciones.
 const modulos = [editorial.m1, 'guías por familia', 'datos para cotizar'] as const;
-const description = `${editorial.m1}: guías por familia para elegir equipo ${brand.name}, con los datos para cotizar cantidad, entrega y ficha técnica.`;
+const description = editorial.metaDescription;
 const schemaData = { list: {
   name: `Guías de equipo ${brand.name}`, description: brand.summary, path: `/marcas/${brand.slug}/`,
   items: products.map((product) => ({ name: product.data.cardTitle ?? product.data.title, path: `/productos/${product.id}/`, description: product.data.description })),
