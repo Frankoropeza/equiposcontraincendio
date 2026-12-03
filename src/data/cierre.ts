@@ -23,14 +23,13 @@ export const cierreExtintores: FichaCierre[] = extCatalogoCierre;
 /** Productos y fichas L4 que no son extintor (detección, gabinetes, señalización, soportes). */
 export const cierreGeneral: FichaCierre[] = [
   {
-    badge: 'Cotización a la medida',
-    title: '¿No ves lo que buscas?',
-    description: 'Dinos qué equipo necesitas y para qué área. Si se consigue, te lo cotizamos.',
-    href: 'Hola, busco un equipo contra incendio que no vi en el sitio. ¿Me ayudan a cotizarlo?',
-    ctaLabel: 'Cotizar por WhatsApp',
+    badge: 'Catálogo de productos',
+    title: 'Equipos contra incendio',
+    description: 'Explora extintores, detección, hidrantes, señalización y equipo para brigadas.',
+    href: '/productos/',
+    ctaLabel: 'Equipos contra incendio',
     image: '/images/general/inventario-proveedor-equipo-contra-incendio.avif',
     imageAlt: 'Inventario de equipo contra incendio en bodega',
-    whatsapp: true,
   },
   {
     badge: 'Proyecto a la medida',
@@ -98,11 +97,10 @@ export const cierreCobertura: FichaCierre[] = [
     badge: 'Confirma tu zona',
     title: '¿Tu inmueble está en otra zona?',
     description: 'Escríbenos la dirección y te confirmamos si te atendemos y con qué alcance.',
-    href: 'Hola, quiero confirmar si dan servicio en mi zona. Mi inmueble está en:',
-    ctaLabel: 'Cotizar por WhatsApp',
+    href: '/cobertura/',
+    ctaLabel: 'Cobertura en CDMX y Estado de México',
     image: '/images/general/hero-proveedor-equipo-contra-incendio.avif',
     imageAlt: 'Técnico revisando equipo contra incendio',
-    whatsapp: true,
   },
 ];
 

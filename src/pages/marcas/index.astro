@@ -1,0 +1,54 @@
+---
+import PageLayout from '@layouts/PageLayout.astro';
+import Hero from '@components/Hero.astro';
+import BrandDirectory from '@components/BrandDirectory.astro';
+import CTABanner from '@components/CTABanner.astro';
+import FAQAccordion from '@components/FAQAccordion.astro';
+import { marcas } from '@data/marcas';
+import { marcasFaqs } from '@data/marcas-editorial';
+import { waUrl } from '@config/site';
+
+const description = 'Explora marcas de extintores, alarmas, rociadores y equipo para bomberos. Consulta sus líneas y cotiza por marca y modelo con CONINC en CDMX y Edomex.';
+const schemaData = { list: {
+  name: 'Marcas de equipo contra incendio', description, path: '/marcas/',
+  items: marcas.map((brand) => ({ name: brand.name, description: brand.summary, path: `/marcas/${brand.slug}/` })),
+}, faqs: marcasFaqs };
+---
+<PageLayout title="Marcas de equipo contra incendio | CONINC" description={description} pageType="directory" schemaData={schemaData} breadcrumbs={[{ label: 'Marcas' }]}>
+  <Hero badge="Catálogo multimarca" title="Marcas de equipo" accent="contra incendio" subtitle="Ubica el fabricante que pide tu proyecto y reúne la información para elegir el equipo con claridad."
+    descRight={['Tal vez tienes una lista de materiales, una marca indicada en los planos o una pieza que necesitas reemplazar. Busca aquí la línea de equipo y consulta qué datos conviene revisar antes de comprar.', 'Explora extintores, detección, sistemas hidráulicos y protección para bomberos. Si tu referencia todavía no aparece, compártela con nosotros: la disponibilidad y el plazo se confirman por modelo en la cotización.']}
+    ctas={[{ text: 'Explorar marcas', href: '#directorio', variant: 'outline' }, { text: 'Ver familias de productos', href: '/productos/', variant: 'primary' }]} />
+  <BrandDirectory />
+  <section class="section section--surface" aria-labelledby="brand-buying-title">
+    <div class="container buying-guide">
+      <div>
+        <h2 id="brand-buying-title">De la marca al equipo que realmente necesitas</h2>
+        <p>La marca te ayuda a ubicar una línea; el modelo permite revisar una compra concreta. Si ya existe una especificación, úsala como punto de partida. Si aún estás definiendo el equipo, empieza por la <a href="/productos/">familia de productos</a> y la necesidad del inmueble.</p>
+        <p>Al comparar propuestas, conserva la misma lista de materiales. Revisa referencias, cantidades, accesorios y documentos, además del precio. Si una oferta propone otro equipo, identifica el cambio y solicita su revisión técnica antes de aceptarlo.</p>
+      </div>
+      <div>
+        <h3>¿En qué punto está tu compra?</h3>
+        <dl>
+          <dt>Tienes una lista de materiales</dt>
+          <dd>Comparte marca, modelo y cantidad por partida. Señala las referencias obligatorias y la fecha en que necesitas recibirlas.</dd>
+          <dt>Necesitas reemplazar una pieza</dt>
+          <dd>Envía fotografías de la etiqueta y del equipo al que pertenece. En alarmas, incluye los datos del panel; en accesorios, identifica el conjunto existente.</dd>
+          <dt>Estás equipando un inmueble nuevo</dt>
+          <dd>Explica el uso del espacio y comparte la documentación del proyecto que tengas. Aclara si buscas suministro, instalación o ambos alcances.</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+  <FAQAccordion items={marcasFaqs} title="Dudas al comprar equipo por marca" />
+  <CTABanner heading="¿Buscas una marca o un modelo específico?" desc="Comparte la referencia, cantidad y ubicación de entrega. Si es un reemplazo, agrega una fotografía de la etiqueta del equipo."
+    btns={[{ label: 'Solicitar equipo por marca', href: waUrl('Hola, busco equipo contra incendio por marca. Marca: __. Modelo: __. Cantidad: __. Ubicación: __. Solicito disponibilidad, plazo y ficha técnica.'), icon: 'wa', primary: true, external: true }]} />
+</PageLayout>
+
+<style>
+  .buying-guide { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-8); }
+  .buying-guide p { margin-top: var(--sp-5); line-height: 1.75; max-width: 65ch; }
+  .buying-guide dt { font-weight: 700; margin-top: var(--sp-5); }
+  .buying-guide dd { margin: var(--sp-2) 0 0; line-height: 1.7; }
+  .buying-guide a { color: var(--c-primary, #c41e24); text-underline-offset: .2em; }
+  @media (max-width: 768px) { .buying-guide { grid-template-columns: 1fr; } }
+</style>

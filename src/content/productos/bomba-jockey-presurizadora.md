@@ -1,138 +1,150 @@
 ---
-title: "Bomba jockey presurizadora para red contra incendio"
-description: "Bomba jockey para mantener presurizada la red de hidrantes y rociadores: equipo multietapas vertical u horizontal con su presostato y tablero, para que las fugas pequeñas no hagan arrancar a la bomba principal contra incendio."
-cardTitle: "Bomba jockey"
-cardDescription: "Mantiene la presión de la red para que la bomba principal no arranque sola."
+title: 'Bomba jockey: presurización y control de la red'
+description: Consulta bombas jockey para mantener presión en la red contra incendio. Revisa selección, controlador y coordinación con el bombeo principal
+  al cotizar.
+cardTitle: Bomba jockey
+cardDescription: Mantenimiento de presión coordinado con el bombeo principal.
 category: supresion-fija
 image: /images/productos/bomba-jockey-presurizadora-cuarto-bombas.avif
-price: "Cotizar"
-brand: "CONINC"
+price: Cotizar
+brand: CONINC
 order: 18
-seoTitle: "Bomba jockey presurizadora contra incendio"
-seoDescription: "Bomba jockey para red contra incendio: multietapas vertical, presostato y tablero propio. Mantiene la presión y evita arranques de la bomba principal."
+seoTitle: 'Bomba jockey: presurización y control de la red'
+seoDescription: Consulta bombas jockey para mantener presión en la red contra incendio. Revisa selección, controlador y coordinación con el bombeo
+  principal al cotizar.
 faqs:
-  - question: "¿Qué hace una bomba jockey?"
-    answer: "Mantiene presurizada la red contra incendio. Las redes pierden presión poco a poco por fugas mínimas en válvulas y accesorios, y sin un equipo que reponga esa presión la bomba principal arrancaría cada vez. La jockey repone ese goteo con un caudal pequeño y la bomba principal queda reservada para lo que importa."
-  - question: "¿Puede sustituir a la bomba contra incendio?"
-    answer: "No, y confundirlas es un error caro. La jockey no tiene caudal para combatir un incendio: es un equipo de mantenimiento de presión. Si alguien te ofrece una red contra incendio con jockey y sin bomba principal, el sistema no va a entregar lo que el cálculo exige."
-  - question: "¿Cómo se dimensiona?"
-    answer: "Se selecciona para reponer la presión de la red con un caudal deliberadamente pequeño, de modo que no pueda enmascarar un flujo real. Si la jockey es demasiado grande, puede sostener la presión mientras una manguera está abierta y evitar que la bomba principal arranque, que es justo lo contrario de lo que se busca."
-  - question: "¿Qué es el presostato?"
-    answer: "El interruptor de presión que la arranca y la para dentro de una banda ajustada: arranca cuando la red baja de un valor y se detiene al recuperarlo. Su ajuste se coordina con el de la bomba principal, de forma que la jockey siempre actúe primero."
-  - question: "¿Necesita su propio tablero?"
-    answer: "Sí. La jockey lleva su tablero de control independiente del de la bomba principal, con su protección y su selector. Compartir tablero entre las dos es una economía que complica después cualquier prueba y cualquier diagnóstico."
-  - question: "¿Qué mantenimiento pide?"
-    answer: "Revisión del presostato y de su ajuste, estado del sello, verificación de que arranca y para en los valores correctos y registro del número de arranques, que es el indicador de que la red tiene una fuga que conviene buscar. Va en la misma bitácora del cuarto de bombas."
-  - question: "¿Por qué arranca tan seguido mi bomba jockey?"
-    answer: "Porque la red tiene una fuga. Una jockey que arranca cada pocos minutos no es una jockey mal ajustada: es el síntoma de una válvula que gotea, un accesorio flojo o un rociador con filtración. Vale la pena buscar la fuga en vez de subir la banda del presostato."
-  - question: "¿Qué necesito para cotizarla?"
-    answer: "La presión de trabajo de la red, el tipo de sistema que alimenta y los datos de la bomba principal si ya existe, para coordinar los ajustes. Si el cuarto de bombas es nuevo, se cotizan las dos juntas."
+- question: ¿La jockey reemplaza la bomba contra incendio?
+  answer: No sustituye el equipo o abastecimiento encargado de atender la demanda de diseño. Su función es mantener presión en las condiciones previstas
+    para la instalación.
+- question: ¿Si arranca seguido significa que hay una fuga?
+  answer: Es una posibilidad, pero no la única. Deben revisarse presión, configuración del control, válvulas y condiciones de la red. No conviene cambiar
+    ajustes sin identificar la causa.
+- question: ¿Puedo copiar los ajustes de otro cuarto de bombas?
+  answer: No. Los puntos de operación deben corresponder al proyecto y coordinarse con los demás equipos de esa instalación. Conserva el registro de
+    los valores autorizados.
+- question: ¿Qué datos envío para reemplazar una jockey?
+  answer: Placas de bomba y motor, modelo del controlador, datos del proyecto y registros de presión o comportamiento disponibles. Indica si necesitas
+    solo suministro o también diagnóstico y puesta en servicio.
 variantes:
-  - nombre: "Jockey multietapas vertical"
-    badge: "La típica"
-    desc: "Equipo vertical de varias etapas, la configuración más común en cuarto de bombas por su huella reducida y porque alcanza la presión de la red con un caudal pequeño."
-    specs: "Multietapas vertical · Huella reducida · Caudal pequeño a presión alta"
-    resumen: "Vertical de varias etapas: poca huella y presión alta con caudal pequeño."
-    waText: "Hola, quiero cotizar una bomba jockey multietapas vertical"
-  - nombre: "Jockey horizontal"
-    desc: "Configuración horizontal para cuartos donde la altura es la limitante o donde se prefiere el mismo criterio de montaje que la bomba principal sobre base de concreto."
-    specs: "Montaje horizontal · Sobre base · Para cuartos de poca altura"
-    resumen: "Horizontal sobre base, para cuartos donde la altura libre es la limitante."
-    waText: "Hola, quiero cotizar una bomba jockey horizontal"
-  - nombre: "Conjunto con presostato y tablero"
-    badge: "Completo"
-    desc: "Bomba con su interruptor de presión, tablero de control independiente, protección y selector, ajustada para que actúe siempre antes que la bomba principal."
-    specs: "Presostato ajustable · Tablero independiente · Coordinada con la bomba principal"
-    resumen: "Bomba, presostato y tablero propio, ajustados para actuar antes que la principal."
-    waText: "Hola, quiero cotizar una bomba jockey con su presostato y tablero"
-  - nombre: "Tanque y accesorios de presurización"
-    desc: "Accesorios de la línea de presurización: tanque de membrana cuando el sistema lo requiere, válvulas de corte y retención, manómetro y conexión a la red principal."
-    specs: "Tanque de membrana · Válvulas de corte y retención · Manómetro · Conexión a red"
-    resumen: "Tanque de membrana, válvulas de corte y retención, manómetro y conexión a la red."
-    waText: "Hola, quiero cotizar los accesorios de presurización de la red contra incendio"
-  - nombre: "Instalación y ajuste"
-    badge: "Puesta en marcha"
-    desc: "Montaje, conexión a la red, cableado al tablero y ajuste coordinado del presostato con la bomba principal, con prueba de arranque y paro y registro de los valores de ajuste."
-    specs: "Montaje y conexión · Ajuste coordinado con la principal · Prueba de arranque y paro"
-    resumen: "Montaje, conexión y ajuste coordinado con la bomba principal, con prueba y registro."
-    waText: "Hola, quiero cotizar la instalación y el ajuste de una bomba jockey"
-  - nombre: "Mantenimiento del cuarto de bombas"
-    desc: "Servicio que revisa la jockey junto con la bomba principal: ajuste y estado del presostato, sellos, arranques registrados, válvulas y manómetros, con bitácora del cuarto completo."
-    specs: "Jockey y bomba principal · Presostato, sellos y válvulas · Registro de arranques · Bitácora"
-    resumen: "Revisa jockey y bomba principal juntas, con bitácora del cuarto de bombas completo."
-    waText: "Hola, quiero cotizar el mantenimiento del cuarto de bombas contra incendio"
+- nombre: Jockey multietapas vertical
+  badge: La típica
+  desc: Configuración vertical para mantenimiento de presión. Revisa curva, montaje y coordinación con el sistema antes de seleccionar potencia o modelo.
+  specs: Multietapas vertical · Huella reducida · Caudal pequeño a presión alta
+  resumen: Configuración vertical para mantenimiento de presión.
+  waText: Hola, quiero cotizar una bomba jockey multietapas vertical
+- nombre: Jockey horizontal
+  desc: Opción horizontal para condiciones de montaje específicas. La geometría disponible no sustituye la selección hidráulica de la jockey.
+  specs: Montaje horizontal · Sobre base · Para cuartos de poca altura
+  resumen: Opción horizontal para condiciones de montaje específicas.
+  waText: Hola, quiero cotizar una bomba jockey horizontal
+- nombre: Conjunto con presostato y tablero
+  badge: Completo
+  desc: Control y medición correspondientes a la bomba elegida. Los puntos de operación deben revisarse con el proyecto y quedar documentados.
+  specs: Presostato ajustable · Tablero independiente · Coordinada con la bomba principal
+  resumen: Control y medición correspondientes a la bomba elegida.
+  waText: Hola, quiero cotizar una bomba jockey con su presostato y tablero
+- nombre: Tanque y accesorios de presurización
+  desc: Accesorios de presurización cuando estén previstos por el diseño. Solicita identificar cuáles integran el alcance y su compatibilidad con la
+    red.
+  specs: Tanque de membrana · Válvulas de corte y retención · Manómetro · Conexión a red
+  resumen: Accesorios de presurización cuando estén previstos por el diseño.
+  waText: Hola, quiero cotizar los accesorios de presurización de la red contra incendio
+- nombre: Instalación y ajuste
+  badge: Puesta en marcha
+  desc: Montaje y verificación de operación coordinada. Los ajustes requieren revisión técnica; no se copian de otra instalación por similitud.
+  specs: Montaje y conexión · Ajuste coordinado con la principal · Prueba de arranque y paro
+  resumen: Montaje y verificación de operación coordinada.
+  waText: Hola, quiero cotizar la instalación y el ajuste de una bomba jockey
+- nombre: Mantenimiento del cuarto de bombas
+  desc: Revisión del cuarto de bombas para identificar condiciones de operación. Arranques frecuentes requieren diagnóstico de red, control y componentes.
+  specs: Jockey y bomba principal · Presostato, sellos y válvulas · Registro de arranques · Bitácora
+  resumen: Revisión del cuarto de bombas para identificar condiciones de operación.
+  waText: Hola, quiero cotizar el mantenimiento del cuarto de bombas contra incendio
 relatedProducts:
-  - bomba-contra-incendio-nfpa-20
-  - rociadores-contra-incendio
+- bomba-contra-incendio-nfpa-20
+- rociadores-contra-incendio
 relatedServices:
-  - instalacion
-  - mantenimiento
-  - inspeccion
+- instalacion
+- mantenimiento
+- inspeccion
 ficha:
-  heroBadge: Multietapas · Presostato propio · Coordinada con la principal
+  heroBadge: Selección de sistema fijo
   heroTitle: Bomba jockey
   heroAccent: presurizadora
   descRight:
-    - El equipo pequeño que mantiene la presión de la red contra incendio para que las fugas mínimas no hagan arrancar a la bomba principal.
-    - Se selecciona con un caudal deliberadamente pequeño y se ajusta para actuar siempre primero.
-  norma: NFPA 20 y 25 como referencia · NOM-002-STPS-2010
+  - La jockey atiende la función de mantenimiento de presión. Su capacidad y ajustes deben coordinarse con el diseño de la red y el bombeo principal.
+  - 'Si el equipo arranca con demasiada frecuencia, registra las condiciones antes de pedir un reemplazo: pueden intervenir fugas, control o componentes
+    de la instalación.'
+  norma: Especificación del proyecto y documentación del fabricante
   claves:
-    - label: Función
-      value: Mantener presurizada la red
-    - label: Caudal
-      value: Pequeño, a propósito
-    - label: Control
-      value: Presostato y tablero propios
-    - label: Señal útil
-      value: Si arranca seguido, hay fuga
-  showcaseTitle: Datos clave
-  showcaseAccent: de la bomba jockey
-  showcaseDesc: Configuraciones, presostato, accesorios de presurización y ajuste.
+  - label: Función
+    value: Mantenimiento de presión
+  - label: Selección
+    value: Coordinada con la red
+  - label: Control
+    value: Puntos de operación documentados
+  - label: Revisión
+    value: Arranques, presión y condiciones del conjunto
+  showcaseTitle: Criterios de selección
+  showcaseAccent: Bomba jockey
+  showcaseDesc: Mantenimiento de presión coordinado con el bombeo principal.
   faqAccent: sobre la bomba jockey
   guia:
-    title: Por qué existe la
-    titleAccent: bomba jockey
-    desc: Qué hace, por qué su caudal es pequeño y qué significa que arranque seguido.
+    title: Selección y ajustes se revisan juntos
+    titleAccent: ''
+    desc: 'Si el equipo arranca con demasiada frecuencia, registra las condiciones antes de pedir un reemplazo: pueden intervenir fugas, control o
+      componentes de la instalación.'
 fichaHeads:
   vitrina:
-    - "La jockey es el equipo más incomprendido del cuarto de bombas: no apaga nada, y sin ella la bomba principal arrancaría por cada gotera de la red."
-    - Su valor está en el ajuste, no en el tamaño; una jockey grande de más puede esconder un flujo real.
+  - La jockey tiene una tarea distinta de la bomba principal.
+  - Su selección debe respetar esa coordinación.
   presentaciones:
-    - Las presentaciones cubren las dos configuraciones de montaje, el conjunto con presostato y tablero y los accesorios de la línea de presurización.
-    - "El ajuste coordinado con la bomba principal va aparte porque es el trabajo que hace que las dos convivan."
+  - Montaje y controlador cambian el alcance del suministro.
+  - Identifica la configuración existente.
   comparativa:
-    - La tabla ordena las configuraciones y deja claro qué hace la jockey y qué no, que es donde se originan los errores de compra.
-    - "Las presiones y caudales concretos salen del cálculo del sistema, no de una tabla de catálogo."
+  - Los ajustes no se eligen de una tabla genérica.
+  - Deben corresponder a la instalación.
   guia:
-    - "Lo que conviene entender: por qué su caudal es pequeño a propósito, cómo se coordina con la principal y qué te está diciendo si arranca cada pocos minutos."
-    - "Si tu jockey arranca seguido, cuéntanoslo: casi siempre es una fuga localizable."
+  - La frecuencia de arranque aporta información de diagnóstico.
+  - No identifica por sí sola una causa.
   giros:
-    - Edificios, hoteles, hospitales, plazas comerciales y naves con red de hidrantes o rociadores presurizada.
-    - Revisa la ficha de tu actividad para ver qué sistema pide tu inmueble.
+  - La red y el cuarto de bombas condicionan la reposición.
+  - El tamaño del inmueble no define esta bomba.
   relacionados:
-    - Trabaja con la bomba contra incendio, con la red de rociadores y con las válvulas de control del montante.
-    - Te ayudamos a ordenar el cuarto de bombas completo en una sola ruta.
+  - Presostato, válvulas y medición forman parte de la revisión.
+  - La reserva sigue siendo el abastecimiento de la red.
   faq:
-    - "Contestamos lo esencial: qué hace, por qué no sustituye a la principal, cómo se dimensiona y por qué arranca tan seguido."
-    - Cuéntanos cómo está tu cuarto de bombas y lo revisamos contigo.
+  - Aclaramos qué mantiene la jockey y qué no sustituye.
+  - Antes de cambiarla conviene revisar el conjunto.
 ---
 
-La bomba jockey **mantiene presurizada la red contra incendio**. Toda red pierde presión poco a poco por fugas mínimas en válvulas y accesorios; sin un equipo que reponga ese goteo, la [bomba contra incendio](/productos/bomba-contra-incendio-nfpa-20/) arrancaría una y otra vez sin que haya incendio.
+La **bomba jockey** participa en el mantenimiento de presión de la red contra incendio. Su función debe coordinarse con el abastecimiento y el bombeo principal, por lo que no se elige simplemente como una bomba pequeña disponible en almacén.
 
-## Lo que la jockey no es
+## Selección y ajustes se revisan juntos
 
-| | Bomba jockey | Bomba contra incendio |
-|---|---|---|
-| Para qué | Reponer presión perdida por fugas | Entregar el caudal del cálculo hidráulico |
-| Caudal | Pequeño, **a propósito** | El que exige el sistema |
-| Si falta la otra | El sistema sigue, con arranques de más | El sistema **no entrega** lo calculado |
+El proyecto debe definir las condiciones que la jockey atenderá y su relación con los demás equipos. La configuración del controlador forma parte de esa revisión. La [línea de controladores jockey de Tornatech](https://www.tornatech.com/product/jpx-series-jockey-pump-controllers/) identifica esta función de mantenimiento de presión; los parámetros concretos corresponden al sistema instalado.
 
-Si alguien te ofrece una red con jockey y sin bomba principal, el sistema no va a cumplir el cálculo.
+Para una reposición, reúne placas, curva o ficha disponible y datos del controlador. Si cambia la referencia, solicita revisar también los puntos de operación y el alcance de puesta en servicio.
 
-## Por qué su caudal es pequeño a propósito
+## Arranques frecuentes: describe el comportamiento
 
-Una jockey demasiado grande puede **sostener la presión mientras una manguera está abierta**, y entonces la bomba principal nunca arranca. Es exactamente lo contrario de lo que se busca. Por eso se selecciona para reponer el goteo y nada más, y su presostato se ajusta para que actúe siempre antes que la principal.
+Una frecuencia elevada puede requerir diagnóstico de la red, control o componentes asociados. Anota cuándo ocurre, qué presión se registra y si hubo trabajos recientes. Esa información ayuda a revisar la causa sin concluir automáticamente que la bomba está dañada o que existe una fuga específica.
 
-## Lo que te está diciendo cuando arranca seguido
+No conviene modificar ajustes para ocultar el síntoma. La intervención debe estar a cargo de personal competente y quedar registrada conforme a los procedimientos del sistema.
 
-Una jockey que arranca cada pocos minutos **no está mal ajustada: la red tiene una fuga**. Una válvula que gotea, un accesorio flojo, un rociador con filtración. Subir la banda del presostato tapa el síntoma y deja la fuga. El número de arranques registrado es el mejor indicador de salud de la red, y por eso entra en la bitácora del cuarto de bombas junto con la [inspección](/servicios/inspeccion/) del sistema.
+## Distingue las partidas de la compra
+
+| Partida | Qué revisar |
+|---|---|
+| Bomba y motor | Modelo, datos de placa y configuración |
+| Control | Referencia y condiciones de operación previstas |
+| Accesorios | Conexiones y elementos incluidos en el alcance |
+| Servicio | Diagnóstico, montaje y verificación posterior |
+
+Una oferta de equipo nuevo y una de mantenimiento no resuelven necesariamente la misma necesidad. Si buscas corregir un comportamiento anormal, explica el problema antes de limitar la solicitud a una pieza.
+
+## Revisa su relación con el cuarto de bombas
+
+La [bomba principal](/productos/bomba-contra-incendio-nfpa-20/), la [reserva](/productos/reserva-de-agua-contra-incendio/) y las válvulas pertenecen al mismo sistema, aunque cumplan tareas distintas. Conserva los registros de operación y la documentación de cada referencia.
+
+Para cotizar con CONINC, envía los datos disponibles y aclara si deseas suministro, diagnóstico o sustitución con puesta en servicio. El alcance debe precisar qué se revisará después de intervenir el equipo.

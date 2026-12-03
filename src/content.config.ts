@@ -90,6 +90,13 @@ export const PRODUCT_CATEGORIES = [
   // queda con `botiquin-primeros-auxilios`, que estaba en `senalizacion`.
   'supresion-fija',
   'rescate-primeros-auxilios',
+  // Añadida en la expansión de catálogo 2026-12-03 (investigación de demanda:
+  // outputs/demanda-2026-12-03/). `proteccion-pasiva` recoge el equipo que
+  // compartimenta el inmueble en vez de descargar un agente: puerta y cortina
+  // cortafuego y pintura intumescente. El hueco se detectó en la SERP MX: un
+  // vendedor de puertas (agrpuertas) rankea dentro del cluster de «extintores»
+  // porque el catálogo no nombraba esta familia.
+  'proteccion-pasiva',
   'general',
 ] as const;
 

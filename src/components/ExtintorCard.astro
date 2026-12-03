@@ -2,7 +2,6 @@
 // ExtintorCard.astro — ficha técnica compacta para una presentación concreta.
 // Contrato: recibe un item normalizado desde la L3, con agente obligatorio y
 // los campos opcionales de capacidad, formato, clases, uso y validación.
-import { waUrl } from '@config/site';
 import { srcsetFor } from '@lib/img';
 import Card from './Card.astro';
 import {
@@ -116,19 +115,11 @@ const { item, index = 0, showFicha = true } = Astro.props as Props;
       </div>
     ) : null}
 
-    <div class="ecard__actions">
-      <a
-        class="btn btn--primary"
-        href={waUrl(item.waText)}
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Cotizar
+    {showFicha && <div class="ecard__actions">
+      <a class="btn btn--primary ecard__product-link" href={item.fichaHref}>
+        {item.nombre} <span aria-hidden="true">→</span>
       </a>
-      {showFicha && <a class="ecard__secondary" href={item.fichaHref}>
-        Ficha técnica <span aria-hidden="true">→</span>
-      </a>}
-    </div>
+    </div>}
   </div>
 </Card>
 
@@ -349,6 +340,8 @@ const { item, index = 0, showFicha = true } = Astro.props as Props;
   .ecard__actions .btn {
     flex: 1;
     text-align: center;
+    white-space: normal;
+    overflow-wrap: anywhere;
   }
 
   @media (max-width: 480px) {

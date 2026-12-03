@@ -1,73 +1,87 @@
 ---
 title: "Extintor de polvo químico BC para gas y líquidos"
-description: "Extintor de polvo químico seco BC a base de bicarbonato: para fuegos de líquidos inflamables y gas, con mayor eficacia sobre llama que el PQS ABC, en capacidades portátiles y móviles para industria y estaciones de gas."
+description: Extintores de polvo químico BC para evaluar riesgos de líquidos inflamables y equipo energizado. Presentaciones de 4.5, 9, 12 y 50 kg, sin cobertura
+  clase A.
 cardTitle: "Extintor de polvo BC"
-cardDescription: "Más eficaz sobre llama de líquidos y gas que el ABC. No cubre clase A."
+cardDescription: Polvo BC para riesgos específicos; distingue la formulación del polvo ABC.
 category: extintores
 image: /images/productos/extintor-polvo-quimico-bc.avif
 price: "Cotizar"
 order: 48
-seoTitle: "Extintor de polvo químico BC bicarbonato"
-seoDescription: "Extintor de polvo químico BC para líquidos inflamables y gas, portátil y móvil. Venta y recarga en CDMX y Edomex."
+seoTitle: 'Extintor de polvo químico BC: portátil y móvil | CDMX'
+seoDescription: Compara polvo BC de 4.5, 9, 12 y 50 kg para riesgos B y C. Revisa formulación y clasificación; solicita cotización en CDMX y Edomex.
 faqs:
-  - question: "¿Qué diferencia hay entre polvo BC y PQS ABC?"
-    answer: "El agente. El ABC es fosfato monoamónico y cubre también fuegos clase A porque funde y sella el material sólido; el BC es a base de bicarbonato y no cubre clase A, pero es más eficaz sobre la llama de líquidos y gas. Confundirlos en una compra es poner el agente equivocado frente al riesgo."
-  - question: "¿Por qué usar BC si el ABC cubre más clases?"
-    answer: "Porque donde el riesgo es exclusivamente de líquidos inflamables o gas, el BC apaga la llama más rápido. En una estación de gas, un área de trasiego o una zona de quemadores, esa diferencia de eficacia es la razón de elegirlo. Donde hay material sólido que pueda arder, el ABC sigue siendo la opción correcta."
-  - question: "¿Es corrosivo para los equipos?"
-    answer: "Cualquier polvo químico ensucia y obliga a limpiar; el residuo debe retirarse pronto porque con humedad puede atacar superficies metálicas y contactos. Si el riesgo incluye equipo electrónico o tableros, lo correcto no es polvo sino CO2 o agente limpio."
-  - question: "¿Sirve para la cocina?"
-    answer: "No es lo adecuado. El aceite de cocina a temperatura es clase K y pide acetato de potasio, que sapónifica la grasa. Históricamente se usó polvo en cocinas y por eso existe la norma UL 300: los sistemas de polvo dejaban que el aceite se volviera a encender."
-  - question: "¿Qué mantenimiento pide?"
-    answer: "Mantenimiento conforme a la NOM-154-SCFI-2005, de forma anual como práctica habitual, con revisión de que el polvo no se haya compactado, y la revisión mensual del personal que pide la NOM-002-STPS-2010."
-  - question: "¿Cada cuándo la prueba hidrostática?"
-    answer: "Cada 5 años conforme a la NOM-154-SCFI-2005, o antes si el cilindro se golpea o pierde su contraseña. El dato de 12 años es de la NFPA 10 estadounidense, no es norma mexicana."
-  - question: "¿Qué necesito para cotizar?"
-    answer: "Qué se maneja en el área: gas, líquidos inflamables o también material sólido. Esa respuesta decide si te toca BC o ABC, y a partir de ahí se define capacidad y número de equipos."
+- question: ¿BC y ABC contienen el mismo polvo?
+  answer: No deben tratarse como equivalentes. El ABC suele utilizar fosfato monoamónico, mientras que existen formulaciones BC de bicarbonato. Identifica la composición
+    y el agente autorizado del modelo.
+- question: ¿El polvo BC siempre apaga más rápido que el ABC?
+  answer: No puede afirmarse para todos los productos. Compara clasificación y desempeño documentados del equipo; la velocidad de extinción no se deduce de las siglas
+    ni del peso.
+- question: ¿Por qué BC no cubre cartón y madera?
+  answer: Un equipo clasificado solo B:C no acredita desempeño para sólidos clase A. Si esos materiales están presentes, revisa una protección que incluya esa clase.
+- question: ¿La letra C significa que no deja residuos?
+  answer: No. La clasificación eléctrica no elimina el depósito de polvo. En electrónica sensible deben evaluarse también las consecuencias de limpieza y otras alternativas
+    compatibles.
+- question: ¿Se puede cambiar de ABC a BC durante la recarga?
+  answer: No sin autorización expresa del fabricante para esa configuración. No deben mezclarse agentes; etiqueta, componentes y procedimiento deben corresponder
+    al producto autorizado.
 variantes:
-  - nombre: "Extintor de polvo BC de 4.5 kg"
-    badge: "Portátil"
-    desc: "Presentación compacta para puntos de riesgo de gas o líquido inflamable: tomas de gas, bombas de trasvase y equipos de combustión pequeños."
-    specs: "Polvo BC · 4.5 kg · Fuegos B y C · Portátil · No cubre clase A"
-    resumen: "Compacto para toma de gas, bomba de trasvase y equipo de combustión."
-    waText: "Hola, quiero cotizar extintores de polvo BC de 4.5 kg"
-    agente: "polvo-bc"
-    capacidad: "4.5 kg"
-    formato: "portatil"
-    clases: [B, C]
-    usos: [industria, comercio]
-  - nombre: "Extintor de polvo BC de 9 kg"
-    badge: "El más usado"
-    desc: "La capacidad habitual en estaciones de gas y áreas de trasiego, con más agente para cubrir un derrame o una fuga encendida de mayor tamaño."
-    specs: "Polvo BC · 9 kg · Fuegos B y C · Portátil · Mayor cobertura"
-    resumen: "La habitual en estación de gas y área de trasiego."
-    waText: "Hola, quiero cotizar extintores de polvo BC de 9 kg"
-    agente: "polvo-bc"
-    capacidad: "9 kg"
-    formato: "portatil"
-    clases: [B, C]
-    usos: [industria]
-  - nombre: "Extintor de polvo BC de 12 kg"
-    desc: "Para riesgos de proceso donde el conato previsible es mayor y conviene más tiempo de descarga sin pasar todavía a un equipo sobre ruedas."
-    specs: "Polvo BC · 12 kg · Fuegos B y C · Portátil · Mayor tiempo de descarga"
-    resumen: "Más tiempo de descarga sin pasar aún al formato sobre ruedas."
-    waText: "Hola, quiero cotizar extintores de polvo BC de 12 kg"
-    agente: "polvo-bc"
-    capacidad: "12 kg"
-    formato: "portatil"
-    clases: [B, C]
-    usos: [industria]
-  - nombre: "Extintor móvil de polvo BC de 50 kg"
-    badge: "Sobre ruedas"
-    desc: "Equipo sobre carretilla para zonas de tanques de gas, patios de trasiego y riesgos concentrados de líquidos inflamables."
-    specs: "Polvo BC · 50 kg · Sobre ruedas · Manguera larga · Fuegos B y C"
-    resumen: "Sobre carretilla para zona de tanques de gas y patio de trasiego."
-    waText: "Hola, quiero cotizar un extintor móvil de polvo BC de 50 kg"
-    agente: "polvo-bc"
-    capacidad: "50 kg"
-    formato: "movil"
-    clases: [B, C]
-    usos: [industria]
+- nombre: Extintor de polvo BC de 4.5 kg
+  badge: Portátil
+  desc: Portátil de 4.5 kg para comparar peso cargado y clasificación en un punto de riesgo B:C. No acredita protección para sólidos clase A.
+  specs: Polvo BC · 4.5 kg de agente · Portátil · Clasificación según modelo
+  resumen: BC de 4.5 kg para selección puntual; sin acreditación de clase A.
+  waText: Hola, quiero cotizar extintores de polvo BC de 4.5 kg
+  agente: polvo-bc
+  capacidad: 4.5 kg
+  formato: portatil
+  clases:
+  - B
+  - C
+  usos:
+  - industria
+  - comercio
+- nombre: Extintor de polvo BC de 9 kg
+  badge: Portátil
+  desc: 'Carga de 9 kg: solicita composición, clasificación y accesorios. La cantidad de polvo no determina por sí sola el tamaño de derrame atendible.'
+  specs: Polvo BC · 9 kg de agente · Portátil · Clasificación según modelo
+  resumen: 'Portátil de 9 kg: comparar composición y clasificación documentada.'
+  waText: Hola, quiero cotizar extintores de polvo BC de 9 kg
+  agente: polvo-bc
+  capacidad: 9 kg
+  formato: portatil
+  clases:
+  - B
+  - C
+  usos:
+  - industria
+- nombre: Extintor de polvo BC de 12 kg
+  desc: Presentación de 12 kg para evaluar manejo y datos de descarga del modelo. No se presume mayor alcance a partir de la carga.
+  specs: Polvo BC · 12 kg de agente · Portátil · Clasificación según modelo
+  resumen: BC de 12 kg con revisión de manejo y características de descarga.
+  waText: Hola, quiero cotizar extintores de polvo BC de 12 kg
+  agente: polvo-bc
+  capacidad: 12 kg
+  formato: portatil
+  clases:
+  - B
+  - C
+  usos:
+  - industria
+- nombre: Extintor móvil de polvo BC de 50 kg
+  badge: Sobre ruedas
+  desc: Unidad móvil de 50 kg. Confirma formulación BC, manguera, presurización y ruedas, junto con la ruta de desplazamiento.
+  specs: Polvo BC · 50 kg de agente · Sobre ruedas · Clasificación según modelo
+  resumen: 'BC móvil de 50 kg: confirmar agente, presurización y trayecto de uso.'
+  waText: Hola, quiero cotizar un extintor móvil de polvo BC de 50 kg
+  agente: polvo-bc
+  capacidad: 50 kg
+  formato: movil
+  clases:
+  - B
+  - C
+  usos:
+  - industria
 relatedProducts:
   - extintor-pqs
   - extintor-espuma-afff
@@ -81,74 +95,76 @@ ficha:
   heroTitle: Extintor de polvo
   heroAccent: químico BC
   descRight:
-    - Agente a base de bicarbonato, más eficaz sobre la llama de líquidos inflamables y gas que el polvo ABC multipropósito.
-    - A cambio no cubre fuegos clase A. Donde haya material sólido que pueda arder, el que entra es el ABC.
-  norma: NOM-154-SCFI-2005 · NOM-002-STPS-2010
+  - El polvo químico BC se selecciona para riesgos específicos y no aporta cobertura clase A. Debe distinguirse del PQS ABC durante compra y servicio.
+  - Compara la composición y clasificación del equipo, además de los kilogramos. La sigla BC no demuestra que cualquier formulación supere a otra en desempeño.
+  norma: Selección y servicio según equipo y riesgo
   claves:
-    - label: Clases
-      value: B y C, no cubre A
-    - label: Base
-      value: Bicarbonato
-    - label: Ventaja
-      value: Más eficaz sobre llama
-    - label: Dónde
-      value: Gas y líquidos inflamables
+  - label: Clases
+    value: B:C según equipo; no clase A
+  - label: Composición
+    value: Confirmar formulación
+  - label: Portátiles
+    value: 4.5, 9 y 12 kg
+  - label: Móvil
+    value: 50 kg
   showcaseTitle: Datos clave
   showcaseAccent: del polvo BC
-  showcaseDesc: Capacidades portátiles y móvil de polvo BC.
+  showcaseDesc: El desempeño debe demostrarse con datos del modelo.
   faqAccent: sobre extintores de polvo BC
   guia:
     title: BC o ABC
     titleAccent: cuál te toca
-    desc: Qué cubre cada agente, dónde gana el BC y dónde no debe ir polvo.
+    desc: La selección empieza por los combustibles del proceso. Incluye embalajes y otros sólidos presentes en la zona.
 fichaHeads:
   vitrina:
-    - "BC y ABC se parecen en la etiqueta y no son lo mismo: uno cubre material sólido y el otro no, y eso cambia qué pasa el día del conato."
-    - Se elige por lo que se maneja en el área, no por el precio de lista ni por lo que ya estaba instalado.
+  - BC identifica clases de fuego, no una formulación universal.
+  - Identifica bicarbonato u otra composición en la documentación.
   presentaciones:
-    - Las presentaciones van por capacidad y por formato, desde el punto de riesgo de gas hasta el patio de trasiego.
-    - "El mantenimiento va aparte porque el polvo se compacta en el fondo, y ese es su modo de falla propio."
+  - Portátiles de 4.5, 9 y 12 kg y móvil de 50 kg para comparar.
+  - El móvil agrega requisitos de maniobra y presurización.
   comparativa:
-    - La tabla compara el BC con el ABC y con la espuma en lo que decide la compra para un riesgo de líquidos.
-    - Las capacidades y el número de equipos salen del cálculo del área, no de una regla general.
+  - El desempeño debe demostrarse con datos del modelo.
+  - No asumas superioridad frente al ABC por las siglas del agente.
   guia:
-    - "Lo que conviene entender: qué cubre cada polvo, por qué el BC gana sobre llama y por qué no va donde hay electrónica."
-    - "Cuéntanos qué se maneja en tu área: gas, líquidos o también sólidos."
+  - La selección empieza por los combustibles del proceso.
+  - Incluye embalajes y otros sólidos presentes en la zona.
   giros:
-    - Estaciones de gas, plantas con líquidos inflamables, áreas de trasiego, talleres y procesos con quemadores.
-    - Revisa la ficha de tu actividad para ver qué extintores te pide tu inmueble.
+  - Trasiego y operación de combustibles requieren revisar controles adicionales.
+  - La protección portátil no reemplaza el control de la fuente de combustible.
   relacionados:
-    - Convive con el PQS ABC del resto del inmueble, con la espuma de los derrames y con la detección de gas del área.
-    - Te ayudamos a definir el parque completo de extintores en una sola ruta.
+  - Los sólidos, la electrónica sensible y la cocina necesitan evaluación propia.
+  - La clasificación eléctrica no elimina los residuos de la descarga.
   faq:
-    - "Contestamos lo esencial: en qué se diferencia del ABC, por qué usarlo, si es corrosivo y si sirve para cocina."
-    - Cuéntanos qué riesgo tienes y te decimos qué agente entra.
+  - Dudas sobre BC, ABC, residuos y sustitución de agente.
+  - Conserva separados los agentes durante el servicio.
 ---
 
-**BC y ABC se parecen en la etiqueta y no son lo mismo.** Confundirlos es poner el agente equivocado frente al riesgo.
+El **extintor de polvo químico BC** responde a una selección de riesgo específica. Se distingue del ABC porque no acredita protección para sólidos combustibles clase A. Antes de pedirlo para una planta, un área de trasiego o un proceso con combustibles, conviene identificar qué materiales pueden participar en un incendio y qué equipo está previsto en el plan de respuesta.
 
-| | **Polvo BC** | **PQS ABC** |
-|---|---|---|
-| Agente | Bicarbonato | Fosfato monoamónico |
-| Clase A (sólidos) | **No cubre** | Sí: funde y sella el material |
-| Llama de líquidos y gas | **Más eficaz** | Eficaz |
-| Dónde encaja | Riesgo exclusivo de líquidos o gas | Uso general |
+## BC y ABC: una diferencia de formulación
 
-## Por qué elegir el que cubre menos clases
+La denominación BC describe clases de fuego, pero no identifica por sí sola todos los ingredientes. Existen polvos con base de bicarbonato de sodio y otras formulaciones para riesgos B y C. La [hoja de seguridad de Amerex Regular Dry Chemical](https://safetyemporium.com/content/sds/sds_Amerex_RegularBC.pdf), emitida por el fabricante, identifica un agente de bicarbonato de sodio y su uso para esas clases.
 
-Porque donde el riesgo es **exclusivamente** de líquidos inflamables o gas —una estación de gas, un área de trasiego, una zona de quemadores— el BC apaga la llama más rápido.
+El [PQS ABC](/productos/extintor-pqs/) pertenece a otra familia de formulación. No deben mezclarse ni sustituirse durante una recarga sin autorización del fabricante. Una etiqueta legible ayuda a conservar esa distinción en instalaciones con varios tipos de extintor.
 
-Donde haya material sólido que pueda arder, el que entra es el [PQS ABC](/productos/extintor-pqs/).
+## Elegir por desempeño, sin comparaciones absolutas
 
-## Dónde no debe ir polvo, de ningún tipo
+No todo polvo BC puede describirse como más rápido o eficaz que cualquier ABC. Para comparar propuestas, solicita fabricante, composición, clasificación del equipo y datos de descarga. Revisa que la documentación corresponda a la capacidad y configuración ofrecidas.
 
-| Riesgo | Qué entra |
-|---|---|
-| Electrónica, tableros, site | [CO2](/productos/extintor-co2/) o [agente limpio](/productos/extintor-agente-limpio/) |
-| Aceite de cocina a temperatura | [Clase K](/productos/extintor-clase-k/) |
+Si también existen madera, embalajes o mobiliario, la protección del área necesita contemplar clase A. El control de un proceso con gas o líquidos inflamables incluye además medidas sobre la fuente de combustible y la respuesta de emergencia. El extintor no sustituye esos controles ni convierte una fuga en una intervención segura.
 
-Sobre la cocina vale la pena el dato histórico: **se usó polvo durante décadas, y por eso existe la norma UL 300**. Los sistemas de polvo dejaban que el aceite se volviera a encender.
+## Portátiles y unidad sobre ruedas
 
-## Su modo de falla propio
+Esta página reúne presentaciones de **4.5, 9 y 12 kg** y una unidad móvil de **50 kg**. La carga no establece el tamaño de derrame que puede atenderse ni determina por sí misma la duración de descarga.
 
-**El polvo se compacta en el fondo del cilindro.** Un extintor que lleva años sin moverse puede tener el manómetro en verde y el agente apelmazado. Por eso el [mantenimiento](/servicios/mantenimiento/) conforme a la NOM-154-SCFI-2005 incluye esa revisión.
+En los portátiles, compara peso cargado, soporte y acceso. Para la unidad móvil, solicita dimensiones, manguera, sistema de presurización y ruedas, y revisa el recorrido real. La facilidad de traslado debe confirmarse en las condiciones del inmueble.
+
+## Residuo y riesgos especiales
+
+El polvo permanece después de la descarga. En tableros y equipos electrónicos, esa consecuencia debe formar parte de la evaluación aunque el modelo declare clase C. Compara [CO2](/productos/extintor-co2/) o [agente limpio](/productos/extintor-agente-limpio/) cuando la contaminación sea relevante.
+
+Los aceites de cocción requieren revisar [clase K](/productos/extintor-clase-k/). Para líquidos, la [espuma AFFF](/productos/extintor-espuma-afff/) tiene criterios de compatibilidad diferentes y tampoco es una sustitución automática.
+
+## Servicio y solicitud de precio
+
+Envía agente actual, capacidad, cantidad, ubicación y descripción del proceso. Para [mantenimiento](/servicios/mantenimiento/), agrega fotografías de etiqueta y cilindro e informa cualquier descarga o deterioro. Solicita que la propuesta identifique equipo, clasificación, accesorios y servicio incluido, sin convertir una marca de presión normal en evidencia suficiente del estado del agente.

@@ -1,0 +1,29 @@
+---
+import { getCollection } from 'astro:content';
+import RelatedLinks from './RelatedLinks.astro';
+
+// Devuelve al lector a las guías que relacionan editorialmente este equipo o servicio.
+const path = Astro.url.pathname.replace(/\/$/, '');
+const match = path.match(/^\/(productos|servicios)\/(.+)$/);
+const articles = match ? await getCollection('articulos', ({ data }) => !data.draft) : [];
+const links = articles
+  .filter(({ data }) => {
+    const references = match?.[1] === 'productos' ? data.relatedProducts : data.relatedServices;
+    return references?.some((reference) => reference.id === match?.[2]);
+  })
+  .sort((a, b) => a.id.localeCompare(b.id, 'es'))
+  .slice(0, 4)
+  .map(({ id, data }) => ({
+    label: data.cardTitle ?? data.title,
+    href: `/blog/${id}/`,
+    desc: data.cardDescription ?? data.description,
+  }));
+---
+
+{links.length > 0 && <RelatedLinks
+  eyebrow="Guías relacionadas"
+  title="Selección y mantenimiento de equipo contra incendio"
+  desc="Consulta las guías relacionadas con este equipo o servicio."
+  links={links}
+  limit={4}
+/>}

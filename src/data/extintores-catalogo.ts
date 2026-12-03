@@ -356,14 +356,13 @@ export type FichaCierre = {
 };
 export const extCatalogoCierre: FichaCierre[] = [
   {
-    badge: 'Cotización a la medida',
-    title: '¿No ves la capacidad que buscas?',
-    description: 'Dinos el agente, capacidad y cantidad. Si se consigue, te la cotizamos.',
-    href: 'Hola, busco un extintor con una capacidad o un agente que no vi en el catálogo. ¿Me ayudan a cotizarlo?',
-    ctaLabel: 'Cotizar por WhatsApp',
+    badge: 'Selección de equipo',
+    title: 'Tipos de extintores',
+    description: 'Compara agentes, capacidades y usos antes de elegir un extintor.',
+    href: '/productos/extintores/',
+    ctaLabel: 'Tipos de extintores',
     image: '/images/general/inventario-proveedor-equipo-contra-incendio.avif',
     imageAlt: 'Inventario de extintores y equipo contra incendio en bodega',
-    whatsapp: true,
   },
   {
     badge: 'Calculadora gratis',
@@ -379,7 +378,7 @@ export const extCatalogoCierre: FichaCierre[] = [
     title: 'Mantenimiento de extintores',
     description: 'Mantenimiento anual, recarga tras cualquier uso y prueba hidrostática del cilindro.',
     href: '/servicios/mantenimiento/',
-    ctaLabel: 'Ver mantenimiento',
+    ctaLabel: 'Mantenimiento de extintores',
     image: '/images/servicios/inspeccion-recarga-extintores.avif',
     imageAlt: 'Recarga y mantenimiento de extintores en taller de servicio',
   },

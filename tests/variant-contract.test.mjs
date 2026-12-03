@@ -17,7 +17,7 @@ test('el schema de productos declara el contrato estricto de variantes', () => {
   assert.match(schema, /waText:\s*z\.string\(\)\.min\(20\)/);
 });
 
-test('el render de variantes evita repetir la imagen de ficha y conserva waUrl sin JavaScript cliente', () => {
+test('el render de variantes evita repetir la imagen de ficha y enlaza al producto sin cotización ni JavaScript cliente', () => {
   const file = 'src/layouts/ProductLayout.astro';
   assert.equal(fs.existsSync(file), true, `Falta ${file}`);
   const component = read(file);
@@ -28,7 +28,10 @@ test('el render de variantes evita repetir la imagen de ficha y conserva waUrl s
   // La imagen de la ficha ya vive en la vitrina; repetirla en cada card dispara su alto.
   assert.doesNotMatch(component, /variante\.imagen\s*\?\?\s*image/);
   assert.doesNotMatch(genericCard, /imagen\s*\?\?\s*image/);
-  assert.match(card, /waUrl\(item\.waText\)/);
+  assert.doesNotMatch(card, /waUrl\(|Cotizar|Ficha técnica/);
+  assert.doesNotMatch(genericCard, /waUrl\(|Cotizar/);
+  assert.match(card, /href=\{item\.fichaHref\}/);
+  assert.match(card, /\{item\.nombre\} <span/);
   assert.doesNotMatch(component, /<script(?:\s|>)/);
 });
 

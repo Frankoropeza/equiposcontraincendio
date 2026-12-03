@@ -83,7 +83,7 @@ const cierreItems = current === total
               imageAlt={a.data.title}
               badge={CAT_LABEL[a.data.category] ?? 'Artículo'}
               blurb={a.data.cardDescription ?? a.data.description}
-              ctaLabel="Leer artículo"
+              ctaLabel={a.data.cardTitle ?? a.data.title}
               index={i}
             />
           ))}

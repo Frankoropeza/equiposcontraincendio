@@ -1,163 +1,186 @@
 ---
 title: "Extintores de agente limpio para equipo electrónico"
-description: "Compara extintores de agente limpio Halotron I y FE-36 por capacidad y documentación del modelo. Cotiza equipo, accesorios y disponibilidad en CDMX y Edomex."
+description: Compara extintores de agente limpio Halotron I y FE-36 para áreas sensibles al residuo de polvo. Revisa formulación, clasificación y servicio antes de
+  cotizar.
 cardTitle: "Extintores de agente limpio"
-cardDescription: "Halotron I y FE-36 sin residuo ni conductividad, para sites y electrónica."
+cardDescription: Comparativa de Halotron I y FE-36 para seleccionar agente, modelo y servicio.
 category: extintores
 image: /images/productos/extintor-agente-limpio-site-de-servidores.avif
 price: "Cotizar"
 order: 5
-seoTitle: "Extintores de agente limpio: venta para sites"
-seoDescription: "Venta de extintores de agente limpio en capacidades portátiles para sites y equipo electrónico. Compara Halotron I y FE-36, y cotiza en CDMX y Edomex."
+seoTitle: 'Extintores de agente limpio: Halotron I y FE-36 | CDMX'
+seoDescription: Compara Halotron I y FE-36 para electrónica y áreas sensibles al polvo. Consulta capacidades, clasificación y servicio; cotiza en CDMX y Edomex.
 variantes:
-  - nombre: "Extintor de agente limpio Halotron I de 1.1 kg (2.5 lb)"
-    desc: "Presentación portátil de 1.1 kg (2.5 lb). Solicita la ficha del fabricante para confirmar clasificación, peso total y dimensiones. La capacidad de agente no permite determinar la protección de una sala completa."
-    specs: "Halotron I · 1.1 kg (2.5 lb) · Portátil · Clasificación por confirmar"
-    waText: "Hola, quiero cotizar: Extintor de agente limpio Halotron I de 1.1 kg (2.5 lb). Cantidad: __. Ubicación: __. Solicito marca, modelo, ficha técnica, accesorios y plazo de entrega."
-    resumen: "Carga de 1.1 kg (2.5 lb); compara clasificación y peso total en la ficha del modelo propuesto."
-    agente: "agente-limpio"
-    capacidad: "1.1 kg (2.5 lb)"
-    formato: "portatil"
-    usos: [ site, vehiculo ]
-    validacion: pendiente
-  - nombre: "Extintor de agente limpio Halotron I de 2.3 kg (5 lb)"
-    desc: "Presentación portátil de 2.3 kg (5 lb). Solicita la ficha del fabricante para confirmar clasificación, peso total y dimensiones. La capacidad de agente no permite determinar la protección de una sala completa."
-    specs: "Halotron I · 2.3 kg (5 lb) · Portátil · Clasificación por confirmar"
-    waText: "Hola, quiero cotizar: Extintor de agente limpio Halotron I de 2.3 kg (5 lb). Cantidad: __. Ubicación: __. Solicito marca, modelo, ficha técnica, accesorios y plazo de entrega."
-    resumen: "Carga de 2.3 kg (5 lb); compara clasificación y peso total en la ficha del modelo propuesto."
-    agente: "agente-limpio"
-    capacidad: "2.3 kg (5 lb)"
-    formato: "portatil"
-    usos: [ site, oficina ]
-    validacion: pendiente
-  - nombre: "Extintor de agente limpio Halotron I de 5 kg (11 lb)"
-    desc: "Presentación portátil de 5 kg (11 lb). Solicita la ficha del fabricante para confirmar clasificación, peso total y dimensiones. La capacidad de agente no permite determinar la protección de una sala completa."
-    specs: "Halotron I · 5 kg (11 lb) · Portátil · Clasificación por confirmar"
-    waText: "Hola, quiero cotizar: Extintor de agente limpio Halotron I de 5 kg (11 lb). Cantidad: __. Ubicación: __. Solicito marca, modelo, ficha técnica, accesorios y plazo de entrega."
-    resumen: "Carga de 5 kg (11 lb); compara clasificación y peso total en la ficha del modelo propuesto."
-    agente: "agente-limpio"
-    capacidad: "5 kg (11 lb)"
-    formato: "portatil"
-    usos: [ site, oficina ]
-    validacion: pendiente
-  - nombre: "Extintor de agente limpio Halotron I de 7 kg (15.5 lb)"
-    desc: "Presentación portátil de 7 kg (15.5 lb). Solicita la ficha del fabricante para confirmar clasificación, peso total y dimensiones. La capacidad de agente no permite determinar la protección de una sala completa."
-    specs: "Halotron I · 7 kg (15.5 lb) · Portátil · Clasificación por confirmar"
-    waText: "Hola, quiero cotizar: Extintor de agente limpio Halotron I de 7 kg (15.5 lb). Cantidad: __. Ubicación: __. Solicito marca, modelo, ficha técnica, accesorios y plazo de entrega."
-    resumen: "Carga de 7 kg (15.5 lb); compara clasificación y peso total en la ficha del modelo propuesto."
-    agente: "agente-limpio"
-    capacidad: "7 kg (15.5 lb)"
-    formato: "portatil"
-    usos: [ site, industria ]
-    validacion: pendiente
-  - nombre: "Extintor de agente limpio FE-36 de 4.3 kg (9.5 lb)"
-    desc: "Presentación portátil de 4.3 kg (9.5 lb). Solicita la ficha del fabricante para confirmar clasificación, peso total y dimensiones. La capacidad de agente no permite determinar la protección de una sala completa."
-    specs: "FE-36 (HFC-236fa) · 4.3 kg (9.5 lb) · Portátil · Clasificación por confirmar"
-    waText: "Hola, quiero cotizar: Extintor de agente limpio FE-36 de 4.3 kg (9.5 lb). Cantidad: __. Ubicación: __. Solicito marca, modelo, ficha técnica, accesorios y plazo de entrega."
-    resumen: "Carga de 4.3 kg (9.5 lb); compara clasificación y peso total en la ficha del modelo propuesto."
-    agente: "agente-limpio"
-    capacidad: "4.3 kg (9.5 lb)"
-    formato: "portatil"
-    usos: [ site, oficina ]
-    validacion: pendiente
-  - nombre: "Extintor de agente limpio FE-36 de 6 kg (13.25 lb)"
-    desc: "Presentación portátil de 6 kg (13.25 lb). Solicita la ficha del fabricante para confirmar clasificación, peso total y dimensiones. La capacidad de agente no permite determinar la protección de una sala completa."
-    specs: "FE-36 (HFC-236fa) · 6 kg (13.25 lb) · Portátil · Clasificación por confirmar"
-    waText: "Hola, quiero cotizar: Extintor de agente limpio FE-36 de 6 kg (13.25 lb). Cantidad: __. Ubicación: __. Solicito marca, modelo, ficha técnica, accesorios y plazo de entrega."
-    resumen: "Carga de 6 kg (13.25 lb); compara clasificación y peso total en la ficha del modelo propuesto."
-    agente: "agente-limpio"
-    capacidad: "6 kg (13.25 lb)"
-    formato: "portatil"
-    usos: [ site, industria ]
-    validacion: pendiente
+- nombre: Extintor de agente limpio Halotron I de 1.1 kg (2.5 lb)
+  desc: Halotron I de 1.1 kg (2.5 lb) para comparar dimensiones y montaje en espacios limitados. Verifica la clasificación específica del modelo.
+  specs: Halotron I · 1.1 kg (2.5 lb) de agente · Portátil · Clasificación según modelo
+  waText: 'Hola, quiero cotizar: Extintor de agente limpio Halotron I de 1.1 kg (2.5 lb). Cantidad: __. Ubicación: __. Solicito marca, modelo, ficha técnica, accesorios
+    y plazo de entrega.'
+  resumen: Halotron I compacto; comparar clasificación y espacio para el montaje.
+  agente: agente-limpio
+  capacidad: 1.1 kg (2.5 lb)
+  formato: portatil
+  usos:
+  - site
+  - vehiculo
+  validacion: pendiente
+- nombre: Extintor de agente limpio Halotron I de 2.3 kg (5 lb)
+  desc: Carga de Halotron I de 2.3 kg (5 lb). Revisa peso cargado y accesorios frente a presentaciones menores antes de definir la ubicación.
+  specs: Halotron I · 2.3 kg (5 lb) de agente · Portátil · Clasificación según modelo
+  waText: 'Hola, quiero cotizar: Extintor de agente limpio Halotron I de 2.3 kg (5 lb). Cantidad: __. Ubicación: __. Solicito marca, modelo, ficha técnica, accesorios
+    y plazo de entrega.'
+  resumen: 'Halotron I de 5 lb: revisar soporte, peso total y facilidad de retiro.'
+  agente: agente-limpio
+  capacidad: 2.3 kg (5 lb)
+  formato: portatil
+  usos:
+  - site
+  - oficina
+  validacion: pendiente
+- nombre: Extintor de agente limpio Halotron I de 5 kg (11 lb)
+  desc: 'Halotron I de 5 kg (11 lb): solicita clasificación y características de descarga. La cantidad de agente no acredita la protección completa de un site.'
+  specs: Halotron I · 5 kg (11 lb) de agente · Portátil · Clasificación según modelo
+  waText: 'Hola, quiero cotizar: Extintor de agente limpio Halotron I de 5 kg (11 lb). Cantidad: __. Ubicación: __. Solicito marca, modelo, ficha técnica, accesorios
+    y plazo de entrega.'
+  resumen: Carga de 11 lb sin cobertura automática por cantidad de racks.
+  agente: agente-limpio
+  capacidad: 5 kg (11 lb)
+  formato: portatil
+  usos:
+  - site
+  - oficina
+  validacion: pendiente
+- nombre: Extintor de agente limpio Halotron I de 7 kg (15.5 lb)
+  desc: Presentación de Halotron I de 7 kg (15.5 lb). Confirma carga nominal exacta, manejo y soporte; no debe confundirse con una presentación de 15 lb.
+  specs: Halotron I · 7 kg (15.5 lb) de agente · Portátil · Clasificación según modelo
+  waText: 'Hola, quiero cotizar: Extintor de agente limpio Halotron I de 7 kg (15.5 lb). Cantidad: __. Ubicación: __. Solicito marca, modelo, ficha técnica, accesorios
+    y plazo de entrega.'
+  resumen: Halotron I de 15.5 lb; conservar la carga exacta al comparar modelos.
+  agente: agente-limpio
+  capacidad: 7 kg (15.5 lb)
+  formato: portatil
+  usos:
+  - site
+  - industria
+  validacion: pendiente
+- nombre: Extintor de agente limpio FE-36 de 4.3 kg (9.5 lb)
+  desc: 'FE-36 de 4.3 kg (9.5 lb): alternativa de formulación distinta al Halotron I. Solicita identificación HFC-236fa, clasificación y servicio compatible.'
+  specs: FE-36 (HFC-236fa) · 4.3 kg (9.5 lb) de agente · Portátil · Clasificación según modelo
+  waText: 'Hola, quiero cotizar: Extintor de agente limpio FE-36 de 4.3 kg (9.5 lb). Cantidad: __. Ubicación: __. Solicito marca, modelo, ficha técnica, accesorios
+    y plazo de entrega.'
+  resumen: FE-36 de 9.5 lb para evaluar clasificación y servicio de esta formulación.
+  agente: agente-limpio
+  capacidad: 4.3 kg (9.5 lb)
+  formato: portatil
+  usos:
+  - site
+  - oficina
+  validacion: pendiente
+- nombre: Extintor de agente limpio FE-36 de 6 kg (13.25 lb)
+  desc: Carga de FE-36 de 6 kg (13.25 lb) para comparar peso y descarga dentro de esta familia. Confirma componentes y procedimiento autorizado de recarga.
+  specs: FE-36 (HFC-236fa) · 6 kg (13.25 lb) de agente · Portátil · Clasificación según modelo
+  waText: 'Hola, quiero cotizar: Extintor de agente limpio FE-36 de 6 kg (13.25 lb). Cantidad: __. Ubicación: __. Solicito marca, modelo, ficha técnica, accesorios
+    y plazo de entrega.'
+  resumen: FE-36 de 13.25 lb; contrastar documentación y componentes de recarga.
+  agente: agente-limpio
+  capacidad: 6 kg (13.25 lb)
+  formato: portatil
+  usos:
+  - site
+  - industria
+  validacion: pendiente
 faqs:
-  - question: ¿Halotron I y FE-36 son el mismo agente?
-    answer: No. Son agentes diferentes; no deben tratarse como recargas intercambiables. Confirma el agente autorizado y las instrucciones del fabricante para el modelo de extintor.
-  - question: ¿Qué clasificación tiene un extintor de agente limpio?
-    answer: La indicada en la etiqueta y documentación de ese modelo. No asignamos una clasificación numérica ni clases de fuego solo a partir de la capacidad o el nombre del agente.
-  - question: ¿Un agente limpio garantiza que no habrá daños?
-    answer: No. La ausencia de residuo de polvo no garantiza que el incendio o la descarga no afecten al equipo. Revisa compatibilidad, condiciones de uso y limitaciones del fabricante.
-  - question: ¿Puede utilizarse sin evaluar la ventilación del recinto?
-    answer: No debe asumirse que la descarga es segura en cualquier espacio ocupado. La selección y el uso deben considerar las instrucciones, la hoja de seguridad, la ventilación y el plan de emergencia.
-  - question: ¿Qué información necesito para cotizar?
-    answer: Indica agente o equipo existente, capacidad, cantidad, ubicación y materiales presentes en el área. Solicita fabricante, modelo, clasificación, documentación, accesorios y plazo de entrega.
+- question: ¿Qué significa que un agente sea limpio?
+  answer: En este contexto describe agentes que no dejan residuo de polvo tras la descarga. No equivale a una garantía de ausencia de daños, inocuidad en cualquier
+    concentración o compatibilidad con todo material.
+- question: ¿Qué diferencia a Halotron I de FE-36?
+  answer: Son formulaciones distintas. FE-36 se identifica como HFC-236fa; Halotron I tiene su propia composición. Deben compararse en equipos identificados, con
+    su clasificación y documentación de seguridad.
+- question: ¿La capacidad indica cuántos racks cubre?
+  answer: No. La carga no establece una equivalencia con número de racks ni volumen de recinto. Deben evaluarse combustibles, distribución, recorridos y clasificación
+    del extintor.
+- question: ¿La ausencia de polvo elimina la necesidad de ventilar?
+  answer: No. Las condiciones de ocupación y ventilación deben revisarse conforme a la hoja de seguridad y al manual, dentro del plan de emergencia del área.
+- question: ¿Qué considerar si ya tengo un agente limpio instalado?
+  answer: Identifica fabricante, modelo, formulación, capacidad e historial de servicio. Así puedes comparar una reposición compatible y confirmar que existan agente
+    y componentes adecuados para mantenerlo.
 ficha:
   heroBadge: Agente limpio · Halotron I y FE-36
   heroTitle: Extintor de agente limpio,
   heroAccent: para equipo sensible
   descRight:
-    - Halotron I y FE-36 son agentes distintos. Compara la etiqueta y ficha técnica de cada modelo; el peso de la carga no determina por sí solo su clasificación.
-    - Indica qué equipo necesitas proteger, qué materiales hay en el área y las condiciones de ventilación. La propuesta debe confirmar fabricante, modelo y disponibilidad.
-  norma: Clasificación del fabricante
+  - Elegir un agente limpio implica comparar formulaciones y equipos completos. Halotron I y FE-36 ofrecen alternativas sin residuo de polvo, con documentación propia.
+  - Revisa materiales combustibles, ocupación y ventilación junto con clasificación, dimensiones y posibilidad de servicio del modelo propuesto.
+  norma: Selección y servicio según equipo y riesgo
   claves:
-    - label: Agentes
-      value: Halotron I · FE-36 (HFC-236fa)
-    - label: Clasificación
-      value: Consultar la etiqueta del modelo
-    - label: Marca y modelo
-      value: Por confirmar en cotización
-    - label: Documentación
-      value: Ficha técnica e instrucciones del equipo
-  showcaseTitle: "Halotron I y FE-36 (HFC):"
+  - label: Agentes
+    value: Halotron I · FE-36 (HFC-236fa)
+  - label: Clasificación
+    value: Consultar la etiqueta del modelo
+  - label: Marca y modelo
+    value: Por confirmar en cotización
+  - label: Documentación
+    value: Ficha técnica e instrucciones del equipo
+  showcaseTitle: 'Halotron I y FE-36 (HFC):'
   showcaseAccent: datos clave y kilogramos
-  showcaseDesc: Agente, modelo y documentación para comparar alternativas sin residuo de polvo.
+  showcaseDesc: La misma cantidad de agente no asegura el mismo desempeño.
   faqAccent: sobre agente limpio
   guia:
     title: Cómo elegir tu
     titleAccent: extintor de agente limpio
-    desc: Qué clasificación necesitas, qué capacidad elegir y qué mantenimiento pide.
+    desc: Define qué necesita el recinto antes de elegir una formulación. Describe ocupación, ventilación y materiales presentes.
 fichaHeads:
   vitrina:
-    - El interés de un agente limpio es reducir el residuo de la descarga en áreas con equipos sensibles. Eso no equivale a una garantía de ausencia de daños.
-    - "Compara equipos concretos: agente, clasificación, peso total, dimensiones e instrucciones de seguridad."
+  - Una familia de agentes para comparar la protección de equipos sensibles.
+  - La ausencia de residuo no implica inocuidad en cualquier condición.
   presentaciones:
-    - Las capacidades permiten preparar una solicitud de cotización. Fabricante, modelo y disponibilidad se confirman en la propuesta.
-    - Elige una presentación e indica cantidad, ubicación y uso previsto. Solicita ficha técnica y accesorios incluidos.
+  - Halotron I y FE-36 conservan cargas y especificaciones propias.
+  - No intercambies formulaciones durante la recarga.
   comparativa:
-    - La tabla reúne los datos disponibles de las presentaciones. La capacidad no equivale a superficie protegida ni al peso total del equipo.
-    - Antes de comprar, contrasta la clasificación y los límites de uso con la documentación del modelo propuesto.
+  - La misma cantidad de agente no asegura el mismo desempeño.
+  - Pide fichas que permitan comparar modelos identificados.
   guia:
-    - "Distingue la selección del agente de la evaluación del recinto: ventilación, materiales combustibles y condiciones de evacuación también importan."
-    - Si ya tienes un extintor, comparte una fotografía legible de la etiqueta para revisar qué agente y modelo utiliza.
+  - Define qué necesita el recinto antes de elegir una formulación.
+  - Describe ocupación, ventilación y materiales presentes.
   giros:
-    - Cada inmueble puede reunir riesgos diferentes. El giro orienta la consulta, pero no determina por sí solo el equipo que necesita cada área.
-    - Revisa las guías por actividad y describe las condiciones reales al solicitar asesoría.
+  - Sites, laboratorios y control industrial requieren conocer sus materiales.
+  - La cantidad de racks no determina automáticamente la carga.
   relacionados:
-    - El soporte, la señalización y el mantenimiento deben contemplarse junto con el equipo.
-    - Indica cuáles conceptos necesitas para que queden especificados en la cotización.
+  - Completa la selección con soporte, señalización y servicio compatible.
+  - Confirma cómo se conservará la identificación del agente.
   faq:
-    - Respuestas para comparar alternativas y preparar tu solicitud de cotización.
-    - Los datos de desempeño y seguridad deben corresponder al modelo que se ofrezca.
+  - Respuestas para distinguir agente, modelo y condiciones de uso.
+  - La disponibilidad de servicio forma parte de la decisión de compra.
 ---
 
-Los **extintores de agente limpio** permiten evaluar alternativas cuando el residuo de polvo es una consideración importante. La elección debe hacerse sobre un modelo identificado y su documentación, sin prometer protección completa de un cuarto a partir de los kilogramos de carga.
+Los **extintores de agente limpio** se evalúan cuando el residuo de polvo puede afectar equipos, procesos o materiales sensibles. Esta página compara las familias Halotron I y FE-36 para preparar una selección: no todos los agentes limpios comparten composición, clasificación de extinción o procedimiento de servicio.
 
-### Halotron I y FE-36
+## Halotron I y FE-36: identificar antes de comparar
 
-Son agentes distintos. Consulta la [ficha de Halotron](/productos/extintor-halotron/) para esa familia. En ambos casos, pide que la cotización identifique fabricante, modelo, agente y clasificación. No sustituyas un agente por otro durante la recarga sin autorización del fabricante.
+[Chemours describe FE-36](https://www.chemours.com/en/brands-and-products/fire-suppressants/products/fe36) como un agente para extintores portátiles que no deja residuo y actúa mediante absorción de calor e interacción química. Su identificación como HFC-236fa permite distinguirlo de otras formulaciones comerciales.
 
-### Cómo comparar modelos
+Por otra parte, la [información de Halotron I de Amerex](https://amerex-fire.com/products/fire-extinguishers/portable-fire-extinguishers/halotron-clean-agent) describe un líquido de rápida evaporación. Para una consulta centrada en esa familia, revisa la [ficha de extintores Halotron](/productos/extintor-halotron/). Las referencias explican propiedades de agentes; no confirman que las presentaciones de esta página sean de esos fabricantes.
 
-Solicita la ficha técnica y revisa clasificación, peso total, dimensiones, alcance y duración de descarga cuando estén documentados. Los datos deben corresponder al mismo modelo; no combines la capacidad de un equipo con la clasificación de otro.
+## Una comparación útil entre modelos
 
-La carga es solo una parte de la decisión. Describe materiales combustibles, distribución, ventilación y condiciones de acceso al recinto. La [guía de tipos de extintores](/blog/tipos-de-extintores/) permite comparar familias; la selección final requiere revisar el riesgo.
+Pide propuestas que identifiquen agente, fabricante, modelo y clasificación. Luego contrasta carga nominal, peso cargado, dimensiones, alcance, duración e instrucciones de uso. Si una cotización solo dice “agente limpio de 5 kg”, falta información para compararla con otra.
 
-### Límites y condiciones de uso
+La clasificación debe corresponder al equipo concreto. En un site también puede haber embalajes, mobiliario o cableado; describir únicamente los servidores deja fuera parte del riesgo. La [guía de tipos de extintores](/blog/tipos-de-extintores/) ayuda a ubicar las familias, mientras que la selección requiere revisar los materiales y condiciones del lugar.
 
-La ausencia de residuo no significa ausencia de riesgos ni garantiza que el equipo protegido no sufra daños. Sigue las instrucciones y la hoja de seguridad del producto, así como el plan de emergencia del inmueble. No debe presentarse un agente limpio como una autorización para permanecer dentro de un recinto durante un incendio.
+## Qué aporta la ausencia de polvo
 
-Compara también [CO₂](/productos/extintor-co2/) y [PQS ABC](/productos/extintor-pqs/) según el riesgo y las limitaciones de cada alternativa.
+Evitar residuos de polvo puede facilitar la recuperación del área después de una descarga. No elimina los daños por calor, humo o exposición al incendio, ni permite prometer continuidad operativa. Esa diferencia es relevante al comparar con [PQS ABC](/productos/extintor-pqs/), especialmente si la limpieza de equipos representa una preocupación del proceso.
 
-### Accesorios, mantenimiento y cotización
+El [CO2](/productos/extintor-co2/) también evita polvo, pero debe evaluarse con sus limitaciones y clasificación. No conviene sustituir un equipo por otro atendiendo solo a esa propiedad compartida.
 
-Solicita [soporte o gabinete](/productos/soportes-accesorios-extintor/) y [señalización](/productos/senalizacion-fotoluminiscente/) compatibles. Para [mantenimiento y recarga](/servicios/mantenimiento/), comparte la etiqueta y el historial del equipo; las pruebas necesarias se determinan según sus características y requisitos aplicables.
+## Recinto ocupado y conservación del equipo
 
-Indica capacidad, cantidad y ubicación. La propuesta debe confirmar modelo, documentos, accesorios y plazo de entrega. Esta ficha no acredita existencia inmediata ni distribución de una marca determinada.
+La selección debe considerar ventilación, ocupación y evacuación. Lee la hoja de seguridad y las instrucciones del equipo; la palabra limpio no autoriza cualquier concentración ni la permanencia durante un incendio. El portátil requiere personal capacitado y una intervención dentro del plan de emergencia.
 
-### Referencias técnicas
+Antes de comprar, confirma cómo se realizará el [mantenimiento y la recarga](/servicios/mantenimiento/). Halotron I y FE-36 no se intercambian para rellenar un mismo cilindro. En equipos existentes, proporciona etiqueta e historial para conservar identificación y trazabilidad.
 
-- [Amerex: Halotron I](https://amerex-fire.com/products/fire-extinguishers/portable-fire-extinguishers/halotron-clean-agent).
-- [Chemours: agente FE-36](https://www.chemours.com/en/brands-and-products/fire-suppressants/products/fe36).
-- [STPS: NOM-002-STPS-2010](https://www.stps.gob.mx/bp/secciones/dgsst/normatividad/normas/Nom-002.pdf).
+## Prepara tu solicitud
 
-Estas referencias describen agentes y criterios generales; la documentación del equipo cotizado debe identificar su modelo.
+Indica área, materiales, agente existente si lo hay, capacidad, cantidad y municipio o alcaldía. Incluye [soporte o gabinete](/productos/soportes-accesorios-extintor/) y [señalización](/productos/senalizacion-fotoluminiscente/) cuando los necesites. La propuesta debe confirmar modelo, documentos y disponibilidad de equipo y servicio, además de accesorios y entrega.
+
+La [NOM-002-STPS-2010](https://www.stps.gob.mx/bp/secciones/dgsst/normatividad/normas/Nom-002.pdf) aporta el contexto de protección del centro de trabajo; la documentación del fabricante define las características del extintor ofrecido.

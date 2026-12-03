@@ -1,0 +1,106 @@
+---
+import { marcas } from '@data/marcas';
+import { PRODUCT_CATEGORIES } from '@config/site';
+
+const categories = PRODUCT_CATEGORIES.filter((category) => marcas.some((brand) => brand.categories.includes(category.slug)));
+---
+
+<section class="section" id="directorio" aria-labelledby="brand-heading">
+  <div class="container" data-brand-directory>
+    <h2 id="brand-heading">Encuentra una marca y su línea de equipo</h2>
+    <form class="brand-filters" hidden role="search" aria-label="Buscar marcas">
+      <label>Marca o especialidad
+        <input name="q" type="search" placeholder="Amerex, Dräger, rociadores…" autocomplete="off" maxlength="120" />
+      </label>
+      <label>Tipo de equipo
+        <select name="categoria">
+          <option value="">Todos los equipos</option>
+          {categories.map((category) => <option value={category.slug}>{category.label}</option>)}
+        </select>
+      </label>
+      <button type="reset" class="btn btn--outline">Limpiar filtros</button>
+    </form>
+    <p class="brand-status" role="status" aria-live="polite" aria-atomic="true"></p>
+    <ul class="brand-grid">
+      {marcas.map((brand) => (
+        <li data-brand={brand.slug}>
+          <a class="brand-card" href={`/marcas/${brand.slug}/`}>
+            <span class="brand-card__category">{brand.categories.map((id) => PRODUCT_CATEGORIES.find((category) => category.slug === id)?.label).join(' · ')}</span>
+            <h3>{brand.name}</h3>
+            <p>{brand.summary}</p>
+            <span class="brand-card__link">Explorar {brand.name} <span aria-hidden="true">→</span></span>
+          </a>
+        </li>
+      ))}
+    </ul>
+    <p data-brand-empty hidden>No encontramos una marca con esos filtros. Prueba con otro nombre o solicita el equipo por modelo.</p>
+  </div>
+</section>
+
+<script>
+  import { marcas, filterBrands } from '@data/marcas';
+
+  const root = document.querySelector<HTMLElement>('[data-brand-directory]');
+  const form = root?.querySelector<HTMLFormElement>('form');
+  const search = form?.querySelector<HTMLInputElement>('input');
+  const category = form?.querySelector<HTMLSelectElement>('select');
+  const status = root?.querySelector<HTMLElement>('[role="status"]');
+  const empty = root?.querySelector<HTMLElement>('[data-brand-empty]');
+  if (root && form && search && category && status && empty) {
+    const cards = [...root.querySelectorAll<HTMLElement>('[data-brand]')];
+    const update = (save: boolean) => {
+      const visible = new Set(filterBrands(marcas, search.value, category.value).map((brand) => brand.slug));
+      cards.forEach((card) => { card.hidden = !visible.has(card.dataset.brand ?? ''); });
+      empty.hidden = visible.size > 0;
+      const context = [search.value.trim() ? `para «${search.value.trim()}»` : '', category.value ? `en ${category.selectedOptions[0].textContent}` : ''].filter(Boolean).join(' ');
+      status.textContent = visible.size ? `Marcas disponibles${context ? ` ${context}` : ' en todas las categorías'}.` : `No hay coincidencias${context ? ` ${context}` : ''}.`;
+      if (save) {
+        const url = new URL(location.href);
+        for (const [key, value] of [['q', search.value.trim()], ['categoria', category.value]]) {
+          if (value) url.searchParams.set(key, value);
+          else url.searchParams.delete(key);
+        }
+        history.replaceState(null, '', url);
+      }
+    };
+    const read = () => {
+      const params = new URLSearchParams(location.search);
+      search.value = (params.get('q') ?? '').slice(0, 120);
+      const requested = params.get('categoria') ?? '';
+      category.value = [...category.options].some((option) => option.value === requested) ? requested : '';
+      update(false);
+    };
+    form.hidden = false;
+    read();
+    search.addEventListener('input', () => update(true));
+    category.addEventListener('change', () => update(true));
+    form.addEventListener('submit', (event) => { event.preventDefault(); update(true); });
+    form.addEventListener('reset', (event) => {
+      event.preventDefault();
+      search.value = '';
+      category.value = '';
+      update(true);
+      search.focus();
+    });
+    window.addEventListener('popstate', read);
+  }
+</script>
+
+<style>
+  h2 { margin-bottom: var(--sp-6); }
+  .brand-filters { display: grid; grid-template-columns: 1fr 1fr auto; gap: var(--sp-5); align-items: end; }
+  .brand-filters[hidden], [data-brand][hidden], [data-brand-empty][hidden] { display: none; }
+  label { display: grid; gap: var(--sp-2); font-weight: 600; }
+  input, select { width: 100%; min-height: 48px; padding: .75rem; border: 1px solid var(--c-border, #d5d5d5); border-radius: var(--radius-sm, 4px); background: #fff; color: var(--c-ink); font: inherit; }
+  input:focus-visible, select:focus-visible, a:focus-visible { outline: 3px solid var(--c-primary, #c41e24); outline-offset: 4px; }
+  .brand-status { min-height: 1.5em; margin-block: var(--sp-4); color: var(--c-ink-2); }
+  .brand-grid { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--sp-5); }
+  .brand-card { height: 100%; display: flex; flex-direction: column; padding: var(--sp-6); border: 1px solid var(--c-border, #ddd); color: inherit; text-decoration: none; border-radius: var(--radius-md, 8px); }
+  .brand-card:hover { border-color: var(--c-primary, #c41e24); }
+  .brand-card__category { font-size: var(--text-xs); color: var(--c-ink-2); }
+  .brand-card h3 { font-size: var(--text-xl); margin-block: var(--sp-3); }
+  .brand-card p { color: var(--c-ink-2); margin: 0 0 var(--sp-5); }
+  .brand-card__link { margin-top: auto; font-weight: 600; color: var(--c-primary, #c41e24); }
+  @media (max-width: 900px) { .brand-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .brand-filters { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 560px) { .brand-grid, .brand-filters { grid-template-columns: 1fr; } }
+</style>

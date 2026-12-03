@@ -1,106 +1,122 @@
 ---
 title: "Extintores Clase K de químico húmedo para cocinas"
-description: "Extintores tipo K de químico húmedo para aceites y grasas de cocción. En 4, 6 y 9.46 L, para restaurantes, hoteles, comedores y cocinas comerciales."
+description: Extintores clase K de químico húmedo para aceites y grasas de cocción. Compara 4, 6 y 9.46 L con los equipos de cocina y la protección fija existente.
 cardTitle: "Extintores clase K para cocinas"
-cardDescription: "Químico húmedo para aceites y grasas de cocción, en 4, 6 y 9.46 L."
+cardDescription: 'Químico húmedo para cocción: 4, 6 y 9.46 L con selección según la cocina.'
 category: extintores
 image: /images/productos/extintor-clase-k-cocina-industrial.avif
 price: "Cotizar"
 order: 3
-seoTitle: "Extintor tipo K (clase K): venta y recarga para cocinas"
-seoDescription: "Extintor tipo K (clase K) para fuego de aceites y grasas en tu cocina. Capacidades portátiles; cotiza recarga y mantenimiento en CDMX y Edomex."
+# AUDITORÍA 2026-12-03 (C7): el title no decía «tipo K», que es la keyword de
+# mayor volumen de producto del sitio (2.4K/mes, KD 18) y la forma coloquial
+# dominante en México. Estaba en el H1 y en el cuerpo, pero no en el <title>.
+# Se conserva «cocina», que sostiene «extintor para cocina» (390/mes).
+seoTitle: 'Extintor tipo K o clase K para cocina | Venta CDMX'
+seoDescription: Extintores clase K para freidoras y aceites de cocción. Compara 4, 6 y 9.46 L, instalación y mantenimiento; cotiza en CDMX y Edomex.
 variantes:
-  - nombre: "Extintor Clase K de 4 L"
-    badge: "Compacto"
-    desc: "Presentación de 4 L de agente. Confirma clasificación, dimensiones y modelo antes de elegirla. Solicita fabricante, modelo y ficha técnica; la disponibilidad se confirma al cotizar."
-    specs: "Químico húmedo · 4 L de agente · Portátil · Modelo por confirmar"
-    waText: "Hola, quiero cotizar Extintor Clase K de 4 L. Cantidad: __. Ubicación: __. Solicito fabricante, modelo, ficha técnica, accesorios y plazo de entrega."
-    resumen: "Presentación de 4 L de agente. Confirma clasificación, dimensiones y modelo antes de elegirla."
-    agente: "clase-k"
-    capacidad: "4 L"
-    formato: "portatil"
-    clases: [ K ]
-    usos: [ restaurante, hotel ]
-  - nombre: "Extintor Clase K de 6 L"
-    badge: "Cocina comercial"
-    desc: "Presentación de 6 L de agente. Revisa la ficha técnica y su correspondencia con el riesgo de cocina. Solicita fabricante, modelo y ficha técnica; la disponibilidad se confirma al cotizar."
-    specs: "Químico húmedo · 6 L de agente · Portátil · Modelo por confirmar"
-    waText: "Hola, quiero cotizar Extintor Clase K de 6 L. Cantidad: __. Ubicación: __. Solicito fabricante, modelo, ficha técnica, accesorios y plazo de entrega."
-    resumen: "Presentación de 6 L de agente. Revisa la ficha técnica y su correspondencia con el riesgo de cocina."
-    agente: "clase-k"
-    capacidad: "6 L"
-    formato: "portatil"
-    clases: [ K ]
-    usos: [ restaurante, hotel ]
-  - nombre: "Extintor Clase K de 9.46 L"
-    badge: "Mayor capacidad"
-    desc: "Presentación de 9.46 L de agente. Compara el peso cargado y las condiciones de manejo. Solicita fabricante, modelo y ficha técnica; la disponibilidad se confirma al cotizar."
-    specs: "Químico húmedo · 9.46 L (2.5 gal) de agente · Portátil · Modelo por confirmar"
-    waText: "Hola, quiero cotizar Extintor Clase K de 9.46 L. Cantidad: __. Ubicación: __. Solicito fabricante, modelo, ficha técnica, accesorios y plazo de entrega."
-    resumen: "Presentación de 9.46 L de agente. Compara el peso cargado y las condiciones de manejo."
-    agente: "clase-k"
-    capacidad: "9.46 L (2.5 gal)"
-    formato: "portatil"
-    clases: [ K ]
-    usos: [ restaurante, hotel ]
+- nombre: Extintor Clase K de 4 L
+  badge: Compacto
+  desc: Volumen de 4 L de químico húmedo. Solicita clasificación y peso cargado; el formato compacto no determina una cobertura por freidora.
+  specs: Químico húmedo · 4 L de agente · Portátil · Clasificación según modelo
+  waText: 'Hola, quiero cotizar Extintor Clase K de 4 L. Cantidad: __. Ubicación: __. Solicito fabricante, modelo, ficha técnica, accesorios y plazo de entrega.'
+  resumen: 'Químico húmedo de 4 L: comparar clasificación y peso para su manejo.'
+  agente: clase-k
+  capacidad: 4 L
+  formato: portatil
+  clases:
+  - K
+  usos:
+  - restaurante
+  - hotel
+- nombre: Extintor Clase K de 6 L
+  badge: Cocina comercial
+  desc: Presentación de 6 L para comparar con los equipos de cocción y el sistema fijo. Revisa boquilla, dimensiones y soporte del modelo.
+  specs: Químico húmedo · 6 L de agente · Portátil · Clasificación según modelo
+  waText: 'Hola, quiero cotizar Extintor Clase K de 6 L. Cantidad: __. Ubicación: __. Solicito fabricante, modelo, ficha técnica, accesorios y plazo de entrega.'
+  resumen: Clase K de 6 L con selección según equipos y distribución de cocina.
+  agente: clase-k
+  capacidad: 6 L
+  formato: portatil
+  clases:
+  - K
+  usos:
+  - restaurante
+  - hotel
+- nombre: Extintor Clase K de 9.46 L
+  badge: Mayor capacidad
+  desc: 'Carga de 9.46 L (2.5 gal): confirma manejo y espacio de retiro. El mayor volumen no asigna por sí solo protección a una línea completa.'
+  specs: Químico húmedo · 9.46 L (2.5 gal) de agente · Portátil · Clasificación según modelo
+  waText: 'Hola, quiero cotizar Extintor Clase K de 9.46 L. Cantidad: __. Ubicación: __. Solicito fabricante, modelo, ficha técnica, accesorios y plazo de entrega.'
+  resumen: 'Clase K de 2.5 gal: revisar ubicación y facilidad de retiro del soporte.'
+  agente: clase-k
+  capacidad: 9.46 L (2.5 gal)
+  formato: portatil
+  clases:
+  - K
+  usos:
+  - restaurante
+  - hotel
 faqs:
-  - question: ¿Los litros indican cuánto pesa el extintor?
-    answer: No. Indican el volumen de agente. El peso del equipo cargado depende del recipiente, solución y accesorios; pide ese dato para comparar manejo y soporte.
-  - question: ¿Puedo escoger la capacidad solo por el número de freidoras?
-    answer: No. También se requieren las características de los equipos, aceites utilizados, distribución, riesgo y clasificación documentada del extintor. Una lista de capacidades no establece la cobertura de una línea de cocción.
-  - question: ¿El extintor clase K sustituye el sistema de la campana?
-    answer: No debe tomarse como sustituto del sistema fijo requerido para la cocina. La selección del portátil y la del sistema deben revisarse como parte de la protección del conjunto.
-  - question: ¿Qué debo enviar para sustituir un extintor existente?
-    answer: Envía fotos de la etiqueta y del equipo, capacidad, ubicación y datos de la cocina. Con ello se puede identificar el producto y revisar si la propuesta corresponde al riesgo actual.
-  - question: ¿Qué debe incluir la cotización?
-    answer: Fabricante, modelo, agente, clasificación, ficha técnica, instrucciones, accesorios, cantidad y plazo de entrega. Indica si necesitas soporte, señalamiento, instalación o mantenimiento para que se incluyan expresamente.
+- question: ¿Un PQS ABC sustituye al clase K?
+  answer: No debe asumirse. Los aceites y grasas de cocción presentan un riesgo específico que exige clasificación y agente adecuados, aunque haya un ABC cerca de
+    la cocina.
+- question: ¿Cuántas freidoras protege uno de 6 L?
+  answer: No existe una equivalencia automática. Se requieren características de los equipos, aceites, distribución y clasificación documentada del extintor para
+    evaluar la selección.
+- question: ¿El portátil sustituye al sistema de campana?
+  answer: No. Debe coordinarse con el sistema fijo cuando este corresponda a la cocina. La compra del extintor no resuelve la protección de campana, ductos y equipos.
+- question: ¿Por qué debo informar cambios en la línea de cocción?
+  answer: Porque nuevos equipos, aceites o distribuciones pueden modificar el riesgo y los accesos. La selección anterior debe revisarse cuando cambian esas condiciones.
+- question: ¿Se recarga con cualquier solución de potasio?
+  answer: No. El agente y su composición deben ser los autorizados para el modelo. Entrega etiqueta e historial al solicitar servicio y no agregues agua ni productos
+    distintos.
 ficha:
   heroBadge: Químico húmedo · Clase K
   heroTitle: Extintor tipo K o clase K,
   heroAccent: para aceites y grasas de cocción
   descRight:
-    - Consulta presentaciones de 4, 6 y 9.46 L de químico húmedo. La selección requiere revisar el riesgo de cocción y la clasificación del modelo.
-    - Los litros expresan volumen de agente. Confirma peso total, dimensiones, accesorios y disponibilidad en la cotización.
-  norma: Selección conforme a NOM-002-STPS-2010
+  - La selección de clase K parte de los equipos y aceites utilizados en la cocina. El volumen de agente no establece por sí solo cuántas freidoras protege.
+  - Compara 4, 6 y 9.46 L junto con el sistema de campana, accesos y peso cargado. Incluye el portátil en el plan de respuesta de la cocina.
+  norma: Selección y servicio según equipo y riesgo
   claves:
-    - label: Agente
-      value: Químico húmedo
-    - label: Clase de fuego
-      value: "K: aceites y grasas de cocción"
-    - label: Capacidades
-      value: 4, 6 y 9.46 L de agente
-    - label: Marca y modelo
-      value: Por confirmar al cotizar
+  - label: Agente
+    value: Químico húmedo
+  - label: Clase de fuego
+    value: 'K: aceites y grasas de cocción'
+  - label: Capacidades
+    value: 4, 6 y 9.46 L de agente
+  - label: Marca y modelo
+    value: Por confirmar al cotizar
   showcaseTitle: Datos clave
   showcaseAccent: del extintor clase K
-  showcaseDesc: Compara volumen de agente y verifica la documentación del modelo propuesto.
+  showcaseDesc: Los litros indican agente; el peso de manejo se consulta por separado.
   faqAccent: sobre extintores tipo K
   guia:
     title: Cómo elegir y utilizar tu extintor tipo K
     titleAccent: para grasa y aceite de cocina
-    desc: Datos de la cocina, clasificación del equipo y condiciones de instalación y servicio.
+    desc: Coordina acceso, sistema fijo y procedimientos del personal. Actualiza la revisión cuando cambie la línea de cocción.
 fichaHeads:
   vitrina:
-    - El químico húmedo se utiliza en equipos clasificados para riesgos de aceites y grasas de cocción. Verifica la formulación y las instrucciones del modelo.
-    - La selección se basa en la evaluación de la cocina; no existe una equivalencia automática entre litros y número de freidoras.
+  - Químico húmedo para el riesgo específico de aceites de cocción.
+  - La grasa de freidora requiere una selección propia.
   presentaciones:
-    - Consulta las presentaciones de 4, 6 y 9.46 L. Estas capacidades expresan volumen de agente y no peso del extintor cargado.
-    - Solicita fabricante, modelo y clasificación antes de comparar precio. La disponibilidad debe quedar confirmada en la propuesta.
+  - 4, 6 y 9.46 L para comparar con la configuración de la cocina.
+  - La cantidad de freidoras no se calcula directamente con los litros.
   comparativa:
-    - La tabla permite comparar las capacidades publicadas sin asignarles una cobertura por línea de cocción.
-    - Revisa además peso total, dimensiones, soporte compatible y documentación de operación.
+  - Los litros indican agente; el peso de manejo se consulta por separado.
+  - Revisa también lanza, boquilla y soporte.
   guia:
-    - Para preparar la selección, reúne datos de equipos, aceites utilizados y distribución de la cocina.
-    - La ubicación y el acceso deben revisarse junto con el sistema fijo existente y el plan de respuesta del establecimiento.
+  - Coordina acceso, sistema fijo y procedimientos del personal.
+  - Actualiza la revisión cuando cambie la línea de cocción.
   giros:
-    - Restaurantes, hoteles y comedores pueden tener riesgos diferentes según sus procesos y equipos.
-    - Consulta la guía de tu actividad para preparar la revisión del lugar y su documentación.
+  - Restaurante, comedor y hotel se evalúan según sus equipos de cocción.
+  - Incluye aceites utilizados y datos del sistema de campana.
   relacionados:
-    - Considera soporte, señalamiento y mantenimiento como conceptos complementarios de la compra.
-    - La protección de otras áreas del establecimiento requiere revisar sus propios materiales y riesgos.
+  - La protección de cocina debe acompañarse con la de las demás áreas.
+  - El portátil no sustituye la evaluación del sistema fijo.
   faq:
-    - Estas respuestas aclaran cómo comparar capacidades y preparar una sustitución o compra.
-    - Comparte fotografías de la etiqueta del equipo existente y un croquis de la cocina para precisar la consulta.
+  - Respuestas sobre freidoras, sistema de campana y reposición.
+  - Identifica el químico húmedo autorizado antes de recargar.
 ---
 
 El **extintor tipo K** está destinado a riesgos de aceites y grasas de cocción. Esta página reúne capacidades de químico húmedo para preparar tu solicitud; la elección requiere conocer la cocina y verificar la clasificación del equipo ofrecido.
@@ -109,9 +125,9 @@ El **extintor tipo K** está destinado a riesgos de aceites y grasas de cocción
 
 El agente está formulado para el riesgo de cocción y aporta un efecto de enfriamiento. Como referencia de fabricante, [Amerex describe sus equipos clase K](https://amerex-fire.com/products/fire-extinguishers/portable-fire-extinguishers/class-k) con agente basado en acetato de potasio. La composición y las instrucciones deben comprobarse para el modelo cotizado; esa referencia no implica que todas las presentaciones de esta página sean de esa marca.
 
-### Los 5 tipos de extintores y en qué se diferencia el tipo K
+### La diferencia entre aceites de cocción y otros combustibles
 
-A, B, C, D y K son clases de fuego, no cinco agentes intercambiables. La [NOM-002-STPS-2010, numeral 4.11](https://www.stps.gob.mx/bp/secciones/dgsst/normatividad/normas/Nom-002.pdf) distingue sólidos combustibles, líquidos y gases inflamables, equipos eléctricos energizados, metales combustibles y aceites o grasas de cocción, respectivamente. No asumas que un [PQS ABC](/productos/extintor-pqs/) o un [CO2](/productos/extintor-co2/) cubre clase K por estar instalado dentro de una cocina.
+A, B, C, D y K son clases de fuego, no cinco agentes intercambiables. La [NOM-002-STPS-2010, numeral 4.11](https://www.stps.gob.mx/bp/secciones/dgsst/normatividad/normas/Nom-002.pdf) distingue sólidos combustibles, líquidos y gases inflamables, equipos eléctricos energizados, metales combustibles y aceites o grasas de cocción, respectivamente. No asumas que un [PQS ABC](/productos/extintor-pqs/) o un [extintor de CO₂](/productos/extintor-co2/) cubre clase K por estar instalado dentro de una cocina.
 
 ### Dónde conviene y dónde no
 
@@ -122,6 +138,10 @@ Evalúa clase K en áreas con aceites y grasas de cocción. El comedor, bodega y
 Las presentaciones de **4, 6 y 9.46 L (2.5 gal)** indican volumen de agente. No asignan por sí mismas una cantidad de freidoras ni una superficie protegida.
 
 Para comparar modelos, reúne tipo y dimensiones de los equipos de cocción, aceites utilizados, distribución y datos del sistema fijo existente. Solicita clasificación, peso total, dimensiones e instrucciones del equipo propuesto. La capacitación debe corresponder al modelo y al plan de respuesta de la cocina.
+
+### Coordinar el portátil con la operación de cocina
+
+Registra cambios en equipos y procesos: incorporar una freidora, cambiar la distribución o modificar una línea de cocción puede volver insuficiente una selección anterior. La revisión debe considerar acceso al portátil, instrucciones del sistema fijo y responsabilidades de respuesta, incluso cuando no haya cambiado la superficie del local.
 
 ### Dónde colocarlo
 

@@ -1,21 +1,21 @@
 ---
 title: "Refacciones, manómetro y válvula para extintor"
-description: "Manómetros, válvulas, empaques, mangueras y boquillas que el taller revisa y sustituye durante el mantenimiento. La refacción debe corresponder al modelo del extintor."
+description: Revisión de manómetro, válvula, empaques y descarga durante el mantenimiento del extintor. Identificación por modelo y diagnóstico en taller.
 cardTitle: "Refacciones para extintor"
-cardDescription: "Manómetro, válvula, empaques, manguera y boquilla revisados por el taller."
+cardDescription: 'Identificación por modelo: diagnóstico del conjunto.'
 category: accesorios
 image: /images/productos/refacciones-manometro-valvula-extintor.avif
 conversionMode: service
 order: 13
-seoTitle: "Refacciones, manómetro y válvula para extintor"
-seoDescription: "Revisión de manómetro, válvula, empaques, manguera y boquilla durante el mantenimiento del extintor en CDMX y Edomex."
+seoTitle: Refacciones de extintor | Revisión durante mantenimiento
+seoDescription: Revisión de manómetro, válvula, empaques y descarga durante el mantenimiento del extintor. Identificación por modelo y diagnóstico en taller.
 faqs:
-  - question: "¿Puedo cambiar por mi cuenta el manómetro o la válvula?"
-    answer: "No es una intervención exterior como colocar un soporte. El taller revisa la pieza con el equipo fuera de servicio y confirma la refacción correspondiente al modelo."
-  - question: "¿Venden las refacciones por separado?"
-    answer: "Esta ficha no ofrece piezas sueltas. Su objetivo es explicar qué componentes puede revisar o sustituir el taller dentro del mantenimiento del extintor."
-  - question: "¿Qué información debo enviar para solicitar revisión?"
-    answer: "Fotografías completas del extintor, de la placa o etiqueta disponible, de la válvula y de la pieza dañada, además de la cantidad de equipos."
+- question: ¿Puedo pedir un manómetro por el diámetro de la rosca?
+  answer: No es suficiente. La identificación debe corresponder al diseño y presión del extintor; el taller determina la pieza durante la revisión.
+- question: ¿Necesito desmontar la válvula para cotizar?
+  answer: No. Envía fotos del equipo y su identificación sin aflojar componentes. La intervención del conjunto corresponde al taller.
+- question: ¿Esta ficha ofrece repuestos sueltos?
+  answer: No. La revisión y eventual sustitución se realizan dentro del mantenimiento del extintor, con compatibilidad confirmada por modelo.
 variantes:
   - nombre: "Manómetro para extintor"
     desc: "El taller revisa su condición y correspondencia con el extintor durante el mantenimiento. Si requiere sustitución, la pieza se confirma con el modelo del equipo."
@@ -39,54 +39,63 @@ variantes:
     specs: "Conjunto de descarga · Conexión por confirmar · Revisión en taller"
     waText: "Hola, necesito mantenimiento y revisar la boquilla de mi extintor"
 ficha:
-  heroBadge: Revisión en taller · Compatibilidad por modelo
+  heroBadge: Intervención en taller · Identificación por modelo
   heroTitle: Refacciones
-  heroAccent: para extintor
+  heroAccent: diagnóstico antes de sustituir piezas
   descRight:
-    - Identifica los componentes que el taller revisa cuando el extintor entra a mantenimiento.
-    - "Esta ficha no ofrece refacciones sueltas: la compatibilidad y la intervención se determinan con el equipo disponible."
+  - Revisión de manómetro, válvula, empaques y descarga durante el mantenimiento del extintor. Identificación por modelo y diagnóstico en taller.
+  - El manómetro se relaciona con el diseño del extintor y su presión de trabajo; no se elige únicamente por el tamaño de la carátula.
   norma: Sustitución dentro del mantenimiento
   claves:
-    - label: Componentes
-      value: Manómetro, válvula y descarga
-    - label: Compatibilidad
-      value: Según modelo del extintor
-    - label: Intervención
-      value: En taller
-  showcaseTitle: Componentes que revisa
-  showcaseAccent: el taller
-  showcaseDesc: Identificación, compatibilidad y sustitución dentro del servicio.
+  - label: Aplicación
+    value: Intervención en taller
+  - label: Selección
+    value: Identificación por modelo
+  - label: Revisión
+    value: Diagnóstico del conjunto
+  showcaseTitle: Componentes del servicio
+  showcaseAccent: refacciones para extintor
+  showcaseDesc: El diagnóstico puede concluir que una pieza necesita limpieza, sustitución o una evaluación adicional.
   faqAccent: sobre refacciones de extintor
   guia:
-    title: Cómo solicitar
-    titleAccent: la revisión
-    desc: Documenta el equipo y la pieza sin desmontarla por tu cuenta.
+    title: Qué revisar
+    titleAccent: diagnóstico antes de sustituir piezas
+    desc: Comparte la cantidad de extintores afectados y sus ubicaciones para organizar el servicio.
 fichaHeads:
   vitrina:
-    - Las refacciones forman parte de la revisión técnica del extintor; no publicamos equivalencias universales ni piezas sueltas sin identificar el equipo.
-    - Envía fotografías del cilindro, la válvula y la etiqueta disponible para preparar la recepción en taller.
+  - Una aguja fuera de posición, una manguera cuarteada o una válvula con daño visible justifican revisar el extintor completo.
+  - El manómetro se relaciona con el diseño del extintor y su presión de trabajo; no se elige únicamente por el tamaño de la carátula.
   presentaciones:
-    - "La ficha agrupa cinco componentes visibles o de servicio: manómetro, válvula, empaques, manguera y boquilla."
-    - Cada sustitución depende del modelo y del resultado de la revisión; la lista no implica que todas las piezas deban cambiarse.
+  - El diagnóstico puede concluir que una pieza necesita limpieza, sustitución o una evaluación adicional.
+  - Toma una fotografía completa del cilindro, otra de la identificación disponible y acercamientos de la parte dañada.
   guia:
-    - No desmontes la válvula ni intervengas el conjunto presurizado para obtener una medida.
-    - Fotografía la pieza dañada y entrega el extintor completo para que el taller determine el alcance.
-  giros:
-    - La necesidad de una refacción depende del estado y modelo del extintor, no del giro del inmueble.
-    - Agrupa los equipos que requieren revisión e indica su ubicación para coordinar el servicio.
-  relacionados:
-    - El mantenimiento es la ruta para revisar, sustituir, probar y documentar cualquier refacción del extintor.
-    - Consulta también el pin, el sello, la etiqueta y el collarín que se colocan al concluir el servicio cuando corresponda.
+  - La NOM-154-SCFI-2005 regula el servicio de mantenimiento y recarga de extintores.
+  - Comparte la cantidad de extintores afectados y sus ubicaciones para organizar el servicio.
   faq:
-    - Aclaramos por qué no se intervienen estas piezas fuera del taller y qué información ayuda a identificar el equipo.
-    - Envíanos fotografías antes de trasladar los extintores para organizar la recepción.
+  - No es suficiente. La identificación debe corresponder al diseño y presión del extintor; el taller determina la pieza durante la revisión.
+  - No. Envía fotos del equipo y su identificación sin aflojar componentes. La intervención del conjunto corresponde al taller.
 ---
 
-### Qué debes documentar
+Una aguja fuera de posición, una manguera cuarteada o una válvula con daño visible justifican revisar el extintor completo. La refacción adecuada se determina dentro del mantenimiento: cambiar una pieza porque se parece a la original no confirma que el conjunto recupere sus condiciones de servicio.
 
-- Vista completa del extintor.
-- Válvula, manómetro y conjunto de descarga.
-- Placa, etiqueta o identificación disponible.
-- Daño visible y cantidad de equipos.
+## Cada componente responde a una identificación
 
-No desmontes el conjunto para tomar medidas. El taller determina la compatibilidad y el alcance del servicio con el extintor disponible.
+El manómetro se relaciona con el diseño del extintor y su presión de trabajo; no se elige únicamente por el tamaño de la carátula. La válvula y los empaques forman parte de un conjunto que debe conservar la compatibilidad. Manguera y boquilla requieren revisar sus conexiones y la configuración de descarga.
+
+El diagnóstico puede concluir que una pieza necesita limpieza, sustitución o una evaluación adicional. También puede detectar condiciones que impidan continuar usando el extintor. Por eso esta ficha explica el alcance del servicio y no presenta un surtido de repuestos universales para instalación por cuenta del usuario.
+
+## Información útil sin desmontar el equipo
+
+Toma una fotografía completa del cilindro, otra de la identificación disponible y acercamientos de la parte dañada. Incluye el modelo, número de inventario y ubicación si los tienes. Describe lo observado: pérdida de presión, daño en manguera, dificultad en el soporte o una condición detectada durante la inspección.
+
+No aflojes válvula, manómetro ni conexiones para medir una pieza. El equipo puede conservar presión y la intervención corresponde al taller. Tampoco hace falta accionar el extintor para demostrar una falla antes de solicitar la revisión.
+
+## Qué debe quedar claro al autorizar el servicio
+
+La propuesta debe distinguir diagnóstico, componentes a sustituir y cualquier trabajo adicional. Solicita que la identificación de las piezas corresponda al extintor recibido, especialmente si el inmueble tiene equipos de varias marcas o generaciones.
+
+La [NOM-154-SCFI-2005](https://dof.gob.mx/normasOficiales/791/NOM-154-SCFI-2005/NOM-154-SCFI-2005.htm) regula el servicio de mantenimiento y recarga de extintores. La devolución del equipo debe vincularse con el trabajo realizado y su documentación. Una refacción nueva no sustituye esa revisión completa ni convierte automáticamente un equipo deteriorado en apto.
+
+Comparte la cantidad de extintores afectados y sus ubicaciones para organizar el servicio. El [pin y sello](/productos/sello-seguridad-pin-extintor/) y la [etiqueta de mantenimiento](/productos/etiqueta-collarin-mantenimiento-extintor/) tienen funciones distintas de los componentes internos y se revisan como parte del cierre del trabajo.
+
+Esta ficha no ofrece piezas sueltas. La revisión y sustitución se determinan dentro del mantenimiento del extintor.

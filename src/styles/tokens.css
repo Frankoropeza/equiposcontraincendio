@@ -99,12 +99,12 @@ inmutable en public/_headers). */
   --radius-full: 999px;
   --border: 1px solid var(--c-border);
   /* ---------- LAYOUT ---------- */
-  --container-max: 90%;
-  /* Ancho del sitio = 90% del viewport, centrado con margin-inline:auto → gutters ~5% izq/der. %-based (antes 1200px fijo). */
+  --container-max: 100%;
+  /* Todas las secciones aprovechan el ancho disponible del navegador. */
   --container-prose: 720px;
   /* Ancho de lectura (prose en artículos). Se mantiene en px por legibilidad (line-length); NO es el ancho del sitio. */
   --container-px: clamp(1rem, 4vw, 2rem);
-  /* Padding interior dentro del 90%. */
+  /* Único margen visual: espacio interior adaptable, sin márgenes porcentuales externos. */
   --topbar-height: 36px;
   --header-height: 76px;
   /* Alto del «stack» del chrome sticky (topbar + header). Se recalcula solo en
@@ -155,7 +155,7 @@ inmutable en public/_headers). */
 /* ============================================================================
 RESET BASE (global) — homologación. Único reset del sistema; vive aquí porque
 tokens.css es la ÚNICA hoja global (se importa una vez en BaseLayout).
-- box-sizing:border-box → el 90% del sitio incluye el padding (gutters exactos).
+- box-sizing:border-box → el 100% del sitio incluye el padding, sin desbordamiento.
 - body margin:0 → sin el margen de 8px del navegador.
 - font/color base → aplica la pila --font-body a todo (antes el texto sin
 componente caía a serif del navegador).
@@ -180,6 +180,13 @@ body {
   background: var(--c-bg);
   line-height: var(--leading-normal);
   -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+  text-wrap: balance;
 }
 
 .sr-only {
@@ -212,14 +219,6 @@ viven en src/styles/mobile.css (se importa DESPUÉS en BaseLayout). Todo en
   :root {
     --header-height: 72px;
     --section-py: clamp(2.75rem, 6vw, 4rem);
-  }
-}
-
-@media (max-width: 768px) {
-  :root {
-    /* Ancho del container a 100%: en móvil el único margen lo da --container-px.
-    Antes (90% + padding) había gutter DOBLE que comía ~19% del ancho. */
-    --container-max: 100%;
   }
 }
 
@@ -402,6 +401,7 @@ viven en src/styles/mobile.css (se importa DESPUÉS en BaseLayout). Todo en
 * y siguen mandando: esto es el piso, no una imposición.
 * ═════════════════════════════════════════════════════════════════════════════ */
 .container {
+  width: 100%;
   max-width: var(--container-max);
   margin-inline: auto;
   padding-inline: var(--container-px);

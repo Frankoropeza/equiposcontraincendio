@@ -132,4 +132,4 @@ La norma sanitaria del laboratorio clínico no agrega requisitos de incendio: re
 
 ## El extintor junto al instrumento
 
-El polvo químico seco apaga casi todo, pero su residuo llega a equipo que no se limpia a tiempo. Junto a instrumentos, centrífugas y cómputo, el criterio técnico es [CO₂](/productos/extintor-co2/) o [agente limpio](/productos/extintor-agente-limpio/); el polvo químico se queda en almacén y pasillos. Antes de comprar, un [diagnóstico de riesgo](/servicios/diagnostico-de-riesgo/) define qué agente va en cada zona.
+El polvo químico seco apaga casi todo, pero su residuo llega a equipo que no se limpia a tiempo. Junto a instrumentos, centrífugas y cómputo, el criterio técnico es [CO₂](/productos/extintor-co2/) o [extintores de agente limpio](/productos/extintor-agente-limpio/); el polvo químico se queda en almacén y pasillos. Antes de comprar, un [diagnóstico de riesgo](/servicios/diagnostico-de-riesgo/) define qué agente va en cada zona.

@@ -1,7 +1,6 @@
 ---
 // ProductVariantCard — card genérica para variantes sin agente de extintor.
-// Contrato: presenta datos del frontmatter y enlaza la cotización por WhatsApp.
-import { waUrl } from '@config/site';
+// Contrato: presenta los datos de la variante dentro de su propia ficha.
 import { slugify } from '@lib/slug';
 import { srcsetFor } from '@lib/img';
 import Card from './Card.astro';
@@ -23,9 +22,8 @@ interface Item {
 interface Props {
   item: Item;
   index?: number;
-  ctaLabel?: string;
 }
-const { item, index = 0, ctaLabel = 'Cotizar' } = Astro.props as Props;
+const { item, index = 0 } = Astro.props as Props;
 const id = item.id ?? slugify(item.nombre);
 const chips = [...item.specs.split(' · '), item.capacidad, item.formato, ...(item.clases ?? [])].filter(Boolean) as string[];
 ---
@@ -42,7 +40,6 @@ const chips = [...item.specs.split(' · '), item.capacidad, item.formato, ...(it
     <ul class="pvcard__specs" aria-label={`Especificaciones de ${item.nombre}`}>
       {chips.map((chip) => <li>{chip}</li>)}
     </ul>
-    <a class="btn btn--primary pvcard__cta" href={waUrl(item.waText)} target="_blank" rel="noopener noreferrer">{ctaLabel}</a>
   </div>
 </Card>
 <style>

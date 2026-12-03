@@ -376,6 +376,9 @@ related:
     - label: Gestión documental
       href: /servicios/gestion-documental/
       desc: Expediente para Protección Civil y STPS.
+    - label: Gabinete para traje de bombero
+      href: /productos/gabinete-para-traje-de-bombero/
+      desc: Resguardo del traje, casco, botas y ERA en punto fijo.
     - label: Naves industriales
       href: /proteccion-civil/naves-industriales/
       desc: Contexto de riesgo para inmuebles industriales.

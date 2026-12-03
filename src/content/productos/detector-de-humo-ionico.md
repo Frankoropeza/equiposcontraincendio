@@ -1,150 +1,136 @@
 ---
-title: "Detector de humo iónico para fuegos de llama rápida"
-description: "Detector de humo iónico contra incendio: más rápido ante fuegos de llama viva con partícula fina, en versión convencional y direccionable, con base de montaje, relevador y las consideraciones de manejo del material radiactivo al final de su vida."
-cardTitle: "Detector de humo iónico"
-cardDescription: "Más rápido ante llama viva; el fotoeléctrico gana en humo denso."
+title: Detector de humo iónico para fuegos de llama rápida
+description: El detector iónico reconoce cambios producidos por partículas de combustión dentro de una cámara de ionización.
+cardTitle: Detector de humo iónico
+cardDescription: Tecnología de ionización para proyectos y reposiciones con compatibilidad documentada.
 category: deteccion-alarmas
 image: /images/productos/detector-humo-ionico-base.avif
-price: "Cotizar"
-brand: "CONINC"
+price: Cotizar
+brand: CONINC
 order: 35
-seoTitle: "Detector de humo iónico contra incendio"
-seoDescription: "Detector de humo iónico para fuegos de llama rápida, convencional o direccionable, con base y relevador. Venta e instalación en CDMX y Edomex."
+seoTitle: Detector de humo iónico contra incendio
+seoDescription: Tecnología de ionización para proyectos y reposiciones con compatibilidad documentada. Cotiza según tu instalación.
 faqs:
-  - question: "¿En qué se diferencia del detector fotoeléctrico?"
-    answer: "En el tipo de partícula que detectan mejor. El iónico responde antes ante partículas muy finas, las de un fuego de llama viva que arde limpio; el fotoeléctrico responde antes ante humo denso y visible, el de un fuego que arde lento y humea mucho. No es que uno sea mejor: detectan escenarios distintos."
-  - question: "¿Cuál me conviene?"
-    answer: "Depende de lo que pueda arder en el área. Donde predominan los materiales que humean lento —papel, textiles, cartón, tapicería— el fotoeléctrico avisa antes. Donde hay líquidos inflamables o materiales que arden con llama limpia, el iónico tiene ventaja. En muchos proyectos se combinan según el área."
-  - question: "¿Es cierto que trae material radiactivo?"
-    answer: "Sí, una fuente radiactiva sellada de muy baja actividad que ioniza el aire dentro de la cámara. En uso normal no representa un riesgo para los ocupantes, pero sí obliga a un manejo correcto al final de su vida útil: no se tira a la basura común. Ese es su inconveniente real y conviene saberlo antes de elegirlo."
-  - question: "¿Dónde no debe instalarse?"
-    answer: "En cocinas, cerca de regaderas y baños con vapor, en estacionamientos con gases de escape, en talleres con polvo y junto a ductos con corriente de aire fuerte. En esos ambientes da falsas alarmas; si el área lo exige, lo que entra es un detector térmico."
-  - question: "¿Convencional o direccionable?"
-    answer: "Lo decide el panel instalado. Con panel convencional reporta a su zona; con panel direccionable tiene su dirección y el panel identifica exactamente cuál se activó, además de supervisar su estado individual."
-  - question: "¿Para qué sirve la base con relevador?"
-    answer: "Para que el propio detector accione algo local además de reportar al panel: cerrar una compuerta, parar un equipo o activar una señal en el área. Es útil en cuartos pequeños donde no se justifica un módulo de control aparte."
-  - question: "¿Qué mantenimiento pide?"
-    answer: "Prueba funcional periódica con aerosol de servicio, limpieza de la cámara —el polvo acumulado es la causa número uno de falsas alarmas— y verificación de que la señal llega al panel. La NFPA 72 es la referencia de las pruebas y del reemplazo al final de la vida útil del dispositivo."
+- question: ¿Puedo cambiar un iónico por un fotoeléctrico en la misma base?
+  answer: Únicamente si la documentación del sistema admite el nuevo detector y su base. La coincidencia mecánica no confirma compatibilidad eléctrica o de protocolo.
+- question: ¿Un iónico solo detecta incendios con flama?
+  answer: No. La comparación entre ionización y fotoelectricidad describe tendencias de respuesta ante distintos aerosoles de combustión, no una exclusividad por tipo de fuego.
+- question: ¿La base con relevador alimenta directamente una compuerta?
+  answer: Depende de la capacidad y función del contacto. Debe revisarse la interfaz de maniobra; puede requerir alimentación y control adicionales.
+- question: ¿Puedo abrir la cámara para limpiarla?
+  answer: No intervengas la fuente sellada. Sigue exclusivamente el procedimiento de limpieza del fabricante y confirma su canal de devolución al retirar el detector.
 variantes:
-  - nombre: "Detector iónico convencional"
-    badge: "Por zona"
-    desc: "Reporta a la zona del panel convencional. Es la configuración de inmuebles con sistema por zonas, donde el panel indica el área pero no el dispositivo."
-    specs: "Convencional · Reporta a zona · Base de montaje incluida"
-    resumen: "Reporta a la zona del panel convencional, en inmuebles con sistema por zonas."
-    waText: "Hola, quiero cotizar detectores de humo iónicos convencionales"
-  - nombre: "Detector iónico direccionable"
-    desc: "Con dirección propia en el lazo: el panel identifica exactamente cuál se activó y supervisa su estado de forma individual, incluida la señal de suciedad de cámara."
-    specs: "Dirección propia · Identificado por el panel · Supervisión individual"
-    resumen: "Con dirección propia y supervisión individual, incluida la señal de suciedad."
-    waText: "Hola, quiero cotizar detectores de humo iónicos direccionables"
-  - nombre: "Base con relevador"
-    desc: "Base de montaje con contacto para accionar algo local además de reportar al panel: cerrar una compuerta, parar un equipo o encender una señal en el área."
-    specs: "Contacto de relevador · Acción local · Sin módulo de control aparte"
-    resumen: "Acciona algo local —compuerta, equipo, señal— sin módulo de control aparte."
-    waText: "Hola, quiero cotizar bases con relevador para detectores de humo"
-  - nombre: "Base de montaje estándar"
-    desc: "La base de reposición para sustituir el detector sin rehacer el cableado. Es lo que se pide cuando el detector llegó al final de su vida útil y el resto está bien."
-    specs: "Base de reposición · Mantiene el cableado · Para cambio de detector"
-    resumen: "Base de reposición: se cambia el detector sin rehacer cableado."
-    waText: "Hola, quiero cotizar bases de montaje para detectores de humo"
-  - nombre: "Detector con indicador remoto"
-    desc: "Con salida para una lámpara indicadora visible desde el pasillo, útil cuando el detector queda dentro de un cuarto cerrado y hay que saber desde fuera cuál se activó."
-    specs: "Salida para indicador remoto · Lámpara visible en pasillo · Para cuartos cerrados"
-    resumen: "Con lámpara indicadora en el pasillo, para detectores dentro de cuartos."
-    waText: "Hola, quiero cotizar detectores con indicador remoto"
-  - nombre: "Prueba, limpieza y reemplazo"
-    badge: "Servicio"
-    desc: "Prueba funcional con aerosol de servicio, limpieza de cámara —el polvo es la causa número uno de falsas alarmas—, verificación de señal al panel y retiro responsable del dispositivo al final de su vida útil."
-    specs: "Prueba con aerosol · Limpieza de cámara · Retiro responsable al final de vida"
-    resumen: "Prueba con aerosol, limpieza de cámara y retiro responsable al reemplazar."
-    waText: "Hola, quiero cotizar la prueba y limpieza de los detectores de humo de mi inmueble"
+- nombre: Detector iónico convencional
+  badge: Por zona
+  desc: Detector de ionización para un circuito convencional compatible. Se confirma panel, base y alcance de suministro antes de la reposición.
+  specs: Convencional · Compatibilidad por referencia · Base según propuesta
+  resumen: 'Configuración: Convencional; Compatibilidad por referencia; Base según propuesta.'
+  waText: Hola, quiero cotizar detectores de humo iónicos convencionales
+- nombre: Detector iónico direccionable
+  desc: Detector con dirección individual para un protocolo compatible. Las funciones de diagnóstico y sensibilidad se verifican por modelo.
+  specs: Dirección individual · Protocolo compatible · Diagnóstico según modelo
+  resumen: 'Configuración: Dirección individual; Protocolo compatible; Diagnóstico según modelo.'
+  waText: Hola, quiero cotizar detectores de humo iónicos direccionables
+- nombre: Base con relevador
+  desc: Base compatible que incorpora contacto para una maniobra local dentro de sus límites eléctricos. Se valida la interfaz y alimentación del equipo accionado.
+  specs: Contacto de relevador · Capacidad nominal por modelo · Base compatible
+  resumen: 'Configuración: Contacto de relevador; Capacidad nominal por modelo; Base compatible.'
+  waText: Hola, quiero cotizar bases con relevador para detectores de humo
+- nombre: Base de montaje estándar
+  desc: Base seleccionada para la referencia del detector y su circuito. La posibilidad de conservar cableado se verifica durante la revisión.
+  specs: Base por referencia · Conexión compatible · Revisión del cableado
+  resumen: 'Configuración: Base por referencia; Conexión compatible; Revisión del cableado.'
+  waText: Hola, quiero cotizar bases de montaje para detectores de humo
+- nombre: Detector con indicador remoto
+  desc: Con salida para una lámpara indicadora visible desde el pasillo, útil cuando el detector queda dentro de un cuarto cerrado y hay que saber desde fuera cuál se activó.
+  specs: Salida para indicador remoto · Lámpara visible en pasillo · Para cuartos cerrados
+  resumen: Con lámpara indicadora en el pasillo, para detectores dentro de cuartos.
+  waText: Hola, quiero cotizar detectores con indicador remoto
+- nombre: Prueba, limpieza y reemplazo
+  badge: Servicio
+  desc: 'Servicio conforme al procedimiento del fabricante: prueba de respuesta, limpieza permitida, recepción de señal y definición del retiro al final de vida.'
+  specs: Procedimiento del fabricante · Verificación al panel · Retiro planificado
+  resumen: 'Configuración: Procedimiento del fabricante; Verificación al panel; Retiro planificado.'
+  waText: Hola, quiero cotizar la prueba y limpieza de los detectores de humo de mi inmueble
 relatedProducts:
-  - detector-humo-fotoelectrico
-  - detector-termico
-  - panel-alarma-direccionable
+- detector-humo-fotoelectrico
+- detector-termico
+- panel-alarma-direccionable
 relatedServices:
-  - instalacion
-  - inspeccion
-  - mantenimiento
+- instalacion
+- inspeccion
+- mantenimiento
 ficha:
-  heroBadge: Iónico · Llama viva · Convencional o direccionable
+  heroBadge: Tecnología de ionización para proyectos y reposiciones con compatibilidad documentada
   heroTitle: Detector de humo
   heroAccent: iónico
   descRight:
-    - Responde antes que el fotoeléctrico ante fuegos de llama viva que arden limpio y generan partícula muy fina.
-    - "No es mejor ni peor que el fotoeléctrico: detecta un escenario distinto, y por eso en muchos proyectos se combinan por área."
+  - Tecnología de ionización para proyectos y reposiciones con compatibilidad documentada.
+  - La tecnología iónica puede responder con mayor rapidez a determinados incendios de flama rápida, mientras que la fotoeléctrica puede hacerlo ante ciertos fuegos de combustión lenta.
   norma: NFPA 72 como referencia · NOM-002-STPS-2010
   claves:
-    - label: Detecta antes
-      value: Partícula fina de llama viva
-    - label: Pierde frente al foto
-      value: En humo denso y lento
-    - label: Conexión
-      value: Convencional o direccionable
-    - label: Cuidado
-      value: Retiro al final de su vida
+  - label: Sensor
+    value: Ionización
+  - label: Selección
+    value: Escenario y compatibilidad
+  - label: Conexión
+    value: Según panel y modelo
+  - label: Retiro
+    value: Sin intervenir la fuente sellada
   showcaseTitle: Datos clave
   showcaseAccent: del detector iónico
-  showcaseDesc: Conexión, bases, indicador remoto y la limpieza que evita falsas.
+  showcaseDesc: Por eso no se prescribe un iónico solamente porque haya papel, líquidos o equipos eléctricos.
   faqAccent: sobre detectores iónicos
   guia:
     title: Iónico o fotoeléctrico
     titleAccent: cuál va en cada área
-    desc: Qué detecta cada uno, dónde no instalarlos y qué mantenimiento piden.
+    desc: Solicita la pieza con fotografía legible de su etiqueta, modelo del panel y referencia de la base.
 fichaHeads:
   vitrina:
-    - "La pregunta no es cuál detector es mejor, sino qué va a arder: partícula fina de llama limpia o humo denso de un fuego lento."
-    - En muchos proyectos se combinan por área, y eso es una decisión de diseño, no un extra de venta.
+  - El detector iónico reconoce cambios producidos por partículas de combustión dentro de una cámara de ionización.
+  - Puede formar parte de una instalación existente o de una selección técnica específica; no conviene sustituirlo únicamente por semejanza de carcasa o base. Antes de pedir una pieza se identifica el detector instalado y se confirma si existe una reposición admitida por el fabricante del sistema.
   presentaciones:
-    - Las presentaciones van por tipo de conexión y por base, más el indicador remoto para detectores dentro de cuartos cerrados.
-    - "La limpieza de cámara va aparte porque es la causa número uno de falsas alarmas y de detectores desconectados."
+  - Por eso no se prescribe un iónico solamente porque haya papel, líquidos o equipos eléctricos.
+  - El escenario de incendio, la ventilación, el ambiente y la función de la instalación deben evaluarse juntos. Si se considera otra tecnología, la comparación con el detector fotoeléctrico debe incluir compatibilidad y desempeño esperado.
   comparativa:
-    - La tabla compara iónico y fotoeléctrico por tipo de fuego y lista los ambientes donde ninguno de los dos debe ir.
-    - La selección por área sale del proyecto de detección conforme a NFPA 72.
+  - Un modelo convencional debe estar admitido para su circuito y panel.
+  - 'En uno direccionable también importa el protocolo y la generación del sistema. La indicación de suciedad, los ajustes de sensibilidad y otras funciones no se presumen por el hecho de tener dirección: se verifican en la documentación de la referencia.'
   guia:
-    - "Lo que conviene entender: qué detecta cada tecnología, dónde no instalarlos y qué implica la fuente radiactiva al final de la vida útil."
-    - Cuéntanos qué materiales hay en cada área de tu inmueble.
+  - La base merece una revisión separada.
+  - Puede ser estándar, incorporar contactos de relevador o permitir un indicador remoto. Ninguna de esas opciones se considera universal, ni garantiza que el equipo pueda accionar directamente un motor, una compuerta o cualquier otra carga.
   giros:
-    - Oficinas, bodegas, naves, hoteles, escuelas y cualquier inmueble con detección automática por área.
-    - Revisa la ficha de tu actividad para ver qué detección pide tu inmueble.
+  - La tecnología iónica puede responder con mayor rapidez a determinados incendios de flama rápida, mientras que la fotoeléctrica puede hacerlo ante ciertos fuegos de combustión lenta.
+  - Kidde describe esta diferencia como una tendencia de respuesta, no como una separación absoluta entre materiales que cada sensor puede o no detectar.
   relacionados:
-    - Convive con los detectores fotoeléctricos y térmicos del inmueble y reporta al panel de alarma.
-    - Te ayudamos a ordenar la detección completa en una sola ruta.
+  - Los detectores de ionización incorporan una pequeña fuente sellada.
+  - No se abre ni modifica ese conjunto durante limpieza o reposición. La ruta de devolución o disposición debe confirmarse con el fabricante y el responsable de manejo aplicable al equipo; conviene resolverla desde la cotización.
   faq:
-    - "Contestamos lo esencial: en qué se diferencia del fotoeléctrico, cuál te conviene, el tema del material radiactivo y dónde no va."
-    - Cuéntanos qué áreas quieres cubrir y con qué panel.
+  - Solicita la pieza con fotografía legible de su etiqueta, modelo del panel y referencia de la base.
+  - Para un reemplazo completo, incluye la inspección del sistema, de manera que la prueba de recepción del evento quede ligada al punto intervenido.
 ---
 
-La pregunta no es cuál detector es mejor. Es **qué va a arder**.
+El detector iónico reconoce cambios producidos por partículas de combustión dentro de una cámara de ionización. Puede formar parte de una instalación existente o de una selección técnica específica; **no conviene sustituirlo únicamente por semejanza de carcasa o base**. Antes de pedir una pieza se identifica el detector instalado y se confirma si existe una reposición admitida por el fabricante del sistema.
 
-## Iónico o fotoeléctrico
+## Qué significa su respuesta a partículas pequeñas
 
-| | **Iónico** | **Fotoeléctrico** |
-|---|---|---|
-| Responde antes ante | Partícula muy fina | Humo denso y visible |
-| Tipo de fuego | Llama viva que arde limpio | Fuego lento que humea mucho |
-| Materiales típicos | Líquidos inflamables, llama limpia | Papel, textiles, cartón, tapicería |
+La tecnología iónica puede responder con mayor rapidez a determinados incendios de flama rápida, mientras que la fotoeléctrica puede hacerlo ante ciertos fuegos de combustión lenta. [Kidde describe esta diferencia como una tendencia de respuesta](https://www.kidde.com/support/smoke-alarms/photoelectric-ionization-difference), no como una separación absoluta entre materiales que cada sensor puede o no detectar.
 
-En muchos proyectos **se combinan por área**, y eso es una decisión de diseño, no un extra de venta. El detalle del otro está en la ficha de [detector fotoeléctrico](/productos/detector-humo-fotoelectrico/).
+Por eso no se prescribe un iónico solamente porque haya papel, líquidos o equipos eléctricos. El escenario de incendio, la ventilación, el ambiente y la función de la instalación deben evaluarse juntos. Si se considera otra tecnología, la comparación con el [detector fotoeléctrico](/productos/detector-humo-fotoelectrico/) debe incluir compatibilidad y desempeño esperado.
 
-## El inconveniente real: la fuente radiactiva
+## Reposición dentro de una instalación existente
 
-El detector iónico lleva una **fuente radiactiva sellada de muy baja actividad** que ioniza el aire dentro de la cámara. En uso normal no representa un riesgo para los ocupantes, pero **no se tira a la basura común** al final de su vida útil: obliga a un retiro responsable.
+Un modelo convencional debe estar admitido para su circuito y panel. En uno direccionable también importa el protocolo y la generación del sistema. La indicación de suciedad, los ajustes de sensibilidad y otras funciones no se presumen por el hecho de tener dirección: se verifican en la documentación de la referencia.
 
-Es su desventaja frente al fotoeléctrico y conviene saberlo **antes** de elegirlo, no cuando toca reemplazarlo.
+La base merece una revisión separada. Puede ser estándar, incorporar contactos de relevador o permitir un indicador remoto. Ninguna de esas opciones se considera universal, ni garantiza que el equipo pueda accionar directamente un motor, una compuerta o cualquier otra carga.
 
-## Dónde no debe instalarse ninguno de los dos
+## Indicador remoto y acceso de mantenimiento
 
-| Área | Por qué |
-|---|---|
-| Cocinas | Vapor y humo de cocción |
-| Baños y regaderas | Vapor |
-| Estacionamientos | Gases de escape |
-| Talleres y bodegas con polvo | Partícula en suspensión |
-| Junto a ductos con corriente fuerte | El aire desvía el humo |
+Cuando el detector está dentro de un cuarto, un indicador compatible puede facilitar la localización visual desde el pasillo. Su función es orientar al personal; no reemplaza la señal de alarma para los ocupantes ni la identificación del punto en la central.
 
-Si el área lo exige de todos modos, lo que entra es un [detector térmico](/productos/detector-termico/).
+El montaje debe permitir acceso a la cámara y a las conexiones sin desmontajes improvisados. Polvo, vapor o aerosoles pueden afectar la operación. Si hay alarmas recurrentes, revisa el historial antes de decidir un cambio de tecnología o una reubicación.
 
-## Lo que causa las falsas alarmas
+## Retiro sin intervenir la cámara
 
-**El polvo acumulado en la cámara.** Es la causa número uno, y el final de esa historia siempre es el mismo: alguien desconecta el detector. Por eso la limpieza periódica y la prueba con aerosol de servicio entran en la [inspección](/servicios/inspeccion/) del sistema.
+Los detectores de ionización incorporan una pequeña fuente sellada. No se abre ni modifica ese conjunto durante limpieza o reposición. La ruta de devolución o disposición debe confirmarse con el fabricante y el responsable de manejo aplicable al equipo; conviene resolverla desde la cotización.
+
+Solicita la pieza con fotografía legible de su etiqueta, modelo del panel y referencia de la base. Para un reemplazo completo, incluye la [inspección del sistema](/servicios/inspeccion/), de manera que la prueba de recepción del evento quede ligada al punto intervenido.

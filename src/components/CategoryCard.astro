@@ -74,7 +74,7 @@ const {
   badge,
   blurb,
   subcategories = [],
-  ctaLabel = "Equipos contra incendios",
+  ctaLabel = label,
   index = 99,
   priority = false,
   loading,
@@ -211,10 +211,9 @@ const RowTag = disabled ? "span" : "a";
   }
 
   .ccard__sub-label {
-    /* Sin wrap: la elipsis protege la simetría de la retícula. */
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
+    /* El nombre del destino permanece legible completo. */
+    white-space: normal;
+    overflow-wrap: anywhere;
   }
 
   .ccard__sub-icon {
@@ -244,13 +243,10 @@ const RowTag = disabled ? "span" : "a";
     text-align: center;
   }
 
-  /* El texto del CTA nunca parte en dos líneas: si lo hiciera, estiraría la
-  tarjeta y con ella TODA su fila del grid (las filas de CSS grid se
-  igualan a la más alta). Tope de contenido: 26 caracteres. */
+  /* Permite nombres descriptivos sin truncar el destino del enlace. */
   .ccard__cta > span {
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
+    white-space: normal;
+    overflow-wrap: anywhere;
   }
 
   .ccard__cta:hover {

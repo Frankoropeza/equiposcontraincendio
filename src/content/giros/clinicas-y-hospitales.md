@@ -127,4 +127,4 @@ Un hospital no se evacúa como una oficina. Se evacúa **horizontalmente**, de u
 
 ## El extintor junto al equipo médico
 
-En quirófanos, imagenología, terapia intensiva y site, el polvo químico seco apaga, pero su residuo llega a equipo que no se puede limpiar a tiempo. Ahí el criterio técnico es [CO₂](/productos/extintor-co2/) o [agente limpio](/productos/extintor-agente-limpio/); el polvo químico se queda en pasillos, archivo y bodegas. Si hay calderas o autoclaves, su expediente de la NOM-020-STPS-2011 es independiente del equipo contra incendio.
+En quirófanos, imagenología, terapia intensiva y site, el polvo químico seco apaga, pero su residuo llega a equipo que no se puede limpiar a tiempo. Ahí el criterio técnico es [CO₂](/productos/extintor-co2/) o [extintores de agente limpio](/productos/extintor-agente-limpio/); el polvo químico se queda en pasillos, archivo y bodegas. Si hay calderas o autoclaves, su expediente de la NOM-020-STPS-2011 es independiente del equipo contra incendio.

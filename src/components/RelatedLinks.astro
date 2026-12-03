@@ -29,11 +29,8 @@ const source: LinkItem[] = links ?? PRODUCT_CATEGORIES.map((c) => ({
   slug: c.slug, label: c.label, href: c.href, desc: c.badge ?? undefined,
 }))
 const limitedItems = source.filter((l) => l.slug !== current).slice(0, limit)
-// Las barras visibles cierran filas de 4; los widgets bare conservan su lista
-// variable porque viven en una columna lateral y no participan en esa retícula.
-const items = title && limitedItems.length > 4
-  ? limitedItems.slice(0, limitedItems.length - (limitedItems.length % 4))
-  : limitedItems
+// Conserva los enlaces editoriales aunque la última fila quede incompleta.
+const items = limitedItems
 ---
 
 {items.length > 0 && (

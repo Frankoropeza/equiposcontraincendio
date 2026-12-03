@@ -204,6 +204,18 @@ const MANIFEST = [
   ['public/images/zonas/cobertura-cdmx.svg', 'hidrante'],
   ['public/images/zonas/cobertura-edomex.svg', 'hidrante'],
   ['public/images/casos/caso-exito-contra-incendio.svg', 'inspeccion'],
+  // Expansión de catálogo 2026-12-03 (outputs/demanda-2026-12-03/). Arte
+  // provisional de marca para las 8 fichas nuevas: deja el build verde sin
+  // publicar una fotografía que no corresponde al producto. Sustituir por AVIF
+  // real cuando lleguen las fotos (ver outputs/demanda-2026-12-03/prompts-imagenes.json).
+  ['public/images/productos/puerta-cortafuego-hoja-y-marco.svg', 'salida'],
+  ['public/images/productos/cortina-cortafuego-enrollable.svg', 'salida'],
+  ['public/images/productos/pintura-intumescente-estructura-metalica.svg', 'instalacion'],
+  ['public/images/productos/camilla-rigida-de-rescate-brigada.svg', 'primeros'],
+  ['public/images/productos/manta-ignifuga-trabajos-en-caliente.svg', 'accesorios'],
+  ['public/images/productos/desfibrilador-dea-gabinete-muro.svg', 'primeros'],
+  ['public/images/productos/campana-de-alarma-contra-incendio.svg', 'detector'],
+  ['public/images/productos/gabinete-para-traje-de-bombero.svg', 'gabinete'],
 ];
 
 let n = 0;

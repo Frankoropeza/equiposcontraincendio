@@ -1,142 +1,150 @@
 ---
-title: "Reserva de agua contra incendio: cisterna y tanque dedicado"
-description: "Reserva de agua contra incendio para la red de hidrantes y rociadores: cisterna dedicada o volumen reservado, succión independiente, control de nivel y las pruebas que exige el sistema de bombeo."
-cardTitle: "Reserva de agua"
-cardDescription: "El volumen que la red debe tener disponible solo para incendio."
+title: 'Reserva de agua contra incendio: cisterna y tanque'
+description: Planea la reserva de agua contra incendio con el proyecto hidráulico. Revisa volumen útil, almacenamiento, succión y supervisión antes
+  de cotizar.
+cardTitle: Reserva de agua
+cardDescription: Volumen útil y almacenamiento definidos por el proyecto.
 category: hidrantes-mangueras
 image: /images/productos/cisterna-reserva-agua-contra-incendio.avif
-price: "Cotizar"
-brand: "CONINC"
+price: Cotizar
+brand: CONINC
 order: 30
-seoTitle: "Reserva de agua contra incendio y cisterna"
-seoDescription: "Reserva de agua contra incendio: cisterna dedicada o volumen reservado, succión independiente y control de nivel. Proyecto e instalación en CDMX."
+seoTitle: 'Reserva de agua contra incendio: cisterna y tanque'
+seoDescription: Planea la reserva de agua contra incendio con el proyecto hidráulico. Revisa volumen útil, almacenamiento, succión y supervisión antes
+  de cotizar.
 faqs:
-  - question: "¿Qué es la reserva de agua contra incendio?"
-    answer: "Es el volumen de agua que el inmueble debe tener disponible exclusivamente para el sistema contra incendio, de modo que el uso cotidiano del edificio no se lo acabe. Es la condición que hace posible todo lo demás: sin reserva, la bomba y la red son tubería vacía cuando se necesitan."
-  - question: "¿Cuánta agua necesito?"
-    answer: "Sale del cálculo hidráulico del sistema, no de una regla general: depende del caudal de diseño y del tiempo que la norma de referencia asigna a ese tipo de sistema y de riesgo. Cualquiera que te dé un número de metros cúbicos sin haber visto el proyecto está adivinando."
-  - question: "¿Tiene que ser una cisterna aparte?"
-    answer: "No necesariamente. Se puede resolver con una cisterna dedicada o reservando un volumen dentro de la cisterna general del inmueble, con la succión del sistema contra incendio colocada por debajo de la del servicio ordinario. Así, el uso cotidiano nunca puede consumir la parte reservada."
-  - question: "¿Qué es la succión independiente?"
-    answer: "Es la toma de la bomba contra incendio, separada de la del servicio del inmueble y colocada a un nivel más bajo. Es el detalle que convierte un volumen compartido en una reserva real, y es lo que más veces falta en inmuebles que creen tener reserva."
-  - question: "¿Qué pasa si la cisterna se queda sin agua?"
-    answer: "La bomba trabaja en seco y se daña, además de que la red deja de entregar. Por eso el sistema incluye control de nivel con alarma y, donde corresponde, protección por bajo nivel. La reposición automática se dimensiona para rellenar la reserva, no para sostener la descarga."
-  - question: "¿Qué mantenimiento pide?"
-    answer: "Verificación periódica del nivel, limpieza programada, revisión de la succión y del colador, prueba de la señal de bajo nivel y, con el equipo de bombeo, la prueba anual de caudal. La NFPA 25 es la referencia de esas pruebas; el programa anual lo exige la NOM-002-STPS-2010 en centros de trabajo."
-  - question: "¿Qué necesito para cotizar?"
-    answer: "El cálculo hidráulico si ya existe, o el tipo de sistema, la superficie y altura del inmueble, la cisterna actual y su capacidad, y el espacio disponible. Con eso se define si hace falta obra, una cisterna nueva o solo rehacer la succión."
+- question: ¿Cuántos litros necesito para mi inmueble?
+  answer: El volumen se determina con la demanda, duración y criterios aplicables al sistema. No puede deducirse de una cifra genérica por superficie.
+    Comparte la memoria hidráulica o solicita revisar la información necesaria para desarrollarla.
+- question: ¿Se puede utilizar la cisterna de servicio?
+  answer: Debe evaluarse mediante un proyecto que preserve el volumen requerido para incendio y defina conexiones, niveles y supervisión. La existencia
+    de una cisterna compartida no demuestra que haya una reserva protegida.
+- question: ¿El volumen nominal es todo el volumen utilizable?
+  answer: No necesariamente. Los niveles operativos, conexiones y geometría pueden afectar el volumen útil. Debe quedar identificado en el diseño y
+    en los documentos de la instalación.
+- question: ¿La reposición de agua sustituye el almacenamiento?
+  answer: No se debe asumir. La fuente de abastecimiento, su confiabilidad y su aportación forman parte del análisis del proyecto. La propuesta debe
+    distinguir almacenamiento y reposición.
 variantes:
-  - nombre: "Cisterna dedicada contra incendio"
-    badge: "Independiente"
-    desc: "Volumen exclusivo para el sistema contra incendio, sin compartir con el servicio del inmueble. Es la solución más clara cuando hay espacio y cuando el proyecto lo justifica."
-    specs: "Volumen exclusivo · Sin uso compartido · Succión propia · Según cálculo"
-    resumen: "Volumen exclusivo del sistema, sin compartir con el servicio del inmueble."
-    waText: "Hola, quiero cotizar una cisterna dedicada contra incendio"
-  - nombre: "Volumen reservado en cisterna general"
-    badge: "Sin obra mayor"
-    desc: "Se reserva la parte inferior de la cisterna existente para incendio, colocando la succión del sistema por debajo de la del servicio. El uso cotidiano no puede consumirla."
-    specs: "Reserva en cisterna existente · Succión más baja que la de servicio · Sin obra mayor"
-    resumen: "Se reserva la parte baja de la cisterna existente con la succión más abajo."
-    waText: "Hola, quiero cotizar la reserva de agua contra incendio en mi cisterna actual"
-  - nombre: "Succión independiente y colador"
-    desc: "Línea de succión propia para la bomba contra incendio con su colador, válvula y soportería. Es lo que convierte un volumen compartido en una reserva real."
-    specs: "Succión propia de la bomba · Colador y válvula · Nivel por debajo del servicio"
-    resumen: "Succión propia con colador y válvula: lo que hace que la reserva sea reserva."
-    waText: "Hola, quiero cotizar la succión independiente para mi bomba contra incendio"
-  - nombre: "Control de nivel y alarma"
-    desc: "Instrumentación que vigila el nivel de la reserva y manda señal de bajo nivel al tablero y al panel de alarma, para que nadie descubra la cisterna vacía durante el evento."
-    specs: "Medición de nivel · Señal de bajo nivel al tablero · Reporte al panel"
-    resumen: "Vigila el nivel y avisa: nadie debería descubrir la cisterna vacía en el evento."
-    waText: "Hola, quiero cotizar el control de nivel de mi reserva contra incendio"
-  - nombre: "Tanque elevado o de superficie"
-    desc: "Depósito sobre nivel para predios donde la topografía o la falta de espacio enterrado lo hacen conveniente, con su estructura, accesorios y conexión al cuarto de bombas."
-    specs: "Depósito sobre nivel · Estructura y accesorios · Conexión al cuarto de bombas"
-    resumen: "Depósito sobre nivel donde no conviene enterrar, con conexión al bombeo."
-    waText: "Hola, quiero cotizar un tanque de superficie para reserva contra incendio"
-  - nombre: "Limpieza y verificación"
-    badge: "Servicio"
-    desc: "Limpieza programada de la cisterna, revisión de succión y colador, verificación del nivel y prueba de la señal de bajo nivel, con registro en la bitácora del inmueble."
-    specs: "Limpieza programada · Revisión de succión y colador · Prueba de bajo nivel · Bitácora"
-    resumen: "Limpieza, revisión de succión y colador y prueba de la señal de bajo nivel."
-    waText: "Hola, quiero cotizar la limpieza y verificación de mi reserva contra incendio"
+- nombre: Cisterna dedicada contra incendio
+  badge: Independiente
+  desc: Almacenamiento dedicado cuyo volumen útil se define en el proyecto. Revisa obra, conexiones, acceso y condiciones de abastecimiento.
+  specs: Volumen exclusivo · Sin uso compartido · Succión propia · Según cálculo
+  resumen: Almacenamiento dedicado cuyo volumen útil se define en el proyecto.
+  waText: Hola, quiero cotizar una cisterna dedicada contra incendio
+- nombre: Volumen reservado en cisterna general
+  badge: Sin obra mayor
+  desc: Reserva dentro de un depósito compartido, sujeta a revisión de niveles y consumos. La viabilidad y alcance de obra requieren evaluar la instalación.
+  specs: Depósito compartido · Volumen útil protegido · Obra según evaluación
+  resumen: Reserva dentro de un depósito compartido, sujeta a revisión de niveles y consumos.
+  waText: Hola, quiero cotizar la reserva de agua contra incendio en mi cisterna actual
+- nombre: Succión independiente y colador
+  desc: Conexión de succión y accesorios correspondientes a la bomba y depósito. La geometría y niveles deben quedar definidos en los planos.
+  specs: Succión según diseño · Accesorios compatibles · Niveles documentados
+  resumen: Conexión de succión y accesorios correspondientes a la bomba y depósito.
+  waText: Hola, quiero cotizar la succión independiente para mi bomba contra incendio
+- nombre: Control de nivel y alarma
+  desc: Medición y señales previstas para supervisar el almacenamiento. Identifica dispositivos, interfaces y condiciones de reporte del proyecto.
+  specs: Medición de nivel · Señal de bajo nivel al tablero · Reporte al panel
+  resumen: Medición y señales previstas para supervisar el almacenamiento.
+  waText: Hola, quiero cotizar el control de nivel de mi reserva contra incendio
+- nombre: Tanque elevado o de superficie
+  desc: Solución de almacenamiento elevada o en superficie. Requiere revisar volumen útil, soporte estructural, accesos y conexión con la red.
+  specs: Depósito sobre nivel · Estructura y accesorios · Conexión al cuarto de bombas
+  resumen: Solución de almacenamiento elevada o en superficie.
+  waText: Hola, quiero cotizar un tanque de superficie para reserva contra incendio
+- nombre: Limpieza y verificación
+  badge: Servicio
+  desc: Intervención programada sobre el almacenamiento y elementos asociados. Define medidas durante la indisponibilidad y registros posteriores.
+  specs: Limpieza programada · Revisión de succión y colador · Prueba de bajo nivel · Bitácora
+  resumen: Intervención programada sobre el almacenamiento y elementos asociados.
+  waText: Hola, quiero cotizar la limpieza y verificación de mi reserva contra incendio
 relatedProducts:
-  - bomba-contra-incendio-nfpa-20
-  - bomba-jockey-presurizadora
-  - rociadores-contra-incendio
+- bomba-contra-incendio-nfpa-20
+- bomba-jockey-presurizadora
+- rociadores-contra-incendio
 relatedServices:
-  - instalacion
-  - inspeccion
-  - mantenimiento
+- instalacion
+- inspeccion
+- mantenimiento
 ficha:
-  heroBadge: Cisterna dedicada o volumen reservado · NFPA 20 y 25
+  heroBadge: Selección de equipo hidráulico
   heroTitle: Reserva de agua
   heroAccent: contra incendio
   descRight:
-    - El volumen que el inmueble debe tener disponible solo para incendio, de modo que el uso cotidiano no se lo acabe.
-    - Sin reserva, la bomba y la red son tubería vacía el día que se necesitan. Es la condición que hace posible todo lo demás.
-  norma: NFPA 20 y 25 como referencia · NOM-002-STPS-2010
+  - La reserva debe aportar el volumen útil previsto para el sistema. La capacidad nominal de una cisterna no describe por sí sola el agua realmente
+    disponible.
+  - Comparte planos, niveles y condiciones de abastecimiento. El proyecto debe definir almacenamiento, conexiones y supervisión junto con la demanda
+    de la red.
+  norma: Especificación del proyecto y documentación del fabricante
   claves:
-    - label: Soluciones
-      value: Cisterna dedicada o reserva
-    - label: Clave
-      value: Succión independiente más baja
-    - label: Volumen
-      value: Lo fija el cálculo hidráulico
-    - label: Vigilancia
-      value: Control de nivel con alarma
-  showcaseTitle: Datos clave
-  showcaseAccent: de la reserva de agua
-  showcaseDesc: Cisterna o reserva, succión, control de nivel y limpieza.
+  - label: Dimensionamiento
+    value: Demanda y duración del proyecto
+  - label: Almacenamiento
+    value: Cisterna o tanque según sitio
+  - label: Volumen útil
+    value: Distinto de la capacidad nominal
+  - label: Supervisión
+    value: Niveles y señales definidos
+  showcaseTitle: Criterios de selección
+  showcaseAccent: Reserva de agua
+  showcaseDesc: Volumen útil y almacenamiento definidos por el proyecto.
   faqAccent: sobre la reserva de agua
   guia:
-    title: Cómo se resuelve la
-    titleAccent: reserva de agua
-    desc: Cisterna dedicada o reserva en la existente, succión y vigilancia de nivel.
+    title: Del cálculo al almacenamiento
+    titleAccent: ''
+    desc: Comparte planos, niveles y condiciones de abastecimiento. El proyecto debe definir almacenamiento, conexiones y supervisión junto con la
+      demanda de la red.
 fichaHeads:
   vitrina:
-    - "La reserva es la parte del sistema que no se ve y sin la cual nada funciona: una red perfecta con la cisterna vacía no entrega una gota."
-    - No siempre hace falta obra nueva; muchas veces el problema se resuelve bajando la succión del sistema por debajo de la del servicio.
+  - La reserva se revisa como parte del abastecimiento.
+  - Su volumen útil debe quedar documentado.
   presentaciones:
-    - Las presentaciones cubren las dos formas de tener reserva, la succión independiente, el control de nivel y el tanque sobre nivel.
-    - "La limpieza y la verificación van aparte porque son servicio recurrente, y es donde se detecta el colador obstruido."
+  - Las opciones cambian obra y condiciones de acceso.
+  - Una cisterna compartida requiere un diseño específico.
   comparativa:
-    - La tabla compara cisterna dedicada contra volumen reservado, que es la decisión real de la mayoría de los inmuebles existentes.
-    - "El volumen en metros cúbicos no se publica en catálogo: sale del cálculo hidráulico del sistema."
+  - La capacidad nominal no equivale siempre al volumen aprovechable.
+  - Revisa niveles y conexiones.
   guia:
-    - "Lo que conviene entender: por qué la succión decide si la reserva existe, qué pasa si se vacía y qué vigila el control de nivel."
-    - Mándanos la capacidad de tu cisterna actual y cómo está tomada hoy.
+  - El proyecto coordina demanda y almacenamiento.
+  - No se asigna un volumen solo por el tamaño del edificio.
   giros:
-    - Edificios, hoteles, hospitales, plazas comerciales, naves, bodegas y predios con red de hidrantes o rociadores.
-    - Revisa la ficha de tu actividad para ver qué sistema pide tu inmueble.
+  - El uso del inmueble influye en la demanda del sistema.
+  - El espacio disponible condiciona la solución constructiva.
   relacionados:
-    - Alimenta al cuarto de bombas y, a través de él, a la red de hidrantes y a los rociadores.
-    - Te ayudamos a ordenar el cuarto de bombas y la reserva en una sola ruta.
+  - La bomba necesita condiciones de succión adecuadas.
+  - El control de nivel ayuda a supervisar la reserva.
   faq:
-    - "Contestamos lo esencial: cuánta agua, si debe ser cisterna aparte, qué es la succión independiente y qué pasa si se vacía."
-    - Cuéntanos qué cisterna tienes hoy y cómo está tomada.
+  - Respondemos sobre volumen útil y almacenamiento.
+  - La selección parte de la memoria hidráulica.
 ---
 
-La reserva es el **volumen de agua disponible exclusivamente para el sistema contra incendio**, de modo que el uso cotidiano del inmueble no se lo acabe. Es la parte que no se ve y sin la cual nada funciona: una red perfecta con la cisterna vacía no entrega una gota.
+La **reserva de agua contra incendio** debe responder a la demanda del sistema durante el periodo establecido por su diseño. Para revisarla se necesita conocer el volumen útil, las condiciones de abastecimiento y la conexión con la red. El tamaño exterior del tanque o la capacidad nominal de la cisterna no bastan.
 
-## Cuánta agua: no hay número de catálogo
+## Del cálculo al almacenamiento
 
-El volumen sale del **cálculo hidráulico**: depende del caudal de diseño y del tiempo que la norma de referencia asigna a ese tipo de sistema y de riesgo. Cualquiera que te dé metros cúbicos sin haber visto el proyecto está adivinando.
+El proyecto hidráulico relaciona demanda, duración y fuente de alimentación. Después se define la solución constructiva: cisterna dedicada, reserva protegida dentro de un depósito compartido o tanque, cuando resulte adecuado. Cada opción requiere revisar niveles, acceso, condiciones estructurales y mantenimiento.
 
-## Dos formas de tenerla
+Si ya existe una cisterna, reúne planos y medidas interiores. Indica qué otros usos tiene y cómo están dispuestas sus conexiones. No conviene dar por disponible un volumen que también puede consumir la operación cotidiana del inmueble.
 
-| Solución | Cómo funciona | Cuándo |
-|---|---|---|
-| **Cisterna dedicada** | Volumen exclusivo, sin uso compartido | Hay espacio y el proyecto lo justifica |
-| **Volumen reservado** | Se reserva la parte baja de la cisterna existente | Inmueble existente, sin obra mayor |
+## Información que debe acompañar la propuesta
 
-## El detalle que decide si la reserva existe
+| Elemento | Qué debe aclararse |
+|---|---|
+| Volumen útil | Cantidad aprovechable para el sistema, según diseño |
+| Conexiones | Alimentación, succión y otros puntos previstos |
+| Supervisión | Medición y señales necesarias |
+| Acceso | Revisión, limpieza y trabajos de mantenimiento |
+| Obra | Preparación del sitio y alcance constructivo |
 
-**La succión independiente.** La toma de la [bomba contra incendio](/productos/bomba-contra-incendio-nfpa-20/) va separada de la del servicio del inmueble y **a un nivel más bajo**. Así, el consumo cotidiano se detiene al llegar a la succión de servicio y no puede tocar la parte reservada.
+La configuración de succión debe coordinarse con la [bomba contra incendio](/productos/bomba-contra-incendio-nfpa-20/). Las referencias de [equipos de bombeo Pentair](https://www.pentair.com/en-us/flow/commercial-products/fire-protection.html) ilustran por qué la selección del conjunto depende de las condiciones del proyecto.
 
-Es lo que más veces falta en inmuebles que **creen** tener reserva: comparten cisterna y succión, así que el día del evento el nivel es el que dejó el uso normal del edificio.
+## Cisterna compartida: verifica el diseño existente
 
-## Lo que vigila el control de nivel
+Una toma ubicada a cierta altura no constituye, por sí sola, una validación de la reserva. Se deben revisar geometría, niveles operativos, conexiones y formas de consumo. Si la distribución cambió durante una remodelación, actualiza la revisión y la documentación.
 
-Si la cisterna se vacía, la bomba trabaja en seco y se daña, además de que la red deja de entregar. Por eso el sistema lleva medición de nivel con **señal de bajo nivel** al tablero y al panel de alarma. Y un matiz: la reposición automática se dimensiona para **rellenar** la reserva, no para sostener la descarga.
+## Conserva evidencia de las condiciones disponibles
 
-La limpieza, la revisión del colador y la prueba de la señal entran en la [inspección](/servicios/inspeccion/) del sistema, junto con la prueba anual de caudal de la bomba.
+El programa de revisión debe contemplar almacenamiento, niveles y elementos que permiten alimentar la red. Los trabajos de limpieza o intervención necesitan planearse con el responsable del sistema para gestionar su disponibilidad.
+
+Para cotizar con CONINC, comparte memoria hidráulica, planos, capacidad útil prevista y ubicación. Aclara si necesitas evaluar una instalación existente o desarrollar el alcance de una solución nueva; la obra y los equipos se deben describir por separado.

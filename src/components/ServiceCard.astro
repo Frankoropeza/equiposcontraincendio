@@ -42,7 +42,7 @@ interface Props {
   whatsapp?: boolean
   specs?: { label: string; value: string }[]
 }
-const { title, description, href, icon, image, imageAlt, badge, ctaLabel = 'Servicios contra incendio', whatsapp = false, specs = [] } = Astro.props
+const { title, description, href, icon, image, imageAlt, badge, ctaLabel = title, whatsapp = false, specs = [] } = Astro.props
 const external = whatsapp || href.startsWith('http')
 ---
 
@@ -154,9 +154,8 @@ const external = whatsapp || href.startsWith('http')
     font-weight: var(--weight-semibold);
     color: var(--c-ink);
     text-align: right;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
+    white-space: normal;
+    overflow-wrap: anywhere;
   }
 
   /* ── CTA: sólido, ancho completo, anclado al fondo ── */
@@ -169,9 +168,8 @@ const external = whatsapp || href.startsWith('http')
   }
 
   .scard__cta > span {
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
+    white-space: normal;
+    overflow-wrap: anywhere;
   }
 
   .scard__cta:hover {

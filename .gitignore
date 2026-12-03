@@ -107,3 +107,11 @@ scripts/api/
 .playwright-mcp/
 playwright-report/
 test-results/
+
+# --- Scratch 2026-12-03: generación de marca e imágenes, investigación de demanda ---
+# Nada de esto es parte del sitio: .tmp-brand/ es el taller del logotipo FIREMEX,
+# outputs/ son auditorías y estudios (regla «documentación fuera del repo»), y
+# public/images/generadas/ son renders provisionales que ninguna página referencia.
+/.tmp-brand/
+/outputs/
+/public/images/generadas/

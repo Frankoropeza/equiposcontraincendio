@@ -1,21 +1,21 @@
 ---
 title: "Soporte vehicular para extintor en montacargas y maquinaria"
-description: "Soportes con correa o bastidor para sujetar un extintor en vehículos, montacargas o maquinaria. La selección depende del cilindro, el anclaje y la vibración del equipo."
+description: Soporte para extintor en vehículos y montacargas. Compara retención, vibración, anclaje y acceso con los datos de cada unidad.
 cardTitle: "Soporte vehicular para extintor"
-cardDescription: "Con correa o bastidor; se valida por cilindro, anclaje y vibración."
+cardDescription: 'Cilindro, placa y retención: vibración y acceso.'
 category: accesorios
 image: /images/productos/soporte-vehicular-montacargas-extintor.avif
 price: "Cotizar"
 order: 11
-seoTitle: "Soporte vehicular para extintor y montacargas"
-seoDescription: "Soporte vehicular para extintor con correa o bastidor. Confirma cilindro, anclaje y vibración para vehículos, montacargas o maquinaria."
+seoTitle: Soporte vehicular para extintor | Montacargas
+seoDescription: Soporte para extintor en vehículos y montacargas. Compara retención, vibración, anclaje y acceso con los datos de cada unidad.
 faqs:
-  - question: "¿El soporte vehicular es igual al de pared?"
-    answer: "No. El montaje móvil debe considerar vibración, orientación, retención y una liberación manual accesible. Se selecciona con los datos del extintor y de la unidad."
-  - question: "¿Qué información necesitan para revisar compatibilidad?"
-    answer: "Capacidad y medidas del extintor, fotografías de la válvula y el cilindro, tipo de vehículo o maquinaria y el punto previsto para el anclaje."
-  - question: "¿Puedo pedirlo solo por la capacidad del extintor?"
-    answer: "La capacidad ayuda, pero no basta. También deben coincidir el diámetro, la geometría del cilindro, el sistema de retención y la placa de montaje."
+- question: ¿Puedo instalar un gancho mural en el montacargas?
+  answer: No debe darse por equivalente. El montaje móvil requiere retención y compatibilidad para la vibración, orientación y unidad donde se utilizará.
+- question: ¿Uso pesado significa que sirve para cualquier máquina?
+  answer: No. Es necesario confirmar el extintor compatible, la capacidad del soporte y las condiciones de montaje declaradas para esa referencia.
+- question: ¿Qué conviene registrar en una flotilla?
+  answer: Unidad, modelo de extintor, soporte instalado y estado de sus fijaciones. Ese registro facilita que una reposición conserve la compatibilidad.
 variantes:
   - nombre: "Soporte vehicular con correa"
     badge: "Movilidad"
@@ -29,54 +29,59 @@ variantes:
     specs: "Bastidor metálico · Retención manual · Aplicación móvil · Compatibilidad por confirmar"
     waText: "Hola, necesito revisar un soporte de uso pesado para un extintor en maquinaria"
 ficha:
-  heroBadge: Vehículos · Montacargas · Maquinaria
+  heroBadge: Vehículos y montacargas · Cilindro, placa y retención
   heroTitle: Soporte vehicular
-  heroAccent: para extintor
+  heroAccent: retención para unidades en movimiento
   descRight:
-    - Compara la presentación con correa y el bastidor para aplicaciones móviles con mayor vibración.
-    - La selección se confirma con el cilindro, la unidad y el punto real donde se hará el anclaje.
+  - Soporte para extintor en vehículos y montacargas. Compara retención, vibración, anclaje y acceso con los datos de cada unidad.
+  - Documenta marca y modelo del extintor, diámetro del cuerpo, altura y peso cargado.
   norma: Compatibilidad con cilindro y unidad
   claves:
-    - label: Aplicación
-      value: Vehículo, montacargas o maquinaria
-    - label: Retención
-      value: Correa o bastidor
-    - label: Validación
-      value: Cilindro, vibración y anclaje
-  showcaseTitle: Datos clave
-  showcaseAccent: del montaje vehicular
-  showcaseDesc: Extintor compatible, retención y punto de anclaje.
+  - label: Aplicación
+    value: Vehículos y montacargas
+  - label: Selección
+    value: Cilindro, placa y retención
+  - label: Revisión
+    value: Vibración y acceso
+  showcaseTitle: Configuraciones disponibles
+  showcaseAccent: soporte vehicular para extintor
+  showcaseDesc: La placa de montaje y los elementos de fijación requieren una superficie adecuada.
   faqAccent: sobre soportes vehiculares
   guia:
-    title: Cómo documentar
-    titleAccent: el punto de montaje
-    desc: Fotos, medidas y acceso para liberar el extintor.
+    title: Qué revisar
+    titleAccent: retención para unidades en movimiento
+    desc: La NOM-002-STPS-2010 sirve como referencia para acceso y revisión del equipo en centros de trabajo; no certifica un soporte vehicular específico.
 fichaHeads:
   vitrina:
-    - Un soporte vehicular se elige con el extintor y la unidad a la vista; la capacidad nominal por sí sola no confirma compatibilidad.
-    - Comparte fotos y medidas para revisar retención, anclaje y acceso antes de cotizar.
+  - El extintor de una unidad móvil necesita permanecer sujeto durante la operación y estar disponible cuando el personal lo requiera.
+  - Documenta marca y modelo del extintor, diámetro del cuerpo, altura y peso cargado.
   presentaciones:
-    - "Hay dos configuraciones respaldadas en el catálogo actual: soporte con correa y bastidor de uso pesado."
-    - No publicamos una compatibilidad universal por marca o capacidad; se valida con el cilindro real.
+  - La placa de montaje y los elementos de fijación requieren una superficie adecuada.
+  - La correa forma parte del sistema que retiene el cuerpo del extintor.
   guia:
-    - Documenta el lugar previsto, el tipo de unidad, la orientación y el espacio necesario para retirar el extintor.
-    - El soporte debe quedar anclado y accesible sin improvisar adaptadores sobre el cilindro.
-  giros:
-    - Aplica a flotillas, almacenes, patios y operaciones que utilizan vehículos o maquinaria con extintor a bordo.
-    - La recomendación final depende de cada unidad y de su punto de montaje.
-  relacionados:
-    - Revisa el extintor vehicular, el mantenimiento y la señalización interna que utilice la operación.
-    - Para un montaje fijo consulta la guía de soportes de pared y gabinetes.
+  - Observa si el cierre puede manipularse según las instrucciones del fabricante y si hay espacio para retirar el equipo completo.
+  - La NOM-002-STPS-2010 sirve como referencia para acceso y revisión del equipo en centros de trabajo; no certifica un soporte vehicular específico.
   faq:
-    - Aclaramos diferencias frente al soporte mural y los datos necesarios para revisar compatibilidad.
-    - Envíanos fotos del extintor, de la unidad y del punto de anclaje.
+  - No debe darse por equivalente. El montaje móvil requiere retención y compatibilidad para la vibración, orientación y unidad donde se utilizará.
+  - No. Es necesario confirmar el extintor compatible, la capacidad del soporte y las condiciones de montaje declaradas para esa referencia.
 ---
 
-### Antes de elegir el soporte
+El extintor de una unidad móvil necesita permanecer sujeto durante la operación y estar disponible cuando el personal lo requiera. En un montacargas, una camioneta de servicio o una máquina, la vibración y el espacio de maniobra cambian la selección del soporte. No basta con que el cilindro quepa dentro de una correa.
 
-1. Identifica capacidad, diámetro y geometría del cilindro.
-2. Fotografía el punto de anclaje y mide el espacio disponible.
-3. Confirma que el extintor pueda retirarse sin interferencias.
-4. Indica si la unidad trabaja con vibración continua o en terreno irregular.
+## Define el montaje con la unidad detenida
 
-La compatibilidad se confirma caso por caso; no se debe adaptar un soporte de pared para una aplicación móvil.
+Documenta marca y modelo del extintor, diámetro del cuerpo, altura y peso cargado. Agrega fotos del punto propuesto y del espacio para extraerlo. La revisión debe considerar puertas, asiento, mandos, visibilidad del operador y partes móviles de la máquina, además de la orientación permitida para el equipo.
+
+La placa de montaje y los elementos de fijación requieren una superficie adecuada. Antes de perforar, confirma las restricciones del fabricante de la unidad y la presencia de cableado, tuberías u otros componentes. La cotización del soporte debe distinguir la pieza suministrada del trabajo necesario para instalarla.
+
+## Correa o bastidor: qué cambia
+
+La correa forma parte del sistema que retiene el cuerpo del extintor. El bastidor incorpora una estructura cuyo cierre y puntos de apoyo se comparan contra la aplicación. Las expresiones comerciales como uso pesado no sustituyen una capacidad declarada ni confirman comportamiento para cualquier vibración.
+
+En flotillas conviene registrar la combinación de unidad, soporte y extintor. Dos cilindros con igual cantidad de agente pueden tener geometrías diferentes. La reposición del extintor también obliga a revisar que siga siendo compatible con el montaje existente.
+
+## Acceso y revisión durante la operación
+
+Observa si el cierre puede manipularse según las instrucciones del fabricante y si hay espacio para retirar el equipo completo. El soporte no debe ocultar de manera innecesaria la identificación ni dañar manguera o válvula. Integra la comprobación de fijaciones y retención a las revisiones de la unidad.
+
+La [NOM-002-STPS-2010](https://dof.gob.mx/normasOficiales/4228/stps.htm) sirve como referencia para acceso y revisión del equipo en centros de trabajo; no certifica un soporte vehicular específico. Para solicitar propuesta, comparte cantidad de unidades, condiciones de operación y fotografías. La ficha del [extintor vehicular](/productos/extintor-vehicular/) permite coordinar ambos componentes sin suponer una compatibilidad universal.

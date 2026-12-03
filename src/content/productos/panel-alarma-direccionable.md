@@ -1,162 +1,144 @@
 ---
-title: "Panel de alarma direccionable contra incendio por lazos"
-description: "Panel de alarma contra incendio direccionable para edificio, hotel, hospital y plaza: de uno a varios lazos, con identificación punto por punto, supervisión de línea, batería de respaldo y salidas de control de elevadores, clima y compuertas."
-cardTitle: "Panel direccionable"
-cardDescription: "Dice qué detector se activó, no solo en qué zona. Por lazos."
+title: Panel de alarma direccionable contra incendio por lazos
+description: Un panel direccionable permite reconocer el dispositivo que reporta un evento y asociarlo con una ubicación programada.
+cardTitle: Panel direccionable
+cardDescription: Identificación por punto, lazos dimensionados y secuencias de control documentadas.
 category: deteccion-alarmas
 image: /images/productos/panel-alarma-direccionable-gabinete.avif
-price: "Cotizar"
-brand: "CONINC"
+price: Cotizar
+brand: CONINC
 order: 31
-seoTitle: "Panel de alarma direccionable contra incendio"
-seoDescription: "Panel de alarma direccionable por lazos para edificio, hotel y plaza: identifica el punto exacto, con batería de respaldo. CDMX y Edomex."
+seoTitle: Panel de alarma direccionable contra incendio
+seoDescription: Identificación por punto, lazos dimensionados y secuencias de control documentadas. Cotiza según tu instalación.
 faqs:
-  - question: "¿Qué diferencia hay entre un panel convencional y uno direccionable?"
-    answer: "El convencional te dice que algo pasó en una zona —por ejemplo, el nivel 3— y ahí termina. El direccionable te dice qué dispositivo exacto se activó y dónde está. En un edificio de varios niveles esa diferencia son minutos de búsqueda, y en un inmueble grande son los minutos que deciden el resultado."
-  - question: "¿Qué es un lazo?"
-    answer: "Es el circuito al que se conectan los dispositivos direccionables, cada uno con su dirección propia. Un panel se dimensiona por el número de lazos y por cuántos puntos admite cada uno. Cuando un inmueble crece, se agregan lazos en vez de rehacer toda la instalación, que es una de las ventajas reales de este esquema."
-  - question: "¿Cuántos puntos necesito?"
-    answer: "Sale del proyecto de detección: cuántos detectores, estaciones manuales, módulos y dispositivos de notificación lleva el inmueble según la NFPA 72 y lo que pida la autoridad local. No se calcula por metros cuadrados. Lo que sí conviene es dejar holgura en el lazo para crecimientos."
-  - question: "¿El panel puede apagar el aire acondicionado o bajar los elevadores?"
-    answer: "Sí, y es una de sus funciones importantes en edificio. A través de módulos de control manda las órdenes de salida: paro de clima, cierre de compuertas de humo, recall de elevadores a planta baja, liberación de puertas con retención magnética. Esas secuencias se programan y se prueban como parte de la puesta en marcha."
-  - question: "¿Qué es la supervisión de línea?"
-    answer: "Es la capacidad del panel de saber que el cableado está íntegro y que cada dispositivo responde. Si alguien corta un cable o retira un detector, el panel lo reporta como falla en vez de quedarse callado. Es la diferencia entre un sistema que se sabe sano y uno que solo lo parece."
-  - question: "¿Qué pasa si se va la luz?"
-    answer: "El panel trabaja con su fuente y su batería de respaldo, dimensionadas para sostener el sistema en reposo durante un periodo y después operar la notificación. Esas baterías se verifican y se reemplazan periódicamente: es el componente que más silenciosamente se degrada."
-  - question: "¿Se puede integrar con un sistema de agente limpio?"
-    answer: "Sí. Lo habitual es que el panel general reciba la señal del panel de liberación del recinto protegido, de modo que el inmueble entero se entere del evento del site. El disparo del agente lo maneja el panel de liberación, que es un equipo dedicado."
-  - question: "¿Qué mantenimiento pide?"
-    answer: "Prueba periódica de dispositivos por lazo, verificación de baterías y fuente, prueba de las órdenes de salida y revisión del historial de eventos y fallas del panel, todo en bitácora. La NFPA 72 es la referencia técnica; el programa anual lo exige la NOM-002-STPS-2010 en centros de trabajo."
+- question: ¿Puedo ampliar cualquier panel agregando otro lazo?
+  answer: No. Algunos son de capacidad fija y otros admiten módulos de expansión. La cantidad de lazos y accesorios se verifica para el modelo.
+- question: ¿Una dirección disponible significa que puedo conectar otro dispositivo?
+  answer: No por sí sola. También se revisan consumo, tipo de equipo, longitud y límites eléctricos del circuito, además de la compatibilidad.
+- question: ¿El panel conoce automáticamente el nombre del cuarto?
+  answer: No. La ubicación se programa y debe coincidir con planos y señalización. Los cambios de distribución requieren actualizar las etiquetas.
+- question: ¿La orden a elevadores siempre es bajar a planta baja?
+  answer: No. El retorno y las condiciones de activación se definen con el proyecto de elevadores y la matriz de causas y efectos aprobada.
 variantes:
-  - nombre: "Panel de un lazo"
-    badge: "Inmueble chico"
-    desc: "Para un inmueble de pocos niveles o una nave única, con todos los dispositivos en un solo circuito direccionable y la capacidad de identificar cada punto."
-    specs: "Un lazo direccionable · Identificación punto por punto · Batería de respaldo"
-    resumen: "Un solo circuito direccionable para inmueble de pocos niveles o nave única."
-    waText: "Hola, quiero cotizar un panel de alarma direccionable de un lazo"
-  - nombre: "Panel de dos lazos"
-    desc: "La configuración más frecuente en edificio de oficinas y hotel mediano: permite separar el inmueble en circuitos y deja holgura para crecer sin rehacer la instalación."
-    specs: "Dos lazos · Separación por circuitos · Holgura para crecimiento"
-    resumen: "La más frecuente en edificio y hotel mediano, con holgura para crecer."
-    waText: "Hola, quiero cotizar un panel de alarma direccionable de dos lazos"
-  - nombre: "Panel de cuatro lazos o más"
-    badge: "Inmueble grande"
-    desc: "Para plaza comercial, hospital o complejo con muchos dispositivos, donde además se requiere repartir la carga del sistema entre varios circuitos por confiabilidad."
-    specs: "Cuatro lazos o más · Muchos dispositivos · Carga repartida por circuito"
-    resumen: "Plaza, hospital o complejo: muchos dispositivos y carga repartida."
-    waText: "Hola, quiero cotizar un panel de alarma direccionable de cuatro lazos"
-  - nombre: "Repetidor y anunciador remoto"
-    desc: "Pantalla remota que muestra el estado del sistema en recepción, caseta de vigilancia o acceso de bomberos, para que no haya que ir al cuarto del panel a saber qué pasa."
-    specs: "Pantalla remota · En recepción o acceso de bomberos · Estado y eventos"
-    resumen: "Pantalla remota en recepción o acceso de bomberos, sin ir al cuarto del panel."
-    waText: "Hola, quiero cotizar un repetidor o anunciador remoto para mi panel"
-  - nombre: "Módulos de control de salidas"
-    desc: "Los módulos que convierten la señal del panel en acciones: paro de clima, cierre de compuertas de humo, recall de elevadores y liberación de puertas con retención magnética."
-    specs: "Paro de clima y compuertas · Recall de elevadores · Liberación de puertas"
-    resumen: "Convierten la señal en acciones: clima, compuertas, elevadores y puertas."
-    waText: "Hola, quiero cotizar módulos de control de salidas para el panel de alarma"
-  - nombre: "Fuente y baterías de respaldo"
-    desc: "Fuente de poder supervisada y banco de baterías dimensionado para sostener el sistema cuando se va la energía. Es el componente que más silenciosamente se degrada."
-    specs: "Fuente supervisada · Banco de baterías · Reemplazo periódico"
-    resumen: "Fuente supervisada y baterías: el componente que más calladamente se degrada."
-    waText: "Hola, quiero cotizar la fuente y las baterías de respaldo de mi panel"
-  - nombre: "Programación, puesta en marcha y pruebas"
-    badge: "Servicio"
-    desc: "Direccionamiento de dispositivos, programación de zonas y secuencias de salida, prueba punto por punto y entrega del plano de direcciones y de la bitácora inicial."
-    specs: "Direccionamiento · Programación de secuencias · Prueba punto por punto · Plano de direcciones"
-    resumen: "Direccionamiento, secuencias, prueba punto por punto y plano de direcciones."
-    waText: "Hola, quiero cotizar la programación y puesta en marcha de un panel direccionable"
+- nombre: Panel de un lazo
+  badge: Inmueble chico
+  desc: Para un inmueble de pocos niveles o una nave única, con todos los dispositivos en un solo circuito direccionable y la capacidad de identificar cada punto.
+  specs: Un lazo direccionable · Identificación punto por punto · Batería de respaldo
+  resumen: Un solo circuito direccionable para inmueble de pocos niveles o nave única.
+  waText: Hola, quiero cotizar un panel de alarma direccionable de un lazo
+- nombre: Panel de dos lazos
+  desc: Configuración de dos circuitos direccionables para distribuir dispositivos conforme a la capacidad y topología del proyecto. La reserva depende del inventario.
+  specs: Dos lazos · Distribución por proyecto · Reserva de capacidad calculada
+  resumen: 'Configuración: Dos lazos; Distribución por proyecto; Reserva de capacidad calculada.'
+  waText: Hola, quiero cotizar un panel de alarma direccionable de dos lazos
+- nombre: Panel de cuatro lazos o más
+  badge: Inmueble grande
+  desc: Para plaza comercial, hospital o complejo con muchos dispositivos, donde además se requiere repartir la carga del sistema entre varios circuitos por confiabilidad.
+  specs: Cuatro lazos o más · Muchos dispositivos · Carga repartida por circuito
+  resumen: 'Plaza, hospital o complejo: muchos dispositivos y carga repartida.'
+  waText: Hola, quiero cotizar un panel de alarma direccionable de cuatro lazos
+- nombre: Repetidor y anunciador remoto
+  desc: Pantalla remota que muestra el estado del sistema en recepción, caseta de vigilancia o acceso de bomberos, para que no haya que ir al cuarto del panel a saber qué pasa.
+  specs: Pantalla remota · En recepción o acceso de bomberos · Estado y eventos
+  resumen: Pantalla remota en recepción o acceso de bomberos, sin ir al cuarto del panel.
+  waText: Hola, quiero cotizar un repetidor o anunciador remoto para mi panel
+- nombre: Módulos de control de salidas
+  desc: 'Los módulos que convierten la señal del panel en acciones: paro de clima, cierre de compuertas de humo, recall de elevadores y liberación de puertas con retención magnética.'
+  specs: Paro de clima y compuertas · Recall de elevadores · Liberación de puertas
+  resumen: 'Convierten la señal en acciones: clima, compuertas, elevadores y puertas.'
+  waText: Hola, quiero cotizar módulos de control de salidas para el panel de alarma
+- nombre: Fuente y baterías de respaldo
+  desc: Alimentación supervisada y baterías seleccionadas mediante cálculo de consumo y autonomía, dentro de la capacidad de carga admitida por el panel.
+  specs: Fuente supervisada · Respaldo calculado · Pruebas periódicas
+  resumen: 'Configuración: Fuente supervisada; Respaldo calculado; Pruebas periódicas.'
+  waText: Hola, quiero cotizar la fuente y las baterías de respaldo de mi panel
+- nombre: Programación, puesta en marcha y pruebas
+  badge: Servicio
+  desc: Direccionamiento de dispositivos, programación de zonas y secuencias de salida, prueba punto por punto y entrega del plano de direcciones y de la bitácora inicial.
+  specs: Direccionamiento · Programación de secuencias · Prueba punto por punto · Plano de direcciones
+  resumen: Direccionamiento, secuencias, prueba punto por punto y plano de direcciones.
+  waText: Hola, quiero cotizar la programación y puesta en marcha de un panel direccionable
 relatedProducts:
-  - panel-alarma-contra-incendio
-  - estacion-manual-de-alarma
-  - modulo-direccionable-monitor-y-control
+- panel-alarma-contra-incendio
+- estacion-manual-de-alarma
+- modulo-direccionable-monitor-y-control
 relatedServices:
-  - instalacion
-  - inspeccion
-  - mantenimiento
+- instalacion
+- inspeccion
+- mantenimiento
 ficha:
-  heroBadge: Direccionable · Por lazos · NFPA 72 como referencia
+  heroBadge: Identificación por punto, lazos dimensionados y secuencias de control documentadas
   heroTitle: Panel de alarma
   heroAccent: direccionable
   descRight:
-    - El panel que te dice qué dispositivo se activó y dónde está, en vez de decirte únicamente en qué zona pasó algo.
-    - Se dimensiona por lazos y puntos, y crece agregando circuitos en lugar de rehacer la instalación completa.
+  - Identificación por punto, lazos dimensionados y secuencias de control documentadas.
+  - El circuito de comunicación conecta dispositivos compatibles, cada uno con su dirección.
   norma: NFPA 72 como referencia · NOM-002-STPS-2010
   claves:
-    - label: Identifica
-      value: El punto exacto, no la zona
-    - label: Se dimensiona
-      value: Por lazos y puntos
-    - label: Controla
-      value: Clima, compuertas, elevadores
-    - label: Respaldo
-      value: Fuente y baterías supervisadas
+  - label: Identifica
+    value: El punto exacto, no la zona
+  - label: Se dimensiona
+    value: Por lazos y puntos
+  - label: Controla
+    value: Clima, compuertas, elevadores
+  - label: Respaldo
+    value: Fuente y baterías supervisadas
   showcaseTitle: Datos clave
   showcaseAccent: del panel direccionable
-  showcaseDesc: Lazos, anunciador remoto, módulos de salida, baterías y puesta en marcha.
+  showcaseDesc: Un panel de un lazo no siempre admite una tarjeta adicional.
   faqAccent: sobre paneles direccionables
   guia:
     title: Cuándo conviene un
     titleAccent: panel direccionable
-    desc: Qué cambia frente al convencional, cómo se dimensiona y qué controla.
+    desc: Comparte el inventario actual, planos y ampliaciones previstas para cotizar central, lazos, módulos y programación.
 fichaHeads:
   vitrina:
-    - "La diferencia entre saber «pasa algo en el nivel 3» y saber «el detector del cuarto de basura del nivel 3» son los minutos que deciden el resultado."
-    - Se dimensiona por lazos y puntos del proyecto de detección, nunca por metros cuadrados del inmueble.
+  - Un panel direccionable permite reconocer el dispositivo que reporta un evento y asociarlo con una ubicación programada.
+  - Esa identificación es útil en edificios con numerosos recintos, siempre que las direcciones y etiquetas coincidan con lo instalado. Una pantalla que muestra un número sin descripción correcta no resuelve la localización en campo.
   presentaciones:
-    - Las presentaciones van por número de lazos, más el anunciador remoto, los módulos de salida y el respaldo de energía.
-    - "La programación y la prueba punto por punto van aparte: un panel sin su plano de direcciones es un panel que nadie va a poder mantener."
+  - Un panel de un lazo no siempre admite una tarjeta adicional.
+  - La expansión depende de su arquitectura y accesorios. Como ejemplo, la ficha del Fire-Lite ES-50X especifica el lazo y los dispositivos compatibles de esa familia. Cada propuesta debe declarar sus propios límites, sin trasladar prestaciones entre modelos.
   comparativa:
-    - La tabla ordena las configuraciones por tamaño de inmueble y deja clara la diferencia frente al panel convencional.
-    - "El número de puntos sale del proyecto de detección conforme a NFPA 72, no de una regla de superficie."
+  - El plano de puntos debe relacionar dirección, tipo de dispositivo y ubicación física.
+  - 'Los nombres programados conviene redactarlos como los usa el personal: nivel, área y referencia reconocible. Al cambiar un tabique o la función de un cuarto, también se revisa esa identificación.'
   guia:
-    - "Lo que conviene entender: qué es un lazo, qué gana el inmueble con la identificación por punto y qué órdenes puede mandar el panel."
-    - Cuéntanos cuántos niveles tiene tu inmueble y qué detección hay hoy.
+  - En recepción o vigilancia puede resultar necesario un anunciador remoto.
+  - Hay modelos que muestran eventos y otros que permiten operaciones autorizadas; sus funciones, ubicación y nivel de acceso deben quedar definidos.
   giros:
-    - Edificios de oficinas, hoteles, hospitales, plazas comerciales, escuelas y naves con muchos dispositivos.
-    - Revisa la ficha de tu actividad para ver qué detección pide tu inmueble.
+  - El circuito de comunicación conecta dispositivos compatibles, cada uno con su dirección.
+  - Para dimensionarlo se revisan capacidad de direcciones, tipos de equipos admitidos, consumo, longitud, resistencia y topología. También se considera qué parte de la instalación puede verse afectada por una falla.
   relacionados:
-    - Trabaja con los detectores y estaciones manuales del inmueble, con los módulos direccionables y con el panel de liberación del site.
-    - Te ayudamos a ordenar el sistema de detección completo en una sola ruta.
+  - La revisión de baterías debe acompañarse del cálculo de carga y de pruebas funcionales.
+  - En la entrega se comprueban dispositivos, etiquetas y acciones programadas, incluyendo las interfaces externas de forma coordinada.
   faq:
-    - "Contestamos lo esencial: qué cambia frente al convencional, qué es un lazo, si controla elevadores y qué pasa si se va la luz."
-    - Cuéntanos cómo es tu inmueble y te decimos qué panel entra.
+  - Comparte el inventario actual, planos y ampliaciones previstas para cotizar central, lazos, módulos y programación.
+  - Así se puede definir una reserva de capacidad verificable y un alcance de mantenimiento que conserve la correspondencia entre pantalla e inmueble.
 ---
 
-El panel direccionable **te dice qué dispositivo se activó y dónde está**. El convencional te dice que pasó algo en una zona y ahí termina.
+Un panel direccionable permite reconocer el dispositivo que reporta un evento y asociarlo con una ubicación programada. Esa identificación es útil en edificios con numerosos recintos, siempre que las direcciones y etiquetas coincidan con lo instalado. Una pantalla que muestra un número sin descripción correcta no resuelve la localización en campo.
 
-En un edificio de varios niveles esa diferencia son minutos de búsqueda. En un inmueble grande, son los minutos que deciden el resultado.
+## El lazo tiene más de un límite
 
-## Convencional o direccionable
+El circuito de comunicación conecta dispositivos compatibles, cada uno con su dirección. Para dimensionarlo se revisan capacidad de direcciones, tipos de equipos admitidos, consumo, longitud, resistencia y topología. También se considera qué parte de la instalación puede verse afectada por una falla.
 
-| | Convencional | Direccionable |
-|---|---|---|
-| Qué informa | La **zona** donde pasó algo | El **punto exacto** y su ubicación |
-| Cómo crece | Nuevo circuito por zona | Se agregan **lazos** |
-| Supervisión | Del circuito | De cada dispositivo |
-| Dónde encaja | Inmueble chico, pocos puntos | Edificio, hotel, hospital, plaza |
+Un panel de un lazo no siempre admite una tarjeta adicional. La expansión depende de su arquitectura y accesorios. Como ejemplo, la [ficha del Fire-Lite ES-50X](https://buildings.honeywell.com/content/dam/hbtbt/en/documents/downloads/hon-ba-es-50x-series-datasheet.pdf) especifica el lazo y los dispositivos compatibles de esa familia. Cada propuesta debe declarar sus propios límites, sin trasladar prestaciones entre modelos.
 
-## Qué es un lazo
+## Direcciones y nombres que correspondan al inmueble
 
-El circuito al que se conectan los dispositivos, **cada uno con su dirección propia**. El panel se dimensiona por número de lazos y por cuántos puntos admite cada uno.
+El plano de puntos debe relacionar dirección, tipo de dispositivo y ubicación física. Los nombres programados conviene redactarlos como los usa el personal: nivel, área y referencia reconocible. Al cambiar un tabique o la función de un cuarto, también se revisa esa identificación.
 
-| Lazos | Para qué inmueble |
-|---|---|
-| Uno | Pocos niveles o nave única |
-| Dos | El más frecuente: edificio de oficinas, hotel mediano |
-| Cuatro o más | Plaza, hospital, complejo con muchos dispositivos |
+En recepción o vigilancia puede resultar necesario un anunciador remoto. Hay modelos que muestran eventos y otros que permiten operaciones autorizadas; sus funciones, ubicación y nivel de acceso deben quedar definidos.
 
-El número de puntos sale del **proyecto de detección** conforme a NFPA 72 y a lo que pida la autoridad local, no de los metros cuadrados. Conviene dejar holgura en el lazo para crecimientos.
+## Del evento a una acción del edificio
 
-## Lo que el panel puede ordenar
+Los módulos permiten recibir señales y enviar órdenes a interfaces de otros sistemas. El paro de aire, la liberación de retenciones o la interacción con elevadores requieren una matriz de causas y efectos coordinada con los responsables de cada instalación.
 
-A través de módulos de control: **paro del clima**, cierre de compuertas de humo, **recall de elevadores** a planta baja, liberación de puertas con retención magnética. Esas secuencias se programan y se prueban en la puesta en marcha — no basta con que el panel suene.
+No se programa simplemente que todos los elevadores bajen a planta baja: la secuencia y niveles de retorno dependen del diseño específico. Tampoco se atribuye al panel general capacidad de liberar agente extintor salvo que el equipo y la aplicación estén expresamente admitidos.
 
-## Dos cosas que se degradan en silencio
+## Supervisión y respaldo con pruebas reales
 
-| Componente | Por qué importa |
-|---|---|
-| **Baterías de respaldo** | Sostienen el sistema cuando se va la luz; se degradan sin avisar |
-| **Supervisión de línea** | Si alguien corta un cable o retira un detector, el panel debe reportarlo como falla |
+La supervisión puede advertir pérdida de comunicación, apertura, cortocircuito u otras condiciones según el diseño. Los aisladores y la topología determinan cómo se limita una falla; no basta con que el sistema sea direccionable.
 
-La prueba periódica por lazo y la verificación de baterías entran en la [inspección](/servicios/inspeccion/) del sistema. Si tu inmueble tiene site con agente limpio, su disparo lo maneja un [panel de liberación](/productos/panel-de-liberacion-de-agente/) dedicado que reporta a este.
+La revisión de baterías debe acompañarse del cálculo de carga y de pruebas funcionales. En la entrega se comprueban dispositivos, etiquetas y acciones programadas, incluyendo las interfaces externas de forma coordinada.
+
+Comparte el inventario actual, planos y ampliaciones previstas para cotizar central, lazos, [módulos](/productos/modulo-direccionable-monitor-y-control/) y programación. Así se puede definir una reserva de capacidad verificable y un alcance de [mantenimiento](/servicios/mantenimiento/) que conserve la correspondencia entre pantalla e inmueble.

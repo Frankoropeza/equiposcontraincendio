@@ -70,7 +70,6 @@ if (!extintoresEntry || extintoresEntry.data.kind !== 'extintores') throw new Er
 const extintoresFichas = extintoresEntry.data.fichas;
 const serviceOnly = conversionMode === 'service';
 const ctaLabel = serviceOnly ? 'Solicitar mantenimiento' : 'Cotizar por WhatsApp';
-const shortCtaLabel = serviceOnly ? 'Solicitar servicio' : 'Cotizar';
 const waLink = waUrl(serviceOnly
   ? `Hola, necesito mantenimiento para mi extintor y revisar: ${title}.`
   : `Hola, quiero cotizar: ${title}. ¿Precio y disponibilidad?`);
@@ -161,7 +160,7 @@ const relatedLinks = Array.from(new Map(
   [...relatedCandidates, ...relatedGeneric]
     .filter((item) => item.href !== `/productos/${slug}/`)
     .map((item) => [item.href, { ...item, desc: shortDescription(item.desc) }]),
-).values()).slice(0, relatedCandidates.length >= 8 ? 8 : 4);
+).values()).slice(0, 8);
 const cierreVariantes = (variantes.some((item) => item.agente) ? cierreExtintores : cierreGeneral)
   .slice(0, faltanParaCuatro(variantes.length));
 const faqTitleAccent = fichaData.faqAccent;
@@ -210,7 +209,7 @@ function shortDescription(value?: string) { return value ?? ''; }
           const item = { ...variante, id, fichaHref: `/productos/${slug}/#${id}`, imagen: variante.imagen };
           return variante.agente
             ? <ExtintorCard item={{ ...item, agente: variante.agente }} index={index} showFicha={false} />
-            : <ProductVariantCard item={item} index={index} ctaLabel={shortCtaLabel} />;
+            : <ProductVariantCard item={item} index={index} />;
         })}
         {cierreVariantes.map((ficha) => <CatalogCierreCard ficha={ficha} visible />)}
       </div>

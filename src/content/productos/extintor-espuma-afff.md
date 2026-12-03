@@ -1,75 +1,88 @@
 ---
 title: "Extintor de espuma AFFF para líquidos inflamables"
-description: "Extintor de espuma AFFF para fuegos clase A y B: portátiles de 6 y 9 litros y móviles sobre ruedas, con la película acuosa que sella la superficie del líquido y evita que se vuelva a encender."
+description: Extintor de espuma AFFF de 6 y 9 L y unidades móviles de 50 y 150 L. Selección según combustible, formulación y clasificación del equipo.
 cardTitle: "Extintor de espuma AFFF"
-cardDescription: "Sella el líquido inflamable para que no se reencienda. Clases A y B."
+cardDescription: 'Espuma para líquidos compatibles: confirma combustible y formulación antes de elegir.'
 category: extintores
 image: /images/productos/extintor-espuma-afff-portatil.avif
 price: "Cotizar"
 order: 43
-seoTitle: "Extintor de espuma AFFF para clase A y B"
-seoDescription: "Extintor de espuma AFFF de 6 y 9 litros y móviles sobre ruedas, para líquidos inflamables. Venta y recarga en CDMX y Edomex."
+seoTitle: 'Extintor de espuma AFFF: 6, 9, 50 y 150 L | CDMX'
+seoDescription: Cotiza extintores de espuma AFFF portátiles y móviles. Revisa compatibilidad con el líquido, documentación y recarga en CDMX y Edomex.
 faqs:
-  - question: "¿Para qué sirve un extintor de espuma?"
-    answer: "Para fuegos clase A y B, y especialmente para líquidos inflamables. La espuma forma una capa sobre la superficie del líquido que lo sella: corta el oxígeno, enfría y evita que los vapores sigan saliendo. Esa película es lo que impide el reencendido, que es el problema real de un derrame ardiendo."
-  - question: "¿En qué se diferencia del PQS?"
-    answer: "El polvo apaga la llama rápido pero no sella la superficie, así que un líquido caliente puede volver a encenderse en cuanto se disipa la nube. La espuma se queda sobre el líquido. A cambio, el PQS cubre también clase C y la espuma no: el agua de la espuma conduce electricidad."
-  - question: "¿Puedo usarlo en un tablero eléctrico?"
-    answer: "No. La espuma AFFF es base agua y conduce, así que no debe usarse sobre equipo energizado. Para eso están el CO2 y el agente limpio. Si el área tiene las dos cosas, se instalan los dos tipos y se capacita a la brigada para distinguirlos."
-  - question: "¿Sirve para aceite de cocina?"
-    answer: "No es lo correcto. El aceite de cocina es clase K y pide un extintor de acetato de potasio, que sapónifica la grasa caliente. La espuma AFFF está pensada para hidrocarburos y solventes, no para la grasa de una freidora a temperatura de cocción."
-  - question: "¿Qué capacidad necesito?"
-    answer: "Para un derrame contenido en un taller o un almacén, las presentaciones portátiles de 6 y 9 litros son lo habitual. Cuando el riesgo es un tanque, una zona de trasiego o un patio de maniobras, el agua necesaria crece y se pasa a un equipo móvil sobre ruedas."
-  - question: "¿Cada cuándo se le da mantenimiento?"
-    answer: "El servicio de mantenimiento se realiza conforme a la NOM-154-SCFI-2005, de forma anual como práctica habitual, y la revisión mensual a cargo del personal la pide la NOM-002-STPS-2010. En los de espuma hay un punto extra: el concentrado tiene fecha de reemplazo y no basta con ver el manómetro en verde."
-  - question: "¿Y la prueba hidrostática?"
-    answer: "Cada 5 años para los extintores de agua, CO2 y PQS conforme a la NOM-154-SCFI-2005, o antes si el cilindro se golpea o pierde su contraseña. El dato de los 12 años que circula es de la NFPA 10 de Estados Unidos, no es norma mexicana."
-  - question: "¿Qué necesito para cotizar?"
-    answer: "Qué líquido se maneja y en qué cantidad, si hay equipo energizado cerca, la superficie del área y si el riesgo es un derrame contenido o un tanque. Con eso se define capacidad y si conviene portátil o móvil."
+- question: ¿AFFF sirve para cualquier solvente?
+  answer: No. Debe confirmarse la compatibilidad con el combustible concreto. Los solventes polares pueden requerir formulaciones resistentes a alcoholes; AFFF y
+    AR-AFFF no deben tratarse como sinónimos.
+- question: ¿La espuma garantiza que no habrá reencendido?
+  answer: No. Puede contribuir al control de vapores en una aplicación compatible, pero la estabilidad del manto, temperatura y condiciones del incidente influyen.
+    No es una garantía universal.
+- question: ¿Puede usarse sobre equipo energizado?
+  answer: Las presentaciones de esta ficha no deben emplearse sobre equipo eléctrico energizado. Revisa alternativas con clasificación adecuada y las instrucciones
+    de cada equipo.
+- question: ¿Puedo sustituir AFFF por espuma sin flúor al recargar?
+  answer: No de manera automática. La compatibilidad del recipiente, sellos, descarga y agente debe validarse con el fabricante; cambiar de formulación puede requerir
+    otro equipo o procedimiento.
+- question: ¿Qué datos del líquido debo enviar?
+  answer: Nombre comercial, composición u hoja de seguridad, cantidad presente, forma de almacenamiento y escenario de derrame. Agrega equipos energizados cercanos
+    y condiciones del área.
 variantes:
-  - nombre: "Extintor de espuma AFFF de 6 litros"
-    badge: "Portátil"
-    desc: "La presentación compacta para talleres, laboratorios y almacenes con riesgo de derrame contenido. Ligera para el manejo de una sola persona y suficiente para un conato sobre superficie pequeña."
-    specs: "Espuma AFFF · 6 L · Fuegos A y B · Portátil · No usar en equipo energizado"
-    resumen: "Compacto para taller, laboratorio y almacén con derrame contenido pequeño."
-    waText: "Hola, quiero cotizar extintores de espuma AFFF de 6 litros"
-    agente: "espuma"
-    capacidad: "6 L"
-    formato: "portatil"
-    clases: [A, B]
-    usos: [industria, bodega]
-  - nombre: "Extintor de espuma AFFF de 9 litros"
-    badge: "El más usado"
-    desc: "La capacidad habitual donde se manejan solventes o combustibles en tambores: más agente que el de 6 litros conservando el formato portátil, con el mismo efecto de sellado sobre el líquido."
-    specs: "Espuma AFFF · 9 L · Fuegos A y B · Portátil · Sella la superficie del líquido"
-    resumen: "La capacidad habitual donde hay solventes o combustible en tambores."
-    waText: "Hola, quiero cotizar extintores de espuma AFFF de 9 litros"
-    agente: "espuma"
-    capacidad: "9 L"
-    formato: "portatil"
-    clases: [A, B]
-    usos: [industria, bodega]
-  - nombre: "Extintor móvil de espuma de 50 litros"
-    badge: "Sobre ruedas"
-    desc: "Equipo sobre carretilla para zonas de trasiego, patios de maniobras y áreas de tanques, donde un portátil no alcanza a cubrir la superficie del derrame previsible."
-    specs: "Espuma AFFF · 50 L · Fuegos A y B · Sobre ruedas · Manguera larga"
-    resumen: "Sobre carretilla para zona de trasiego, patio de maniobras y área de tanques."
-    waText: "Hola, quiero cotizar un extintor móvil de espuma de 50 litros"
-    agente: "espuma"
-    capacidad: "50 L"
-    formato: "movil"
-    clases: [A, B]
-    usos: [industria]
-  - nombre: "Extintor móvil de espuma de 150 litros"
-    desc: "La capacidad mayor para riesgo concentrado de hidrocarburos: estaciones de servicio, almacenamiento de combustible y procesos con grandes volúmenes de líquido inflamable."
-    specs: "Espuma AFFF · 150 L · Fuegos A y B · Sobre ruedas · Riesgo concentrado"
-    resumen: "La capacidad mayor para estación de servicio y almacenamiento de combustible."
-    waText: "Hola, quiero cotizar un extintor móvil de espuma de 150 litros"
-    agente: "espuma"
-    capacidad: "150 L"
-    formato: "movil"
-    clases: [A, B]
-    usos: [industria]
+- nombre: Extintor de espuma AFFF de 6 litros
+  badge: Portátil
+  desc: 'Portátil de 6 L: compara clasificación y compatibilidad con el combustible. La carga no acredita una superficie de derrame determinada.'
+  specs: Espuma AFFF · 6 L de agente · Portátil · Clasificación según modelo
+  resumen: AFFF de 6 L con selección según combustible y formulación del equipo.
+  waText: Hola, quiero cotizar extintores de espuma AFFF de 6 litros
+  agente: espuma
+  capacidad: 6 L
+  formato: portatil
+  clases:
+  - A
+  - B
+  usos:
+  - industria
+  - bodega
+- nombre: Extintor de espuma AFFF de 9 litros
+  badge: Portátil
+  desc: Carga de 9 L para solicitar un equipo identificado por formulación y modelo. Confirma compatibilidad con solventes antes de comprar.
+  specs: Espuma AFFF · 9 L de agente · Portátil · Clasificación según modelo
+  resumen: 'Espuma de 9 L: revisar compatibilidad antes de asignarla a solventes.'
+  waText: Hola, quiero cotizar extintores de espuma AFFF de 9 litros
+  agente: espuma
+  capacidad: 9 L
+  formato: portatil
+  clases:
+  - A
+  - B
+  usos:
+  - industria
+  - bodega
+- nombre: Extintor móvil de espuma de 50 litros
+  badge: Sobre ruedas
+  desc: 'Unidad de 50 L sobre ruedas: revisa manguera, carretilla y recorrido, además del combustible documentado para el agente.'
+  specs: Espuma AFFF · 50 L de agente · Sobre ruedas · Clasificación según modelo
+  resumen: Móvil de 50 L para comparar descarga, peso y recorrido de traslado.
+  waText: Hola, quiero cotizar un extintor móvil de espuma de 50 litros
+  agente: espuma
+  capacidad: 50 L
+  formato: movil
+  clases:
+  - A
+  - B
+  usos:
+  - industria
+- nombre: Extintor móvil de espuma de 150 litros
+  desc: Presentación móvil de 150 L. Solicita peso total, configuración y condiciones de aplicación; no equivale a protección automática de un tanque.
+  specs: Espuma AFFF · 150 L de agente · Sobre ruedas · Clasificación según modelo
+  resumen: 'Espuma de 150 L: configuración y aplicación requieren datos del modelo.'
+  waText: Hola, quiero cotizar un extintor móvil de espuma de 150 litros
+  agente: espuma
+  capacidad: 150 L
+  formato: movil
+  clases:
+  - A
+  - B
+  usos:
+  - industria
 relatedProducts:
   - extintor-pqs
   - extintor-agua
@@ -83,82 +96,76 @@ ficha:
   heroTitle: Extintor de espuma
   heroAccent: AFFF
   descRight:
-    - Forma una película sobre la superficie del líquido inflamable que corta el oxígeno, enfría y evita que los vapores sigan saliendo.
-    - Ese sellado es lo que impide el reencendido, que es el problema real de un derrame ardiendo y lo que el polvo químico no resuelve.
-  norma: NOM-154-SCFI-2005 · NOM-002-STPS-2010
+  - La selección de espuma comienza por el líquido que se maneja. Un agente para hidrocarburos no debe suponerse adecuado para alcoholes u otros solventes polares.
+  - Compara presentaciones de 6, 9, 50 y 150 L con la formulación y el modelo identificados. El volumen de carga no define la superficie protegida.
+  norma: Selección y servicio según equipo y riesgo
   claves:
-    - label: Clases
-      value: A y B
-    - label: Nunca
-      value: Sobre equipo energizado
-    - label: Portátiles
-      value: 6 y 9 litros
-    - label: Móviles
-      value: 50 y 150 litros
+  - label: Selección
+    value: Combustible y formulación
+  - label: Portátiles
+    value: 6 y 9 L
+  - label: Móviles
+    value: 50 y 150 L
+  - label: Restricción
+    value: No usar sobre equipo energizado
   showcaseTitle: Datos clave
   showcaseAccent: del extintor de espuma
-  showcaseDesc: Capacidades portátiles y móviles de espuma AFFF.
+  showcaseDesc: Compara formulación, clasificación y sistema de aplicación.
   faqAccent: sobre extintores de espuma
   guia:
     title: Cuándo conviene un
     titleAccent: extintor de espuma
-    desc: Qué resuelve frente al PQS, dónde no usarlo y qué capacidad te toca.
+    desc: La película y el manto de espuma dependen de condiciones de uso. Evita promesas de ausencia total de reencendido.
 fichaHeads:
   vitrina:
-    - "El polvo apaga la llama; la espuma sella el líquido. Esa diferencia decide si el derrame se vuelve a encender en cuanto se disipa la nube."
-    - Se elige por el líquido que se maneja y por la superficie del derrame previsible, no por el metraje del área.
+  - Identifica el combustible y después la espuma compatible.
+  - Una mezcla de solventes necesita identificación precisa.
   presentaciones:
-    - Las presentaciones van por capacidad y por formato, desde el portátil de taller hasta el móvil de patio de maniobras.
-    - "La recarga va aparte porque el concentrado de espuma tiene vida útil propia: el manómetro no dice nada sobre el agente."
+  - Portátiles de 6 y 9 L; unidades móviles de 50 y 150 L.
+  - Los litros no asignan un tamaño de tanque o derrame.
   comparativa:
-    - "La tabla compara la espuma con el PQS y el agua en lo que decide la compra: reencendido, clase C y residuo."
-    - Las capacidades concretas se eligen con el tipo de líquido y el volumen que se maneja en el área.
+  - Compara formulación, clasificación y sistema de aplicación.
+  - AFFF y resistente a alcoholes no son denominaciones equivalentes.
   guia:
-    - "Lo que conviene entender: por qué sella, por qué no va en tableros, por qué no sustituye al clase K y cuándo se pasa a móvil."
-    - Cuéntanos qué líquidos manejas y en qué cantidad.
+  - La película y el manto de espuma dependen de condiciones de uso.
+  - Evita promesas de ausencia total de reencendido.
   giros:
-    - Talleres, plantas, almacenes de solventes, estaciones de servicio, laboratorios y áreas de trasiego de combustible.
-    - Revisa la ficha de tu actividad para ver qué extintores te pide tu inmueble.
+  - Trasiego, almacenamiento y taller presentan escenarios de derrame diferentes.
+  - Incluye la hoja de seguridad del producto manejado.
   relacionados:
-    - Convive con el PQS multipropósito del resto del inmueble, con el CO2 de los tableros y con el clase K de la cocina.
-    - Te ayudamos a definir el parque completo de extintores en una sola ruta.
+  - Distingue espuma, polvo químico y químico húmedo de cocina.
+  - Las presentaciones aquí descritas no se destinan a equipo energizado.
   faq:
-    - "Contestamos lo esencial: para qué sirve, en qué se diferencia del PQS, si va en tableros y qué mantenimiento pide."
-    - Cuéntanos qué se maneja en tu área y te decimos qué agente entra.
+  - Preguntas sobre solventes, servicio y compatibilidad de la recarga.
+  - El cambio de agente requiere validar el equipo completo.
 ---
 
-El extintor de espuma AFFF **sella la superficie del líquido inflamable**. La película que forma corta el oxígeno, enfría y evita que los vapores sigan saliendo.
+El **extintor de espuma AFFF** se considera para aplicaciones compatibles de líquidos inflamables y, según su clasificación, sólidos combustibles. Su interés está en la acción de la espuma sobre la superficie del combustible. Esa acción depende de la formulación, el líquido y la forma de aplicación; no puede resumirse como una garantía de que el incendio no volverá a encenderse.
 
-Eso es lo que impide **el reencendido**, que es el problema real de un derrame ardiendo.
+## El nombre del líquido cambia la selección
 
-## Espuma o PQS
+Gasolina, alcohol y una mezcla comercial de solventes no son riesgos equivalentes. Solicita la hoja de seguridad del producto manejado y entrega su identificación al cotizar. Un equipo documentado para un hidrocarburo no debe asignarse a un solvente polar sin comprobar compatibilidad.
 
-| | **Espuma AFFF** | **PQS ABC** |
-|---|---|---|
-| Qué hace con el líquido | Lo **sella** | Apaga la llama, no sella |
-| Reencendido | Lo evita | Posible al disiparse la nube |
-| Clase C (energizado) | **No**: es base agua | Sí |
-| Residuo | Líquido, se limpia | Polvo fino en todo |
+La [ficha de ANSULITE resistente a alcoholes](https://s3.amazonaws.com/s3-absupply-net/pdf/ansul/ansul-ansulite-a334-lv-concentrate-data-sheet.pdf), publicada por el fabricante, distingue hidrocarburos y solventes polares en sus aplicaciones. Esta referencia explica la importancia de la formulación AR-AFFF; no acredita esa propiedad para cualquier extintor rotulado únicamente AFFF ni confirma disponibilidad de ese concentrado.
 
-La contraparte está en la ficha de [extintor PQS](/productos/extintor-pqs/).
+## Espuma y polvo cumplen funciones diferentes
 
-## Dónde **no** va
+El [PQS](/productos/extintor-pqs/) interrumpe la combustión y deja residuo de polvo. La espuma busca establecer una capa sobre un combustible compatible, con condiciones de aplicación y permanencia propias. La elección debe considerar el escenario del derrame y la clasificación del equipo, no una comparación absoluta entre agentes.
 
-| Situación | Qué entra en su lugar |
-|---|---|
-| Tablero o equipo energizado | [CO2](/productos/extintor-co2/) o [agente limpio](/productos/extintor-agente-limpio/) |
-| Aceite de cocina a temperatura | [Clase K](/productos/extintor-clase-k/), que saponifica la grasa |
+Estas presentaciones no se destinan a equipo energizado. Evalúa [CO2](/productos/extintor-co2/) o [agente limpio](/productos/extintor-agente-limpio/) cuando corresponda. Para aceites de freidora se requiere revisar [clase K](/productos/extintor-clase-k/); compartir una base acuosa no vuelve intercambiables a la espuma y al químico húmedo de cocina.
 
-La espuma AFFF está pensada para **hidrocarburos y solventes**, no para la grasa de una freidora.
+## De 6 y 9 L a unidades móviles
 
-## Portátil o móvil
+Los portátiles de **6 y 9 L** permiten comparar manejo, peso total y descarga. Las unidades de **50 y 150 L** requieren además revisar carretilla, manguera, piso y recorrido de acceso. No se asigna a cada volumen un tamaño de tanque ni una superficie de derrame universal.
 
-| Riesgo | Equipo |
-|---|---|
-| Derrame contenido en taller o almacén | Portátil de 6 o 9 L |
-| Zona de trasiego, patio, área de tanques | Móvil de 50 L |
-| Estación de servicio, almacenamiento de combustible | Móvil de 150 L |
+Una propuesta útil debe indicar modelo, agente exacto, clasificación, alcance y condiciones de operación. La presencia de obstáculos, desniveles o equipos en movimiento puede cambiar la ubicación prevista.
 
-## El detalle que casi nadie revisa
+## Recarga y cambios de formulación
 
-**El concentrado de espuma tiene vida útil propia.** Un manómetro en verde dice que hay presión; no dice nada sobre el estado del agente. Por eso la recarga conforme a la [NOM-154-SCFI-2005](/servicios/mantenimiento/) incluye su reemplazo, y por eso un equipo de espuma de hace ocho años con el manómetro perfecto puede no servir.
+Conserva el registro del agente y las instrucciones de servicio. El estado del concentrado o solución no se determina observando únicamente el manómetro. Solicita [mantenimiento](/servicios/mantenimiento/) conforme al producto y no mezcles espumas por tener el mismo porcentaje nominal.
+
+Si se propone migrar a una formulación diferente, pide validación de compatibilidad y procedimiento. Tampoco deben suponerse equivalentes el AFFF y una espuma sin flúor para el mismo equipo.
+
+## Solicita una propuesta para tu proceso
+
+Envía líquido, volumen manejado, condiciones de almacenamiento, capacidad deseada y ubicación. Agrega accesorios y servicio requeridos. La cotización debe confirmar formulación, documentación, disponibilidad y entrega. Para comparar otras alternativas acuosas consulta la [ficha de agua y espuma](/productos/extintor-agua/).
