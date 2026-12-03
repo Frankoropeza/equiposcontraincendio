@@ -3,8 +3,9 @@ kind: service
 id: inspeccion
 path: /servicios/inspeccion/
 seo:
+  modulos: ["inspección de equipo contra incendio", "revisión de extintor", "inspección en CDMX"]
   title: Inspección y revisión de extintores en CDMX | dictamen
-  description: "Inspección de equipo contra incendio y revisión de extintores en CDMX y Edomex: detección, red hidráulica y señalización, con reporte priorizado."
+  description: "Inspección de equipo contra incendio: revisión de extintor por extintor, detección, red hidráulica y señalización. Inspección en CDMX y Edomex."
   serviceName: Inspección y dictamen de equipo contra incendio
   serviceType: Inspección de equipo contra incendio
   image: /images/servicios/inspeccion-tablero-alarma-gabinete-manguera.avif
@@ -417,8 +418,8 @@ decision:
   ctaHref: /servicios/gestion-documental/
 proceso:
   eyebrow: Cómo es la inspección
-  title: Del recorrido
-  titleAccent: al plan por etapas
+  title: "Inspección en CDMX y Edomex:"
+  titleAccent: "del recorrido al plan por etapas"
   desc: La misma secuencia para una oficina chica que para una nave industrial; solo cambia el tamaño.
   body:
     - "Empezamos por lo que ya tienes: planos, giro, superficie y lo que se guarda. Con eso el recorrido va directo a lo que la norma pide para tu inmueble."

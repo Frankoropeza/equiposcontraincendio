@@ -8,7 +8,8 @@ image: /images/productos/extintor-agua-nebulizada-inoxidable.avif
 price: "Cotizar"
 order: 44
 seoTitle: "Extintor de agua nebulizada para hospital"
-seoDescription: "Extintor de agua nebulizada de acero inoxidable, 6 y 9 litros, para hospital, museo y archivo. Venta y recarga en CDMX y Edomex."
+seoModulos: ["extintor de agua nebulizada", "extintor para hospital", "extintor de 6 y 9 litros"]
+seoDescription: "Extintor de agua nebulizada para hospital, museo y site: extintor para hospital y áreas sensibles, en extintor de 6 y 9 litros. Cotiza en CDMX."
 faqs:
   - question: "¿Qué diferencia hay con un extintor de agua común?"
     answer: "La boquilla. El de agua a presión lanza un chorro; el de agua nebulizada produce una niebla de gota muy fina. Esa gota ofrece mucha más superficie de enfriamiento con la misma cantidad de agua, moja mucho menos lo que hay alrededor y, por su forma de descarga, no establece un camino continuo de agua hacia quien lo opera."
@@ -74,13 +75,13 @@ ficha:
       value: Acero inoxidable
     - label: Capacidades
       value: 6 y 9 litros
-  showcaseTitle: Datos clave
-  showcaseAccent: del agua nebulizada
+  showcaseTitle: "Extintor de 6 y 9 litros:"
+  showcaseAccent: "datos clave del agua nebulizada"
   showcaseDesc: Presentaciones de agua nebulizada de 6 y 9 litros.
   faqAccent: sobre agua nebulizada
   guia:
-    title: Cuándo conviene el
-    titleAccent: agua nebulizada
+    title: "Extintor para hospital:"
+    titleAccent: "cuándo conviene el agua nebulizada"
     desc: Qué cambia frente al agua a chorro, dónde encaja y qué no cubre.
 fichaHeads:
   vitrina:

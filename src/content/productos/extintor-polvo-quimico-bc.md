@@ -8,7 +8,8 @@ image: /images/productos/extintor-polvo-quimico-bc.avif
 price: "Cotizar"
 order: 48
 seoTitle: "Extintor de polvo químico BC bicarbonato"
-seoDescription: "Extintor de polvo químico BC para líquidos inflamables y gas, portátil y móvil. Venta y recarga en CDMX y Edomex."
+seoModulos: ["extintor de polvo químico BC", "polvo BC bicarbonato", "extintor BC para gas"]
+seoDescription: "Extintor de polvo químico BC para gas y líquidos: polvo BC bicarbonato de 4.5 a 50 kg y extintor BC para gas cuando no hay fuego clase A. Cotiza en CDMX."
 faqs:
   - question: "¿Qué diferencia hay entre polvo BC y PQS ABC?"
     answer: "El agente. El ABC es fosfato monoamónico y cubre también fuegos clase A porque funde y sella el material sólido; el BC es a base de bicarbonato y no cubre clase A, pero es más eficaz sobre la llama de líquidos y gas. Confundirlos en una compra es poner el agente equivocado frente al riesgo."
@@ -93,13 +94,13 @@ ficha:
       value: Más eficaz sobre llama
     - label: Dónde
       value: Gas y líquidos inflamables
-  showcaseTitle: Datos clave
-  showcaseAccent: del polvo BC
+  showcaseTitle: "Extintor BC para gas:"
+  showcaseAccent: "datos clave del polvo BC"
   showcaseDesc: Capacidades portátiles y móvil de polvo BC.
   faqAccent: sobre extintores de polvo BC
   guia:
-    title: BC o ABC
-    titleAccent: cuál te toca
+    title: "Polvo BC bicarbonato:"
+    titleAccent: "bC o ABC cuál te toca"
     desc: Qué cubre cada agente, dónde gana el BC y dónde no debe ir polvo.
 fichaHeads:
   vitrina:

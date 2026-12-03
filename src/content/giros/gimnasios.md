@@ -16,7 +16,9 @@ ctaLabel: "Gimnasios"
 image: "/images/showcase/extintores-variedad-colores-catalogo.avif"
 imageAlt: "Extintores de distintos agentes y capacidades"
 seoTitle: "Protección Civil para gimnasios | Requisitos y equipo"
-seoDescription: "Aforo, visto bueno, Programa Interno, extintores, botiquín y señalización que revisa Protección Civil en gimnasios y estudios fitness en CDMX y Edomex."
+seoDescription: "Protección Civil para gimnasios y estudios fitness de yoga o crossfit: requisitos, programa interno y extintores para gimnasio en CDMX y Edomex."
+seoModulos: ["Protección Civil para gimnasios", "estudios fitness", "extintores para gimnasio"]
+seoH2: {"cambia": 2, "servicios": 3}
 kwPrincipal: "protección civil para gimnasios"
 kwSecundarias:
   - "requisitos de protección civil para un gimnasio"

@@ -9,7 +9,8 @@ price: "Cotizar"
 brand: "CONINC"
 order: 19
 seoTitle: "Válvulas para red contra incendio: OS&Y y diluvio"
-seoDescription: "Válvulas contra incendio: compuerta OS&Y, mariposa con supervisión, retención, alarma de montante, diluvio y preacción. Venta e instalación en CDMX."
+seoModulos: ["válvulas para red contra incendio", "válvula OS&Y", "válvula de diluvio"]
+seoDescription: "Válvulas para red contra incendio: válvula OS&Y de compuerta, mariposa, retención y válvula de diluvio para controlar la red por sectores. CDMX."
 faqs:
   - question: "¿Qué es una válvula OS&Y?"
     answer: "Es la válvula de compuerta de vástago exterior y yugo. Su rasgo útil es que se ve si está abierta o cerrada sin tocarla: con la válvula abierta, el vástago sobresale. En una red contra incendio esa verificación visual vale más que cualquier etiqueta, porque la causa número uno de que un sistema no funcione es una válvula cerrada que nadie notó."
@@ -93,13 +94,13 @@ ficha:
       value: Diluvio y preacción
     - label: Prueba
       value: Operación y drenaje periódicos
-  showcaseTitle: Datos clave
-  showcaseAccent: de las válvulas
+  showcaseTitle: "Válvula de diluvio:"
+  showcaseAccent: "datos clave de las válvulas"
   showcaseDesc: Corte, supervisión, retención, alarma de montante y esquemas secos.
   faqAccent: sobre válvulas contra incendio
   guia:
-    title: Qué válvula hace
-    titleAccent: cada trabajo
+    title: "Válvula OS&Y:"
+    titleAccent: "qué válvula hace cada trabajo"
     desc: Corte, retención, alarma y los dos esquemas de tubería seca, con sus pruebas.
 fichaHeads:
   vitrina:

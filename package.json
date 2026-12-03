@@ -8,8 +8,8 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "node scripts/check-demo.mjs && node scripts/check-content-references.mjs && astro check && astro build",
-    "postbuild": "node scripts/audit-meta.mjs && node scripts/audit-schema.mjs && node scripts/audit-csp.mjs && node scripts/audit-links.mjs",
+    "build": "node scripts/check-demo.mjs && node scripts/check-content-references.mjs && astro check && astro build && node scripts/check-url-shape.mjs",
+    "postbuild": "node scripts/audit-meta.mjs && node scripts/audit-schema.mjs && node scripts/audit-csp.mjs && node scripts/audit-links.mjs && node scripts/audit-tres-modulos.mjs --estricto && node scripts/check-redirects.mjs dist/_redirects",
     "test": "node --test tests/*.test.mjs",
     "test:e2e": "playwright test",
     "lint": "eslint .",
@@ -25,9 +25,13 @@
     "audit:schema": "node scripts/audit-schema.mjs",
     "audit:csp": "node scripts/audit-csp.mjs",
     "audit:links": "node scripts/audit-links.mjs",
+    "audit:3m": "node scripts/audit-tres-modulos.mjs",
+    "audit:3m:estricto": "node scripts/audit-tres-modulos.mjs --estricto",
     "astro": "astro",
     "check:demo": "node scripts/check-demo.mjs",
-    "check:parity": "node scripts/text-parity.mjs"
+    "check:parity": "node scripts/text-parity.mjs",
+    "check:url-shape": "node scripts/check-url-shape.mjs",
+    "indexnow": "node scripts/indexnow.mjs"
   },
   "dependencies": {
     "@astrojs/check": "^0.9.12",

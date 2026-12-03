@@ -9,7 +9,8 @@ price: "Cotizar"
 brand: "CONINC"
 order: 33
 seoTitle: "Sirena estroboscópica contra incendio"
-seoDescription: "Sirena y estrobo contra incendio para evacuación: muro o techo, intemperie y direccionable, con sincronización. Venta e instalación en CDMX."
+seoModulos: ["sirena estroboscópica", "venta de sirenas con estrobo", "notificación contra incendio"]
+seoDescription: "Sirena estroboscópica contra incendio para muro o techo: venta de sirenas con estrobo audible y visible para la notificación contra incendio. CDMX."
 faqs:
   - question: "¿Por qué sirena y estrobo juntos?"
     answer: "Porque el sonido no alcanza a todo el mundo. En una nave con maquinaria, en un cuarto de máquinas o para una persona con discapacidad auditiva, la señal audible puede no servir; el destello del estrobo sí. Por eso la notificación moderna combina las dos y en muchos espacios el estrobo es obligatorio además de la sirena."
@@ -89,13 +90,13 @@ ficha:
       value: Estrobos sincronizados
     - label: Cobertura
       value: Todo punto ocupable
-  showcaseTitle: Datos clave
-  showcaseAccent: de la notificación
+  showcaseTitle: "Notificación contra incendio:"
+  showcaseAccent: "datos clave de la notificación"
   showcaseDesc: Muro o techo, estrobo solo, alta potencia, intemperie y sincronización.
   faqAccent: sobre sirenas y estrobos
   guia:
-    title: Cómo se cubre un
-    titleAccent: inmueble con notificación
+    title: "Venta de sirenas con estrobo:"
+    titleAccent: "cómo se cubre un inmueble con notificación"
     desc: Por qué sirena y estrobo, dónde se colocan y por qué se sincronizan.
 fichaHeads:
   vitrina:

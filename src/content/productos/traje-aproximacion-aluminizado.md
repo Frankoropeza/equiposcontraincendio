@@ -8,7 +8,8 @@ image: /images/productos/traje-aproximacion-aluminizado.avif
 price: "Cotizar"
 order: 24
 seoTitle: "Traje aluminizado | Selección y cotización"
-seoDescription: "Traje aluminizado para brigada industrial: compara capas, conjunto completo y exposición a calor radiante antes de cotizar."
+seoModulos: ["traje aluminizado", "traje de aproximación", "traje para calor radiante"]
+seoDescription: "Traje aluminizado para calor radiante industrial: traje de aproximación según distancia y exposición, y traje para calor radiante. Cotiza en CDMX."
 relatedProducts: ["conjunto-estructural-chaqueton-pantalon", "equipo-respiracion-autonoma-era"]
 relatedServices: ["diagnostico-de-riesgo", "capacitacion-dc3", "inspeccion"]
 faqs:
@@ -90,13 +91,13 @@ ficha:
       value: Requiere todos los elementos del conjunto
     - label: Expediente STPS
       value: Ficha, marcado y condiciones de no uso del fabricante
-  showcaseTitle: "Configuraciones aluminizadas"
-  showcaseAccent: "para la tarea de tu brigada"
+  showcaseTitle: "Traje para calor radiante:"
+  showcaseAccent: "configuraciones aluminizadas para la tarea de tu brigada"
   showcaseDesc: "Capas, cobertura y elementos del conjunto según la exposición identificada."
   faqAccent: "sobre el traje aluminizado"
   guia:
-    title: "Cómo elegir protección aluminizada"
-    titleAccent: "según distancia y exposición"
+    title: "Traje de aproximación:"
+    titleAccent: "cómo elegir protección aluminizada según distancia y exposición"
     desc: "Define distancia, fuente de calor, vapor, tarea y cobertura requerida antes de cotizar."
 fichaHeads:
   vitrina:

@@ -8,7 +8,8 @@ image: /images/productos/senalamiento-de-extintor-muro.avif
 price: "Cotizar"
 order: 15
 seoTitle: "Señalamiento de extintor: señalética, medidas y venta"
-seoDescription: "Señalamiento de extintor y señalética de ubicación: color, forma, medida según la distancia y versión fotoluminiscente, conforme a la NOM-003-SSPC."
+seoModulos: ["señalamiento de extintor", "letrero de extintor", "medidas del señalamiento"]
+seoDescription: "Señalamiento de extintor para ubicar el equipo: letrero de extintor con su pictograma y medidas del señalamiento según la distancia. Cotiza en CDMX."
 keywords: ["señalamiento de extintor", "señalética extintor", "señal de extintor", "letrero de extintor", "señalización de extintor", "señalamiento de extintor verde significado", "medida de señalética de extintor"]
 relatedProducts: ["senalizacion-fotoluminiscente", "senalamientos-de-seguridad"]
 relatedServices: ["inspeccion", "instalacion"]
@@ -81,13 +82,13 @@ ficha:
       value: Informativa de emergencia
     - label: Medida mínima
       value: 125 cm² hasta 5 m
-  showcaseTitle: "Datos clave"
-  showcaseAccent: "del señalamiento de extintor"
+  showcaseTitle: "Letrero de extintor:"
+  showcaseAccent: "datos clave del señalamiento de extintor"
   showcaseDesc: "Color, forma, tipo de señal y medida mínima según la distancia."
   faqAccent: "sobre el señalamiento de extintor"
   guia:
-    title: "Cómo elegir tu señalamiento"
-    titleAccent: "según la distancia y la luz"
+    title: "Medidas del señalamiento:"
+    titleAccent: "cómo elegir tu señalamiento según la distancia y la luz"
     desc: "Mide desde dónde debe verse la señal y revisa si el pasillo se queda a oscuras con un corte de luz."
 fichaHeads:
   vitrina:

@@ -16,7 +16,9 @@ ctaLabel: "Plazas comerciales"
 image: "/images/showcase/gabinetes-estaciones-contra-incendio.avif"
 imageAlt: "Gabinetes y estaciones contra incendio en un pasillo comercial"
 seoTitle: "Protección Civil para plazas y centros comerciales"
-seoDescription: "Dictamen de Bomberos, Programa Interno de áreas comunes, obligaciones de cada locatario y sistemas contra incendio en plazas comerciales de CDMX y Edomex."
+seoDescription: "Protección Civil para plazas comerciales: programa interno del centro comercial, locatarios, sistema contra incendio y dictamen de bomberos."
+seoModulos: ["Protección Civil para plazas comerciales", "centro comercial", "dictamen de bomberos"]
+seoH2: {"cambia": 2, "cdmx": 3}
 kwPrincipal: "protección civil para plazas comerciales"
 kwSecundarias:
   - "programa interno de protección civil centro comercial"

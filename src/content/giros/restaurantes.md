@@ -5,8 +5,8 @@ grupo: alimentos-y-bebidas
 riesgoProbable: medio
 prioridad: alta
 orden: 1
-h1: "Requisitos de Protección Civil y equipo contra incendio para"
-h1Accent: "restaurantes"
+h1: "Protección Civil para restaurantes:"
+h1Accent: "requisitos y equipo contra incendio"
 heroBadge: "Directorio por giro · Alimentos y bebidas"
 intro:
   - "Un restaurante reúne en pocos metros casi todos los riesgos que la normativa trata por separado: fuego de grasas, gas LP, tableros eléctricos y público. Por eso es el giro donde más se confunde lo que la ley obliga con lo que el inspector, la aseguradora o el arrendador piden de más."
@@ -16,7 +16,9 @@ ctaLabel: "Restaurantes"
 image: "/images/servicios/supresion-cocina-comercial.avif"
 imageAlt: "Cocina comercial con campana de extracción y equipo contra incendio"
 seoTitle: "Requisitos de Protección Civil para restaurantes en CDMX"
-seoDescription: "Documentos, extintor clase K, supresión en la campana de cocina y señalización: Protección Civil y protección contra incendios en restaurantes de CDMX."
+seoDescription: "Protección Civil para restaurantes: requisitos de un restaurante en CDMX y Edomex, programa interno, señalamientos y extintor para restaurante."
+seoModulos: ["Protección Civil para restaurantes", "restaurante en CDMX", "extintor para restaurante"]
+seoH2: {"cdmx": 2, "servicios": 3}
 kwPrincipal: "requisitos de protección civil para un restaurante"
 kwSecundarias:
   - "qué pide protección civil para un restaurante"

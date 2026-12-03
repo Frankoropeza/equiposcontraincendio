@@ -28,6 +28,8 @@ export interface Props {
   description: string;
   category: string;
   seoTitle?: string;
+  /** Estándar SEO-3M: [M1, M2, M3] → title «M1 | M2 | M3» (gana a seoTitle). */
+  seoModulos?: readonly [string, string, string];
   seoDescription?: string;
   image?: string;
   canonical?: string;
@@ -53,7 +55,7 @@ export interface Variante {
   clasificacion?: string; usos?: string[]; validacion?: string;
 }
 
-const { slug, title, description, category, seoTitle, seoDescription, image, canonical, price, conversionMode = 'quote',
+const { slug, title, description, category, seoTitle, seoModulos, seoDescription, image, canonical, price, conversionMode = 'quote',
   faqs = [], related = [], variantes = [], ficha, fichaHeads } = Astro.props;
 const fichaData = {
   ...FICHA_DEFAULT,
@@ -179,7 +181,7 @@ const presDesc = serviceOnly
 function shortDescription(value?: string) { return value ?? ''; }
 ---
 
-<PageLayout title={seoTitle ?? title} description={seoDescription ?? description} image={image} canonical={canonical} pageType="product" schemaData={schemaData} breadcrumbs={breadcrumbs}>
+<PageLayout title={seoTitle ?? title} modulos={seoModulos} description={seoDescription ?? description} image={image} canonical={canonical} pageType="product" schemaData={schemaData} breadcrumbs={breadcrumbs}>
   <Hero badge={fichaData.heroBadge} title={fichaData.heroTitle} accent={fichaData.heroAccent} subtitle={description} descRight={fichaData.descRight} ctas={[
     { text: presLabel, href: '#presentaciones', variant: 'outline' },
     { text: ctaLabel, href: waLink, variant: 'primary', whatsapp: true },

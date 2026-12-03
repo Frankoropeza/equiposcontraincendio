@@ -9,7 +9,8 @@ price: "Cotizar"
 brand: "CONINC"
 order: 37
 seoTitle: "Detección de humo por aspiración para site"
-seoDescription: "Sistema de detección de humo por aspiración para site, archivo y cámara fría: tubería de muestreo y alta sensibilidad. CDMX y Edomex."
+seoModulos: ["detección por aspiración", "aspiración de varios ramales", "detección para site"]
+seoDescription: "Detección por aspiración de humo para site y archivo: detector de un ramal o aspiración de varios ramales, y detección para site. Cotiza en CDMX y Edomex."
 faqs:
   - question: "¿Qué es la detección por aspiración?"
     answer: "Un sistema que no espera a que el humo llegue al detector: una unidad con ventilador succiona aire del área a través de una red de tubería con orificios de muestreo y lo analiza de forma continua en una cámara de alta sensibilidad. Avisa en etapas en que un detector de plafón todavía no percibe nada."
@@ -84,13 +85,13 @@ ficha:
       value: Umbrales escalonados
     - label: Consumible
       value: El filtro de la unidad
-  showcaseTitle: Datos clave
-  showcaseAccent: de la aspiración
+  showcaseTitle: "Detección para site:"
+  showcaseAccent: "datos clave de la aspiración"
   showcaseDesc: Ramales, red de muestreo, capilar, cámara fría y mantenimiento.
   faqAccent: sobre detección por aspiración
   guia:
-    title: Cuándo se justifica la
-    titleAccent: detección por aspiración
+    title: "Aspiración de varios ramales:"
+    titleAccent: "cuándo se justifica la detección por aspiración"
     desc: Qué resuelve el aviso temprano, dónde encaja y qué mantenimiento pide.
 fichaHeads:
   vitrina:

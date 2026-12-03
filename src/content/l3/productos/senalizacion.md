@@ -7,15 +7,9 @@ seccion:
   href: /productos/
 categoriaProductos: senalizacion
 seo:
-  # AUDITORÍA 2026-12-03 (hallazgo C4a): este title era «Señales de protección
-  # civil y señalamientos de extintor», es decir, el hub competía al mismo
-  # tiempo contra /blog/senales-proteccion-civil-significado/ (5.4K/mes, pos 21)
-  # y contra su propia ficha /productos/senalamiento-de-extintor/ (1.3K, pos 13).
-  # La canibalización estaba escrita en esta línea. El hub se queda con la
-  # intención COMERCIAL de categoría (venta e instalación); «significado, color
-  # y forma» pasa al artículo y «señalamiento de extintor» a su ficha.
-  title: "Señalización de protección civil: venta e instalación"
-  description: "Señalización de protección civil y de emergencia: rutas, salidas, equipo contra incendio, punto de reunión, luces y croquis. Venta e instalación en CDMX."
+  modulos: ["señales de protección civil", "señales de evacuación", "señalización NOM-003-SSPC"]
+  title: Señales de protección civil y señalamientos de extintor
+  description: "Señales de protección civil en CDMX y Edomex: señales de evacuación, de equipo contra incendio y punto de reunión, con señalización NOM-003-SSPC."
   serviceName: Señalización de protección civil y emergencia
   serviceType: Suministro e instalación de señalización de protección civil y emergencia
   image: /images/productos/senalizacion-luces-emergencia.avif
@@ -24,10 +18,8 @@ wa: "Hola, quiero cotizar señalización de protección civil y emergencia. Mi i
 menuCtaSub: Giro y superficie
 hero:
   badge: Señalización · CDMX y Estado de México
-  # AUDITORÍA 2026-12-03 (C4a): el H1 decía «color, forma y símbolo», que es la
-  # intención informacional del artículo de significado. Aquí va la comercial.
-  title: Señalización de protección civil
-  accent: "y de emergencia: venta e instalación"
+  title: Señales de protección civil
+  accent: "y de emergencia: color, forma y símbolo"
   subtitle: "Señales de ruta de evacuación, salida, equipo contra incendio, punto de reunión y primeros auxilios, luces de emergencia y croquis: lo que guía a las personas fuera del inmueble, suministrado e instalado."
   descRight:
     - "En una evacuación la gente no piensa: sigue señales. Con humo, sin luz y con prisa, una señal del color equivocado, demasiado chica para la distancia o tapada por mercancía es como no tener ninguna."
@@ -525,8 +517,8 @@ proceso:
       desc: Croquis, listado de señales y recomendaciones de revisión.
 normas:
   eyebrow: Normatividad
-  title: Normas de señalización
-  titleAccent: de protección civil y seguridad
+  title: "Señalización NOM-003-SSPC:"
+  titleAccent: "normas de protección civil y seguridad"
   desc: Dos normas federales fijan colores, formas y símbolos; en la Ciudad de México, dos leyes locales fijan el mínimo.
   body:
     - La NOM-003-SSPC-2011 (antes NOM-003-SEGOB-2011) regula las señales y avisos de protección civil en cualquier inmueble. La NOM-026-STPS-2008 regula los colores y señales de seguridad en los centros de trabajo, incluida la fórmula del tamaño.

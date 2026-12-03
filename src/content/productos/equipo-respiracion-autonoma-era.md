@@ -8,7 +8,8 @@ image: /images/productos/equipo-respiracion-autonoma-era.avif
 price: "Cotizar"
 order: 26
 seoTitle: "Equipo de respiración autónoma | ERA y SCBA"
-seoDescription: "Equipo de respiración autónoma en CDMX y Estado de México: compara ERA, SCBA, PASS, cilindro y autonomía antes de cotizar para cada inmueble."
+seoModulos: ["equipo de respiración autónoma", "ERA para brigada", "SCBA para bomberos"]
+seoDescription: "Equipo de respiración autónoma para tu brigada: ERA para brigada configurado según el riesgo y SCBA para bomberos con sus datos completos. Cotiza en CDMX."
 relatedProducts: ["traje-aproximacion-aluminizado", "conjunto-estructural-chaqueton-pantalon"]
 relatedServices: ["diagnostico-de-riesgo", "capacitacion-dc3", "inspeccion"]
 faqs:
@@ -92,13 +93,13 @@ ficha:
       value: NIOSH 42 CFR 84 antes de certificación NFPA
     - label: CBRN
       value: Sufijo CBRN en número de aprobación cuando aplica
-  showcaseTitle: "Configuraciones de ERA"
-  showcaseAccent: "para el expediente de tu brigada"
+  showcaseTitle: "SCBA para bomberos:"
+  showcaseAccent: "configuraciones de ERA para el expediente de tu brigada"
   showcaseDesc: "PASS, cilindro, presión y avisos de vigencia que se validan por configuración."
   faqAccent: "sobre ERA, PASS y NIOSH"
   guia:
-    title: "Cómo definir un ERA"
-    titleAccent: "sin mezclar datos de distintas configuraciones"
+    title: "ERA para brigada:"
+    titleAccent: "cómo definir un ERA sin mezclar datos de distintas configuraciones"
     desc: "Confirma para un mismo equipo PASS, presión positiva, cilindro, aprobación y condiciones de uso."
 fichaHeads:
   vitrina:

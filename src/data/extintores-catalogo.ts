@@ -44,11 +44,16 @@ export const extSeo = {
   // tres intenciones de la página (venta, precio y «cerca de mí») son
   // transaccionales. El title cubre venta + recarga + geo; el precio se trata
   // en su propia sección, sin cifras.
-  title: 'Extintores contra incendio: venta y recarga | CDMX, México', // 58 car.
+  // 2026-11-30 — SEO-3M. M1 «extintores» (cabeza, 8.4k) · M2 «venta de
+  // extintores» (250) · M3 «extintores para empresas» (el cliente de este
+  // catálogo; H2 «Extintores para empresas, según su giro»). «Tipos de
+  // extintores» es del artículo /blog/tipos-de-extintores/ y la recarga de
+  // /servicios/mantenimiento/recarga-de-extintores/: no compiten aquí.
+  modulos: ['extintores', 'venta de extintores', 'extintores para empresas'] as const,
   description:
-    'Venta de extintores contra incendio: PQS, CO₂, clase K, agua y agente limpio para empresas. Recarga y mantenimiento de extintores en CDMX y Edomex.',
-  heroTitle: 'Venta de extintores contra incendio',
-  heroAccent: 'para empresas, con recarga y mantenimiento',
+    'Extintores para empresas: venta de extintores PQS, CO₂, clase K y agente limpio, con la clase de fuego que cubre cada uno y entrega en CDMX y Edomex.',
+  heroTitle: 'Extintores contra incendio para empresas:',
+  heroAccent: 'venta, recarga y mantenimiento',
   // og:image propia (antes caía en /images/og/default.png). ogShareImage()
   // la resuelve a /images/og/showcase-extintores-catalogo-profesional.jpg.
   image: '/images/showcase/extintores-catalogo-profesional.avif',
@@ -265,8 +270,8 @@ export const extSecciones = {
   },
   catalogo: {
     eyebrow: 'Catálogo de extintores',
-    title: 'Todas las capacidades,',
-    titleAccent: 'en un solo lugar',
+    title: 'Venta de extintores:',
+    titleAccent: 'todas las capacidades en un solo lugar',
     desc: 'Filtra por agente, formato, giro o clase de fuego y cotiza la presentación que necesitas.',
     body: [
       'Compara presentaciones por agente y formato. La clasificación y los datos de desempeño deben corresponder al modelo que se proponga.',

@@ -23,7 +23,9 @@ steps:
   - "Responsable y fecha: asigna cada acción correctiva y su fecha compromiso."
   - "Firmas y archivo: recaba firmas y archiva el acta con el expediente."
 seoTitle: "Acta de simulacro de evacuación (descarga)"
-seoDescription: "Formato gratis para documentar un simulacro: tiempos, puntos observados, acciones correctivas y firmas. En Word editable y en PDF."
+seoDescription: "Acta de simulacro de evacuación gratis: formato de simulacro con tiempos, puntos observados, acciones correctivas y firmas, y el acta en Word o PDF."
+seoModulos: ["acta de simulacro de evacuación", "formato de simulacro", "acta en Word"]
+seoH2: {"expediente": 2, "descarga": 3}
 relatedServices: ["capacitacion-dc3", "gestion-documental"]
 relatedProducts: ["senalizacion-fotoluminiscente", "lamparas-de-emergencia"]
 order: 2

@@ -9,7 +9,8 @@ price: "Cotizar"
 brand: "CONINC"
 order: 9
 seoTitle: "Soporte y base para extintor, porta extintor y gabinetes"
-seoDescription: "Compara soporte para extintor de pared, base para extintor vehicular, porta extintor con abrazadera y gabinetes para proteger extintores portátiles."
+seoModulos: ["soporte para extintor", "porta extintor", "soporte de pared tipo gancho"]
+seoDescription: "Soporte para extintor, base y porta extintor para cada equipo: soporte de pared tipo gancho, abrazadera mural y gabinetes. Cotiza en CDMX y Edomex."
 faqs:
   - question: "¿Qué accesorio necesito para un extintor de pared?"
     answer: "Para un extintor de pared puedes usar un gancho o una abrazadera mural con correa. La compatibilidad depende del aro, diámetro, peso cargado y geometría del cilindro."
@@ -76,13 +77,13 @@ ficha:
       value: Acero, correa y acabado a definir
     - label: Instalación
       value: Anclaje según muro, vehículo o maquinaria
-  showcaseTitle: Datos clave
-  showcaseAccent: del soporte y porta extintor
+  showcaseTitle: "Soporte de pared tipo gancho:"
+  showcaseAccent: "datos clave del soporte y porta extintor"
   showcaseDesc: Tipo de montaje, extintor compatible y altura reglamentaria.
   faqAccent: sobre soportes y accesorios
   guia:
-    title: Cómo elegir tu
-    titleAccent: soporte o gabinete
+    title: "Porta extintor:"
+    titleAccent: "cómo elegir tu soporte o gabinete"
     desc: Compara diámetro, peso, ambiente y anclaje antes de montar o proteger tu extintor.
 fichaHeads:
   vitrina:

@@ -5,8 +5,8 @@ grupo: industria-y-logistica
 riesgoProbable: alto
 prioridad: alta
 orden: 17
-h1: "Requisitos de Protección Civil y equipo contra incendio para"
-h1Accent: "bodegas y almacenes"
+h1: "Protección Civil para bodegas y almacenes:"
+h1Accent: "requisitos y equipo contra incendio"
 heroBadge: "Directorio por giro · Industria y logística"
 intro:
   - "En una bodega el riesgo no lo decide el giro, lo decide lo que hay adentro. Quince toneladas de cartón, madera o mercancía empacada ya son riesgo alto para la NOM-002, aunque el almacén se vea ordenado y no guarde un litro de solvente. Y con el riesgo alto cambian el número de extintores, la brigada, la alarma y los sistemas fijos."
@@ -16,7 +16,9 @@ ctaLabel: "Bodegas"
 image: "/images/servicios/instalacion-equipo-almacen.avif"
 imageAlt: "Equipo contra incendio instalado en un almacén con racks"
 seoTitle: "Equipo contra incendio y Protección Civil para bodegas"
-seoDescription: "Cuándo una bodega es de riesgo alto y qué equipo contra incendio pide: extintores, sistema de detección, rociadores y dictamen de Bomberos en CDMX."
+seoDescription: "Protección Civil para bodegas y almacenes: programa interno para bodega, riesgo de incendio y extintores para bodega en CDMX y Edomex."
+seoModulos: ["Protección Civil para bodegas", "programa interno para bodega", "extintores para bodega"]
+seoH2: {"pasos": 2, "servicios": 3}
 kwPrincipal: "requisitos de protección civil para bodegas"
 kwSecundarias:
   - "protección civil para almacenes"

@@ -8,7 +8,8 @@ image: /images/productos/extintor-halotron-agente-limpio.avif
 price: "Cotizar"
 order: 45
 seoTitle: "Extintor de halotron agente limpio"
-seoDescription: "Extintor de halotron para site, cuarto eléctrico y electrónica: 2.5 a 15 lb. Venta y recarga en CDMX y Edomex."
+seoModulos: ["extintor de halotron", "venta de extintores de halotron", "halotron de 2.5 a 15 lb"]
+seoDescription: "Extintor de halotron, agente limpio para electrónica: venta de extintores de halotron en presentaciones de halotron de 2.5 a 15 lb. Cotiza en CDMX."
 faqs:
   - question: "¿Qué es el halotron?"
     answer: "Un agente limpio halocarbonado que descarga como una niebla rápida y se evapora sin dejar residuo. Se desarrolló como sustituto del halón, que se retiró por su efecto sobre la capa de ozono. Cubre fuegos clase B y C, y muchos equipos también declaran clase A."
@@ -92,13 +93,13 @@ ficha:
       value: De 2.5 a 15 libras
     - label: Frente al CO2
       value: Sin choque térmico extremo
-  showcaseTitle: Datos clave
-  showcaseAccent: del halotron
+  showcaseTitle: "Halotron de 2.5 a 15 lb:"
+  showcaseAccent: "datos clave del halotron"
   showcaseDesc: Capacidades portátiles de 2.5, 5, 11 y 15 lb.
   faqAccent: sobre extintores de halotron
   guia:
-    title: Cuándo conviene el
-    titleAccent: halotron
+    title: "Venta de extintores de halotron:"
+    titleAccent: "cuándo conviene el halotron"
     desc: Frente al CO2 y al PQS, y por qué no sustituye al sistema fijo.
 fichaHeads:
   vitrina:

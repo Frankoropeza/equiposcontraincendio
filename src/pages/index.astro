@@ -19,7 +19,7 @@ import CompanyAbout from "@components/CompanyAbout.astro";
 import Testimonios from "@components/Testimonios.astro";
 import RelatedLinks from "@components/RelatedLinks.astro";
 import FAQWithContact from "@components/FAQWithContact.astro";
-import { KEYWORDS, SECTION_MENU, SECTION_MENU_SUB, SHOWCASE, SERVICE_ANCHOR, WA_MESSAGES, waUrl, CONTACT } from "@config/site";
+import { MODULOS_HOME, DESCRIPCION_HOME, SECTION_MENU, SECTION_MENU_SUB, SHOWCASE, SERVICE_ANCHOR, WA_MESSAGES, waUrl, CONTACT } from "@config/site";
 import { testimonios } from "@data/testimonios";
 import {
   homeCompany,
@@ -66,7 +66,8 @@ const servicios = (await getCollection("servicios", ({ data }) => !data.draft))
 ---
 
 <PageLayout
-  keywords={KEYWORDS}
+  modulos={MODULOS_HOME}
+  description={DESCRIPCION_HOME}
   pageType="home"
   schemaData={{ faqs: homeFaqs }}
 >
@@ -90,7 +91,7 @@ const servicios = (await getCollection("servicios", ({ data }) => !data.draft))
       <SectionHeading
         layout="duo"
         eyebrow="Catálogo"
-        title="Venta de equipo contra incendio:"
+        title="Venta de equipos contra incendios:"
         titleAccent="extintores, hidrantes y mangueras"
         desc="Ocho familias de equipo que cubren la protección de la mayoría de los inmuebles, con la norma que respalda cada una."
         body={[
@@ -168,8 +169,8 @@ const servicios = (await getCollection("servicios", ({ data }) => !data.draft))
       <SectionHeading
         layout="duo"
         eyebrow="Servicios"
-        title="Venta de equipos contra incendios:"
-        titleAccent="servicio de instalación y mantenimiento"
+        title="Instalación y mantenimiento"
+        titleAccent="de equipo contra incendio"
         desc="Acompañamos tu protección contra incendio durante toda su vida útil."
         body={[
           "Un equipo contra incendio sirve si está bien elegido, bien instalado y vigente. Por eso ofrecemos el ciclo completo: instalación, mantenimiento preventivo, recarga e inspección.",
@@ -214,7 +215,7 @@ const servicios = (await getCollection("servicios", ({ data }) => !data.draft))
     desc="No vendemos solo equipo: vendemos que pases la inspección."
     body={[
       "En una inspección, la autoridad no solo verifica que tengas el equipo: revisa que sea equipo contra incendios certificado, vigente y documentado conforme a las Normas Oficiales Mexicanas. Por eso cada entrega llega con su soporte.",
-      "Te ayudamos a mapear qué normas aplican a tu giro y a dejar el expediente en regla, con la ficha técnica y la certificación del equipo cuando el fabricante la emite.",
+      "Te ayudamos a mapear qué normas aplican a tu giro y a dejar el expediente en regla, con la ficha técnica y la certificación NOM de cada equipo del catálogo.",
     ]}
     rows={homeNormRows}
     note="Cada entrega incluye ficha técnica y la documentación de servicio para integrar a tu expediente ante Protección Civil y STPS. Las normas NFPA son referencia técnica internacional y, en su caso, requisito de tu aseguradora — no ley federal. Te ayudamos a verificar qué aplica según el giro y tamaño de tu empresa."

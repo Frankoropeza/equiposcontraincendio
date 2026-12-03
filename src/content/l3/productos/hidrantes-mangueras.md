@@ -7,8 +7,9 @@ seccion:
   href: /productos/
 categoriaProductos: hidrantes-mangueras
 seo:
+  modulos: ["hidrantes contra incendio", "mangueras contra incendio", "red de hidrantes NTC 2024"]
   title: Sistema de hidrantes, gabinetes y mangueras contra incendio
-  description: "Sistema de hidrantes contra incendio: gabinetes con manguera, conexiones, tomas siamesas y bombeo para tu edificio en CDMX y Edomex, con la NTC 2024."
+  description: "Hidrantes contra incendio en CDMX y Edomex: mangueras contra incendio, gabinetes, tomas siamesas y bombeo para tu red de hidrantes NTC 2024."
   serviceName: Hidrantes, gabinetes y mangueras contra incendio
   serviceType: Suministro e instalación de redes hidráulicas contra incendio
   image: /images/showcase/gabinete-manguera-hidrante.avif
@@ -444,8 +445,8 @@ modulos:
       alt: Coples y válvulas de conexión de la red
   - id: mangueras
     eyebrow: Mangueras y chiflones · Reposición
-    title: Mangueras y chiflones
-    titleAccent: para reponer lo dañado
+    title: "Mangueras contra incendio"
+    titleAccent: "y chiflones para reponer lo dañado"
     description: Una manguera reseca, doblada siempre en el mismo punto o con el cople dañado falla justo cuando se necesita. Reponemos la manguera de 1½ pulgadas de 15 o 30 metros y el chiflón del gabinete, revisando que el diámetro y la conexión correspondan a la válvula que ya tienes.
     features:
       - label: Manguera de 1½ pulg
@@ -586,8 +587,8 @@ proceso:
       desc: Planos, memoria, reporte de pruebas y el programa anual.
 normas:
   eyebrow: Normatividad
-  title: Normas de la red
-  titleAccent: hidráulica contra incendio
+  title: "Red de hidrantes y NTC 2024:"
+  titleAccent: "normas de la red hidráulica contra incendio"
   desc: La NOM-002 obliga a los centros de trabajo; en CDMX, la NTC de 2024 fija cuándo se exige la red y cómo se resuelve.
   body:
     - La NOM-002-STPS-2010 liga los sistemas fijos al riesgo alto y exige revisarlos cada año. La NTC para el Proyecto Arquitectónico de la Ciudad de México fija el supuesto por uso y altura, y remite el diseño a normas específicas.

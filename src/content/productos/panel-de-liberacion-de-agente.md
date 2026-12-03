@@ -9,7 +9,8 @@ price: "Cotizar"
 brand: "CONINC"
 order: 20
 seoTitle: "Panel de liberación de agente extintor"
-seoDescription: "Panel de liberación para agente limpio, CO2 y preacción: detección cruzada, retardo, aborto y paro de clima. Venta e instalación en CDMX y Edomex."
+seoModulos: ["panel de liberación", "liberación de agente extintor", "panel para sistemas fijos"]
+seoDescription: "Panel de liberación de agente extintor: controla la liberación de agente extintor por zona y es el panel para sistemas fijos de supresión. Cotiza en CDMX."
 faqs:
   - question: "¿Qué es un panel de liberación?"
     answer: "Es el panel que decide cuándo descarga un sistema fijo de agente. No es el panel de alarma general del inmueble: es un equipo dedicado que recibe la detección del recinto protegido, cuenta el retardo, avisa, admite el aborto y ordena la descarga, además de cerrar compuertas y parar el clima del cuarto."
@@ -86,13 +87,13 @@ ficha:
       value: Clima, compuertas y cabezal
     - label: Sirve para
       value: Agente limpio, CO2 y preacción
-  showcaseTitle: Datos clave
-  showcaseAccent: del panel de liberación
+  showcaseTitle: "Panel para sistemas fijos:"
+  showcaseAccent: "datos clave del panel de liberación"
   showcaseDesc: Zonas, estaciones manuales, avisadores, paro de clima y pruebas.
   faqAccent: sobre paneles de liberación
   guia:
-    title: Cómo trabaja un
-    titleAccent: panel de liberación
+    title: "Liberación de agente extintor:"
+    titleAccent: "cómo trabaja un panel de liberación"
     desc: Detección cruzada, retardo, aborto y las órdenes que manda al descargar.
 fichaHeads:
   vitrina:

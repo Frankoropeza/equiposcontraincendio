@@ -16,7 +16,9 @@ ctaLabel: "Mediano y alto riesgo"
 image: "/images/servicios/cuarto-bomba-contra-incendio.avif"
 imageAlt: "Cuarto de bombas de un sistema contra incendio"
 seoTitle: "Protección Civil para negocios de mediano y alto riesgo"
-seoDescription: "Programa Interno, plazos, vigencias, póliza, dictamen de Bomberos y equipo de riesgo alto: qué preparar antes de contratar al tercero acreditado."
+seoDescription: "Protección Civil de alto riesgo para tu negocio: qué necesita una empresa de mediano riesgo y cómo mantener el programa interno vigente."
+seoModulos: ["Protección Civil de alto riesgo", "empresa de mediano riesgo", "programa interno vigente"]
+seoH2: {"aplica": 2, "pasos": 3}
 kwPrincipal: "programa interno de protección civil mediano riesgo"
 kwSecundarias:
   - "qué necesita un negocio de alto riesgo protección civil"

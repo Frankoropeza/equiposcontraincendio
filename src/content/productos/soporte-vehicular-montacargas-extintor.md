@@ -8,7 +8,8 @@ image: /images/productos/soporte-vehicular-montacargas-extintor.avif
 price: "Cotizar"
 order: 11
 seoTitle: "Soporte vehicular para extintor y montacargas"
-seoDescription: "Soporte vehicular para extintor con correa o bastidor. Confirma cilindro, anclaje y vibración para vehículos, montacargas o maquinaria."
+seoModulos: ["soporte vehicular para extintor", "soporte para montacargas", "soporte con correa"]
+seoDescription: "Soporte vehicular para extintor en montacargas y maquinaria: soporte para montacargas y soporte con correa que aguanta la vibración. Cotiza en CDMX."
 faqs:
   - question: "¿El soporte vehicular es igual al de pared?"
     answer: "No. El montaje móvil debe considerar vibración, orientación, retención y una liberación manual accesible. Se selecciona con los datos del extintor y de la unidad."
@@ -43,13 +44,13 @@ ficha:
       value: Correa o bastidor
     - label: Validación
       value: Cilindro, vibración y anclaje
-  showcaseTitle: Datos clave
-  showcaseAccent: del montaje vehicular
+  showcaseTitle: "Soporte con correa:"
+  showcaseAccent: "datos clave del montaje vehicular"
   showcaseDesc: Extintor compatible, retención y punto de anclaje.
   faqAccent: sobre soportes vehiculares
   guia:
-    title: Cómo documentar
-    titleAccent: el punto de montaje
+    title: "Soporte para montacargas:"
+    titleAccent: "cómo documentar el punto de montaje"
     desc: Fotos, medidas y acceso para liberar el extintor.
 fichaHeads:
   vitrina:

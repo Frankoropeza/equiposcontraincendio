@@ -8,7 +8,8 @@ image: /images/productos/toma-siamesa-fachada-edificio.avif
 price: "Cotizar"
 order: 13
 seoTitle: "Toma siamesa para bomberos: qué es, medidas y venta"
-seoDescription: "Toma siamesa para bomberos: conexión exterior para alimentar la red contra incendio. Conoce configuraciones comunes, ubicación y cotización por proyecto."
+seoModulos: ["toma siamesa", "venta de tomas siamesas", "toma siamesa de bronce"]
+seoDescription: "Toma siamesa para bomberos en la fachada: venta de tomas siamesas y toma siamesa de bronce cromado según tu red. Cotiza en CDMX y Edomex."
 relatedProducts: ["gabinete-manguera-contra-incendio", "rociadores-contra-incendio"]
 relatedServices: ["instalacion", "inspeccion"]
 faqs:
@@ -80,13 +81,13 @@ ficha:
       value: Salida 4 pulg y entradas 2½ pulg
     - label: Retención
       value: Evita el regreso de agua hacia las entradas
-  showcaseTitle: "Datos clave"
-  showcaseAccent: "de la toma siamesa"
+  showcaseTitle: "Toma siamesa de bronce:"
+  showcaseAccent: "datos clave de la toma siamesa"
   showcaseDesc: "Función, ubicación, conexión a la red y componentes que se revisan."
   faqAccent: "sobre la toma siamesa"
   guia:
-    title: "Cómo elegir tu toma siamesa"
-    titleAccent: "según tu red y tu fachada"
+    title: "Venta de tomas siamesas:"
+    titleAccent: "cómo elegir tu toma siamesa según tu red y tu fachada"
     desc: "Revisa proyecto hidráulico, conexión existente, fachada y acceso para bomberos antes de cotizar."
 fichaHeads:
   vitrina:

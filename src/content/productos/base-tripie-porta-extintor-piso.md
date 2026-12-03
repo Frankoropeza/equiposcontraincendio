@@ -8,7 +8,8 @@ image: /images/productos/base-tripie-porta-extintor-piso.avif
 price: "Cotizar"
 order: 10
 seoTitle: "Base trípode porta extintor de piso"
-seoDescription: "Base trípode porta extintor para colocación de piso. Confirma medidas del cilindro, ubicación y cantidad antes de cotizar en CDMX y Edomex."
+seoModulos: ["base trípode para extintor", "venta de bases porta extintor", "porta extintor de piso"]
+seoDescription: "Base trípode para extintor autoportante: venta de bases porta extintor para colocar un porta extintor de piso en tu inmueble. Cotiza en CDMX y Edomex."
 faqs:
   - question: "¿La base trípode sirve para cualquier extintor?"
     answer: "No se debe asumir. Comparte las medidas y la capacidad del extintor para confirmar que la base lo sujete de forma estable antes de pedirla."
@@ -38,13 +39,13 @@ ficha:
       value: Se confirma con el extintor
     - label: Instalación
       value: Sin fijación directa al muro
-  showcaseTitle: Datos para elegir
-  showcaseAccent: la base correcta
+  showcaseTitle: "Porta extintor de piso:"
+  showcaseAccent: "datos para elegir la base correcta"
   showcaseDesc: Medidas del extintor, ubicación y cantidad requerida.
   faqAccent: sobre la base trípode
   guia:
-    title: Qué revisar
-    titleAccent: antes de cotizar
+    title: "Venta de bases porta extintor:"
+    titleAccent: "qué revisar antes de cotizar"
     desc: Confirma el cilindro real y el punto donde se colocará.
 fichaHeads:
   vitrina:

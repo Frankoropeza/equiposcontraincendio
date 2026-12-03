@@ -16,7 +16,9 @@ ctaLabel: "Naves industriales"
 image: "/images/showcase/sistema-rociadores-industrial.avif"
 imageAlt: "Sistema de rociadores contra incendio en una nave industrial"
 seoTitle: "Protección Civil para naves industriales | CDMX y Edomex"
-seoDescription: "Programa Interno industrial, NOM-002 de riesgo alto, calderas, soldadura, químicos y sistemas contra incendio para naves y plantas en CDMX y Edomex."
+seoDescription: "Protección Civil para naves industriales: programa interno de planta industrial, riesgo alto y sistema contra incendio para nave. CDMX y Edomex."
+seoModulos: ["Protección Civil para naves industriales", "planta industrial", "sistema contra incendio"]
+seoH2: {"cambia": 2, "servicios": 3}
 kwPrincipal: "protección civil para naves industriales"
 kwSecundarias:
   - "programa interno de protección civil industria"

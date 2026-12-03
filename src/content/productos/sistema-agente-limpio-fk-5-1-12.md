@@ -9,7 +9,8 @@ price: "Cotizar"
 brand: "CONINC"
 order: 15
 seoTitle: "Agente limpio FK-5-1-12: sustituto del Novec 1230"
-seoDescription: "Sistema de agente limpio FK-5-1-12, el agente del Novec 1230: cilindros, boquillas, panel de liberación y qué pasó con el suministro de 3M."
+seoModulos: ["agente limpio FK-5-1-12", "sustituto del Novec 1230", "FK-5-1-12 para site"]
+seoDescription: "Agente limpio FK-5-1-12, el sustituto del Novec 1230: sistema con cilindros dimensionados por cuarto y FK-5-1-12 para site. Cotiza en CDMX y Edomex."
 faqs:
   - question: "¿FK-5-1-12 y Novec 1230 son lo mismo?"
     answer: "FK-5-1-12 es el nombre del agente —una fluorocetona— y Novec 1230 era la marca de 3M con la que se conoció. La patente expiró en 2020 y desde entonces el mismo agente lo fabrican varios productores con listado UL y aprobación FM. Cuando alguien dice «Novec» en una cotización, casi siempre se refiere al agente, no a la marca."
@@ -73,8 +74,8 @@ relatedServices:
   - mantenimiento
 ficha:
   heroBadge: FK-5-1-12 · NFPA 2001 como referencia · Site y archivo
-  heroTitle: Sistema de agente limpio
-  heroAccent: FK-5-1-12
+  heroTitle: "Agente limpio FK-5-1-12,"
+  heroAccent: "el agente del Novec 1230"
   descRight:
     - El agente que se conoció como Novec 1230, hoy fabricado por varios productores con listado, para site, cuarto eléctrico, archivo y cuarto de control.
     - Se almacena líquido y descarga como gas. No moja, no conduce y no deja residuo; su atractivo frente a otros agentes es el potencial de calentamiento global muy bajo.
@@ -88,13 +89,13 @@ ficha:
       value: Varios fabricantes con listado
     - label: Residuo
       value: Ninguno; no conduce ni moja
-  showcaseTitle: Datos clave
-  showcaseAccent: del FK-5-1-12
+  showcaseTitle: "FK-5-1-12 para site:"
+  showcaseAccent: "datos clave del FK-5-1-12"
   showcaseDesc: Qué pasó con el Novec, cilindros, recarga compatible y mantenimiento.
   faqAccent: sobre el agente limpio FK-5-1-12
   guia:
-    title: Qué conviene saber del
-    titleAccent: agente FK-5-1-12
+    title: "Sustituto del Novec 1230:"
+    titleAccent: "qué conviene saber del agente FK-5-1-12"
     desc: La diferencia entre agente y marca, el tema del suministro y cómo se dimensiona.
 fichaHeads:
   vitrina:

@@ -9,7 +9,8 @@ price: "Cotizar"
 brand: "CONINC"
 order: 18
 seoTitle: "Bomba jockey presurizadora contra incendio"
-seoDescription: "Bomba jockey para red contra incendio: multietapas vertical, presostato y tablero propio. Mantiene la presión y evita arranques de la bomba principal."
+seoModulos: ["bomba jockey", "venta de bombas jockey", "bomba presurizadora contra incendio"]
+seoDescription: "Bomba jockey para red contra incendio: venta de bombas jockey multietapas u horizontales y bomba presurizadora contra incendio con presostato."
 faqs:
   - question: "¿Qué hace una bomba jockey?"
     answer: "Mantiene presurizada la red contra incendio. Las redes pierden presión poco a poco por fugas mínimas en válvulas y accesorios, y sin un equipo que reponga esa presión la bomba principal arrancaría cada vez. La jockey repone ese goteo con un caudal pequeño y la bomba principal queda reservada para lo que importa."
@@ -85,13 +86,13 @@ ficha:
       value: Presostato y tablero propios
     - label: Señal útil
       value: Si arranca seguido, hay fuga
-  showcaseTitle: Datos clave
-  showcaseAccent: de la bomba jockey
+  showcaseTitle: "Bomba presurizadora contra incendio:"
+  showcaseAccent: "datos clave de la bomba jockey"
   showcaseDesc: Configuraciones, presostato, accesorios de presurización y ajuste.
   faqAccent: sobre la bomba jockey
   guia:
-    title: Por qué existe la
-    titleAccent: bomba jockey
+    title: "Venta de bombas jockey:"
+    titleAccent: "por qué existe la bomba jockey"
     desc: Qué hace, por qué su caudal es pequeño y qué significa que arranque seguido.
 fichaHeads:
   vitrina:

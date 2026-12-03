@@ -72,15 +72,16 @@ const CAMPOS = [
 
 <PageLayout
   title="¿Riesgo de incendio ordinario o alto? Clasifícalo"
-  description="Clasifica tu centro de trabajo como riesgo de incendio ordinario o alto con la Tabla 1 de la NOM-002-STPS-2010 y ve qué te exige la norma."
+  modulos={["riesgo de incendio ordinario o alto", "Tabla 1 NOM-002", "calculadora de riesgo"]}
+  description="Riesgo de incendio ordinario o alto: clasifica tu centro de trabajo con la Tabla 1 NOM-002 en esta calculadora de riesgo y ve qué te exige la norma."
   pageType="page"
   schemaData={schemaData}
   breadcrumbs={[{ label: 'Herramientas', href: '/herramientas/' }, { label: 'Riesgo de incendio' }]}
 >
   <Hero
     badge="Herramienta gratuita · NOM-002-STPS-2010"
-    title="¿Tu centro de trabajo es de riesgo"
-    accent="ordinario o alto?"
+    title="Riesgo de incendio ordinario o alto:"
+    accent="clasifica tu centro de trabajo"
     subtitle="De esta clasificación cuelgan casi todas tus obligaciones: cuántos extintores necesitas, si debes integrar brigada y qué te va a pedir el verificador."
     descRight={[
       'Captura los datos de tu inmueble y aplica los mismos seis criterios de la Tabla 1 de la NOM-002-STPS-2010 que aplica la autoridad. Con que uno solo alcance su umbral, todo el centro de trabajo es de riesgo alto.',
@@ -103,8 +104,8 @@ const CAMPOS = [
               layout="simple"
               align="left"
               eyebrow="Clasificador"
-              title="Captura lo que hay"
-              titleAccent="en tu inmueble"
+              title="Calculadora de riesgo:"
+              titleAccent="captura lo que hay en tu inmueble"
               desc="Sólo lo que aplique. Los campos vacíos cuentan como cero."
             />
 

@@ -9,7 +9,8 @@ price: "Cotizar"
 brand: "CONINC"
 order: 12
 seoTitle: "Rociadores contra incendio: tipos, venta e instalación"
-seoDescription: "Rociadores contra incendio para empresas: tipos, colores del bulbo, sistemas húmedo, seco y preacción, cuándo son obligatorios e instalación en CDMX."
+seoModulos: ["rociadores contra incendio", "venta de rociadores", "sistema de rociadores"]
+seoDescription: "Rociadores contra incendio para empresas: venta de rociadores colgantes, montantes, de pared u ocultos e instalación del sistema de rociadores en CDMX."
 faqs:
   - question: "¿Qué es un rociador contra incendio?"
     answer: "Es una boquilla conectada a una red de tubería con agua a presión que se abre sola cuando el calor del incendio rompe su bulbo o funde su elemento térmico. Solo se abren los rociadores que alcanzan su temperatura, no todos a la vez, y descargan agua sobre el fuego mientras empieza."
@@ -75,13 +76,13 @@ ficha:
       value: Naranja 57 °C · rojo 68 °C · amarillo 79 °C
     - label: Obligatorios
       value: Según uso y altura; siempre arriba de 23 m
-  showcaseTitle: Datos clave
-  showcaseAccent: de los rociadores
+  showcaseTitle: "Sistema de rociadores:"
+  showcaseAccent: "datos clave de los rociadores"
   showcaseDesc: Tipos de rociador, esquemas de tubería y mantenimiento del sistema.
   faqAccent: sobre rociadores contra incendio
   guia:
-    title: Cómo funciona un
-    titleAccent: sistema de rociadores
+    title: "Venta de rociadores:"
+    titleAccent: "cómo funciona un sistema de rociadores"
     desc: Cuándo son obligatorios, tipos de sistema, colores del bulbo y cómo se cotiza.
 fichaHeads:
   vitrina:

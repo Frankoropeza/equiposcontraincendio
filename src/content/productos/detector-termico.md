@@ -9,7 +9,8 @@ price: "Cotizar"
 brand: "CONINC"
 order: 34
 seoTitle: "Detector térmico de temperatura contra incendio"
-seoDescription: "Detector térmico de temperatura fija y termovelocimétrico para cocina, bodega y estacionamiento. Convencional o direccionable. CDMX y Edomex."
+seoModulos: ["detector térmico", "venta de detectores térmicos", "detector de temperatura"]
+seoDescription: "Detector térmico para cocina y bodega: venta de detectores térmicos fijos o termovelocimétricos, el detector de temperatura donde el humo engaña."
 faqs:
   - question: "¿Cuándo se usa un detector térmico en vez de uno de humo?"
     answer: "Donde el ambiente normal del área engañaría a un detector de humo: cocinas con vapor y humo de cocción, estacionamientos con gases de escape, talleres con polvo, cuartos de máquinas con neblina de aceite. En esos lugares el detector de humo da falsas alarmas una y otra vez, y el resultado práctico es que alguien termina desconectándolo."
@@ -84,13 +85,13 @@ ficha:
       value: Por encima del ambiente normal
     - label: Ojo
       value: Más lento que el de humo
-  showcaseTitle: Datos clave
-  showcaseAccent: del detector térmico
+  showcaseTitle: "Detector de temperatura:"
+  showcaseAccent: "datos clave del detector térmico"
   showcaseDesc: Tipos de disparo, alta temperatura, direccionable e intemperie.
   faqAccent: sobre detectores térmicos
   guia:
-    title: Cuándo va un
-    titleAccent: detector térmico
+    title: "Venta de detectores térmicos:"
+    titleAccent: "cuándo va un detector térmico"
     desc: Qué ambientes lo piden, qué umbral y por qué no sustituye al de humo.
 fichaHeads:
   vitrina:

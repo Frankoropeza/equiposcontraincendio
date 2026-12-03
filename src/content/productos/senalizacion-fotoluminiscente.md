@@ -9,7 +9,8 @@ price: "Cotizar"
 brand: "CONINC"
 order: 8
 seoTitle: "Señalización fotoluminiscente de emergencia"
-seoDescription: "Compara señales fotoluminiscentes de evacuación, salida, extintor, hidrante, punto de reunión y primeros auxilios para tu inmueble en CDMX y Edomex."
+seoModulos: ["señalización fotoluminiscente", "ruta de evacuación", "señal que se ve sin luz"]
+seoDescription: "Señalización fotoluminiscente de emergencia: señales de ruta de evacuación, salida y equipo contra incendio, una señal que se ve sin luz. Cotiza en CDMX."
 faqs:
   - question: "¿Qué señales puedo pedir para mi inmueble?"
     answer: "Puedes pedir señales para rutas, salidas, extintores, hidrantes, puntos de reunión y primeros auxilios. Cada mensaje orienta, identifica un equipo o marca una condición segura durante una emergencia."
@@ -75,13 +76,13 @@ ficha:
       value: Punto de reunión y primeros auxilios
     - label: Material
       value: Sustrato fotoluminiscente
-  showcaseTitle: Datos clave
-  showcaseAccent: de la señalización fotoluminiscente
+  showcaseTitle: "Ruta de evacuación:"
+  showcaseAccent: "datos clave de la señalización fotoluminiscente"
   showcaseDesc: Función de cada señal, material, ubicación y reposición.
   faqAccent: sobre señalización fotoluminiscente
   guia:
-    title: Cómo elegir tu
-    titleAccent: señalización
+    title: "Señal que se ve sin luz:"
+    titleAccent: "cómo elegir tu señalización"
     desc: Define mensaje, color, tamaño y ubicación para orientar a las personas y localizar equipos.
 fichaHeads:
   vitrina:

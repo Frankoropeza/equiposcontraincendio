@@ -3,8 +3,9 @@ kind: service
 id: capacitacion-dc3
 path: /servicios/capacitacion-dc3/
 seo:
+  modulos: ["capacitación de brigada contra incendios", "constancia DC-3", "curso de extintores"]
   title: Capacitación de brigada contra incendios y DC-3 | CDMX
-  description: "Capacitación de brigada contra incendios en CDMX y Edomex: extintores con fuego controlado, combate y evacuación, y DC-3 de tu brigada de emergencia."
+  description: "Capacitación de brigada contra incendios en CDMX y Edomex: curso de extintores con fuego controlado, combate y evacuación, y constancia DC-3 de tu brigada."
   serviceName: Capacitación de brigada contra incendio y constancias DC-3
   serviceType: Capacitación en prevención y combate de incendios
   image: /images/servicios/capacitacion-brigada-extintores.avif
@@ -246,8 +247,8 @@ tabla2:
 modulos:
   - id: cap-extintores
     eyebrow: Uso y manejo de extintores · Práctica con fuego
-    title: Uso y manejo
-    titleAccent: de extintores
+    title: "Curso de uso y manejo"
+    titleAccent: "de extintores"
     description: "Es el curso base, para todo el personal y no solo para la brigada. Se enseña a leer la etiqueta y el manómetro, a elegir el extintor según el tipo de fuego y el agente extintor que lleva dentro y, sobre todo, a accionarlo: la práctica de fuego controlado se hace en una charola de prácticas, en exterior y con las medidas de seguridad correspondientes. Si tu inmueble no tiene el espacio, lo coordinamos."
     features:
       - label: Fuego controlado

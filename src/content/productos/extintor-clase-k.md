@@ -8,7 +8,8 @@ image: /images/productos/extintor-clase-k-cocina-industrial.avif
 price: "Cotizar"
 order: 3
 seoTitle: "Extintor tipo K (clase K): venta y recarga para cocinas"
-seoDescription: "Extintor tipo K (clase K) para fuego de aceites y grasas en tu cocina. Capacidades portátiles; cotiza recarga y mantenimiento en CDMX y Edomex."
+seoModulos: ["extintor clase K", "venta de extintores clase K", "extintor para cocina"]
+seoDescription: "Extintor clase K de químico húmedo para aceites y grasas: venta de extintores clase K y recarga del extintor para cocina comercial en CDMX y Edomex."
 variantes:
   - nombre: "Extintor Clase K de 4 L"
     badge: "Compacto"
@@ -71,13 +72,13 @@ ficha:
       value: 4, 6 y 9.46 L de agente
     - label: Marca y modelo
       value: Por confirmar al cotizar
-  showcaseTitle: Datos clave
-  showcaseAccent: del extintor clase K
+  showcaseTitle: "Extintor para cocina:"
+  showcaseAccent: "datos clave del extintor clase K"
   showcaseDesc: Compara volumen de agente y verifica la documentación del modelo propuesto.
   faqAccent: sobre extintores tipo K
   guia:
-    title: Cómo elegir y utilizar tu extintor tipo K
-    titleAccent: para grasa y aceite de cocina
+    title: "Venta de extintores clase K:"
+    titleAccent: "cómo elegir y utilizar tu extintor tipo K para grasa y aceite de cocina"
     desc: Datos de la cocina, clasificación del equipo y condiciones de instalación y servicio.
 fichaHeads:
   vitrina:

@@ -9,7 +9,8 @@ price: "Cotizar"
 brand: "CONINC"
 order: 35
 seoTitle: "Detector de humo iónico contra incendio"
-seoDescription: "Detector de humo iónico para fuegos de llama rápida, convencional o direccionable, con base y relevador. Venta e instalación en CDMX y Edomex."
+seoModulos: ["detector de humo iónico", "venta de detectores iónicos", "iónico o fotoeléctrico"]
+seoDescription: "Detector de humo iónico para fuegos de llama rápida: venta de detectores iónicos convencionales o direccionables y cuándo elegir iónico o fotoeléctrico."
 faqs:
   - question: "¿En qué se diferencia del detector fotoeléctrico?"
     answer: "En el tipo de partícula que detectan mejor. El iónico responde antes ante partículas muy finas, las de un fuego de llama viva que arde limpio; el fotoeléctrico responde antes ante humo denso y visible, el de un fuego que arde lento y humea mucho. No es que uno sea mejor: detectan escenarios distintos."
@@ -83,13 +84,13 @@ ficha:
       value: Convencional o direccionable
     - label: Cuidado
       value: Retiro al final de su vida
-  showcaseTitle: Datos clave
-  showcaseAccent: del detector iónico
+  showcaseTitle: "Venta de detectores iónicos:"
+  showcaseAccent: "datos clave del detector iónico"
   showcaseDesc: Conexión, bases, indicador remoto y la limpieza que evita falsas.
   faqAccent: sobre detectores iónicos
   guia:
-    title: Iónico o fotoeléctrico
-    titleAccent: cuál va en cada área
+    title: "Iónico o fotoeléctrico:"
+    titleAccent: "iónico o fotoeléctrico cuál va en cada área"
     desc: Qué detecta cada uno, dónde no instalarlos y qué mantenimiento piden.
 fichaHeads:
   vitrina:

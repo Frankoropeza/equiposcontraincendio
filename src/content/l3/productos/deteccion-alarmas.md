@@ -7,8 +7,9 @@ seccion:
   href: /productos/
 categoriaProductos: deteccion-alarmas
 seo:
+  modulos: ["alarma contra incendio", "sistema de detección de humo", "alarma contra incendio en CDMX"]
   title: Sistema de alarma contra incendio y detección en CDMX
-  description: "Sistema de alarma contra incendio y detección: detectores de humo, temperatura y gas, paneles, estaciones manuales y sirenas en CDMX y Edomex."
+  description: "Alarma contra incendio para tu inmueble: sistema de detección de humo, calor y gas, panel y sirenas. Alarma contra incendio en CDMX y Edomex."
   serviceName: Detección y alarmas contra incendio
   serviceType: Suministro e instalación de sistemas de detección y alarma contra incendio
   image: /images/servicios/instalacion-deteccion-alarma.avif
@@ -17,8 +18,8 @@ wa: "Hola, quiero cotizar detección y alarma contra incendio. Mi inmueble es (g
 menuCtaSub: Giro y superficie
 hero:
   badge: Detección y alarma · CDMX y Estado de México
-  title: Sistema de detección
-  accent: y alarma contra incendio
+  title: "Alarma contra incendio"
+  accent: "y sistema de detección"
   subtitle: "Detectores de humo, temperatura y gas, paneles de alarma, estaciones manuales, sirenas y estrobos: el dispositivo correcto para cada área de tu inmueble, suministrado, instalado y probado."
   descRight:
     - Un sistema de detección y alarma no se arma con el mismo detector en todas partes. En una oficina conviene el de humo; en una cocina, ese mismo detector se dispara con el vapor y termina desconectado. Cada área lleva el dispositivo de lo que ahí puede pasar.
@@ -252,8 +253,8 @@ tablaPrincipal:
   note: La ubicación exacta de cada detector, la separación entre ellos y su distancia a muros y difusores se definen en el proyecto. Un detector junto a una salida de aire acondicionado puede no llegar a ver el humo.
 guia:
   eyebrow: Qué te exige la norma
-  title: Sistema de detección y alarma
-  titleAccent: obligatorio según tu inmueble
+  title: "Sistema de detección de humo y alarma"
+  titleAccent: "obligatorio según tu inmueble"
   desc: La norma federal aplica a todo centro de trabajo; en CDMX, la NTC de 2024 añade reglas por uso y altura.
   body:
     - La NOM-002-STPS-2010 pide medios de detección y equipo contra incendio, y en riesgo alto, además, sistemas fijos y alarmas de incendio. La NTC para el Proyecto Arquitectónico de la Ciudad de México, vigente desde junio de 2025, define para cada uso cuándo bastan extintores y alarma.
@@ -555,8 +556,8 @@ decision:
   ctaHref: /servicios/diagnostico-de-riesgo/
 proceso:
   eyebrow: Cómo se arma el sistema
-  title: Del levantamiento
-  titleAccent: a la bitácora de pruebas
+  title: "Alarma contra incendio en CDMX:"
+  titleAccent: "del levantamiento a la bitácora de pruebas"
   desc: La misma secuencia para tres detectores en un local que para un panel direccionable en una nave.
   body:
     - "La propuesta dice qué norma sustenta cada dispositivo: así distingues lo obligatorio de lo que es mejora antes de aprobar."

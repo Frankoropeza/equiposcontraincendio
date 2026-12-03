@@ -9,7 +9,8 @@ price: "Cotizar"
 brand: "CONINC"
 order: 26
 seoTitle: "Hidrante de columna exterior contra incendio"
-seoDescription: "Hidrante de columna exterior de dos o tres salidas para nave y parque industrial, de columna húmeda o seca. Venta e instalación en CDMX y Edomex."
+seoModulos: ["hidrante de columna", "hidrante exterior", "hidrante para parque industrial"]
+seoDescription: "Hidrante de columna exterior contra incendio: hidrante exterior de dos salidas e hidrante para parque industrial, nave y predio. Cotiza en CDMX y Edomex."
 faqs:
   - question: "¿Qué es un hidrante de columna?"
     answer: "Es la toma de agua contra incendio instalada a la intemperie sobre la red del predio, pensada para que el cuerpo de bomberos conecte sus mangueras. Se instala en banqueta, patio de maniobras o vialidad interior, y es lo que permite atacar un incendio desde afuera sin depender de la toma municipal de la calle."
@@ -84,13 +85,13 @@ ficha:
       value: Banqueta, patio, vialidad interna
     - label: Clave
       value: Rosca del cuerpo local
-  showcaseTitle: Datos clave
-  showcaseAccent: del hidrante de columna
+  showcaseTitle: "Hidrante para parque industrial:"
+  showcaseAccent: "datos clave del hidrante de columna"
   showcaseDesc: Salidas, columna húmeda o seca, adaptadores, protección y pruebas.
   faqAccent: sobre hidrantes de columna
   guia:
-    title: Cuándo hace falta un
-    titleAccent: hidrante exterior
+    title: "Hidrante exterior:"
+    titleAccent: "cuándo hace falta un hidrante exterior"
     desc: Tamaño del predio, acceso de bomberos, tipo de columna y pruebas.
 fichaHeads:
   vitrina:

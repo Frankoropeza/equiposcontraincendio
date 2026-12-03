@@ -29,7 +29,7 @@ const menuCta = {
 }
 ---
 
-<PageLayout title={nosotrosMeta.title} description={nosotrosMeta.description} pageType="page" schemaData={{ faqs: nosotrosFaqs }} breadcrumbs={[{ label: 'Nosotros' }]}>
+<PageLayout title={nosotrosMeta.title} modulos={nosotrosMeta.modulos} description={nosotrosMeta.description} pageType="page" schemaData={{ faqs: nosotrosFaqs }} breadcrumbs={[{ label: 'Nosotros' }]}>
   <Hero badge={nosotrosHero.badge} title={nosotrosHero.title} accent={nosotrosHero.accent} subtitle={nosotrosHero.subtitle} descRight={nosotrosHero.descRight} ctas={[
     { text: 'Cotizar por WhatsApp', href: waUrl(WA_MESSAGES.contacto), variant: 'primary', whatsapp: true },
     { text: 'Nuestros servicios', href: '/servicios/', variant: 'outline' },
@@ -52,7 +52,7 @@ const menuCta = {
 
   <section class="section">
     <div class="container">
-      <SectionHeading eyebrow="Vitrina" title="Qué vende" titleAccent="CONINC" desc="Ocho familias de equipo para proteger empresas e inmuebles según su riesgo real." />
+      <SectionHeading eyebrow="Vitrina" title="Proveedor en CDMX:" titleAccent="qué vende CONINC" desc="Ocho familias de equipo para proteger empresas e inmuebles según su riesgo real." />
       <div class="card-grid">
         {SHOWCASE.map((category, index) => <CategoryCard {...category} index={index} priority={index === 0} />)}
       </div>

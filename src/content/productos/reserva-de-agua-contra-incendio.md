@@ -9,7 +9,8 @@ price: "Cotizar"
 brand: "CONINC"
 order: 30
 seoTitle: "Reserva de agua contra incendio y cisterna"
-seoDescription: "Reserva de agua contra incendio: cisterna dedicada o volumen reservado, succión independiente y control de nivel. Proyecto e instalación en CDMX."
+seoModulos: ["reserva de agua contra incendio", "cisterna contra incendio", "tanque dedicado"]
+seoDescription: "Reserva de agua contra incendio para tu red: cisterna contra incendio dedicada o tanque dedicado, con el volumen calculado para tu red. Cotiza en CDMX."
 faqs:
   - question: "¿Qué es la reserva de agua contra incendio?"
     answer: "Es el volumen de agua que el inmueble debe tener disponible exclusivamente para el sistema contra incendio, de modo que el uso cotidiano del edificio no se lo acabe. Es la condición que hace posible todo lo demás: sin reserva, la bomba y la red son tubería vacía cuando se necesitan."
@@ -84,13 +85,13 @@ ficha:
       value: Lo fija el cálculo hidráulico
     - label: Vigilancia
       value: Control de nivel con alarma
-  showcaseTitle: Datos clave
-  showcaseAccent: de la reserva de agua
+  showcaseTitle: "Tanque dedicado:"
+  showcaseAccent: "datos clave de la reserva de agua"
   showcaseDesc: Cisterna o reserva, succión, control de nivel y limpieza.
   faqAccent: sobre la reserva de agua
   guia:
-    title: Cómo se resuelve la
-    titleAccent: reserva de agua
+    title: "Cisterna contra incendio:"
+    titleAccent: "cómo se resuelve la reserva de agua"
     desc: Cisterna dedicada o reserva en la existente, succión y vigilancia de nivel.
 fichaHeads:
   vitrina:

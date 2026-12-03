@@ -9,7 +9,8 @@ price: "Cotizar"
 brand: "CONINC"
 order: 32
 seoTitle: "Estación manual de alarma contra incendio"
-seoDescription: "Estación manual de alarma de palanca, simple o doble acción, convencional o direccionable, con tapa protectora. Venta e instalación en CDMX."
+seoModulos: ["estación manual de alarma", "venta de estaciones manuales", "estación de doble acción"]
+seoDescription: "Estación manual de alarma contra incendio de palanca: venta de estaciones manuales de simple acción, estación de doble acción y modelos direccionables."
 faqs:
   - question: "¿Para qué sirve una estación manual si ya tengo detectores?"
     answer: "Porque una persona ve el fuego antes que el detector en muchos escenarios: el humo tarda en subir y en llegar al plafón, y hay fuegos que casi no humean al principio. La estación manual permite que quien lo vio dispare la alarma de todo el inmueble de inmediato, sin esperar a que el sistema se entere solo."
@@ -87,13 +88,13 @@ ficha:
       value: Ruta de evacuación y salidas
     - label: Antifalsas
       value: Doble acción o tapa
-  showcaseTitle: Datos clave
-  showcaseAccent: de la estación manual
+  showcaseTitle: "Estación de doble acción:"
+  showcaseAccent: "datos clave de la estación manual"
   showcaseDesc: Tipos de acción, direccionable, intemperie, tapa y pruebas.
   faqAccent: sobre estaciones manuales
   guia:
-    title: Dónde va una
-    titleAccent: estación manual
+    title: "Venta de estaciones manuales:"
+    titleAccent: "dónde va una estación manual"
     desc: Por qué hace falta con detectores, dónde se instala y cómo se evitan las falsas.
 fichaHeads:
   vitrina:

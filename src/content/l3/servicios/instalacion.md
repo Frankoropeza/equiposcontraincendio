@@ -3,8 +3,9 @@ kind: service
 id: instalacion
 path: /servicios/instalacion/
 seo:
+  modulos: ["instalación contra incendio", "instalación de extintores", "instalación en CDMX"]
   title: "Sistemas contra incendio: instalación en CDMX y Edomex"
-  description: "Instalación contra incendios en CDMX y Edomex: extintores, detección y alarma, red hidráulica y señalización, con planos, memoria técnica y fichas."
+  description: "Instalación contra incendio en CDMX y Edomex: instalación de extintores, detección y alarma, red hidráulica y señalización, con planos y memoria técnica."
   serviceName: Instalación de sistemas contra incendio
   serviceType: Proyecto e instalación de sistemas contra incendio
   image: /images/servicios/integracion-sistemas-contra-incendio.avif
@@ -410,8 +411,8 @@ decision:
   ctaHref: /servicios/diagnostico-de-riesgo/
 proceso:
   eyebrow: Cómo se instala
-  title: Del levantamiento
-  titleAccent: a la puesta en marcha
+  title: "Instalación en CDMX y Edomex:"
+  titleAccent: "del levantamiento a la puesta en marcha"
   desc: La misma secuencia para colocar extintores en una oficina que para una red en una nave.
   body:
     - "La propuesta técnica dice qué norma cubre cada partida: así sabes qué es obligatorio y qué es mejora antes de aprobar."

@@ -8,7 +8,8 @@ image: /images/productos/conjunto-estructural-chaqueton-pantalon.avif
 price: "Cotizar"
 order: 25
 seoTitle: "Trajes para bomberos | Chaquetón y pantalón"
-seoDescription: "Trajes para bomberos: revisa chaquetón y pantalón estructural, tres barreras, trazabilidad y selección de EPP según el riesgo."
+seoModulos: ["trajes para bomberos", "chaquetón y pantalón de bombero", "traje estructural"]
+seoDescription: "Trajes para bomberos para la brigada de tu empresa: chaquetón y pantalón de bombero en configuración de traje estructural. Cotiza según el riesgo en CDMX."
 relatedProducts: ["traje-aproximacion-aluminizado", "equipo-respiracion-autonoma-era"]
 relatedServices: ["diagnostico-de-riesgo", "capacitacion-dc3", "inspeccion"]
 faqs:
@@ -86,13 +87,13 @@ ficha:
       value: Mantenimiento y caducidad según variante
     - label: Retiro de EPP
       value: Condición, vida útil y eventos que indique NOM-017
-  showcaseTitle: "Configuraciones estructurales"
-  showcaseAccent: "para la brigada de tu empresa"
+  showcaseTitle: "Traje estructural:"
+  showcaseAccent: "configuraciones estructurales para la brigada de tu empresa"
   showcaseDesc: "Tres barreras, ajuste, trazabilidad y accesorios según la tarea de la brigada."
   faqAccent: "sobre chaquetón y pantalón estructural"
   guia:
-    title: "Cómo seleccionar un conjunto estructural"
-    titleAccent: "con expediente y condiciones de uso"
+    title: "Chaquetón y pantalón de bombero:"
+    titleAccent: "cómo seleccionar un conjunto estructural con expediente y condiciones de uso"
     desc: "Parte del riesgo identificado, revisa las tres barreras y documenta la selección del EPP."
 fichaHeads:
   vitrina:

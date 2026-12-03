@@ -8,7 +8,8 @@ image: /images/productos/extintor-movil-co2-ruedas.avif
 price: "Cotizar"
 order: 47
 seoTitle: "Extintor móvil de CO2 sobre ruedas"
-seoDescription: "Extintor móvil de CO2 de 20, 25 y 45 kg sobre carretilla para subestación y cuarto eléctrico. Venta y recarga en CDMX y Edomex."
+seoModulos: ["extintor móvil de CO2", "CO2 sobre ruedas", "extintor para subestación"]
+seoDescription: "Extintor móvil de CO2 sobre ruedas de 20 a 45 kg: CO2 sobre ruedas para riesgo eléctrico y extintor para subestación y cuarto eléctrico. Cotiza en CDMX."
 faqs:
   - question: "¿Cuándo conviene un CO2 móvil en vez de portátil?"
     answer: "Cuando el riesgo eléctrico es grande y concentrado: una subestación, un cuarto de transformadores, un tablero de distribución principal. Un portátil de CO2 se agota muy rápido, y en estos equipos el tiempo de descarga es justo lo que permite actuar sobre un riesgo de ese tamaño."
@@ -82,13 +83,13 @@ ficha:
       value: Se verifica por peso
     - label: Cuidado
       value: Corneta muy fría al usar
-  showcaseTitle: Datos clave
-  showcaseAccent: del CO2 móvil
+  showcaseTitle: "Extintor para subestación:"
+  showcaseAccent: "datos clave del CO2 móvil"
   showcaseDesc: Capacidades móviles de CO2 de 20, 25 y 45 kg.
   faqAccent: sobre extintores móviles de CO2
   guia:
-    title: Cuándo va un
-    titleAccent: CO2 sobre ruedas
+    title: "CO2 sobre ruedas:"
+    titleAccent: "cuándo va un CO2 sobre ruedas"
     desc: Frente al portátil y al PQS, y qué cuidados pide al operarlo.
 fichaHeads:
   vitrina:

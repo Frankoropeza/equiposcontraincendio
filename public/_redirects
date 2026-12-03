@@ -1,13 +1,15 @@
+# Orden obligatorio (2026-11-30): TODAS las estáticas arriba y TODAS las dinámicas al final.
+# Desde la primera dinámica cada regla consume el cupo de 100 y Pages descarta el resto en silencio.
+# Guardia: scripts/check-redirects.mjs (postbuild).
+
+# ===== Reglas estáticas =====
 /productos/extintor-pqs-6kg /productos/extintor-pqs/ 301
 /productos/extintor-co2-45kg /productos/extintor-co2/ 301
 /productos/extintor-clase-k-6l /productos/extintor-clase-k/ 301
-# 2026-09-17: las páginas de etiqueta (/blog/tag/) se retiraron (103 URLs noindex, 77 con un solo artículo).
-/blog/tag/* /blog/ 301
 # 2026-11-19: aquí había una regla `https://www.…/*` que Cloudflare Pages IGNORA
 # (el archivo _redirects solo acepta rutas como origen, no hostnames). El 301 de
 # www al apex lo hace una Redirect Rule del dashboard de Cloudflare; verificado
 # el 2026-11-19: `curl -I https://www.equiposcontraincendio.com/` → 301 al apex.
-
 # Taxonomía editorial del blog (2026-09-09): las categorías de plantilla
 # desaparecen; sus archivos ya no existen. Al índice del blog, no a un 404.
 /blog/categoria/guias/ /blog/ 301
@@ -16,29 +18,24 @@
 /blog/categoria/novedades /blog/ 301
 /blog/categoria/general/ /blog/ 301
 /blog/categoria/general /blog/ 301
-
 # Fusión editorial 2026-09-10: la verificación del proveedor se concentra en el
 # artículo de mantenimiento, que la cubre con la norma citada (dictamen de
 # unidad de verificación, evaluación semestral, contrato PROFECO).
 /blog/como-verificar-proveedor-extintores-acreditado/ /blog/mantenimiento-recarga-extintores-nom/ 301
 /blog/como-verificar-proveedor-extintores-acreditado /blog/mantenimiento-recarga-extintores-nom/ 301
-
 # Deslinde de canibalización interna 2026-09-10: la SERP de «nom-002-stps-2010»
 # ya la trabajan meseci.com.mx (#13) y firefighter.com.mx (#28), ambos del
 # portafolio. El pilar de ECI se reposiciona a la dualidad STPS / Protección
 # Civil, que ningún sitio hermano cubre.
 /blog/nom-002-stps-2010/ /blog/cumplimiento-stps-proteccion-civil/ 301
 /blog/nom-002-stps-2010 /blog/cumplimiento-stps-proteccion-civil/ 301
-
 # Deslinde de canibalización interna 2026-11-20: ECI atiende el EPP de brigada industrial por obligación normativa (NOM-002 5.9 y NOM-017-STPS-2024); el catálogo de equipo para cuerpo de bomberos municipal queda en trajesbomberos.com, del mismo portafolio, para no canibalizar.
-
 # 2026-09-11 · Directorio de Protección Civil por giro (decisión D1 de Frank):
 # las guías del blog con la misma intención se fusionaron en su ficha por giro.
 /blog/proteccion-civil-restaurantes/ /proteccion-civil/restaurantes/ 301
 /blog/proteccion-civil-restaurantes /proteccion-civil/restaurantes/ 301
 /blog/edificio-oficinas-propietario-o-arrendatario/ /proteccion-civil/oficinas/ 301
 /blog/edificio-oficinas-propietario-o-arrendatario /proteccion-civil/oficinas/ 301
-
 # 2026-09-11 · Directorio por giro, tanda 2: guías fusionadas en su ficha (D1).
 /blog/proteccion-civil-hoteles/ /proteccion-civil/hoteles/ 301
 /blog/proteccion-civil-hoteles /proteccion-civil/hoteles/ 301
@@ -51,7 +48,6 @@
 # 2026-09-17: artículo reorientado a «tipos de extintores» (Ahrefs 7,700/mes).
 /blog/como-elegir-extintor-clase-fuego/ /blog/tipos-de-extintores/ 301
 /blog/como-elegir-extintor-clase-fuego /blog/tipos-de-extintores/ 301
-
 # 2026-11-20 — URL indexada por Google que servía 404. Detectada con un
 # `site:equiposcontraincendio.com` en Apify + verificación HTTP de las 19 URLs
 # indexadas: esta era la única rota. Google la sigue listando con el título
@@ -63,3 +59,7 @@
 # líneas. Mientras, el 301 va al artículo topicalmente más cercano.
 /blog/nom-002-stps/ /blog/riesgo-de-incendio-tabla-1-nom-002/ 301
 /blog/nom-002-stps /blog/riesgo-de-incendio-tabla-1-nom-002/ 301
+
+# ===== Reglas dinámicas (siempre al final) =====
+# 2026-09-17: las páginas de etiqueta (/blog/tag/) se retiraron (103 URLs noindex, 77 con un solo artículo).
+/blog/tag/* /blog/ 301

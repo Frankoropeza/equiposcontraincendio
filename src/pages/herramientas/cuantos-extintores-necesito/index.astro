@@ -89,7 +89,8 @@ const AREAS = [
 
 <PageLayout
   title="¿Cuántos extintores necesito? Calculadora NOM-002"
-  description="¿Cuántos extintores necesito? Calcula el mínimo de la NOM-002-STPS-2010 por superficie, niveles y riesgo de incendio, y qué agente va en cada área."
+  modulos={["¿Cuántos extintores necesito?", "calculadora de extintores", "extintores según NOM-002"]}
+  description="¿Cuántos extintores necesito? Calculadora de extintores gratis: el mínimo de extintores según NOM-002 por superficie, niveles y riesgo, y agente por área."
   pageType="page"
   schemaData={schemaData}
   breadcrumbs={[{ label: 'Herramientas', href: '/herramientas/' }, { label: 'Cuántos extintores necesito' }]}
@@ -121,14 +122,14 @@ const AREAS = [
               layout="simple"
               align="left"
               eyebrow="Calculadora"
-              title="Dinos cómo es"
-              titleAccent="tu inmueble"
+              title="Calculadora de extintores:"
+              titleAccent="dinos cómo es tu inmueble"
               desc="Dos datos obligatorios y las áreas que apliquen. El resultado aparece abajo."
             />
 
             <form class="form" id="ext-form" novalidate data-wa={waBase}>
               <fieldset class="step">
-                <legend class="step__t"><span class="step__n">1</span> Tu inmueble</legend>
+                <legend class="step__t"><span class="step__n" aria-hidden="true"></span> Tu inmueble</legend>
                 <div class="grid2">
                   <label class="fld">
                     <span class="fld__l">Superficie construida <em>(m²)</em></span>
@@ -157,7 +158,7 @@ const AREAS = [
               </fieldset>
 
               <fieldset class="step">
-                <legend class="step__t"><span class="step__n">2</span> Áreas con riesgo propio</legend>
+                <legend class="step__t"><span class="step__n" aria-hidden="true"></span> Áreas con riesgo propio</legend>
                 <p class="step__d">Marca las que existan y ajusta cuántas hay. Estos equipos se suman al mínimo por superficie.</p>
                 <ul class="areas" role="list">
                   {AREAS.map((a) => (
@@ -194,7 +195,7 @@ const AREAS = [
               layout="simple"
               align="left"
               eyebrow="El criterio"
-              title="Cuántos extintores exige la norma"
+              title="Cuántos extintores exige la NOM-002"
               titleAccent="según tu riesgo de incendio"
               desc="Todo lo que calcula esta herramienta está en la NOM-002-STPS-2010."
             />

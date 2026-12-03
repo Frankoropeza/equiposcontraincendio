@@ -8,7 +8,8 @@ image: /images/productos/extintor-vehicular-automotriz.avif
 price: "Cotizar"
 order: 50
 seoTitle: "Extintor para vehículo, camión y flota"
-seoDescription: "Extintor vehicular de 1 a 4.5 kg con soporte de liberación rápida para auto, camión, autobús y montacargas. CDMX y Edomex."
+seoModulos: ["extintor para vehículo", "extintor para camión", "extintor para flota"]
+seoDescription: "Extintor para vehículo de 1, 2.5 o 4.5 kg: extintor para camión y unidad de carga, y extintor para flota de transporte con su soporte. Cotiza en CDMX."
 faqs:
   - question: "¿Qué extintor lleva un vehículo?"
     answer: "Por lo general un PQS ABC, que cubre los materiales del habitáculo, el combustible y la parte eléctrica. La capacidad depende del tipo de vehículo: en un auto particular se usan equipos de 1 a 2 kg, mientras que un camión de carga o un autobús piden capacidades mayores."
@@ -82,13 +83,13 @@ ficha:
       value: Soporte de liberación rápida
     - label: Ojo
       value: La vibración compacta el polvo
-  showcaseTitle: Datos clave
-  showcaseAccent: del extintor vehicular
+  showcaseTitle: "Extintor para flota:"
+  showcaseAccent: "datos clave del extintor vehicular"
   showcaseDesc: Capacidades vehiculares de 1, 2.5 y 4.5 kg.
   faqAccent: sobre extintores vehiculares
   guia:
-    title: Qué extintor lleva
-    titleAccent: tu vehículo
+    title: "Extintor para camión:"
+    titleAccent: "qué extintor lleva tu vehículo"
     desc: Capacidad por tipo de unidad, el soporte correcto y el servicio de flota.
 fichaHeads:
   vitrina:

@@ -8,7 +8,8 @@ image: /images/productos/panel-alarma-contra-incendio.avif
 price: "Cotizar"
 order: 14
 seoTitle: "Panel de alarma contra incendio: tipos y venta"
-seoDescription: "Panel de alarma contra incendio convencional o direccionable, con baterías de respaldo. Definimos el sistema según las áreas y niveles del inmueble."
+seoModulos: ["panel de alarma contra incendio", "venta de paneles de alarma", "panel convencional"]
+seoDescription: "Panel de alarma contra incendio convencional o direccionable: venta de paneles de alarma con instalación, y el panel convencional por zonas. CDMX y Edomex."
 relatedProducts: ["detector-humo-fotoelectrico", "detector-de-gas"]
 relatedServices: ["instalacion", "inspeccion"]
 faqs:
@@ -75,13 +76,13 @@ ficha:
       value: Indica el dispositivo activado o en falla
     - label: Respaldo
       value: Baterías para interrupciones de energía
-  showcaseTitle: "Datos clave"
-  showcaseAccent: "del panel de alarma"
+  showcaseTitle: "Panel convencional:"
+  showcaseAccent: "datos clave del panel de alarma"
   showcaseDesc: "Tipo de supervisión, alcance del sistema, compatibilidad y respaldo eléctrico."
   faqAccent: "sobre el panel de alarma"
   guia:
-    title: "Cómo elegir tu panel"
-    titleAccent: "convencional o direccionable"
+    title: "Venta de paneles de alarma:"
+    titleAccent: "cómo elegir tu panel convencional o direccionable"
     desc: "Define áreas, niveles, dispositivos y crecimiento previsto antes de elegir el tipo de panel."
 fichaHeads:
   vitrina:

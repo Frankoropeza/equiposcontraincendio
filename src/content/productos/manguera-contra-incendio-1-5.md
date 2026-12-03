@@ -9,7 +9,8 @@ price: "Cotizar"
 brand: "CONINC"
 order: 22
 seoTitle: "Manguera contra incendio de 1½ pulgada"
-seoDescription: "Manguera contra incendio de 1½ pulgada para gabinete: 15, 22.5 y 30 metros, poliéster o caucho, con racores. Venta y prueba en CDMX y Edomex."
+seoModulos: ["manguera de 1½ pulgada", "manguera para gabinete", "manguera de 15 a 30 metros"]
+seoDescription: "Manguera de 1½ pulgada contra incendio: manguera para gabinete con cubierta de caucho o racores de bronce, en manguera de 15 a 30 metros. Cotiza en CDMX."
 faqs:
   - question: "¿Qué manguera lleva el gabinete de mi edificio?"
     answer: "La de 1½ pulgada es la que se instala en los gabinetes pensados para que la use el personal del inmueble: pesa poco, se maneja entre una o dos personas y su reacción es controlable. La de 2½ pulgadas es la de la conexión para el cuerpo de bomberos. La NFPA 14 lo ordena por clases: Clase II es la de 1½, Clase I la de 2½ y Clase III las dos."
@@ -87,13 +88,13 @@ ficha:
       value: Poliéster o caucho
     - label: Clase
       value: II, para ocupantes del inmueble
-  showcaseTitle: Datos clave
-  showcaseAccent: de la manguera de 1½
+  showcaseTitle: "Manguera de 15 a 30 metros:"
+  showcaseAccent: "datos clave de la manguera de 1½"
   showcaseDesc: Longitudes, cubiertas, racores y la revisión que pide.
   faqAccent: sobre mangueras de 1½ pulgada
   guia:
-    title: Cómo se elige una
-    titleAccent: manguera de gabinete
+    title: "Manguera para gabinete:"
+    titleAccent: "cómo se elige una manguera de gabinete"
     desc: Longitud por recorrido, cubierta por ambiente y rosca por lo ya instalado.
 fichaHeads:
   vitrina:

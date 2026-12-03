@@ -9,7 +9,8 @@ price: "Cotizar"
 brand: "CONINC"
 order: 25
 seoTitle: "Pitón y boquilla chorro niebla para manguera"
-seoDescription: "Pitón para manguera contra incendio: ajustable chorro-niebla, pistola, nebulizadora, 1½ y 2½ pulgadas, policarbonato o bronce. CDMX y Edomex."
+seoModulos: ["pitón para manguera", "boquilla de chorro y niebla", "pitón de 1½ pulgada"]
+seoDescription: "Pitón para manguera contra incendio: boquilla de chorro y niebla ajustable o tipo pistola, y pitón de 1½ pulgada para gabinete. Cotiza en CDMX y Edomex."
 faqs:
   - question: "¿Qué hace un pitón ajustable?"
     answer: "Cambia la forma en que sale el agua con un giro del cuerpo: chorro directo para alcanzar lejos y atacar la base del fuego, o niebla para enfriar, proteger a quien avanza y bajar el humo. Esa versatilidad es lo que lo volvió el estándar en gabinete de inmueble."
@@ -70,8 +71,8 @@ relatedServices:
   - capacitacion-dc3
 ficha:
   heroBadge: Chorro y niebla · 1½ y 2½ · Policarbonato o bronce
-  heroTitle: Pitón y boquilla
-  heroAccent: de chorro y niebla
+  heroTitle: "Pitón para manguera"
+  heroAccent: "con boquilla de chorro y niebla"
   descRight:
     - "La pieza que decide cómo sale el agua: chorro directo para alcanzar y penetrar, o niebla para enfriar y proteger el avance."
     - Se elige por el diámetro de la toma, por el escenario previsto y por cuánto maltrato va a recibir el equipo.
@@ -85,13 +86,13 @@ ficha:
       value: Policarbonato o bronce
     - label: Nunca
       value: Sobre aceite de cocina
-  showcaseTitle: Datos clave
-  showcaseAccent: del pitón
+  showcaseTitle: "Pitón de 1½ pulgada:"
+  showcaseAccent: "datos clave del pitón"
   showcaseDesc: Patrones, medidas, materiales y la revisión que pide.
   faqAccent: sobre pitones y boquillas
   guia:
-    title: Cómo se elige un
-    titleAccent: pitón de manguera
+    title: "Boquilla de chorro y niebla:"
+    titleAccent: "cómo se elige un pitón de manguera"
     desc: Chorro o niebla, medida por clase de toma, material por ambiente.
 fichaHeads:
   vitrina:

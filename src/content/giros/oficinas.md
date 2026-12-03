@@ -5,8 +5,8 @@ grupo: oficinas-y-servicios
 riesgoProbable: bajo-medio
 prioridad: alta
 orden: 6
-h1: "Requisitos de Protección Civil y equipo contra incendio para"
-h1Accent: "oficinas"
+h1: "Protección Civil para oficinas:"
+h1Accent: "requisitos y equipo contra incendio"
 heroBadge: "Directorio por giro · Oficinas y servicios"
 intro:
   - "En una oficina casi nunca hay fuego a la vista, y por eso se subestima. El riesgo está en el papel, el mobiliario, los tableros y el site, y en una pregunta que nadie resuelve hasta que llega la visita: en un edificio rentado, ¿qué le toca al propietario y qué a la empresa que ocupa el piso?"
@@ -16,7 +16,9 @@ ctaLabel: "Oficinas"
 image: "/images/productos/extintor-oficina-gabinete.avif"
 imageAlt: "Extintor en gabinete dentro de un edificio de oficinas"
 seoTitle: "Requisitos de Protección Civil para oficinas | CDMX y Edomex"
-seoDescription: "Qué le toca al propietario y qué al arrendatario, y qué equipo contra incendio pide una oficina: extintores, CO₂ para el site, detección y brigada."
+seoDescription: "Protección Civil para oficinas y corporativos: programa interno de oficina, brigadas y extintores para oficinas en CDMX y Edomex."
+seoModulos: ["Protección Civil para oficinas", "programa interno de oficina", "extintores para oficinas"]
+seoH2: {"pasos": 2, "servicios": 3}
 kwPrincipal: "requisitos de protección civil para oficinas"
 kwSecundarias:
   - "protección civil en oficinas"

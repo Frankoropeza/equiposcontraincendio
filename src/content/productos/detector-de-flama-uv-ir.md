@@ -9,7 +9,8 @@ price: "Cotizar"
 brand: "CONINC"
 order: 40
 seoTitle: "Detector de flama UV IR para industria"
-seoDescription: "Detector de flama UV, IR, UV/IR y triple IR para gasolinera, planta y cabina de pintura, con versión a prueba de explosión. CDMX y Edomex."
+seoModulos: ["detector de flama", "venta de detectores de flama", "detector UV/IR para industria"]
+seoDescription: "Detector de flama ultravioleta, infrarrojo o UV/IR: venta de detectores de flama y del detector UV/IR para industria, con instalación en CDMX y Edomex."
 faqs:
   - question: "¿Qué detecta exactamente un detector de flama?"
     answer: "La radiación que emite el fuego, no el humo ni el calor. Por eso responde en segundos y funciona donde el humo no alcanza a formarse, no logra subir o se lo lleva el viento: exteriores, áreas muy ventiladas y fuegos de líquidos que arden con llama limpia."
@@ -85,13 +86,13 @@ ficha:
       value: UV, IR, UV/IR y triple IR
     - label: Clave
       value: Discriminación de falsas
-  showcaseTitle: Datos clave
-  showcaseAccent: del detector de flama
+  showcaseTitle: "Detector UV/IR para industria:"
+  showcaseAccent: "datos clave del detector de flama"
   showcaseDesc: Tecnologías, discriminación, área clasificada y orientación.
   faqAccent: sobre detectores de flama
   guia:
-    title: Qué tecnología de
-    titleAccent: detector de flama
+    title: "Venta de detectores de flama:"
+    titleAccent: "qué tecnología de detector de flama"
     desc: Qué distingue cada banda, qué provoca falsas y dónde va cada una.
 fichaHeads:
   vitrina:

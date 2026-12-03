@@ -5,8 +5,8 @@ grupo: educacion-y-cuidado
 riesgoProbable: medio
 prioridad: alta
 orden: 7
-h1: "Requisitos y Programa Interno de Protección Civil para"
-h1Accent: "escuelas"
+h1: "Protección Civil para escuelas:"
+h1Accent: "requisitos y Programa Interno"
 heroBadge: "Directorio por giro · Educación y cuidado"
 intro:
   - "Una escuela no se rige por el trámite general de un comercio. Tiene términos de referencia propios para su Programa Interno, una vigencia más corta, y solo puede firmarlo un responsable con registro reforzado. Además, el nivel educativo cambia lo que exige la norma de construcción."
@@ -16,7 +16,9 @@ ctaLabel: "Escuelas"
 image: "/images/servicios/prueba-electrica-panel-alarma-incendio.avif"
 imageAlt: "Prueba del panel de alarma contra incendio de un plantel"
 seoTitle: "Programa Interno de Protección Civil para escuelas | CDMX"
-seoDescription: "Programa Interno de Protección Civil para escuelas: términos de referencia, visto bueno, brigadas, simulacros escolares y equipo contra incendio."
+seoDescription: "Protección Civil para escuelas en CDMX y Edomex: programa interno escolar, señalamientos, simulacros y alerta sísmica en escuelas."
+seoModulos: ["Protección Civil para escuelas", "programa interno escolar", "alerta sísmica en escuelas"]
+seoH2: {"pasos": 2, "equipo": 3}
 kwPrincipal: "requisitos de protección civil para escuelas"
 kwSecundarias:
   - "programa interno de protección civil escuelas"

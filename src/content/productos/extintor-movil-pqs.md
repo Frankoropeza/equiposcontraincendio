@@ -8,7 +8,8 @@ image: /images/productos/extintor-movil-pqs-carretilla.avif
 price: "Cotizar"
 order: 46
 seoTitle: "Extintor móvil de PQS sobre ruedas 50 kg"
-seoDescription: "Extintor móvil de polvo químico seco de 25, 50, 70 y 125 kg sobre carretilla, con manguera larga. Venta y recarga en CDMX y Edomex."
+seoModulos: ["extintor móvil de PQS", "PQS sobre ruedas", "extintor móvil de 25 a 125 kg"]
+seoDescription: "Extintor móvil de PQS para industria: PQS sobre ruedas para áreas amplias, en presentación de extintor móvil de 25 a 125 kg. Cotiza en CDMX y Edomex."
 faqs:
   - question: "¿Cuándo hace falta un extintor móvil?"
     answer: "Cuando el riesgo previsible supera lo que puede cubrir un portátil: un patio de maniobras, una zona de tanques, una nave con apilamiento alto o un área de carga de combustible. La regla práctica es el tiempo de descarga y el alcance: un portátil de 9 kg se agota en segundos y obliga a acercarse mucho más."
@@ -92,13 +93,13 @@ ficha:
       value: Las ruedas según el piso
     - label: Clases
       value: A, B y C
-  showcaseTitle: Datos clave
-  showcaseAccent: del extintor móvil
+  showcaseTitle: "Extintor móvil de 25 a 125 kg:"
+  showcaseAccent: "datos clave del extintor móvil"
   showcaseDesc: Capacidades móviles de PQS de 25, 50, 70 y 125 kg.
   faqAccent: sobre extintores móviles
   guia:
-    title: Cuándo hace falta un
-    titleAccent: extintor móvil
+    title: "PQS sobre ruedas:"
+    titleAccent: "cuándo hace falta un extintor móvil"
     desc: Qué riesgo lo pide, qué capacidad y por qué la ubicación importa tanto.
 fichaHeads:
   vitrina:

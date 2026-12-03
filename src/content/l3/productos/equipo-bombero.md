@@ -7,8 +7,9 @@ seccion:
   href: /productos/
 categoriaProductos: equipo-bombero
 seo:
+  modulos: ["equipo para bomberos", "venta de equipo de bombero", "EPP para brigada"]
   title: Equipo para bomberos | EPP según el riesgo
-  description: "Equipo para bomberos en CDMX y Estado de México: casco, traje, guantes, botas, capucha y ERA para tu brigada. Cotiza según el riesgo de tu inmueble."
+  description: "Equipo para bomberos en CDMX y Edomex: venta de equipo de bombero —casco, traje, guantes, botas, capucha y ERA— y EPP para brigada según el riesgo."
   serviceName: Equipo para bomberos y EPP para brigadas
   serviceType: Selección de EPP para brigada contra incendio conforme a riesgos y funciones
   image: /images/showcase/equipo-proteccion-bomberos-epp.avif
@@ -18,7 +19,7 @@ menuCtaSub: Riesgos y funciones
 hero:
   badge: EPP para brigada contra incendio · CDMX y Estado de México
   title: Equipo para bomberos
-  accent: para tu brigada
+  accent: de tu brigada contra incendio
   subtitle: "El equipo para bomberos y el EPP para bomberos se seleccionan conforme a las funciones y riesgos de tu brigada, como exige la NOM-002-STPS-2010, numeral 5.9."
   descRight:
     - "El punto de partida para elegir equipo contra incendio para bomberos no es un traje o un casco aislado: es el grado de riesgo, la función de cada integrante y la evidencia que debe quedar en el expediente para la STPS."
@@ -179,8 +180,8 @@ tablaPrincipal:
       - NOM-017-STPS-2024, 7.1 e)
 guia:
   eyebrow: Selección y evidencia
-  title: Cómo completar el equipo de bombero
-  titleAccent: según el riesgo
+  title: "Venta de equipo de bombero:"
+  titleAccent: "cómo completarlo según el riesgo"
   desc: La NOM-017-STPS-2024 fija la ruta para seleccionar y respaldar el EPP conforme a los riesgos.
   body:
     - Si existe NOM del equipo, la vía de cumplimiento es el certificado de un organismo acreditado. Si no existe NOM, se recurre a NMX o Estándares Técnicos.

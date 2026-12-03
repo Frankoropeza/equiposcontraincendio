@@ -9,7 +9,8 @@ price: "Cotizar"
 brand: "CONINC"
 order: 42
 seoTitle: "Panel de voz y evacuación contra incendio"
-seoDescription: "Sistema de voz y evacuación con amplificadores, mensajes por zona y micrófono de bomberos para hotel, plaza y edificio alto. CDMX."
+seoModulos: ["panel de voz y evacuación", "sistema de voz y evacuación", "voz para edificio alto"]
+seoDescription: "Panel de voz y evacuación para hotel, plaza y edificio: sistema de voz y evacuación por zonas y voz para edificio alto que guía la salida. Cotiza en CDMX."
 faqs:
   - question: "¿Por qué no basta con sirenas?"
     answer: "Porque una sirena solo comunica que algo pasa. No dice qué, ni por dónde salir, ni si hay que esperar. En un hotel con huéspedes dormidos, en una plaza con público que no conoce el inmueble o en un edificio alto donde no todos deben salir al mismo tiempo, esa diferencia determina si la evacuación es ordenada o se convierte en el problema."
@@ -74,8 +75,8 @@ relatedServices:
   - inspeccion
 ficha:
   heroBadge: Voz y evacuación · Por fases · Micrófono de bomberos
-  heroTitle: Sistema de voz
-  heroAccent: y evacuación
+  heroTitle: "Panel de voz"
+  heroAccent: "y evacuación"
   descRight:
     - Una sirena comunica que algo pasa. La voz dice qué pasa, por dónde salir y si hay que esperar, que es lo que hace ordenada una evacuación.
     - Es lo que pide un hotel con huéspedes dormidos, una plaza con público que no conoce el inmueble y un edificio alto que no puede vaciarse de golpe.
@@ -89,13 +90,13 @@ ficha:
       value: Micrófono de bomberos
     - label: Criterio
       value: Inteligible, no solo audible
-  showcaseTitle: Datos clave
-  showcaseAccent: del sistema de voz
+  showcaseTitle: "Sistema de voz y evacuación:"
+  showcaseAccent: "datos clave del sistema de voz"
   showcaseDesc: Zonas, micrófono, altavoces, mensajes y prueba de inteligibilidad.
   faqAccent: sobre voz y evacuación
   guia:
-    title: Cuándo se justifica un
-    titleAccent: sistema de voz
+    title: "Voz para edificio alto:"
+    titleAccent: "cuándo se justifica un sistema de voz"
     desc: Qué resuelve frente a la sirena, qué es la evacuación por fases y qué se mide.
 fichaHeads:
   vitrina:

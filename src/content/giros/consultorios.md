@@ -5,8 +5,8 @@ grupo: salud
 riesgoProbable: bajo
 prioridad: alta
 orden: 10
-h1: "Requisitos y trámite de Protección Civil para"
-h1Accent: "consultorios"
+h1: "Protección Civil para consultorios:"
+h1Accent: "requisitos y trámite"
 heroBadge: "Directorio por giro · Salud"
 intro:
   - "Casi todos los consultorios buscan la norma sanitaria cuando preguntan qué les pide Protección Civil, y ahí empieza la confusión: el expediente sanitario y el de protección civil son dos trámites distintos, ante autoridades distintas. El de incendios sale de la norma laboral, de la regulación local de protección civil y, en obra nueva, del reglamento de construcción."
@@ -16,7 +16,9 @@ ctaLabel: "Consultorios"
 image: "/images/servicios/inspeccion-sistema-alarma-extintor.avif"
 imageAlt: "Revisión de extintor y alarma en un consultorio"
 seoTitle: "Requisitos y trámite de Protección Civil: consultorio dental"
-seoDescription: "Requisitos de Protección Civil en un consultorio médico o dental: extintor, botiquín, señalización, el trámite del municipio y el Programa Interno."
+seoDescription: "Protección Civil para consultorios médicos y de consultorio dental: requisitos, trámite, señalamientos y extintor para consultorio en CDMX y Edomex."
+seoModulos: ["Protección Civil para consultorios", "consultorio dental", "extintor para consultorio"]
+seoH2: {"aplica": 2, "servicios": 3}
 kwPrincipal: "requisitos de protección civil para consultorio dental"
 kwSecundarias:
   - "requisitos de protección civil para consultorio médico"

@@ -16,7 +16,9 @@ ctaLabel: "Bajo riesgo"
 image: "/images/servicios/inspeccion-recarga-extintores.avif"
 imageAlt: "Revisión y recarga de extintores de un negocio pequeño"
 seoTitle: "Protección Civil para negocios de bajo riesgo | Checklist"
-seoDescription: "Sin Programa Interno no significa sin requisitos: extintor, botiquín, señalización, capacitación y dictamen municipal para negocios de bajo riesgo."
+seoDescription: "Protección Civil de bajo riesgo para tu negocio: qué pide un negocio de bajo impacto, documentos y requisitos de bajo riesgo en CDMX y en Edomex."
+seoModulos: ["Protección Civil de bajo riesgo", "negocio de bajo impacto", "bajo riesgo en CDMX"]
+seoH2: {"aplica": 2, "cdmx": 3}
 kwPrincipal: "protección civil para negocios de bajo impacto"
 kwSecundarias:
   - "requisitos de protección civil para un negocio pequeño"

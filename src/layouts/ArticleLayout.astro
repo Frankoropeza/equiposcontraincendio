@@ -41,6 +41,8 @@ export interface Props {
   description: string;
   /** <title> y meta description del head; si faltan, se usan title/description (que siguen siendo el H1 y la entradilla). */
   seoTitle?: string;
+  /** Estándar SEO-3M: [M1, M2, M3] → title «M1 | M2 | M3» (gana a seoTitle). */
+  seoModulos?: readonly [string, string, string];
   seoDescription?: string;
   /** Slug de categoría (enum ARTICLE_CATEGORIES). */
   category?: string;
@@ -73,6 +75,7 @@ const {
   title,
   description,
   seoTitle,
+  seoModulos,
   seoDescription,
   category,
   categoryLabel,
@@ -169,6 +172,7 @@ const cta = CTA_BY_FUNNEL[funnel] ?? CTA_BY_FUNNEL.mofu;
 
 <PageLayout
   title={seoTitle ?? title}
+  modulos={seoModulos}
   description={seoDescription ?? description}
   image={image}
   canonical={canonical}

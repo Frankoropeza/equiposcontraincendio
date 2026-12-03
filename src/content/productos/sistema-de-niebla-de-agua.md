@@ -9,7 +9,8 @@ price: "Cotizar"
 brand: "CONINC"
 order: 21
 seoTitle: "Sistema de niebla de agua contra incendio"
-seoDescription: "Niebla de agua contra incendio para cuarto de máquinas, turbina y recinto patrimonial: boquillas de alta y baja presión. Proyecto e instalación en CDMX."
+seoModulos: ["sistema de niebla de agua", "niebla de alta presión", "niebla para cocinas"]
+seoDescription: "Sistema de niebla de agua contra incendio: niebla de alta presión o de baja presión para cuartos de máquinas, y niebla para cocinas. Cotiza en CDMX."
 faqs:
   - question: "¿Qué es un sistema de niebla de agua?"
     answer: "Es un sistema fijo que descarga agua en gotas muy finas a través de boquillas especiales. Al ser gotas pequeñas, la misma cantidad de agua ofrece muchísima más superficie, así que enfría y desplaza el vapor de forma más eficiente. La referencia de diseño es la NFPA 750."
@@ -86,13 +87,13 @@ ficha:
       value: Menos agua y menos daño
     - label: Cuidado
       value: Filtros y calidad del agua
-  showcaseTitle: Datos clave
-  showcaseAccent: de la niebla de agua
+  showcaseTitle: "Niebla para cocinas:"
+  showcaseAccent: "datos clave de la niebla de agua"
   showcaseDesc: Clases de presión, aplicaciones típicas, boquillas y mantenimiento.
   faqAccent: sobre niebla de agua
   guia:
-    title: Cuándo conviene la
-    titleAccent: niebla de agua
+    title: "Niebla de alta presión:"
+    titleAccent: "cuándo conviene la niebla de agua"
     desc: En qué se diferencia de los rociadores, dónde se usa y qué cuidados pide.
 fichaHeads:
   vitrina:

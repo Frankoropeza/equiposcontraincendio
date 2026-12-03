@@ -13,7 +13,7 @@ export const moduloSchema = z.object({ id: z.string(), eyebrow: z.string(), titl
 export const serviceL3Schema = z.object({
   kind: z.literal('service').default('service'),
   id: z.string(), path: z.string(), seccion: z.object({ label: z.string(), href: z.string() }).strict().optional(), categoriaProductos: z.string().optional(),
-  seo: z.object({ title: z.string(), description: z.string(), serviceName: z.string(), serviceType: z.string(), image: z.string() }).strict(), breadcrumb: z.string(), wa: z.string(), menuCtaSub: z.string(),
+  seo: z.object({ title: z.string(), description: z.string(), modulos: z.tuple([z.string().min(3), z.string().min(3), z.string().min(3)]).optional(), serviceName: z.string(), serviceType: z.string(), image: z.string() }).strict(), breadcrumb: z.string(), wa: z.string(), menuCtaSub: z.string(),
   hero: z.object({ badge: z.string(), title: z.string(), accent: z.string(), subtitle: z.string(), descRight: z.array(z.string()), outlineText: z.string() }).strict(),
   vitrina: headingSchema.extend({ id: z.string(), tarjetas: z.array(tarjetaSchema) }).strict(), tablaPrincipal: tableBlockSchema,
   guia: headingSchema.extend({ columns: z.tuple([z.string(), z.string(), z.string(), z.string()]), rows: z.array(riskRowSchema), note: z.string().optional(), ctaLabel: z.string().optional(), ctaHref: z.string().optional() }).strict(),
@@ -28,8 +28,10 @@ export const serviceL3Schema = z.object({
    */
   detalleAparte: z.object({
     path: z.string(), label: z.string(), breadcrumb: z.string(),
-    seo: z.object({ title: z.string(), description: z.string() }).strict(),
+    seo: z.object({ title: z.string(), description: z.string(), modulos: z.tuple([z.string().min(3), z.string().min(3), z.string().min(3)]).optional() }).strict(),
     hero: z.object({ badge: z.string(), title: z.string(), accent: z.string(), subtitle: z.string(), descRight: z.array(z.string()) }).strict(),
+    // SEO-3M: bloque que desarrolla el módulo geográfico (M3) con enlaces a la cobertura real.
+    cobertura: z.object({ eyebrow: z.string(), title: z.string(), desc: z.string(), body: z.array(z.string()), links: z.array(z.object({ label: z.string(), href: z.string(), desc: z.string() }).strict()) }).strict().optional(),
   }).strict().optional(),
   proceso: headingSchema.extend({ steps: z.array(stepSchema) }).strict(),
   normas: headingSchema.extend({ columns: z.tuple([z.string(), z.string(), z.string()]), rows: z.array(normRowSchema), note: z.string().optional() }).strict(),
