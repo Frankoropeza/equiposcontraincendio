@@ -53,16 +53,32 @@ export async function getStaticPaths() {
     }))
 
     // ── Ruta comercial del artículo ───────────────────────────────────────
-    const commercial = [
-      ...(d.relatedServices ?? [])
-        .map((ref) => byId(servicios, ref.id))
-        .filter(Boolean)
-        .map((s) => ({ label: s!.data.cardTitle ?? s!.data.title, href: `/servicios/${s!.id}/`, description: relDesc('servicios', s!.id, s!.data.cardDescription ?? s!.data.description) })),
-      ...(d.relatedProducts ?? [])
-        .map((ref) => byId(productos, ref.id))
-        .filter(Boolean)
-        .map((p) => ({ label: p!.data.cardTitle ?? p!.data.title, href: `/productos/${p!.id}/`, description: p!.data.cardDescription ?? p!.data.description })),
-    ].slice(0, 3)
+    // AUDITORÍA 2026-12-03 (hallazgo C2): antes esto concatenaba servicios +
+    // productos y recortaba el total a 3. Como los servicios iban primero, un
+    // artículo con dos servicios declarados dejaba fuera TODAS sus fichas de
+    // producto menos una: `/blog/que-es-un-extintor/` declaraba extintor-pqs,
+    // extintor-co2 y extintor-clase-k y solo emitía la primera. Era la causa
+    // mecánica de «captamos lectores, no compradores»: el contenido editorial
+    // sí declaraba la ruta a producto, pero el render la descartaba.
+    // Ahora cada lado tiene su propio cupo, así que la ficha nunca se pierde
+    // por competir contra un servicio. Si cambias estos topes, ajusta también
+    // el `limit` de RelatedLinks en ArticleLayout.astro (su default es 4).
+    const SERVICE_SLOTS = 2
+    const PRODUCT_SLOTS = 3
+
+    const commercialServices = (d.relatedServices ?? [])
+      .map((ref) => byId(servicios, ref.id))
+      .filter(Boolean)
+      .map((s) => ({ label: s!.data.cardTitle ?? s!.data.title, href: `/servicios/${s!.id}/`, description: relDesc('servicios', s!.id, s!.data.cardDescription ?? s!.data.description) }))
+      .slice(0, SERVICE_SLOTS)
+
+    const commercialProducts = (d.relatedProducts ?? [])
+      .map((ref) => byId(productos, ref.id))
+      .filter(Boolean)
+      .map((p) => ({ label: p!.data.cardTitle ?? p!.data.title, href: `/productos/${p!.id}/`, description: p!.data.cardDescription ?? p!.data.description }))
+      .slice(0, PRODUCT_SLOTS)
+
+    const commercial = [...commercialServices, ...commercialProducts]
 
     return { params: { slug: articulo.id }, props: { articulo, related, commercial } }
   })

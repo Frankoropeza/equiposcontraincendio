@@ -9,9 +9,10 @@
 // rompe el JSON-LD o el chrome aguas abajo.
 //
 // ESTADO DEL NAP (2026-09-09):
-//   ✓ Teléfono y WhatsApp REALES (55 3934 0581). Frank indicó que es la línea
-//     disponible por ahora; si más adelante llega una definitiva, se cambia aquí
-//     y se propaga sola a topbar, header, botón flotante, formulario y JSON-LD.
+//   ✓ Teléfono y WhatsApp REALES (55 8792 7267). Línea definitiva indicada por
+//     Frank el 2026-12-03 (sustituye a la provisional 55 3934 0581). Teléfono,
+//     celular y WhatsApp son la MISMA línea; se propaga sola a topbar, header,
+//     botón flotante, formulario, contacto y JSON-LD.
 //   ✓ Domicilio REAL confirmado 2026-09-09: Lago Alberto 319, Piso 6, Col.
 //     Granada, Miguel Hidalgo, 11520 CDMX. Geo verificado por geocoding
 //     (OpenStreetMap/Nominatim, house_number 319 exacto).
@@ -84,9 +85,9 @@ export const SITE = {
     alternateName: ['CONINC Contra Incendios', 'Coninc'] as string[],
     slogan: 'Equipos contra incendios con más de 35 años en el mercado mexicano',
     legalName: undefined as string | undefined, // Razón social PENDIENTE (Frank la enviará). No se emite hasta tenerla.
-    logo: '/images/brand/logo-coninc-equipo-contra-incendio.webp',
+    logo: '/images/brand/logo-firemex-equipo-contra-incendio.webp',
     logoSrcset:
-      '/images/brand/logo-coninc-equipo-contra-incendio-300.webp 300w, /images/brand/logo-coninc-equipo-contra-incendio-400.webp 400w, /images/brand/logo-coninc-equipo-contra-incendio-450.webp 450w, /images/brand/logo-coninc-equipo-contra-incendio.webp 600w',
+      '/images/brand/logo-firemex-equipo-contra-incendio-300.webp 300w, /images/brand/logo-firemex-equipo-contra-incendio-400.webp 400w, /images/brand/logo-firemex-equipo-contra-incendio-450.webp 450w, /images/brand/logo-firemex-equipo-contra-incendio.webp 600w',
     foundingDate: undefined as string | undefined, // Solo «más de 35 años»: sin año exacto por decisión de Frank.
     sameAs: [] as string[], // Solo perfiles verificados (deja [] si no hay).
   },
@@ -152,10 +153,10 @@ export const DESCRIPCION_HOME =
 
 // ── CONTACT — NAP (Name, Address, Phone) + geo + horario ─────────────────────
 export const CONTACT = {
-  phone: '55 3934 0581',          // Línea de contacto del negocio (2026-09-09).
-  phoneE164: '+525539340581',     // tel:
-  phoneRaw: '+525539340581',      // JSON-LD (idéntico a phoneE164).
-  whatsapp: '525539340581',       // wa.me — E.164 sin '+'. MISMA línea que el teléfono.
+  phone: '55 8792 7267',          // Línea única del negocio: fijo, celular y WhatsApp (2026-12-03).
+  phoneE164: '+525587927267',     // tel:
+  phoneRaw: '+525587927267',      // JSON-LD (idéntico a phoneE164).
+  whatsapp: '525587927267',       // wa.me — E.164 sin '+'. MISMA línea que el teléfono.
   email: 'equipocontraincendios737@gmail.com',
   street: 'Lago Alberto 319, Piso 6, Col. Granada, Miguel Hidalgo',
   city: 'Ciudad de México',

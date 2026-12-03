@@ -379,6 +379,13 @@ const plantillas = defineCollection({
       faqs: faqSchema,
       relatedServices: z.array(reference('servicios')).optional(),
       relatedPosts: z.array(reference('articulos')).optional(),
+      /** AUDITORÍA 2026-12-03 (hallazgo C3): la colección no tenía forma de
+       *  declarar producto, así que las tres plantillas —que concentran ~19 %
+       *  del tráfico orgánico— no tenían NINGUNA ruta a una ficha de catálogo.
+       *  El caso extremo era la bitácora de revisión de extintores, que no
+       *  conducía a ningún extintor. Solo se declara cuando la relación es real
+       *  y específica de la tarea que documenta el formato. */
+      relatedProducts: z.array(reference('productos')).optional(),
       order: z.number().default(0),
       draft: z.boolean().default(false),
       ...seoFields,

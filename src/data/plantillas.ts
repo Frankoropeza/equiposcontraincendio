@@ -180,8 +180,13 @@ export const plantillasCardCta: Record<string, string> = {
   'censo-brigada-emergencia': 'Censo de brigada',
 };
 
+// AUDITORÍA 2026-12-03 (C3): los cuatro destinos originales eran servicios,
+// trámite y herramienta — ni uno al catálogo. El hub de formatos capta tráfico
+// informacional de alto volumen y no tenía por dónde bajar a producto. Se añade
+// la L3 de extintores, que es el equipo que registran dos de los tres formatos.
 export const plantillasRelated = [
   { label: 'Gestión documental', href: '/servicios/gestion-documental/', desc: 'Nosotros llevamos el expediente todo el año.' },
+  { label: 'Extintores', href: '/productos/extintores/', desc: 'El equipo que registras en la bitácora.' },
   { label: 'Qué exige Protección Civil', href: '/proteccion-civil/', desc: 'Dónde se presentan los formatos llenos.' },
   { label: 'Capacitación de brigada', href: '/servicios/capacitacion-dc3/', desc: 'Constancias DC-3 para respaldar tu censo.' },
   { label: 'Verifica tu extintor', href: '/herramientas/verifica-tu-extintor/', desc: 'Revisión guiada antes de llenar la bitácora.' },
