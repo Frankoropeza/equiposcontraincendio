@@ -505,6 +505,46 @@ La falla única es **preexistente y ajena a estas tandas**: `tests/image-variant
 
 Reconfirmado después de cada tanda: build verde, 234 páginas, 4/4 auditores en 0 fallas, suite 112 pasan / 1 falla con la misma falla preexistente de variantes de imagen. **Sin regresiones en ninguna de las tres tandas.**
 
+### Contenido nuevo — seis guías que cierran las 26 fichas ✅
+
+El límite de `PRODUCT_SLOTS = 3` impedía cubrir las 26 fichas restantes con más enlazado. Se escribieron seis guías; los enlaces a ficha van **en el cuerpo**, donde ese tope no aplica.
+
+| Guía | Fichas que cubre | Intención que ocupa |
+|---|---:|---|
+| `tipos-de-detectores-de-incendio-por-area` | 6 | qué detector pide cada área — frente al *sistema* de detección completo |
+| `accesorios-hidrante-roscas-y-compatibilidad` | 7 | compatibilidad de rosca y diámetro — frente al *diseño* de la red |
+| `sistemas-fijos-agente-limpio-co2-niebla` | 4 | comparar agentes fijos entre sí — frente a *portátil contra fijo* |
+| `panel-convencional-o-direccionable` | 3 | arquitectura del panel |
+| `cuando-se-justifica-un-agente-especial` | 3 | decisión por área — frente a la *taxonomía* de tipos de extintores |
+| `como-montar-un-extintor-soporte-base-gabinete` | 3 | el herraje de montaje — frente a la *regla de colocación* |
+
+Las seis intenciones se eligieron deliberadamente para no repetir el problema que resolvió la Tanda 2: cada una ocupa un hueco que ningún artículo existente tenía, y las cinco guías matrices reciben el enlace recíproco.
+
+**Resultado: fichas con cero apoyo editorial 44 → 26 → 0 de 69.** El sitio pasa de 234 a 242 páginas, con los 4 auditores en 0 fallas.
+
+Commit `ee5f482`, 11 archivos, 625+/2−.
+
+### Tanda 0.5 — Commit ⚠ parcial, por imposibilidad técnica
+
+El WIP de 113 archivos no es trabajo suelto: es una **feature completa de marcas sin aterrizar** (`src/pages/marcas/`, `BrandDirectory.astro`, `marcas.ts`, `marcas-editorial.ts`, `RelatedGuides.astro`, `public/images/generadas/`, dos suites de test y un spec e2e), más retoques de catálogo sobre fichas y componentes.
+
+Se revisó archivo por archivo el diff contra `HEAD` para separar lo propio de lo ajeno. Resultado:
+
+**Commiteado** — `2245cc2`, 39 archivos, 990+/48−. Cada archivo verificado como exclusivamente de esta auditoría: los dos generadores, el layout, el schema, `plantillas.ts`, el hub L3 de señalización, 20 artículos, las 3 plantillas, `robots.txt`, las 4 AVIF recomprimidas, `package.json`/`package-lock.json` y los dos informes.
+
+**No commiteado, por estar mezclado con el WIP ajeno** (no se puede separar: el staging por hunks no está disponible en este entorno):
+
+| Archivo | Mi cambio | Por qué está mezclado |
+|---|---|---|
+| `src/content/productos/extintor-clase-k.md` | `seoTitle` con «tipo K» (C7) | 96+/76− de retoques de catálogo ajenos |
+| `src/content/productos/extintor-co2.md` | `seoTitle` y H1 con «de CO2» (C7) | 144+/106− |
+| `src/content/productos/senalamiento-de-extintor.md` | H1 y `seoTitle` (C6) | 87+/99− |
+| `src/content/productos/sistema-agente-limpio-fm-200.md` | `description` 156 → 151 car. | 124+/130− |
+| `src/pages/productos/index.astro` | H2 del índice de fichas (C5) | lleva el CTA «Buscar por marca» de la feature de marcas |
+| `src/data/marcas-editorial.ts` | `description` de MSA 156 → 153 car. | archivo **nuevo sin trackear**, de la feature de marcas |
+
+**Consecuencia que hay que tener presente:** el árbol commiteado **por sí solo no pasa `audit:meta`** — le falta el recorte de la `description` del sistema FM-200, que sigue en 156 caracteres en `HEAD`. Los resultados verdes de este documento corresponden al árbol de trabajo completo (commit + WIP), que es el estado real del disco. Al cerrar la feature de marcas, esos seis cambios entran con ella.
+
 ### Pendiente inmediato
 
 - **Tanda 0.5** — cerrar y commitear el WIP de 113 archivos (incluye el fix de la variante de imagen que mantiene la suite en rojo).
