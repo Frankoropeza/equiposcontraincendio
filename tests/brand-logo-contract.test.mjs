@@ -6,13 +6,13 @@ import path from 'node:path';
 const projectRoot = path.resolve(import.meta.dirname, '..');
 const assetPath = path.join(
   projectRoot,
-  'public/images/brand/logo-coninc-equipo-contra-incendio.webp',
+  'public/images/brand/logo-firemex-equipo-contra-incendio.webp',
 );
 const responsiveWidths = [300, 400, 450];
 const responsiveAssetPaths = responsiveWidths.map((width) =>
   path.join(
     projectRoot,
-    `public/images/brand/logo-coninc-equipo-contra-incendio-${width}.webp`,
+    `public/images/brand/logo-firemex-equipo-contra-incendio-${width}.webp`,
   ),
 );
 const siteSource = fs.readFileSync(path.join(projectRoot, 'src/config/site.ts'), 'utf8');
@@ -40,11 +40,11 @@ function readWebpExtendedDimensions(filePath) {
 }
 
 test('el logo corporativo optimizado existe y es la fuente de verdad de la marca', () => {
-  assert.ok(fs.existsSync(assetPath), 'Falta el WebP optimizado del logo de CONINC');
+  assert.ok(fs.existsSync(assetPath), 'Falta el WebP optimizado del logo de FIREMEX');
   assert.deepEqual(readWebpExtendedDimensions(assetPath), { width: 600, height: 200 });
   assert.match(
     siteSource,
-    /logo:\s*'\/images\/brand\/logo-coninc-equipo-contra-incendio\.webp'/,
+    /logo:\s*'\/images\/brand\/logo-firemex-equipo-contra-incendio\.webp'/,
   );
 });
 
@@ -83,7 +83,7 @@ test('header y footer usan el logo corporativo con dimensiones y texto alternati
     );
     assert.match(
       source,
-      /alt="CONINC — equipos contra incendios"/,
+      /alt="FIREMEX — equipos contra incendios"/,
       `${component} no describe correctamente la marca`,
     );
   }
@@ -119,7 +119,7 @@ test('el manifest conserva un icono cuadrado y no reutiliza el logo horizontal',
   );
   assert.ok(
     manifest.icons.every(
-      (icon) => icon.src !== '/images/brand/logo-coninc-equipo-contra-incendio.webp',
+      (icon) => icon.src !== '/images/brand/logo-firemex-equipo-contra-incendio.webp',
     ),
   );
 });
