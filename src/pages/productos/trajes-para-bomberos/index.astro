@@ -1,0 +1,14 @@
+---
+// Hub L3 de trajes para bomberos: índice por escenario (estructural, forestal y
+// aluminizado) sobre el patrón compartido de ServiceL3. No es una categoría de
+// PRODUCT_CATEGORIES: agrupa fichas de `equipo-bombero` por intención de
+// búsqueda, así que no declara `categoriaProductos` y su vitrina es explícita.
+import ServiceL3 from '@components/ServiceL3.astro';
+import { getEntry } from 'astro:content';
+
+const entry = await getEntry('l3', 'productos/trajes-para-bomberos');
+if (!entry || ('kind' in entry.data && entry.data.kind === 'extintores'))
+  throw new Error('Falta la entrada L3: productos/trajes-para-bomberos');
+---
+
+<ServiceL3 data={entry.data} />

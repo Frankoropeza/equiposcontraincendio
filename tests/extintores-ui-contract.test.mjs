@@ -52,6 +52,7 @@ const L3 = [
   { page: 'src/pages/servicios/inspeccion/index.astro', content: 'src/content/l3/servicios/inspeccion.md' },
   { page: 'src/pages/servicios/diagnostico-de-riesgo/index.astro', content: 'src/content/l3/servicios/diagnostico-de-riesgo.md' },
   { page: 'src/pages/servicios/capacitacion-dc3/index.astro', content: 'src/content/l3/servicios/capacitacion-dc3.md' },
+  { page: 'src/pages/productos/trajes-para-bomberos/index.astro', content: 'src/content/l3/productos/trajes-para-bomberos.md' },
   { page: 'src/pages/servicios/gestion-documental/index.astro', content: 'src/content/l3/servicios/gestion-documental.md' },
   { page: 'src/pages/servicios/instalacion/index.astro', content: 'src/content/l3/servicios/instalacion.md' },
 ];

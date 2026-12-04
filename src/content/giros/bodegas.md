@@ -144,7 +144,7 @@ El error más caro es revisar cada material por separado. La norma ordena **norm
 | Simulacros | 1 al año | **2 al año** |
 | Acreditación | No | **Sí** (acta de PC, dictamen de UV o autogestión) |
 
-El equipo de protección de la brigada se selecciona según las funciones y riesgos de cada integrante; la categoría de [equipo para bomberos](/productos/equipo-bombero/) permite revisar esa dotación sin confundirla con el equipo fijo de la bodega.
+El equipo de protección de la brigada se selecciona según las funciones y riesgos de cada integrante; la categoría de [equipo para bomberos](/productos/equipo-bombero/) permite revisar esa dotación sin confundirla con el equipo fijo de la bodega. Si la brigada tiene asignada una función de combate, los [trajes para bomberos](/productos/trajes-para-bomberos/) se seleccionan por el escenario que deben cubrir, no por el aspecto de la prenda.
 
 ## Equipo contra incendio para una bodega: qué tipos hay y cuál te toca
 

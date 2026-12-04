@@ -119,6 +119,20 @@ vitrina:
         - label: Cinta
           value: Cinta microperforada 3 pulg
       ctaLabel: Trajes para bomberos
+    - title: Prenda forestal de brigada
+      href: /productos/traje-forestal-brigada/
+      image: /images/productos/traje-forestal-brigada.avif
+      imageAlt: Chaqueta y pantalón forestales monocapa para brigada contra incendio
+      badge: EPP para brigada de empresa
+      description: Construcción monocapa para vegetación e interfaz urbano-forestal, con recorridos largos.
+      specs:
+        - label: Construcción
+          value: Monocapa
+        - label: Escenario
+          value: Vegetación e interfaz
+        - label: Prioridad
+          value: Movilidad y carga térmica
+      ctaLabel: Traje forestal de bombero
     - title: Protección respiratoria
       href: /productos/equipo-respiracion-autonoma-era/
       image: /images/productos/equipo-respiracion-autonoma-era.avif
@@ -133,6 +147,48 @@ vitrina:
         - label: PASS
           value: PASS a 30 s
       ctaLabel: Equipo de respiración autónoma
+    - title: Trajes para bomberos por escenario
+      href: /productos/trajes-para-bomberos/
+      image: /images/productos/conjunto-estructural-chaqueton-pantalon.avif
+      imageAlt: Trajes para bomberos comparados por escenario de intervención
+      badge: Índice de las tres familias
+      description: Compara estructural, forestal y aluminizado antes de decidir cuál pide la brigada.
+      specs:
+        - label: Familias
+          value: Estructural, forestal y aluminizado
+        - label: Criterio
+          value: Escenario de la intervención
+        - label: Incluye
+          value: Límites de cada familia
+      ctaLabel: Trajes para bomberos
+    - title: Resguardo del equipo
+      href: /productos/gabinete-para-traje-de-bombero/
+      image: /images/productos/gabinete-para-traje-de-bombero.avif
+      imageAlt: Gabinete de lámina para traje de bombero y equipo de brigada
+      badge: Punto fijo ventilado
+      description: El equipo colgado, ventilado y a la vista dura más y está disponible en todos los turnos.
+      specs:
+        - label: Capacidad
+          value: Uno o dos equipos completos
+        - label: Ventilación
+          value: Rejillas y charola inferior
+        - label: Acceso
+          value: Visor acrílico con rompe cristal
+      ctaLabel: Gabinete para traje de bombero
+    - title: Capacitación de brigada
+      href: /servicios/capacitacion-dc3/
+      image: /images/servicios/capacitacion-brigada-extintores.avif
+      imageAlt: Capacitación de brigada contra incendio con práctica de extintores
+      badge: DC-3 · Uso del EPP
+      description: El EPP exige capacitación para su uso; sin registro, la entrega no acredita nada.
+      specs:
+        - label: Resultado
+          value: Constancia DC-3 por integrante
+        - label: Contenido
+          value: Uso, límites y colocación del EPP
+        - label: Evidencia
+          value: Registro para el expediente
+      ctaLabel: Capacitación DC-3
     - title: Diagnóstico de riesgo
       href: /servicios/diagnostico-de-riesgo/
       image: /images/servicios/auditoria-seguridad-contra-incendio.avif
@@ -377,6 +433,9 @@ related:
     - label: Gestión documental
       href: /servicios/gestion-documental/
       desc: Expediente para Protección Civil y STPS.
+    - label: Trajes para bomberos
+      href: /productos/trajes-para-bomberos/
+      desc: Estructural, forestal o aluminizado según el escenario.
     - label: Gabinete para traje de bombero
       href: /productos/gabinete-para-traje-de-bombero/
       desc: Resguardo del traje, casco, botas y ERA en punto fijo.

@@ -42,6 +42,10 @@ Idioma: español (es-MX). País: México.
 - [Inicio](https://equiposcontraincendio.com/): presentación del catálogo y servicios.
 - [Productos](https://equiposcontraincendio.com/productos): catálogo de equipo contra incendio.
 - [Equipo para bombero](https://equiposcontraincendio.com/productos/equipo-bombero/): EPP para la brigada contra incendio, seleccionado por riesgo y con expediente para la STPS.
+- [Trajes para bomberos](https://equiposcontraincendio.com/productos/trajes-para-bomberos/): índice por escenario de las tres familias de traje —estructural tricapa para fuego interior, forestal monocapa para vegetación e interfaz urbano-forestal, y aluminizado de aproximación para calor radiante—, con los límites de cada una.
+- [Trajes para bomberos: chaquetón y pantalón estructural](https://equiposcontraincendio.com/productos/conjunto-estructural-chaqueton-pantalon/): conjunto de tres barreras —exterior, barrera de humedad y forro térmico— que se evalúa como un solo ensamble; el valor TPP es un resultado de ensayo, no minutos seguros de trabajo.
+- [Traje forestal de bombero](https://equiposcontraincendio.com/productos/traje-forestal-brigada/): prenda monocapa para incendio de vegetación e interfaz urbano-forestal; no sustituye al conjunto estructural para entrada a incendio interior.
+- [Traje aluminizado de aproximación](https://equiposcontraincendio.com/productos/traje-aproximacion-aluminizado/): protección reflectante para calor radiante a distancia definida; salvo especificación del fabricante, no está diseñada para entrar dentro del fuego.
 - [Extintor de espuma AFFF](https://equiposcontraincendio.com/productos/extintor-espuma-afff/): sella la superficie del líquido inflamable y evita el reencendido.
 - [Extintor de agua nebulizada](https://equiposcontraincendio.com/productos/extintor-agua-nebulizada/): gota fina para hospital, museo y archivo, en acero inoxidable.
 - [Extintor de halotron](https://equiposcontraincendio.com/productos/extintor-halotron/): agente limpio sin residuo para site y electrónica, de 2.5 a 15 libras.

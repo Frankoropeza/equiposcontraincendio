@@ -58,7 +58,7 @@ variantes:
   resumen: Solicita la composición de las tres capas y resultados de ensayo del ensamble propuesto.
 ficha:
   heroBadge: Exposición radiante · Fuente y distancia
-  heroTitle: Traje aluminizado
+  heroTitle: "Traje aluminizado:"
   heroAccent: selección frente a una fuente de calor definida
   descRight:
   - 'Traje aluminizado para exposición radiante: define fuente, distancia, capas y cobertura. Revisa límites y compatibilidad antes de seleccionar el conjunto.'
@@ -118,4 +118,4 @@ Un tiempo obtenido en ensayo no equivale a un tiempo seguro de trabajo. Los porc
 
 La [NOM-017-STPS-2024](https://dof.gob.mx/website/normasOficiales/9496/stps/stps.html) contempla información y límites del equipo seleccionado. Pide marcado, ficha e instrucciones para el modelo exacto, junto con criterios de limpieza, inspección y retiro. La condición de la superficie aluminizada debe revisarse conforme a esas indicaciones.
 
-Para cotizar, comparte la tarea documentada, usuarios y necesidad de protección respiratoria. Aclara si buscas una pieza de reposición o un conjunto nuevo. El [traje estructural](/productos/conjunto-estructural-chaqueton-pantalon/) responde a otra evaluación; ninguno debe sustituirse por el otro únicamente por apariencia o cantidad de capas.
+Para cotizar, comparte la tarea documentada, usuarios y necesidad de protección respiratoria. Aclara si buscas una pieza de reposición o un conjunto nuevo. El [traje de bombero estructural](/productos/conjunto-estructural-chaqueton-pantalon/), comparado con los demás en el índice de [trajes para bomberos](/productos/trajes-para-bomberos/), responde a otra evaluación; ninguno debe sustituirse por el otro únicamente por apariencia o cantidad de capas.

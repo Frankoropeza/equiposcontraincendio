@@ -52,7 +52,7 @@ variantes:
   resumen: Define los accesorios de rescate que requiere la intervención y solicita compatibilidad con el conjunto.
 ficha:
   heroBadge: Chaquetón y pantalón · Ensamble de capas
-  heroTitle: Trajes para bomberos
+  heroTitle: "Trajes para bomberos:"
   heroAccent: capas y ajuste como un solo ensamble
   descRight:
   - Conjunto estructural de chaquetón y pantalón para brigada. Revisa ensamble de capas, movilidad, tallaje y compatibilidad con el resto del EPP.
@@ -110,10 +110,10 @@ Si se requiere ERA, revisa su integración con el conjunto. Los accesorios de re
 
 La [NOM-017-STPS-2024](https://dof.gob.mx/website/normasOficiales/9496/stps/stps.html) exige seleccionar EPP con base en los riesgos. El conjunto no reemplaza la protección respiratoria ni transforma una brigada en personal autorizado para cualquier intervención. El plan de respuesta y la preparación de sus integrantes delimitan las tareas.
 
-La protección de aproximación aluminizada y la estructural tampoco son equivalentes. Si el proceso presenta radiación térmica específica, revisa la [traje de aproximación aluminizado](/productos/traje-aproximacion-aluminizado/) dentro de una evaluación separada.
+La protección de aproximación aluminizada y la estructural tampoco son equivalentes. Si el proceso presenta radiación térmica específica, revisa el [traje de aproximación aluminizado](/productos/traje-aproximacion-aluminizado/) dentro de una evaluación separada.
 
 ## Documentación que acompaña la entrega
 
-Solicita identificación de modelo, configuración de capas, tallas e instrucciones de cuidado, inspección y retiro. Registra las prendas asignadas y sus intervenciones de mantenimiento. La vida de servicio se evalúa conforme al fabricante y la condición del equipo, sin prometer un plazo universal.
+Solicita identificación de modelo, configuración de capas, tallas e instrucciones de cuidado, inspección y retiro. Registra las prendas asignadas y sus intervenciones de mantenimiento, y define dónde se resguardan: un [gabinete para traje de bombero](/productos/gabinete-para-traje-de-bombero/) mantiene el conjunto colgado, ventilado y a la vista de quien lo va a usar. La vida de servicio se evalúa conforme al fabricante y la condición del equipo, sin prometer un plazo universal.
 
 Para cotizar, comparte funciones de brigada, usuarios, medidas y equipo existente. Aclara si necesitas chaquetón y pantalón solamente o una dotación completa, para comparar alcances equivalentes.

@@ -52,6 +52,7 @@ La Ciudad de México concentra tres condiciones que endurecen los requisitos de 
 - **Restaurantes y cocinas** en zonas de alta concentración gastronómica: [extintor clase K para cocina](/productos/extintor-clase-k/), revisión del sistema de campana y señalización.
 - **Comercio y almacenes** en Iztapalapa, Gustavo A. Madero y Azcapotzalco, donde la superficie y la carga de material suelen elevar el grado de riesgo.
 - **Escuelas, hoteles e inmuebles de uso mixto**, donde conviven varios reglamentos y hace falta ordenar el expediente completo.
+- **Plantas y naves con brigada de combate**, donde además del equipo fijo hay que dotar EPP: [trajes para bomberos](/productos/trajes-para-bomberos/) elegidos por escenario y el resto del [equipo para bomberos](/productos/equipo-bombero/) de la brigada.
 
 ## Cómo trabajamos aquí
 

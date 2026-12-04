@@ -384,6 +384,7 @@ export const NAV: readonly NavItem[] = [
           { label: 'Señalización y emergencia', href: '/productos/senalizacion/',                       desc: 'Señalización fotoluminiscente de evacuación' },
           { label: 'Accesorios y refacciones',  href: '/productos/accesorios/',                          desc: 'Soportes, gabinetes y accesorios para extintor' },
           { label: 'Equipo para bombero',       href: '/productos/equipo-bombero/',                      desc: 'EPP de brigada por riesgo, con expediente para STPS' },
+          { label: 'Trajes para bomberos',      href: '/productos/trajes-para-bomberos/',                desc: 'Estructural, forestal o aluminizado según el escenario' },
           { label: 'Sistemas fijos',            href: '/productos/supresion-fija/',                      desc: 'Rociadores, cocina UL 300, agente limpio y CO2' },
           // Expansión de catálogo 2026-12-03 (outputs/demanda-2026-12-03/).
           { label: 'Protección pasiva',         href: '/productos/proteccion-pasiva/',                   desc: 'Puerta y cortina cortafuego y pintura intumescente' },
@@ -583,6 +584,7 @@ export const FOOTER_NAV: readonly NavGroup[] = [
       { label: 'Hidrantes y mangueras',     href: '/productos/hidrantes-mangueras/' },
       { label: 'Señalización y emergencia', href: '/productos/senalizacion/' },
       { label: 'Equipo para bombero',       href: '/productos/equipo-bombero/' },
+      { label: 'Trajes para bomberos',      href: '/productos/trajes-para-bomberos/' },
     ],
   },
   {
@@ -771,10 +773,14 @@ export const SHOWCASE: readonly ShowcaseCategory[] = [
     badge: 'EPP · NOM-002-STPS',
     blurb:
       'Cascos, guantes y trajes de aproximación para la brigada que pide la NOM-002.',
+    // 2026-12-04: las tres subcategorías apuntaban a la misma L3 madre. Ahora
+    // cada una lleva a la página que resuelve su intención; «Trajes para
+    // bomberos» estrena hub propio (/productos/trajes-para-bomberos/), que es
+    // donde vive la keyword comercial del tema.
     subcategories: [
-      { label: 'Cascos y caretas', href: '/productos/equipo-bombero/' },
-      { label: 'Guantes térmicos', href: '/productos/equipo-bombero/' },
-      { label: 'Trajes de aproximación', href: '/productos/equipo-bombero/' },
+      { label: 'Trajes para bomberos', href: '/productos/trajes-para-bomberos/' },
+      { label: 'Cascos y caretas', href: '/productos/casco-brigada-contra-incendio/' },
+      { label: 'Guantes térmicos', href: '/productos/guantes-brigada-contra-incendio/' },
     ],
     ctaLabel: 'Equipo de protección',
   },

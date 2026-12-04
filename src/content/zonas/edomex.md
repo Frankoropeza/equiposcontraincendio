@@ -51,6 +51,7 @@ Cuando el inmueble clasifica como de riesgo alto, la norma deja de conformarse c
 - **[Red de hidrantes](/productos/hidrantes-mangueras/)** con gabinetes, mangueras y conexiones siamesas.
 - **[Sistema de detección y alarma](/productos/deteccion-alarmas/)** dimensionado al inmueble.
 - **Brigada contra incendio** con [capacitación de brigada y DC-3](/servicios/capacitacion-dc3/) y simulacros documentados.
+- **EPP para los integrantes de la brigada**, con [trajes para bomberos](/productos/trajes-para-bomberos/) seleccionados por el escenario que deben cubrir y la selección documentada para la STPS.
 - **Programa anual** de revisión y pruebas, con evidencia por escrito.
 
 No todos los inmuebles llegan a ese punto. El levantamiento en sitio es lo que lo determina, y evita los dos errores caros: quedarse corto —riesgo real y observaciones en la verificación— o sobre-equipar.
