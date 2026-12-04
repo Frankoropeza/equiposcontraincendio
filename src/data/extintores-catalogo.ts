@@ -194,9 +194,9 @@ export const extUsos: UsoRow[] = [
 // ── Catálogo por capacidad ───────────────────────────────────────────────────
 export type CapRow = { rango: string; perfil: string; conviene: string; considera: string };
 export const extCapacidades: CapRow[] = [
-  { rango: 'PQS de 1 a 2 kg · CO₂ o agente limpio de 2.5 a 5 lb', perfil: 'Compacto', conviene: 'Vehículos, puntos de riesgo muy acotados, equipo específico', considera: 'Descarga corta: complementa al extintor de área, no lo sustituye' },
+  { rango: 'PQS de 1 a 2.5 kg · CO₂ o agente limpio de 2.5 a 5 lb', perfil: 'Compacto', conviene: 'Vehículos, puntos de riesgo muy acotados, equipo específico', considera: 'Descarga corta: complementa al extintor de área, no lo sustituye' },
   { rango: 'PQS de 4.5 a 6 kg · clase K o agua nebulizada de 6 L · CO₂ de 10 lb', perfil: 'Uso general', conviene: 'Oficinas, comercios, escuelas, consultorios y cocinas', considera: 'Verifica peso total y condiciones de manejo con personal capacitado' },
-  { rango: 'PQS de 9 kg · agua o espuma de 9 L · CO₂ de 15 a 20 lb', perfil: 'Mayor carga portátil', conviene: 'Bodegas, talleres, naves y cuartos eléctricos', considera: 'Pesa más: confirma quién lo va a descolgar y operar' },
+  { rango: 'PQS de 9 kg · polvo BC de 12 kg · agua o espuma de 9 L · CO₂ de 15 a 20 lb', perfil: 'Mayor carga portátil', conviene: 'Bodegas, talleres, naves y cuartos eléctricos', considera: 'Pesa más: confirma quién lo va a descolgar y operar' },
   { rango: 'PQS de 35 a 70 kg · agua o espuma de 50 L · CO₂ de 50 a 100 lb', perfil: 'Unidad móvil', conviene: 'Industria, patios de maniobra y almacenes de combustibles', considera: 'Necesita pasillos libres y personal entrenado para desplegarla' },
 ];
 // ── Comparativa de agentes (5 columnas) ──────────────────────────────────────
@@ -423,3 +423,71 @@ export const extPrecioRows: string[][] = [
     'Cuántos equipos pide tu superficie y su grado de riesgo antes de pedir el precio.',
   ],
 ];
+
+// ── Rango de capacidad como eje de filtro (2026-12-04) ──────────────────────
+// POR QUÉ: la SERP MX busca extintores por kilogramos («extintor 6 kg precio»,
+// «extintor 9 kg», «extintor de 12 kilos»), pero el catálogo solo se podía
+// filtrar por agente, formato, uso y clase. El campo `capacidad` de las
+// variantes es texto libre y tiene 38 valores distintos («6 kg», «6 kg (13.25
+// lb)», «5 lb», «2.3 kg (5 lb)», «9.46 L (2.5 gal)»…), así que filtrar por el
+// string crudo daría 38 botones inservibles.
+//
+// DECISIÓN: no se inventa una taxonomía nueva. Los cuatro rangos son los que ya
+// publica `extCapacidades` en esta misma página, verificados editorialmente, y
+// el bucket se DERIVA del texto con el parser de abajo. Así la ficha sigue
+// siendo la fuente única: no se duplica un campo en 60 archivos de contenido.
+// El parser está cubierto por tests/extintores-capacidad.test.mjs.
+export const EXT_CAPACIDADES = ['compacto', 'uso-general', 'carga-alta', 'movil'] as const;
+export type ExtCapacidad = (typeof EXT_CAPACIDADES)[number];
+
+export const EXT_CAPACIDAD_LABEL: Record<ExtCapacidad, string> = {
+  compacto: 'Hasta 2.5 kg',
+  'uso-general': '4.5 a 7 kg · 6 L',
+  'carga-alta': '9 a 13 kg · 9 L',
+  movil: 'Móvil, 20 kg o más',
+};
+
+/** Texto que acompaña a cada rango en el filtro (atributo title del botón). */
+export const EXT_CAPACIDAD_TITLE: Record<ExtCapacidad, string> = {
+  compacto: 'Vehículos y puntos de riesgo acotados; descarga corta',
+  'uso-general': 'Oficinas, comercios, escuelas, consultorios y cocinas',
+  'carga-alta': 'Bodegas, talleres, naves y cuartos eléctricos',
+  movil: 'Industria, patios de maniobra y almacenes de combustibles',
+};
+
+const LB_A_KG = 0.45359237;
+
+/**
+ * Deriva el rango de capacidad del texto libre de la variante.
+ *
+ * Reglas, en este orden:
+ *  1. Se toma el PRIMER valor del texto, que por convención del catálogo es el
+ *     métrico: «6 kg (13.25 lb)» → 6 kg; «2.3 kg (5 lb)» → 2.3 kg.
+ *  2. Si solo hay libras («5 lb», «30 lb»), se convierten a kilogramos.
+ *  3. Los litros tienen su propio corte, porque un clase K de 6 L es de uso
+ *     general y un agua de 9 L es de mayor carga portátil.
+ *
+ * Devuelve `undefined` cuando no hay capacidad o no se puede interpretar: la
+ * tarjeta queda sin `data-capacidad` y ningún filtro de rango la reclama.
+ */
+export function extCapacidadRango(capacidad?: string): ExtCapacidad | undefined {
+  if (!capacidad) return undefined;
+  const match = capacidad.match(/(\d+(?:[.,]\d+)?)\s*(kg|lb|l)\b/i);
+  if (!match) return undefined;
+  const valor = Number.parseFloat(match[1].replace(',', '.'));
+  if (!Number.isFinite(valor)) return undefined;
+  const unidad = match[2].toLowerCase();
+
+  if (unidad === 'l') {
+    if (valor < 5) return 'compacto';
+    if (valor < 8) return 'uso-general';
+    if (valor <= 12) return 'carga-alta';
+    return 'movil';
+  }
+
+  const kg = unidad === 'lb' ? valor * LB_A_KG : valor;
+  if (kg < 3) return 'compacto';
+  if (kg < 8) return 'uso-general';
+  if (kg < 20) return 'carga-alta';
+  return 'movil';
+}

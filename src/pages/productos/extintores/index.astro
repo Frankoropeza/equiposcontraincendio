@@ -29,6 +29,7 @@ import {
   extSeo,
   extUsos,
   extCapacidades,
+  extCapacidadRango,
   extAgentesCols,
   extAgentesRows,
   extFormatoCols,
@@ -57,6 +58,9 @@ const items = fichas.flatMap((ficha) =>
       fichaTitle: ficha.data.title,
       fichaHref: `/productos/${ficha.id}/#${slugify(variante.nombre)}`,
       ...variante,
+      // Rango derivado del texto libre de `capacidad` (2026-12-04): alimenta el
+      // quinto eje del filtro. El parser vive en @data/extintores-catalogo.
+      capacidadRango: extCapacidadRango(variante.capacidad),
     })),
 );
 

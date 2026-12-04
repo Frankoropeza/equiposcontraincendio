@@ -20,6 +20,7 @@ interface Item {
   specs: string;
   agente: string;
   capacidad?: string;
+  capacidadRango?: string;
   formato?: string;
   clases?: string[];
   clasificacion?: string;
@@ -46,6 +47,7 @@ const { item, index = 0, showFicha = true } = Astro.props as Props;
   data-formato={item.formato ?? ''}
   data-usos={item.usos?.join(' ') ?? ''}
   data-clases={item.clases?.join(' ') ?? ''}
+  data-capacidad={item.capacidadRango ?? ''}
   style={`--card-index: ${index}`}
 >
   {item.imagen && (

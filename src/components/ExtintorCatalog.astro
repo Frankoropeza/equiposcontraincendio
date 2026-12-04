@@ -11,6 +11,9 @@ import {
   EXT_FORMATO_LABEL,
   EXT_USO_LABEL,
   EXT_CLASE_LABEL,
+  EXT_CAPACIDADES,
+  EXT_CAPACIDAD_LABEL,
+  EXT_CAPACIDAD_TITLE,
   extCatalogoCierre,
 } from '@data/extintores-catalogo';
 
@@ -24,6 +27,7 @@ interface Item {
   waText: string;
   badge?: string;
   capacidad?: string;
+  capacidadRango?: string;
   formato?: string;
   clases?: string[];
   clasificacion?: string;
@@ -41,7 +45,7 @@ interface Copy {
 }
 
 type FilterOption = { value: string; label: string; agentes?: string; title?: string };
-type FilterKey = 'agente' | 'formato' | 'uso' | 'clase';
+type FilterKey = 'agente' | 'formato' | 'uso' | 'clase' | 'capacidad';
 type FilterGroup = { key: FilterKey; label: string; options: FilterOption[] };
 
 const { items, copy } = Astro.props as { items: Item[]; copy: Copy };
@@ -74,6 +78,18 @@ const groups: FilterGroup[] = [
         label: `Clase ${value}`,
         title: EXT_CLASE_LABEL[value as keyof typeof EXT_CLASE_LABEL],
       })),
+  },
+  // Quinto eje (2026-12-04): la SERP MX busca por kilogramos y el catálogo no
+  // dejaba filtrar así. Los rangos son los de `extCapacidades` y el bucket se
+  // deriva con `extCapacidadRango`; ver tests/extintores-capacidad.test.mjs.
+  {
+    key: 'capacidad',
+    label: 'Rango de capacidad',
+    options: EXT_CAPACIDADES.map((value) => ({
+      value,
+      label: EXT_CAPACIDAD_LABEL[value],
+      title: EXT_CAPACIDAD_TITLE[value],
+    })),
   },
 ];
 ---
@@ -128,7 +144,7 @@ const groups: FilterGroup[] = [
 <script>
   import '@lib/scroll-hint';
 
-  type FilterKey = 'agente' | 'formato' | 'uso' | 'clase';
+  type FilterKey = 'agente' | 'formato' | 'uso' | 'clase' | 'capacidad';
   const root = document.querySelector<HTMLElement>('.catalog');
 
   if (root) {
@@ -140,7 +156,7 @@ const groups: FilterGroup[] = [
     const cards = [...root.querySelectorAll<HTMLElement>('.ecard')];
     const closureCards = [...root.querySelectorAll<HTMLElement>('[data-cierre]')];
     const groups = [...root.querySelectorAll<HTMLElement>('[data-filter-group]')];
-    const state: Record<FilterKey, string> = { agente: '', formato: '', uso: '', clase: '' };
+    const state: Record<FilterKey, string> = { agente: '', formato: '', uso: '', clase: '', capacidad: '' };
     let visibleCount = 0;
 
     const updateClosures = (visible: number) => {
@@ -185,7 +201,8 @@ const groups: FilterGroup[] = [
           (!state.agente || agents.includes(card.dataset.agente ?? '')) &&
           (!state.formato || card.dataset.formato === state.formato) &&
           (!state.uso || (card.dataset.usos ?? '').split(' ').includes(state.uso)) &&
-          (!state.clase || (card.dataset.clases ?? '').split(' ').includes(state.clase));
+          (!state.clase || (card.dataset.clases ?? '').split(' ').includes(state.clase)) &&
+          (!state.capacidad || card.dataset.capacidad === state.capacidad);
         card.hidden = !matches;
         if (matches) visible += 1;
       });
