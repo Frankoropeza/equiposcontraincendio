@@ -744,8 +744,8 @@ export const SHOWCASE: readonly ShowcaseCategory[] = [
     // `/productos/#`, con lo que sale de `featuresSinPagina` en el índice y su
     // módulo pasa a vivir en la L3. Origen: outputs/demanda-2026-12-03/.
     href: '/productos/rescate-primeros-auxilios/',
-    image: '/images/servicios/auditoria-seguridad-contra-incendio.avif',
-    imageAlt: 'Brigada revisando el equipo contra incendio de la planta',
+    image: '/images/productos/camilla-rigida-de-rescate-brigada.avif',
+    imageAlt: 'Camilla rígida de rescate con cinturones, montada en muro',
     badge: 'Brigadas y botiquines',
     blurb:
       'Botiquines y equipo de apoyo para que tu brigada responda a tiempo.',
