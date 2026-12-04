@@ -19,6 +19,10 @@ faqs:
   answer: No. El ensayo tiene condiciones específicas y no define una permanencia operativa segura frente a cualquier fuente.
 - question: ¿El visor dorado permite mirar cualquier fuente de calor?
   answer: No. Sus límites ópticos y térmicos deben revisarse para el modelo y la tarea; el color del recubrimiento no acredita protección universal.
+- question: "¿Cuánto cuesta un traje aluminizado de aproximación?"
+  answer: "Es el rango más amplio del catálogo: aproximadamente de 35,000 a 120,000 pesos en el mercado mexicano de 2026, sin IVA. Una chaqueta monocapa está en el piso del rango; un conjunto completo con pantalón, capucha con visor dorado y alojamiento para ERA, en el techo. Por eso una propuesta sin la lista de piezas no se puede comparar con otra."
+- question: "¿Hay existencia o es sobre pedido?"
+  answer: "La protección aluminizada se cotiza casi siempre sobre pedido, porque la cobertura se define por tarea. En el mercado mexicano el equipo sobre pedido o de importación se mueve entre 4 y 8 semanas. Confirmamos existencia y fecha por partida al cotizar."
 variantes:
 - nombre: Chaqueta larga monocapa aluminizada
   badge: Monocapa
@@ -118,4 +122,4 @@ Un tiempo obtenido en ensayo no equivale a un tiempo seguro de trabajo. Los porc
 
 La [NOM-017-STPS-2024](https://dof.gob.mx/website/normasOficiales/9496/stps/stps.html) contempla información y límites del equipo seleccionado. Pide marcado, ficha e instrucciones para el modelo exacto, junto con criterios de limpieza, inspección y retiro. La condición de la superficie aluminizada debe revisarse conforme a esas indicaciones.
 
-Para cotizar, comparte la tarea documentada, usuarios y necesidad de protección respiratoria. Aclara si buscas una pieza de reposición o un conjunto nuevo. El [traje de bombero estructural](/productos/conjunto-estructural-chaqueton-pantalon/), comparado con los demás en el índice de [trajes para bomberos](/productos/trajes-para-bomberos/), responde a otra evaluación; ninguno debe sustituirse por el otro únicamente por apariencia o cantidad de capas.
+Para cotizar, comparte la tarea documentada, usuarios y necesidad de protección respiratoria. Aclara si buscas una pieza de reposición o un conjunto nuevo: el rango de mercado de esta familia es el más amplio del catálogo y depende casi por completo de las piezas incluidas, como se detalla en [cuánto cuesta un traje de bombero](/blog/cuanto-cuesta-un-traje-de-bombero/). El [traje de bombero estructural](/productos/conjunto-estructural-chaqueton-pantalon/), comparado con los demás en el índice de [trajes para bomberos](/productos/trajes-para-bomberos/), responde a otra evaluación; ninguno debe sustituirse por el otro únicamente por apariencia o cantidad de capas.

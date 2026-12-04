@@ -276,36 +276,45 @@ modulos:
       alt: Guantes térmicos para brigada contra incendio
 decision:
   id: precio-del-traje
-  eyebrow: Decisión de compra
+  eyebrow: Rangos de mercado 2026
   title: Qué mueve el precio
   titleAccent: de un traje para bomberos
-  desc: El rango entre una prenda y otra se explica por decisiones concretas, no por la marca sola.
+  desc: Rangos de referencia del mercado mexicano por familia y por clase de producto, sin IVA.
   body:
-    - "Antes de comparar precios, iguala el alcance: no es lo mismo cotizar un chaquetón que una dotación completa con resguardo."
-    - La diferencia de costo entre un tallaje de rack y uno a medida suele pesar más que el cambio de proveedor.
+    - "Bajo el nombre «traje de bombero» conviven dos clases: el conjunto de brigada industrial, respaldado por la ficha del fabricante, y el conjunto estructural con certificación del ensamble terminado. No compiten por el mismo presupuesto porque no acreditan lo mismo."
+    - "Antes de comparar precios iguala el alcance: no es lo mismo cotizar un chaquetón que una dotación completa con resguardo, y el tallaje a medida suele pesar más que cambiar de proveedor."
   columns:
-    - Factor
-    - Qué cambia
-    - Qué debes definir
+    - Familia o clase
+    - Rango de mercado (MXN)
+    - Qué mueve el rango
   rows:
-    - - Número de capas
-      - Monocapa forestal frente a ensamble tricapa
-      - El escenario que debe cubrirse
-    - - Tejido y gramaje
-      - Familia de fibra y construcción del textil
-      - La exposición prevista y la duración de la tarea
-    - - Tallaje
-      - Talla de rack o confección a medida
-      - Medidas por integrante y procedimiento de ajuste
-    - - Alcance de las piezas
-      - Chaquetón solo, conjunto o dotación completa
-      - Qué entra en la compra y qué queda para después
-    - - Trazabilidad
-      - Identificación de prenda y registro de intervenciones
-      - Si el expediente debe seguir cada prenda
-    - - Resguardo
-      - Gabinete ventilado frente a locker común
-      - Dónde vive el equipo entre un uso y otro
+    - - Traje de brigada industrial
+      - 16,000 a 30,000
+      - Ficha del fabricante en vez de certificado del conjunto; tela, capas y refuerzos
+    - - Conjunto estructural certificado, gama de entrada
+      - 24,000 a 36,000
+      - Textil de aramida estándar y barrera de humedad genérica
+    - - Conjunto estructural certificado, gama media
+      - 36,000 a 50,000
+      - Aramida de mayor desempeño con barrera de membrana de marca
+    - - Conjunto estructural certificado, gama alta
+      - 50,000 a 72,000 o más
+      - Textil de alto desempeño tipo PBI con membrana premium
+    - - Prenda forestal monocapa
+      - 8,000 a 20,000
+      - Prescinde de barrera de humedad y forro térmico, las dos capas más caras
+    - - Traje de aproximación aluminizado
+      - 35,000 a 120,000
+      - De una chaqueta monocapa a un conjunto con visor dorado y alojamiento para ERA
+    - - Ropa FR industrial de uso diario
+      - 4,000 a 12,000
+      - "Otra categoría: arco y flama momentánea, no combate"
+    - - Gabinete para resguardar el traje
+      - 3,600 a 4,400
+      - Capacidad de uno o dos equipos, alojamiento para ERA y acabados
+  note: Referencia de mercado mexicano en 2026, sin IVA, para comparar propuestas; no es una cotización. El textil de alto desempeño se importa, así que el tipo de cambio mueve estos números más que la inflación local. Casco, guantes, botas, capucha y protección respiratoria se cotizan aparte.
+  ctaLabel: Cotizar por WhatsApp
+  ctaHref: /contacto/
 proceso:
   eyebrow: Ruta de compra
   title: Del escenario identificado
@@ -452,6 +461,16 @@ faq:
       answer: "Solo si la propuesta identifica cada pieza y su compatibilidad. Comprar en paquete no acredita por sí mismo compatibilidad entre piezas, peso total, tallas disponibles ni un nivel uniforme de protección."
     - question: ¿Dónde se guarda el traje entre un uso y otro?
       answer: "Colgado y extendido en un punto fijo ventilado, no doblado en un locker común. El conjunto necesita secar sin humedad atrapada y quedar identificado como recurso de emergencia, accesible en todos los turnos."
+    - question: "¿Cuánto cuesta un traje para bomberos?"
+      answer: "Depende de la clase. Un conjunto de brigada industrial se mueve entre unos 16,000 y 30,000 pesos; uno estructural con certificación del ensamble, entre 24,000 y 72,000 pesos o más según el textil. La prenda forestal va de 8,000 a 20,000 y la aluminizada de aproximación, de 35,000 a 120,000. Son rangos de mercado de 2026, sin IVA, para comparar propuestas; la cotización depende del escenario, las tallas y el alcance de piezas."
+    - question: "¿Por qué hay trajes de 18,000 y trajes de 60,000?"
+      answer: "Porque no son el mismo producto. Abajo está el traje de brigada industrial, pensado para cuadrillas de empresa y respaldado por la ficha del fabricante; arriba, el conjunto estructural certificado para combate, con barrera de humedad de marca y textil de alto desempeño. La diferencia está en qué acredita cada uno, no en el margen del vendedor."
+    - question: "¿Un traje sin certificación NFPA sirve para la brigada de mi empresa?"
+      answer: "Puede servir si trae ficha técnica completa. Ninguna NOM mexicana fija requisitos de producto para el traje, así que el numeral 5.4 de la NOM-017-STPS-2024 admite respaldar la selección con la información del fabricante: marcado, ficha técnica, grado de protección y condiciones de no uso. Lo que no sirve es una prenda sin especificación declarada, cueste lo que cueste."
+    - question: "¿Qué tanto tarda la entrega?"
+      answer: "El EPP que hay en existencia suele entregarse en 24 a 48 horas en CDMX y zona metropolitana y en 3 a 5 días hábiles al resto del país. El equipo sobre pedido o de importación se va a 4 a 8 semanas, y el equipo de respiración autónoma a 2 a 4 semanas. El tallaje a medida suma plazo. Confirmamos existencia y fecha por partida al cotizar."
+    - question: "¿Los precios incluyen IVA y cuánto tiempo son válidos?"
+      answer: "Los rangos publicados en este mercado se expresan normalmente sin IVA, y así están aquí. Como el textil de alto desempeño se importa, el tipo de cambio mueve los precios más que la inflación local: pide siempre vigencia declarada en la propuesta antes de comparar dos números."
     - question: ¿Venden trajes para bomberos en CDMX y Estado de México?
       answer: "Sí. Atendemos inmuebles en Ciudad de México y Estado de México, con selección documentada para el expediente de EPP del centro de trabajo. Para cotizar conviene enviar escenario, número de integrantes equipados por turno y medidas por persona."
 ---

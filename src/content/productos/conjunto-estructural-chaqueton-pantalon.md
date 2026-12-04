@@ -19,6 +19,10 @@ faqs:
   answer: No. Es un resultado de ensayo bajo un método específico, no una autorización de permanencia operativa.
 - question: ¿Conviene agregar arnés o accesorios de rescate a cualquier conjunto?
   answer: Solo cuando la tarea lo requiera y exista compatibilidad documentada. También deben contemplarse instrucciones y capacitación para esos componentes.
+- question: "¿Cuánto cuesta un traje de bombero estructural?"
+  answer: "Como referencia de mercado mexicano en 2026 y sin IVA, un conjunto de brigada industrial se mueve entre unos 16,000 y 30,000 pesos, y uno con certificación del ensamble entre 24,000 y 72,000 pesos o más según el textil. Casco, guantes, botas, capucha y protección respiratoria se cotizan aparte. El desglose está en la guía de cuánto cuesta un traje de bombero."
+- question: "¿Cuánto tarda la entrega de un conjunto estructural?"
+  answer: "El equipo que hay en existencia suele entregarse en 24 a 48 horas en CDMX y zona metropolitana y en 3 a 5 días hábiles al resto del país. El equipo sobre pedido o de importación se va a 4 a 8 semanas, y el tallaje a medida suma plazo sobre el del modelo. Confirmamos existencia y fecha por partida al cotizar."
 variantes:
 - nombre: Conjunto de brigada industrial con trazabilidad
   badge: Con expediente
@@ -115,5 +119,7 @@ La protección de aproximación aluminizada y la estructural tampoco son equival
 ## Documentación que acompaña la entrega
 
 Solicita identificación de modelo, configuración de capas, tallas e instrucciones de cuidado, inspección y retiro. Registra las prendas asignadas y sus intervenciones de mantenimiento, y define dónde se resguardan: un [gabinete para traje de bombero](/productos/gabinete-para-traje-de-bombero/) mantiene el conjunto colgado, ventilado y a la vista de quien lo va a usar. La vida de servicio se evalúa conforme al fabricante y la condición del equipo, sin prometer un plazo universal.
+
+Antes de comparar números, define qué clase de producto estás cotizando: un conjunto de brigada industrial se respalda con la ficha del fabricante y uno certificado con el documento del ensamble terminado. Los rangos de mercado de cada clase están en [cuánto cuesta un traje de bombero](/blog/cuanto-cuesta-un-traje-de-bombero/).
 
 Para cotizar, comparte funciones de brigada, usuarios, medidas y equipo existente. Aclara si necesitas chaquetón y pantalón solamente o una dotación completa, para comparar alcances equivalentes.

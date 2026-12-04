@@ -29,6 +29,10 @@ faqs:
   answer: Solo si el fabricante lo autoriza. El lavado, los productos permitidos y el secado forman parte de las instrucciones del modelo, y un procedimiento no autorizado puede afectar propiedades que no se ven a simple vista.
 - question: ¿Qué complementos necesita la prenda forestal?
   answer: Los que exija la tarea documentada. Suelen considerarse casco ligero, protección ocular, guantes, botas de caña y gestión de hidratación y relevos, porque el agotamiento por calor es un riesgo propio de este escenario.
+- question: "¿Cuánto cuesta un traje forestal de bombero?"
+  answer: "La prenda forestal monocapa se mueve aproximadamente entre 8,000 y 20,000 pesos en el mercado mexicano de 2026, sin IVA. Es la familia más económica del catálogo porque prescinde de la barrera de humedad y del forro térmico, que son las dos capas más caras de un ensamble estructural."
+- question: "¿Hay existencia de prenda forestal?"
+  answer: "La oferta forestal en México es más delgada que la estructural, así que buena parte se surte sobre pedido: de 4 a 8 semanas cuando hay importación de por medio. Lo que existe en inventario se entrega en días. Confirmamos existencia y fecha por partida al cotizar."
 variantes:
 - nombre: Chaqueta forestal monocapa
   badge: Monocapa
@@ -120,4 +124,4 @@ Solicita identificación del modelo y la variante, composición y gramaje del te
 
 Como referencia técnica internacional, la ropa forestal se trabajó durante años bajo NFPA 1977; en la consolidación de 2025 ese contenido pasó a NFPA 1950 y el marcado de los equipos certificados en esa edición lo refleja. NFPA no es ley en México: sirve para formular preguntas al proveedor, no para dar por certificado un modelo.
 
-Registra las prendas asignadas por integrante y define dónde se resguardan entre un uso y otro. Un [gabinete para traje de bombero](/productos/gabinete-para-traje-de-bombero/) mantiene el equipo colgado y ventilado, y deja claro que es un recurso de emergencia y no la pertenencia de alguien. Para cotizar, comparte el terreno, la duración prevista del recorrido, el número de integrantes y las medidas por persona.
+Registra las prendas asignadas por integrante y define dónde se resguardan entre un uso y otro. Un [gabinete para traje de bombero](/productos/gabinete-para-traje-de-bombero/) mantiene el equipo colgado y ventilado, y deja claro que es un recurso de emergencia y no la pertenencia de alguien. Los rangos de mercado de esta familia y de las otras dos están en [cuánto cuesta un traje de bombero](/blog/cuanto-cuesta-un-traje-de-bombero/). Para cotizar, comparte el terreno, la duración prevista del recorrido, el número de integrantes y las medidas por persona.
