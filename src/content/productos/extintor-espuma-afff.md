@@ -147,7 +147,7 @@ El **extintor de espuma AFFF** se considera para aplicaciones compatibles de lí
 
 Gasolina, alcohol y una mezcla comercial de solventes no son riesgos equivalentes. Solicita la hoja de seguridad del producto manejado y entrega su identificación al cotizar. Un equipo documentado para un hidrocarburo no debe asignarse a un solvente polar sin comprobar compatibilidad.
 
-La [ficha de ANSULITE resistente a alcoholes](https://s3.amazonaws.com/s3-absupply-net/pdf/ansul/ansul-ansulite-a334-lv-concentrate-data-sheet.pdf), publicada por el fabricante, distingue hidrocarburos y solventes polares en sus aplicaciones. Esta referencia explica la importancia de la formulación AR-AFFF; no acredita esa propiedad para cualquier extintor rotulado únicamente AFFF ni confirma disponibilidad de ese concentrado.
+La [hoja técnica de ANSULITE resistente a alcoholes](https://s3.amazonaws.com/s3-absupply-net/pdf/ansul/ansul-ansulite-a334-lv-concentrate-data-sheet.pdf), publicada por el fabricante, distingue hidrocarburos y solventes polares en sus aplicaciones. Esta referencia explica la importancia de la formulación AR-AFFF; no acredita esa propiedad para cualquier extintor rotulado únicamente AFFF ni confirma disponibilidad de ese concentrado.
 
 ## Espuma y polvo cumplen funciones diferentes
 
@@ -169,4 +169,4 @@ Si se propone migrar a una formulación diferente, pide validación de compatibi
 
 ## Solicita una propuesta para tu proceso
 
-Envía líquido, volumen manejado, condiciones de almacenamiento, capacidad deseada y ubicación. Agrega accesorios y servicio requeridos. La cotización debe confirmar formulación, documentación, disponibilidad y entrega. Para comparar otras alternativas acuosas consulta la [ficha de agua y espuma](/productos/extintor-agua/).
+Envía líquido, volumen manejado, condiciones de almacenamiento, capacidad deseada y ubicación. Agrega accesorios y servicio requeridos. La cotización debe confirmar formulación, documentación, disponibilidad y entrega. Para comparar otras alternativas acuosas consulta la [extintor de agua a presión](/productos/extintor-agua/).

@@ -114,7 +114,7 @@ La investigación no encontró un requisito de protección civil exclusivo para 
 | Ley de GIRPC (CDMX) · Código Administrativo (Edomex) | Piso mínimo o Programa según el nivel de riesgo | Todo establecimiento |
 | NOM-002-STPS-2010 | Extintores, revisión mensual, capacitación y simulacro | Si hay trabajadores |
 
-Si el estacionamiento es parte de una plaza, un edificio o un condominio, el equipo entra en el Programa de áreas comunes; la [ficha de plazas comerciales](/proteccion-civil/plazas-comerciales/) explica ese reparto.
+Si el estacionamiento es parte de una plaza, un edificio o un condominio, el equipo entra en el Programa de áreas comunes; la [Protección Civil para plazas comerciales](/proteccion-civil/plazas-comerciales/) explica ese reparto.
 
 ## Nadie en el nivel 3
 

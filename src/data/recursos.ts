@@ -97,7 +97,7 @@ export const recursosCards = [
     ctaLabel: 'Verifica tu extintor',
     subcategories: [
       { label: 'Servicio real o no', href: '/blog/como-saber-si-mantenimiento-extintor-es-real/' },
-      { label: 'Leer el manómetro', href: '/blog/manometro-extintor-zonas-que-significan/' },
+      { label: 'Manómetro del extintor', href: '/blog/manometro-extintor-zonas-que-significan/' },
       { label: 'Calcomanía sin servicio', href: '/blog/calcomania-sin-servicio-extintores-fraude/' },
     ],
   },

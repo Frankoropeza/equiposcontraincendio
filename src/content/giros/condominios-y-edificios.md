@@ -118,7 +118,7 @@ En un condominio la responsabilidad no es de un patrón, es colectiva. La asambl
 | Alerta sísmica | Aprueba | Prueba y mantenimiento | Simulacro | Participa |
 | Rutas y escaleras | Reglamento interno | Hace cumplir | Revisa | Las mantiene libres |
 
-Si el edificio tiene locales u oficinas en planta baja, el artículo 47 del Reglamento de la Ley de GIRPC añade una capa: el propietario o administrador responde por las áreas comunes y cada negocio por el suyo. La [ficha de oficinas](/proteccion-civil/oficinas/) explica ese reparto.
+Si el edificio tiene locales u oficinas en planta baja, el artículo 47 del Reglamento de la Ley de GIRPC añade una capa: el propietario o administrador responde por las áreas comunes y cada negocio por el suyo. La [Protección Civil para oficinas](/proteccion-civil/oficinas/) explica ese reparto.
 
 ## Los 23 metros
 

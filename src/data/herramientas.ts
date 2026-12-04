@@ -58,7 +58,7 @@ export const herramientasCards = [
     subcategories: [
       { label: 'Señales de servicio real', href: '/blog/como-saber-si-mantenimiento-extintor-es-real/' },
       { label: 'Verificar al proveedor', href: '/blog/mantenimiento-recarga-extintores-nom/' },
-      { label: 'Leer el manómetro', href: '/blog/manometro-extintor-zonas-que-significan/' },
+      { label: 'Manómetro del extintor', href: '/blog/manometro-extintor-zonas-que-significan/' },
     ],
   },
   {

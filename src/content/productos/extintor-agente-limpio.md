@@ -160,7 +160,7 @@ Los **extintores de agente limpio** se evalúan cuando el residuo de polvo puede
 
 [Chemours describe FE-36](https://www.chemours.com/en/brands-and-products/fire-suppressants/products/fe36) como un agente para extintores portátiles que no deja residuo y actúa mediante absorción de calor e interacción química. Su identificación como HFC-236fa permite distinguirlo de otras formulaciones comerciales.
 
-Por otra parte, la [información de Halotron I de Amerex](https://amerex-fire.com/products/fire-extinguishers/portable-fire-extinguishers/halotron-clean-agent) describe un líquido de rápida evaporación. Para una consulta centrada en esa familia, revisa la [ficha de extintores Halotron](/productos/extintor-halotron/). Las referencias explican propiedades de agentes; no confirman que las presentaciones de esta página sean de esos fabricantes.
+Por otra parte, la [información de Halotron I de Amerex](https://amerex-fire.com/products/fire-extinguishers/portable-fire-extinguishers/halotron-clean-agent) describe un líquido de rápida evaporación. Para una consulta centrada en esa familia, revisa la [extintor de halotron](/productos/extintor-halotron/). Las referencias explican propiedades de agentes; no confirman que las presentaciones de esta página sean de esos fabricantes.
 
 ## Una comparación útil entre modelos
 

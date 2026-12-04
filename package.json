@@ -9,7 +9,7 @@
   "scripts": {
     "dev": "astro dev",
     "build": "node scripts/check-demo.mjs && node scripts/check-content-references.mjs && astro check && astro build && node scripts/check-url-shape.mjs",
-    "postbuild": "node scripts/audit-meta.mjs && node scripts/audit-schema.mjs && node scripts/audit-csp.mjs && node scripts/audit-links.mjs && node scripts/audit-tres-modulos.mjs --estricto && node scripts/check-redirects.mjs dist/_redirects",
+    "postbuild": "node scripts/audit-meta.mjs && node scripts/audit-schema.mjs && node scripts/audit-csp.mjs && node scripts/audit-links.mjs && node scripts/check-faq.mjs && node scripts/check-anclas.mjs && node scripts/audit-tres-modulos.mjs --estricto && node scripts/check-redirects.mjs dist/_redirects",
     "test": "node --test tests/*.test.mjs",
     "test:e2e": "playwright test",
     "lint": "eslint .",

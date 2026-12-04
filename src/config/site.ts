@@ -372,7 +372,7 @@ export const NAV: readonly NavItem[] = [
     match: ['/marcas/'],
     sub: 'Extintores, detección, hidrantes y señalización',
     panel: 'mega',
-    allLabel: 'Ver todos los productos',
+    allLabel: 'Catálogo de equipo contra incendio',
     groups: [
       {
         title: 'Categorías',
@@ -427,7 +427,7 @@ export const NAV: readonly NavItem[] = [
     href: '/servicios/',
     sub: 'Instalación, mantenimiento y cumplimiento',
     panel: 'mega',
-    allLabel: 'Ver todos los servicios',
+    allLabel: 'Servicios contra incendio',
     groups: [
       {
         title: 'Instalación y mantenimiento',
@@ -471,7 +471,7 @@ export const NAV: readonly NavItem[] = [
     href: '/recursos/',
     sub: 'Herramientas, Protección Civil y guías',
     panel: 'mega',
-    allLabel: 'Ver todos los recursos',
+    allLabel: 'Recursos y formatos descargables',
     match: ['/recursos/', '/herramientas/', '/plantillas/', '/proteccion-civil/', '/blog/'],
     groups: [
       {

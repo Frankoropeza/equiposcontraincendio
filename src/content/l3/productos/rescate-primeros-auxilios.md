@@ -48,7 +48,7 @@ vitrina:
           value: Listado aprobado
         - label: Control
           value: Acceso y reposición
-      ctaLabel: Ver botiquines
+      ctaLabel: Botiquines de primeros auxilios
     - title: Camilla rígida de rescate
       href: /productos/camilla-rigida-de-rescate/
       image: /images/productos/camilla-rigida-de-rescate-brigada.avif
@@ -62,7 +62,7 @@ vitrina:
           value: Cinturones de sujeción
         - label: Uso
           value: Personal capacitado
-      ctaLabel: Ver camillas
+      ctaLabel: Camilla rígida de rescate
     - title: Manta ignífuga
       href: /productos/manta-ignifuga/
       image: /images/productos/manta-ignifuga-trabajos-en-caliente.avif
@@ -76,7 +76,7 @@ vitrina:
           value: Temperatura de servicio
         - label: Acompaña
           value: Permiso de trabajo en caliente
-      ctaLabel: Ver mantas ignífugas
+      ctaLabel: Manta ignífuga
     - title: Desfibrilador DEA
       href: /productos/desfibrilador-dea/
       image: /images/productos/desfibrilador-dea-gabinete-muro.avif
@@ -90,7 +90,7 @@ vitrina:
           value: Electrodos y batería
         - label: Define
           value: Servicio médico
-      ctaLabel: Ver desfibriladores
+      ctaLabel: Desfibrilador DEA
 tablaPrincipal:
   id: equipo-por-funcion
   eyebrow: Equipo por función

@@ -119,7 +119,7 @@ waMessage: "Hola, tengo una nave industrial y quiero revisar el riesgo de incend
 
 ## Producción, no almacenaje
 
-La [ficha de bodegas](/proteccion-civil/bodegas/) explica cómo la carga combustible decide el riesgo. En una planta esa cuenta sigue aplicando —la Tabla A.1 de la NOM-002 no distingue entre inventario de almacén y de proceso—, pero se suman fuentes de ignición que traen su propio expediente:
+La [Protección Civil para bodegas](/proteccion-civil/bodegas/) explica cómo la carga combustible decide el riesgo. En una planta esa cuenta sigue aplicando —la Tabla A.1 de la NOM-002 no distingue entre inventario de almacén y de proceso—, pero se suman fuentes de ignición que traen su propio expediente:
 
 | Fuente | Norma | Qué se revisa |
 |---|---|---|

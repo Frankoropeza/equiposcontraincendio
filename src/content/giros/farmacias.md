@@ -116,7 +116,7 @@ Una farmacia de barrio casi siempre queda por debajo de los umbrales del Program
 | Almacén | Alcohol, aerosoles, limpieza, cajas | Extintor cercano, detector de humo, nada sobre el tablero |
 | Refrigeración y cómputo | Equipo eléctrico que no puede ensuciarse | [Extintor de CO₂](/productos/extintor-co2/) |
 
-La [ficha de bajo riesgo](/proteccion-civil/comercios-de-bajo-riesgo/) tiene la lista completa del artículo 64.
+La [Protección Civil para comercios de bajo riesgo](/proteccion-civil/comercios-de-bajo-riesgo/) tiene la lista completa del artículo 64.
 
 ## Lo sanitario va por otro lado
 
@@ -124,4 +124,4 @@ La licencia o aviso de COFEPRIS no cubre protección civil, y al revés. Tampoco
 
 ## Cuando la farmacia crece
 
-Las farmacias de autoservicio o de cadena con más de 100 personas y más de 250 m² ya presentan Programa Interno y póliza de responsabilidad civil. Si además tienen consultorio adyacente, la [ficha de consultorios](/proteccion-civil/consultorios/) cubre lo que se suma. Para saber cuántos extintores te tocan, usa la [calculadora de extintores](/herramientas/cuantos-extintores-necesito/).
+Las farmacias de autoservicio o de cadena con más de 100 personas y más de 250 m² ya presentan Programa Interno y póliza de responsabilidad civil. Si además tienen consultorio adyacente, la [Protección Civil para consultorios](/proteccion-civil/consultorios/) cubre lo que se suma. Para saber cuántos extintores te tocan, usa la [calculadora de extintores](/herramientas/cuantos-extintores-necesito/).

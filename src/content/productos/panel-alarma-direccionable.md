@@ -122,7 +122,7 @@ Un panel direccionable permite reconocer el dispositivo que reporta un evento y 
 
 El circuito de comunicación conecta dispositivos compatibles, cada uno con su dirección. Para dimensionarlo se revisan capacidad de direcciones, tipos de equipos admitidos, consumo, longitud, resistencia y topología. También se considera qué parte de la instalación puede verse afectada por una falla.
 
-Un panel de un lazo no siempre admite una tarjeta adicional. La expansión depende de su arquitectura y accesorios. Como ejemplo, la [ficha del Fire-Lite ES-50X](https://buildings.honeywell.com/content/dam/hbtbt/en/documents/downloads/hon-ba-es-50x-series-datasheet.pdf) especifica el lazo y los dispositivos compatibles de esa familia. Cada propuesta debe declarar sus propios límites, sin trasladar prestaciones entre modelos.
+Un panel de un lazo no siempre admite una tarjeta adicional. La expansión depende de su arquitectura y accesorios. Como ejemplo, la [hoja técnica del Fire-Lite ES-50X](https://buildings.honeywell.com/content/dam/hbtbt/en/documents/downloads/hon-ba-es-50x-series-datasheet.pdf) especifica el lazo y los dispositivos compatibles de esa familia. Cada propuesta debe declarar sus propios límites, sin trasladar prestaciones entre modelos.
 
 ## Direcciones y nombres que correspondan al inmueble
 

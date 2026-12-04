@@ -116,7 +116,7 @@ waMessage: "Hola, mi negocio es de mediano o alto riesgo y quiero preparar el in
 
 ## Qué cambia al dejar el bajo riesgo
 
-La [ficha de bajo riesgo](/proteccion-civil/comercios-de-bajo-riesgo/) cubre el piso mínimo. Al pasar a mediano o alto, en la Ciudad de México cambia esto:
+La [Protección Civil para comercios de bajo riesgo](/proteccion-civil/comercios-de-bajo-riesgo/) cubre el piso mínimo. Al pasar a mediano o alto, en la Ciudad de México cambia esto:
 
 | | Bajo riesgo | Mediano riesgo | Alto riesgo |
 |---|---|---|---|

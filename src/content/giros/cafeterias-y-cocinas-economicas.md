@@ -114,4 +114,4 @@ Los cilindros de gas son el hallazgo más frecuente en una visita a un negocio d
 
 ## Si el negocio crece
 
-Una terraza, más mesas o un segundo local pueden sacarte del bajo riesgo. En la CDMX, con más de 100 personas y más de 250 m² la Ley de Establecimientos Mercantiles pide Programa Interno, y sin él procede la suspensión en la visita. A partir de ahí las reglas son las de la [ficha de restaurantes](/proteccion-civil/restaurantes/).
+Una terraza, más mesas o un segundo local pueden sacarte del bajo riesgo. En la CDMX, con más de 100 personas y más de 250 m² la Ley de Establecimientos Mercantiles pide Programa Interno, y sin él procede la suspensión en la visita. A partir de ahí las reglas son las de la [Protección Civil para restaurantes](/proteccion-civil/restaurantes/).

@@ -188,7 +188,7 @@ La evaluación debe considerar ventilación y ocupación del recinto. La selecci
 
 Las presentaciones portátiles de esta página contienen **5, 10, 15 y 20 lb** de agente; las unidades sobre ruedas, **50 y 100 lb**. Estas cantidades no equivalen al peso cargado ni establecen una cobertura por tamaño de cuarto.
 
-Revisa clasificación, condiciones de manejo y ubicación. En las unidades móviles confirma configuración, manguera, dimensiones y ruta de desplazamiento. La [ficha de CO2 sobre ruedas](/productos/extintor-movil-co2/) desarrolla la maniobra y la evaluación del recinto. La [herramienta de estimación de extintores](/herramientas/cuantos-extintores-necesito/) ayuda a preparar la consulta, pero requiere complementarse con la evaluación del inmueble.
+Revisa clasificación, condiciones de manejo y ubicación. En las unidades móviles confirma configuración, manguera, dimensiones y ruta de desplazamiento. La [extintor móvil de CO2](/productos/extintor-movil-co2/) desarrolla la maniobra y la evaluación del recinto. La [herramienta de estimación de extintores](/herramientas/cuantos-extintores-necesito/) ayuda a preparar la consulta, pero requiere complementarse con la evaluación del inmueble.
 
 ### Dónde colocarlo
 

@@ -45,10 +45,17 @@ test('las fechas visibles de fuentes y normas se formatean en UTC', () => {
 async function loadSeoModule() {
   const tempDir = fs.mkdtempSync(path.join(os.tmpdir(), 'mdx-seo-'));
   const tempSeo = path.join(tempDir, 'seo.ts');
+  const tempFaq = path.join(tempDir, 'faq.ts');
   const configUrl = pathToFileURL(path.join(ROOT, 'src', 'config', 'site.ts')).href;
+  const faqSource = fs
+    .readFileSync(path.join(ROOT, 'src', 'lib', 'faq.ts'), 'utf8')
+    .replace("from '../config/site.ts'", `from '${configUrl}'`);
+  fs.writeFileSync(tempFaq, faqSource);
+  const faqUrl = pathToFileURL(tempFaq).href;
   const source = fs
     .readFileSync(path.join(ROOT, 'src', 'lib', 'seo.ts'), 'utf8')
-    .replace("from '@config/site'", `from '${configUrl}'`);
+    .replace("from '@config/site'", `from '${configUrl}'`)
+    .replace("from '@lib/faq'", `from '${faqUrl}'`);
 
   fs.writeFileSync(tempSeo, source);
   try {

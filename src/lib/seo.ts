@@ -37,6 +37,7 @@
  * ========================================================================== */
 
 import { SITE, COMPANY, CONTACT } from '@config/site';
+import { completarFaq } from '@lib/faq';
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 
@@ -973,7 +974,7 @@ export type FaqItem = { question: string; answer: string };
 export function faqSchema(items: FaqItem[]) {
   return {
     '@type': 'FAQPage',
-    mainEntity: items.map((f) => ({
+    mainEntity: completarFaq(items).map((f) => ({
       '@type': 'Question',
       name: f.question,
       acceptedAnswer: { '@type': 'Answer', text: f.answer },

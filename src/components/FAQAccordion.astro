@@ -1,5 +1,6 @@
 ---
 import Icon from '@components/Icon.astro'
+import { completarFaq } from '@lib/faq'
 
 // FAQAccordion.astro — Acordeón de preguntas frecuentes accesible con <details>/<summary>. ORIGEN: MESECI/src/components/FAQ.astro (acordeón nativo, primer item abierto) + FaqCotizacionIndex de PROYECTORED.
 // Primitiva ÚNICA de FAQ del sitio (Fase 2, F2.4). FAQWithContact la compone con el formulario.
@@ -18,19 +19,20 @@ interface Props {
   bare?: boolean
 }
 const { items = [], title = 'Preguntas frecuentes', headingId = 'faq-heading', openFirst = true, bare = false } = Astro.props
+const itemsCompletos = completarFaq(items)
 ---
 
-<section class:list={['faq', bare && 'faq--bare']} aria-labelledby={title ? headingId : undefined}>
+<section class:list={['faq', bare && 'faq--bare']} aria-labelledby={title ? headingId : undefined} data-faq-module>
   <div class="faq__inner">
     {title && <h2 id={headingId} class="faq__title">{title}</h2>}
     <div class="faq__list">
-      {items.map((item, idx) => (
+      {itemsCompletos.map((item, idx) => (
         <details class="faq__item" open={openFirst && idx === 0}>
           <summary class="faq__q">
             <span>{item.question}</span>
             <Icon name="chevron-down" size={20} class="faq__chevron" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
           </summary>
-          <div class="faq__a"><p set:html={item.answer} /></div>
+          <div class="faq__a" data-faq-answer><p set:html={item.answer} /></div>
         </details>
       ))}
     </div>

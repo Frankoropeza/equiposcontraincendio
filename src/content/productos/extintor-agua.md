@@ -185,7 +185,7 @@ En una bodega de papel, por ejemplo, también importan embalajes, disposición d
 
 ## Cuándo revisar niebla o espuma
 
-La [ficha de agua nebulizada](/productos/extintor-agua-nebulizada/) desarrolla las consideraciones de humedad, calidad del agua y aplicaciones sensibles al polvo. La aptitud eléctrica, si existe, debe constar en el modelo; no se deduce del tamaño de gota.
+La [extintor de agua nebulizada](/productos/extintor-agua-nebulizada/) desarrolla las consideraciones de humedad, calidad del agua y aplicaciones sensibles al polvo. La aptitud eléctrica, si existe, debe constar en el modelo; no se deduce del tamaño de gota.
 
 La [espuma AFFF](/productos/extintor-espuma-afff/) exige identificar el combustible. Una aplicación documentada para hidrocarburos no permite asumir compatibilidad con alcoholes u otras mezclas de solventes. Compara formulación y clasificación antes de escoger litros o formato.
 

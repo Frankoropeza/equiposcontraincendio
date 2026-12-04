@@ -110,7 +110,7 @@ Si se requiere ERA, revisa su integración con el conjunto. Los accesorios de re
 
 La [NOM-017-STPS-2024](https://dof.gob.mx/website/normasOficiales/9496/stps/stps.html) exige seleccionar EPP con base en los riesgos. El conjunto no reemplaza la protección respiratoria ni transforma una brigada en personal autorizado para cualquier intervención. El plan de respuesta y la preparación de sus integrantes delimitan las tareas.
 
-La protección de aproximación aluminizada y la estructural tampoco son equivalentes. Si el proceso presenta radiación térmica específica, revisa la [ficha de traje aluminizado](/productos/traje-aproximacion-aluminizado/) dentro de una evaluación separada.
+La protección de aproximación aluminizada y la estructural tampoco son equivalentes. Si el proceso presenta radiación térmica específica, revisa la [traje de aproximación aluminizado](/productos/traje-aproximacion-aluminizado/) dentro de una evaluación separada.
 
 ## Documentación que acompaña la entrega
 

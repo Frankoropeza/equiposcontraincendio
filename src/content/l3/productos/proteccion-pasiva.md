@@ -48,7 +48,7 @@ vitrina:
           value: Antipánico y cierrapuertas
         - label: Se especifica
           value: Minutos de resistencia
-      ctaLabel: Ver puertas cortafuego
+      ctaLabel: Puerta cortafuego
     - title: Cortina cortafuego
       href: /productos/cortina-cortafuego/
       image: /images/productos/cortina-cortafuego-enrollable.avif
@@ -62,7 +62,7 @@ vitrina:
           value: Por gravedad regulada
         - label: Dispara
           value: Señal del panel
-      ctaLabel: Ver cortinas cortafuego
+      ctaLabel: Cortina cortafuego
     - title: Pintura intumescente
       href: /productos/pintura-intumescente/
       image: /images/productos/pintura-intumescente-estructura-metalica.avif
@@ -76,7 +76,7 @@ vitrina:
           value: Factor de forma del perfil
         - label: Se verifica
           value: Con galga y registro
-      ctaLabel: Ver recubrimiento intumescente
+      ctaLabel: Pintura intumescente
     - title: Instalación de sistemas
       href: /servicios/instalacion/
       image: /images/servicios/integracion-sistemas-contra-incendio.avif

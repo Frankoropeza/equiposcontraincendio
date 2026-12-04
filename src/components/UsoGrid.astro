@@ -21,7 +21,7 @@ const { rows, copy } = Astro.props as { rows: Row[]; copy: Copy };
           </dl>
           <p>{row.nota}</p>
           {row.guia && <a class="uso__guide" href={row.guia.href}>{row.guia.label}</a>}
-          <a href={`?uso=${row.uso}#catalogo`}>Ver presentaciones <span aria-hidden="true">→</span></a>
+          <a href={`?uso=${row.uso}#catalogo`}>Presentaciones y modelos <span aria-hidden="true">→</span></a>
         </article>
       ))}
     </div>

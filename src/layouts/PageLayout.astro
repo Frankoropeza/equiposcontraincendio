@@ -28,6 +28,9 @@ import Breadcrumbs from "@components/Breadcrumbs.astro";
 import WhatsAppFloat from "@components/WhatsAppFloat.astro";
 import type { PageType, SchemaData, SeoModulos } from "@lib/seo";
 import RelatedGuides from "@components/RelatedGuides.astro";
+import FAQWithContact from "@components/FAQWithContact.astro";
+import { CONTACT } from "@config/site";
+import { completarFaq } from "@lib/faq";
 
 export interface Props {
   title?: string;
@@ -73,6 +76,10 @@ const { breadcrumbs = [], schemaType, footerContact = true, ...baseProps } = Ast
 // con datos curados, NO los pisamos: el alias solo rellena cuando falta.
 const wantsTechArticle = schemaType === "TechArticle";
 const todayISO = new Date().toISOString().slice(0, 10);
+const faqDePagina = baseProps.schemaData?.faqs ?? [];
+const faqPredeterminada = !baseProps.noindex && faqDePagina.length === 0
+  ? completarFaq([])
+  : [];
 const autoTechArticle = wantsTechArticle && !(baseProps.schemaData?.techArticle)
   ? {
       techArticle: {
@@ -90,6 +97,7 @@ const autoTechArticle = wantsTechArticle && !(baseProps.schemaData?.techArticle)
 const schemaData: SchemaData = {
   ...(baseProps.schemaData ?? {}),
   ...autoTechArticle,
+  ...(faqPredeterminada.length > 0 ? { faqs: faqPredeterminada } : {}),
   ...(breadcrumbs.length > 0
     ? {
         breadcrumbs: [
@@ -111,6 +119,7 @@ const schemaData: SchemaData = {
 
   <main id="main-content">
     <slot />
+    {faqPredeterminada.length > 0 && <FAQWithContact items={faqPredeterminada} waNumber={CONTACT.whatsapp} />}
     {!baseProps.noindex && <RelatedGuides />}
   </main>
 

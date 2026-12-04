@@ -138,7 +138,7 @@ La misma tabla marca la **detección como opcional** en hospedaje. Por eso no es
 
 ## El extintor de la cocina y el del cuarto de máquinas se rigen por sus propias reglas
 
-La cocina del hotel es un restaurante dentro del edificio: fuego de aceites (clase K) que solo se atiende con **químico húmedo**, a no más de 10 metros de recorrido, y [detector de gas](/productos/detector-de-gas/) donde hay equipos de combustión en obra nueva o remodelación. El detalle está en la [ficha de restaurantes](/proteccion-civil/restaurantes/).
+La cocina del hotel es un restaurante dentro del edificio: fuego de aceites (clase K) que solo se atiende con **químico húmedo**, a no más de 10 metros de recorrido, y [detector de gas](/productos/detector-de-gas/) donde hay equipos de combustión en obra nueva o remodelación. El detalle está en la [Protección Civil para restaurantes](/proteccion-civil/restaurantes/).
 
 El cuarto de máquinas tiene dos obligaciones que no se sustituyen entre sí: el extintor adecuado para equipo eléctrico y, si hay caldera o recipientes a presión, el **expediente de la NOM-020-STPS-2011** con su categoría, pruebas y dispositivos de relevo. La etiqueta de un extintor no acredita nada de la caldera.
 
