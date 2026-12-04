@@ -19,7 +19,7 @@
 // archivos que no queremos en el índice.
 // ============================================================================
 import { getCollection } from 'astro:content'
-import { SERVICES, COVERAGE_STATES, BLOG_CATEGORIES, waUrl, WA_MESSAGES } from '@config/site'
+import { SERVICES, COVERAGE_STATES, BLOG_CATEGORIES } from '@config/site'
 import { srcsetFor } from '@lib/img'
 
 interface Props {
@@ -59,7 +59,6 @@ const catalogo = productos
   })
   .slice(0, 6)
 
-const waHref = waUrl(WA_MESSAGES.blog)
 ---
 
 <aside class:list={['bsb', layout === 'band' && 'bsb--band']} aria-label="Explora el blog y el catálogo">
@@ -134,8 +133,7 @@ const waHref = waUrl(WA_MESSAGES.blog)
   <section class="bsb__w bsb__w--cta">
     <h2 class="bsb__t">¿Tienes una duda concreta?</h2>
     <p class="bsb__p">Cuéntanos el giro y el tamaño de tu inmueble y te decimos qué equipo es exigible.</p>
-    <a class="btn btn--primary btn--block" href={waHref} rel="noopener" target="_blank">Preguntar por WhatsApp</a>
-    <a class="bsb__all" href="/contacto/">O escríbenos por correo →</a>
+    <a class="btn btn--primary btn--block" href="/contacto/">Contacto y cotización</a>
   </section>
 </aside>
 

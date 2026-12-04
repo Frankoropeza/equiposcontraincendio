@@ -19,7 +19,7 @@ import CompanyAbout from "@components/CompanyAbout.astro";
 import Testimonios from "@components/Testimonios.astro";
 import RelatedLinks from "@components/RelatedLinks.astro";
 import FAQWithContact from "@components/FAQWithContact.astro";
-import { MODULOS_HOME, DESCRIPCION_HOME, SECTION_MENU, SECTION_MENU_SUB, SHOWCASE, SERVICE_ANCHOR, WA_MESSAGES, waUrl, CONTACT } from "@config/site";
+import { MODULOS_HOME, DESCRIPCION_HOME, SECTION_MENU, SECTION_MENU_SUB, SHOWCASE, SERVICE_ANCHOR, CONTACT } from "@config/site";
 import { testimonios } from "@data/testimonios";
 import {
   homeCompany,
@@ -31,8 +31,6 @@ import {
   homeSteps,
 } from "@data/home";
 
-const waLink = waUrl();
-
 // ── Menú de secciones bajo el hero (data-driven desde SECTION_MENU de site.ts) ──
 const menuSecciones = SECTION_MENU.map((n) => ({
   label: n.label,
@@ -40,10 +38,9 @@ const menuSecciones = SECTION_MENU.map((n) => ({
   sub: homeMenuSub[n.label] ?? SECTION_MENU_SUB[n.label] ?? "Ir a la sección",
 }));
 const menuCta = {
-  label: "Cotizar por WhatsApp",
-  href: waUrl(WA_MESSAGES.cotizar),
-  sub: "Te decimos qué necesitas",
-  external: true,
+  label: "Contacto y cotización",
+  href: "/contacto/",
+  sub: "Te orientamos",
 };
 
 // ── Servicios destacados — LEÍDOS DE LA COLECCIÓN ──────────────────────────
@@ -78,8 +75,7 @@ const servicios = (await getCollection("servicios", ({ data }) => !data.draft))
   <Hero
     {...homeHero}
     ctas={[
-      { text: "Equipos contra incendios", href: "/productos/", variant: "outline" },
-      { text: "Cotizar por WhatsApp", href: waUrl(WA_MESSAGES.cotizar), variant: "primary", whatsapp: true },
+      { text: "Catálogo de equipo contra incendio", href: "/productos/", variant: "primary" },
     ]}
   />
 
@@ -138,8 +134,8 @@ const servicios = (await getCollection("servicios", ({ data }) => !data.draft))
     ]}
     rows={homeRiskRows}
     note="Cifras orientativas. La NOM-002-STPS pide al menos un extintor por cada 300 m² (riesgo ordinario) o 200 m² (riesgo alto), a no más de 1.5 m de altura. La cantidad exacta, el agente y la ubicación se definen con un diagnóstico según la distribución de tu inmueble."
-    ctaLabel="Pide tu diagnóstico por WhatsApp"
-    ctaHref={waUrl("Hola, quiero asesoría para saber qué equipo contra incendio necesito según mi riesgo.")}
+    ctaLabel="Diagnóstico de riesgo de incendio"
+    ctaHref="/servicios/diagnostico-de-riesgo/"
   />
 
   {/* ─── Sistemas, detección y equipo de brigada (SEO 2026-11-20) ─── */}
@@ -196,12 +192,11 @@ const servicios = (await getCollection("servicios", ({ data }) => !data.draft))
         <ServiceCard
           title="¿No sabes qué servicio necesitas?"
           description="Cuéntanos giro y superficie y te decimos qué equipo y servicio pide la norma."
-          href={waUrl("Hola, no sé qué servicio necesito. ¿Me ayudan a saber qué me pide la norma para mi inmueble?")}
+          href="/herramientas/riesgo-de-incendio/"
           image="/images/servicios/inspeccion-tablero-alarma-gabinete-manguera.avif"
           imageAlt="Técnico revisando el tablero de alarma y el gabinete de un inmueble"
           badge="Asesoría sin costo"
-          ctaLabel="Diagnóstico por WhatsApp"
-          whatsapp
+          ctaLabel="Clasificador de riesgo de incendio"
         />
       </div>
     </div>
@@ -251,7 +246,7 @@ const servicios = (await getCollection("servicios", ({ data }) => !data.draft))
       <CompanyAbout
         que={homeCompany.que}
         como={homeCompany.como}
-        cta={{ label: "Hablar por WhatsApp", href: waLink, external: true }}
+        cta={{ label: "Contacto y cotización", href: "/contacto/" }}
       />
     </div>
   </section>

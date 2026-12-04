@@ -29,16 +29,15 @@ import {
 } from '@data/servicios'
 import ServiceCard from '@components/ServiceCard.astro'
 import { getCollection } from 'astro:content'
-import { SERVICES, SERVICE_ANCHOR, CONTACT, waUrl, WA_MESSAGES, sectionMenuItems } from '@config/site'
+import { SERVICES, SERVICE_ANCHOR, CONTACT, sectionMenuItems } from '@config/site'
 
 // Menú de secciones: subtítulos desde SECTION_MENU_SUB (site.ts), no un mapa
 // local — así todas las páginas describen las secciones igual.
 const menuSecciones = sectionMenuItems()
 const menuCta = {
-  label: 'Cotizar por WhatsApp',
-  href: waUrl(WA_MESSAGES.servicios),
-  sub: 'Te decimos qué te toca',
-  external: true,
+  label: 'Contacto y cotización',
+  href: '/contacto/',
+  sub: 'Te orientamos',
 }
 
 // ── Imagen y badge por servicio, LEÍDOS DE LA COLECCIÓN ──
@@ -72,8 +71,7 @@ const SERVICE_META = Object.fromEntries(
       'Trabajamos conforme a la NOM-002-STPS-2010 y la NOM-154-SCFI-2005, con el mismo estándar de seguridad para cada sistema contra incendio que instalamos o revisamos, y cada servicio termina con un reporte claro de lo realizado.',
     ]}
     ctas={[
-      { text: 'Servicios contra incendio', href: '#servicios', variant: 'outline' },
-      { text: 'Cotizar por WhatsApp', href: waUrl(WA_MESSAGES.servicios), variant: 'primary', whatsapp: true },
+      { text: 'Servicios contra incendio', href: '#servicios', variant: 'primary' },
     ]}
   />
 
@@ -111,24 +109,22 @@ const SERVICE_META = Object.fromEntries(
         <ServiceCard
           title="¿No sabes qué servicio necesitas?"
           description="Cuéntanos giro y superficie y te decimos qué servicio pide la norma y cada cuándo."
-          href={waUrl('Hola, no sé qué servicio necesito. ¿Me ayudan a saber qué me pide la norma para mi inmueble?')}
+          href="/herramientas/riesgo-de-incendio/"
           image="/images/servicios/inspeccion-gabinete-manguera-contra-incendio.avif"
           imageAlt="Técnico inspeccionando un gabinete de manguera contra incendio"
           badge="Asesoría sin costo"
-          ctaLabel="Diagnóstico por WhatsApp"
-          whatsapp
+          ctaLabel="Clasificador de riesgo de incendio"
         />
       </div>
   </Section>
 
   {/* ─── Módulos de servicio (CategoryFeature) — diseño uniforme, copy propio ─── */}
-  {serviceFeatures.map(({ id, ctaSecondaryMsg, ...feature }) => (
+  {serviceFeatures.map(({ id, ...feature }) => (
     <CategoryFeature
       {...feature}
       anchorId={id}
-      ctaSecondaryLabel="Cotizar por WhatsApp"
-      ctaSecondaryHref={waUrl(ctaSecondaryMsg)}
-      ctaSecondaryExternal
+      ctaSecondaryLabel={feature.ctaLabel}
+      ctaSecondaryHref={feature.ctaHref}
     />
   ))}
 
@@ -193,7 +189,7 @@ const SERVICE_META = Object.fromEntries(
       <CompanyAbout
         que={serviciosCompany.que}
         como={serviciosCompany.como}
-        cta={{ label: 'Agendar por WhatsApp', href: waUrl(WA_MESSAGES.servicios), external: true }}
+        cta={{ label: 'Inspección de equipo contra incendio', href: '/servicios/inspeccion/' }}
       />
   </Section>
 

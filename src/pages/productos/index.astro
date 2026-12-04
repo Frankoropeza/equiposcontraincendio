@@ -46,7 +46,7 @@ import {
   productosFaqHead,
 } from '@data/productos';
 import { getCollection } from 'astro:content';
-import { SHOWCASE, CONTACT, waUrl, WA_MESSAGES, sectionMenuItems } from '@config/site';
+import { SHOWCASE, CONTACT, sectionMenuItems } from '@config/site';
 
 const productos = (await getCollection('productos', ({ data }) => !data.draft)).sort((a, b) => {
   const aOrder = productosOrden.indexOf(a.id);
@@ -85,10 +85,9 @@ const featuresSinPagina = productosCategoryFeatures
   .filter(({ href }) => href.startsWith('/productos/#'));
 const menuSecciones = sectionMenuItems();
 const menuCta = {
-  label: 'Cotizar por WhatsApp',
-  href: waUrl(WA_MESSAGES.cotizar),
-  sub: 'Te decimos cuál conviene',
-  external: true,
+  label: 'Contacto y cotización',
+  href: '/contacto/',
+  sub: 'Te orientamos',
 };
 const schemaData = {
   list: {
@@ -125,9 +124,8 @@ const schemaData = {
       'Comparte tu lista de materiales o una fotografía de la etiqueta del equipo que quieres reemplazar. Indica cantidades y lugar de entrega; en la propuesta se deben precisar modelos, disponibilidad, documentación y alcance de los servicios solicitados.',
     ]}
     ctas={[
-      { text: 'Material contra incendios', href: '#categorias', variant: 'outline' },
+      { text: 'Catálogo de equipo contra incendio', href: '#categorias', variant: 'primary' },
       { text: 'Buscar por marca', href: '/marcas/', variant: 'outline' },
-      { text: 'Cotizar por WhatsApp', href: waUrl(WA_MESSAGES.productos), variant: 'primary', whatsapp: true },
     ]}
   />
 
@@ -169,13 +167,12 @@ const schemaData = {
   </section>
 
   {/* ─── Módulos CategoryFeature: solo las familias sin página propia ─── */}
-  {featuresSinPagina.map(({ feature: { ctaSecondaryMsg, ...feature }, slug }) => (
+  {featuresSinPagina.map(({ feature: { ctaSecondaryMsg: _ctaSecondaryMsg, ...feature }, slug }) => (
     <CategoryFeature
       {...feature}
       anchorId={slug}
-      ctaSecondaryLabel={ctaSecondaryMsg ? 'Cotizar por WhatsApp' : undefined}
-      ctaSecondaryHref={ctaSecondaryMsg ? waUrl(ctaSecondaryMsg) : undefined}
-      ctaSecondaryExternal
+      ctaSecondaryLabel={_ctaSecondaryMsg ? feature.ctaLabel : undefined}
+      ctaSecondaryHref={_ctaSecondaryMsg ? feature.ctaHref : undefined}
     />
   ))}
   {/* ─── Índice de fichas: filtro por familia + buscador ───

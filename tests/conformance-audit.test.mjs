@@ -40,7 +40,7 @@ test('aprueba los contratos estructurales que ya deben estar en verde', () => {
   ]) {
     assert.equal(checks[id].status, 'ok', id)
   }
-  assert.equal(checks['cnv05-interlinking'].status, 'pendiente')
+  assert.equal(checks['cnv05-interlinking'].status, 'ok')
 })
 
 test('informa cada hallazgo estructural sin cambiar el estado informativo', () => {
@@ -93,11 +93,34 @@ test('no confunde el texto del propio auditor con un ClientRouter de Astro', () 
   assert.equal(byId(result).router.status, 'ok')
 })
 
-test('conserva el conteo de enlaces WA dentro del main de cada índice pendiente', () => {
+test('cnv05 pasa cuando los índices sólo conservan el formulario FAQ exento', () => {
   const result = auditConformance({
     anchorFailures: [],
     htmlPages: [
-      { url: '/', html: '<main><a href="https://wa.me/1"></a><a href="https://wa.me/2"></a></main>' },
+      { url: '/', html: '<main><form id="fwc-form" data-wa-base="https://wa.me/1"></form></main>' },
+      { url: '/servicios/', html: '<main><form id="fwc-form" data-wa-base="https://wa.me/2"></form></main>' },
+      { url: '/productos/', html: '<main><form id="fwc-form" data-wa-base="https://wa.me/3"></form></main>' },
+      { url: '/blog/', html: '<main></main>' },
+    ],
+    robots: '',
+    sitemapXml: '',
+    sourceFiles: [
+      { path: 'src/components/TopBar.astro', text: 'waUrl(WA_MESSAGES.cotizar) target="_blank" rel="noopener noreferrer"' },
+      { path: 'src/components/Header.astro', text: 'waUrl(WA_MESSAGES.cotizacion) target="_blank" rel="noopener noreferrer" waUrl(WA_MESSAGES.cotizacion) target="_blank" rel="noopener noreferrer"' },
+      { path: 'src/components/WhatsAppFloat.astro', text: 'const href = waUrl(WA_MESSAGES[message]) target="_blank" rel="noopener noreferrer" @media (max-width: 640px) env(safe-area-inset-bottom' },
+      { path: 'src/components/Footer.astro', text: 'const waDefault = waUrl(WA_MESSAGES.cotizacion) <a href={waDefault} target="_blank" rel="noopener noreferrer"> <a href={waDefault} target="_blank" rel="noopener noreferrer">' },
+    ],
+  })
+
+  assert.equal(byId(result)['cnv05-interlinking'].status, 'ok')
+  assert.equal(byId(result)['cnv06-wa-chrome'].status, 'ok')
+})
+
+test('cnv05 informa los enlaces WA no exentos de cada índice', () => {
+  const result = auditConformance({
+    anchorFailures: [],
+    htmlPages: [
+      { url: '/', html: '<main><a href="https://wa.me/1"></a><form data-wa-base="https://wa.me/2"></form></main>' },
       { url: '/servicios/', html: '<main><a href="https://wa.me/3"></a></main>' },
     ],
     robots: '',
@@ -105,7 +128,9 @@ test('conserva el conteo de enlaces WA dentro del main de cada índice pendiente
     sourceFiles: [],
   })
 
-  assert.match(byId(result)['cnv05-interlinking'].issues.join(' '), /portada: 2; servicios: 1/)
+  const cnv05 = byId(result)['cnv05-interlinking']
+  assert.equal(cnv05.status, 'pendiente')
+  assert.match(cnv05.issues.join(' '), /portada: 1; servicios: 1/)
 })
 
 test('el modo estricto bloquea tanto fallas como pendientes', () => {

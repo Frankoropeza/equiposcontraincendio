@@ -33,7 +33,7 @@ import PageLayout from "./PageLayout.astro";
 import RelatedLinks from "@components/RelatedLinks.astro";
 import FAQAccordion from "@components/FAQAccordion.astro";
 import CTABanner from "@components/CTABanner.astro";
-import { SITE, waUrl } from "@config/site";
+import { SITE } from "@config/site";
 import { srcsetFor } from '@lib/img'
 
 export interface Props {
@@ -135,14 +135,11 @@ const schemaData = {
 // tofu: el lector descubre el tema → orientación, sin fricción de cotización.
 // mofu: evalúa qué le exige la norma → diagnóstico del inmueble.
 // bofu: ya sabe qué quiere → cotización directa.
-const waAsk = waUrl(`Hola, leí "${title}" en su blog y tengo una pregunta.`);
-const waQuote = waUrl(`Hola, leí "${title}" y quiero una cotización para mi inmueble.`);
-
 const CTA_BY_FUNNEL = {
   tofu: {
     heading: '¿Dudas sobre qué necesita tu inmueble?',
     desc: 'Cuéntanos el giro y el tamaño del lugar y te orientamos sin compromiso.',
-    btns: [{ label: 'Preguntar por WhatsApp', href: waAsk, icon: 'wa' as const, primary: true, external: true }],
+    btns: [{ label: 'Contacto y cotización', href: '/contacto/', icon: 'quote' as const, primary: true }],
     badge: 'Asesoría técnica · CDMX y Estado de México',
     variant: 'light' as const,
   },
@@ -151,7 +148,7 @@ const CTA_BY_FUNNEL = {
     desc: 'Hacemos el levantamiento de tu inmueble y te decimos qué equipo es exigible y qué documentación falta.',
     btns: [
       { label: 'Solicitar diagnóstico de riesgo', href: '/servicios/diagnostico-de-riesgo/', icon: 'quote' as const, primary: true },
-      { label: 'Preguntar por WhatsApp', href: waAsk, icon: 'wa' as const, external: true },
+      { label: 'Contacto y cotización', href: '/contacto/', icon: 'quote' as const },
     ],
     badge: 'Diagnóstico conforme a la NOM-002-STPS-2010',
     variant: 'dark' as const,
@@ -160,7 +157,7 @@ const CTA_BY_FUNNEL = {
     heading: '¿Listo para cotizar?',
     desc: 'Mándanos la lista o las dudas de tu inmueble y te respondemos con precios y tiempos de entrega.',
     btns: [
-      { label: 'Cotizar por WhatsApp', href: waQuote, icon: 'wa' as const, primary: true, external: true },
+      { label: 'Contacto y cotización', href: '/contacto/', icon: 'quote' as const, primary: true },
       { label: 'Equipos contra incendios', href: '/productos/', icon: 'catalog' as const },
     ],
     badge: 'Respuesta el mismo día',
@@ -244,7 +241,7 @@ const cta = CTA_BY_FUNNEL[funnel] ?? CTA_BY_FUNNEL.mofu;
         <div class="post__widget post__widget--cta">
           <h2>¿Te quedó una duda?</h2>
           <p>Escríbenos y te orientamos sin compromiso.</p>
-          <a class="btn btn--primary btn--block" href={waAsk}>Preguntar por WhatsApp</a>
+          <a class="btn btn--primary btn--block" href="/contacto/">Contacto y cotización</a>
         </div>
       </aside>
     </div>

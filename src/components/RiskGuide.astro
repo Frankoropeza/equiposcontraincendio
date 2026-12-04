@@ -42,6 +42,7 @@ const {
   ctaLabel,
   ctaHref,
 } = Astro.props;
+const ctaExternal = ctaHref?.startsWith('http') ?? false;
 ---
 
 <section class="riskguide">
@@ -85,7 +86,7 @@ const {
       <div class="riskguide__footer">
         {note && <p class="riskguide__note">{note}</p>}
         {ctaLabel && ctaHref && (
-          <a class="riskguide__cta" href={ctaHref} target="_blank" rel="noopener noreferrer">
+          <a class="riskguide__cta" href={ctaHref} target={ctaExternal ? '_blank' : undefined} rel={ctaExternal ? 'noopener noreferrer' : undefined}>
             {ctaLabel}
             <Icon name="arrow" size={15} fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
           </a>

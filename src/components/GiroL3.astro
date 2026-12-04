@@ -17,7 +17,7 @@ import CompanyAbout from './CompanyAbout.astro';
 import RelatedLinks from './RelatedLinks.astro';
 import FAQWithContact from './FAQWithContact.astro';
 import SectionHeading from './SectionHeading.astro';
-import { CONTACT, waUrl } from '@config/site';
+import { CONTACT } from '@config/site';
 import {
   aplicaColumns,
   avisoGiro,
@@ -132,10 +132,9 @@ const h2 = (key: string, title: string, accent: string) => {
         variant: 'outline',
       },
       {
-        text: 'Hablar por WhatsApp',
-        href: waUrl(d.waMessage),
+        text: 'Protección Civil por giro',
+        href: '/proteccion-civil/',
         variant: 'primary',
-        whatsapp: true,
       },
     ]}
   />
@@ -148,7 +147,7 @@ const h2 = (key: string, title: string, accent: string) => {
       { label: 'Guía', href: '#guia', sub: 'Por áreas' },
       { label: 'Fuentes', href: '#fuentes', sub: 'Normas y enlaces' },
     ]}
-    cta={{ label: 'Protección Civil por giro', href: waUrl(d.waMessage), external: true }}
+    cta={{ label: 'Contacto y cotización', href: '/contacto/' }}
   />
 
   {/* ─── Aviso de alcance ─── */}
@@ -267,7 +266,7 @@ const h2 = (key: string, title: string, accent: string) => {
       <div class="card-grid">
         {d.vitrina.map((key) => {
           const card = GIROS_CATALOGO[key];
-          return card && <ServiceCard {...card} href={card.whatsapp ? waUrl(card.href) : card.href} />;
+          return card && <ServiceCard {...card} href={card.whatsapp ? '/proteccion-civil/' : card.href} ctaLabel={card.whatsapp ? 'Protección Civil por giro' : card.ctaLabel} whatsapp={false} />;
         })}
       </div>
     </div>
@@ -300,7 +299,7 @@ const h2 = (key: string, title: string, accent: string) => {
       <CompanyAbout
         que={giroCompany.que}
         como={giroCompany.como}
-        cta={{ label: 'Consultar por WhatsApp', href: waUrl(d.waMessage), external: true }}
+        cta={{ label: 'Protección Civil por giro', href: '/proteccion-civil/' }}
       />
     </div>
   </section>

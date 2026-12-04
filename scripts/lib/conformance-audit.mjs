@@ -67,10 +67,32 @@ function sitemapLastmodIssues(sitemapXml) {
 
 function waLinksInMain(html) {
   const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1] ?? ''
-  return (main.match(/https:\/\/wa\.me\//gi) ?? []).length
+  // FAQWithContact abre WhatsApp sólo tras validar y armar el mensaje del
+  // formulario; no es un CTA de contenido y CNV-07 lo exige. El atributo es
+  // una base técnica, no un enlace de navegación que deba contar en CNV-05.
+  const withoutFaqForm = main.replace(/<form\b[^>]*\bdata-wa-base\s*=\s*(?:"[^"]*"|'[^']*')[^>]*>/gi, '')
+  return (withoutFaqForm.match(/https:\/\/wa\.me\//gi) ?? []).length
 }
 
-function pendingChecks(htmlPages) {
+function hasChromeWhatsApp(sourceFiles) {
+  const source = new Map(sourceFiles.map(({ path, text }) => [path, text]))
+  const has = (path, pattern) => pattern.test(source.get(path) ?? '')
+  const secureTab = /target=["']_blank["'][\s\S]{0,120}rel=["']noopener noreferrer["']/
+
+  return has('src/components/TopBar.astro', /waUrl\(WA_MESSAGES\.cotizar\)/)
+    && has('src/components/TopBar.astro', secureTab)
+    && (source.get('src/components/Header.astro')?.match(/waUrl\(WA_MESSAGES\.cotizacion\)/g).length ?? 0) === 2
+    && has('src/components/Header.astro', secureTab)
+    && has('src/components/WhatsAppFloat.astro', /waUrl\(WA_MESSAGES\[message\]\)/)
+    && has('src/components/WhatsAppFloat.astro', secureTab)
+    && has('src/components/WhatsAppFloat.astro', /@media\s*\(max-width:\s*640px\)/)
+    && has('src/components/WhatsAppFloat.astro', /env\(safe-area-inset-bottom/)
+    && has('src/components/Footer.astro', /const waDefault = waUrl\(WA_MESSAGES\.cotizacion\)/)
+    && (source.get('src/components/Footer.astro')?.match(/href=\{waDefault\}/g).length ?? 0) === 2
+    && has('src/components/Footer.astro', secureTab)
+}
+
+function pendingChecks(htmlPages, sourceFiles) {
   const pageByUrl = new Map(htmlPages.map((page) => [page.url, page.html]))
   const waCounts = [
     ['portada', '/'],
@@ -78,6 +100,7 @@ function pendingChecks(htmlPages) {
     ['productos', '/productos/'],
     ['blog', '/blog/'],
   ].map(([label, url]) => `${label}: ${waLinksInMain(pageByUrl.get(url) ?? '')}`)
+  const hasWaInContent = waCounts.some((entry) => !entry.endsWith(': 0'))
   // Cada check nombra el componente que le falta a ESTE sitio para cumplir su
   // regla del manual. El tablero se lee de arriba abajo en las fases 2 a 4, así
   // que el mapeo tiene que ser exacto: un nombre cruzado manda a construir lo
@@ -97,13 +120,13 @@ function pendingChecks(htmlPages) {
   return [
     {
       id: 'cnv05-interlinking',
-      status: 'pendiente',
-      issues: [`enlaces wa.me dentro de <main> — ${waCounts.join('; ')}`],
+      status: hasWaInContent ? 'pendiente' : 'ok',
+      issues: hasWaInContent ? [`enlaces wa.me dentro de <main> — ${waCounts.join('; ')}`] : [],
     },
     {
       id: 'cnv06-wa-chrome',
-      status: 'pendiente',
-      issues: ['homologar TopBar, Header, WhatsAppFloat y Footer con waUrl()'],
+      status: hasChromeWhatsApp(sourceFiles) ? 'ok' : 'pendiente',
+      issues: hasChromeWhatsApp(sourceFiles) ? [] : ['homologar TopBar, Header, WhatsAppFloat y Footer con waUrl()'],
     },
     ...skeleton.map(([id, components]) => ({
       id,
@@ -151,7 +174,7 @@ export function auditConformance({ anchorFailures, htmlPages, robots, sitemapXml
     status: issues.length ? 'falla' : 'ok',
   }))
 
-  return { checks: [...checks, ...pendingChecks(htmlPages)] }
+  return { checks: [...checks, ...pendingChecks(htmlPages, sourceFiles)] }
 }
 
 export function conformanceExitCode(checks, strict) {

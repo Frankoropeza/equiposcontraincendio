@@ -14,13 +14,12 @@
 // de presumir cualidades del sistema, damos NAVEGACIÓN útil: más profesional y
 // más orientado a negocio.
 //
-// REGLA CANÓNICA: «el hero presenta, la franja convierte». El último botón NO es
-// una sección: es el CTA de conversión (WhatsApp), visualmente destacado.
+// REGLA CNV-05: «navegar antes del WhatsApp». La última celda lleva a
+// contacto; el WhatsApp queda reservado al chrome y al final de una ficha.
 //
 // DATA-DRIVEN (SSoT): en la home, los `items` se construyen desde NAV (site.ts),
 // la MISMA fuente que alimenta el Header. Si agregas o quitas una sección en NAV,
-// esta barra se actualiza sola. El `cta` se arma con waUrl(WA_MESSAGES.cotizar)
-// (regla D4: nunca un enlace wa.me escrito a mano).
+// esta barra se actualiza sola. El `cta` es una ruta interna de contacto.
 //
 // PROPS (swappables, con valores de respaldo para que el componente renderice solo):
 //   items?     → MenuItem[]  botones de sección { label, href, sub?, icon? }.
@@ -49,7 +48,7 @@ const {
     { label: "Cobertura", href: "/cobertura/", sub: "Zonas que atiendes" },
     { label: "Blog", href: "/blog/", sub: "Guías y artículos" },
   ],
-  cta = { label: "Cotizar por WhatsApp", href: "#", sub: "Te decimos qué necesitas", external: true },
+  cta = { label: "Contacto y cotización", href: "/contacto/", sub: "Te orientamos", external: false },
   ariaLabel = "Secciones del sitio",
 } = Astro.props;
 ---
@@ -70,7 +69,7 @@ const {
         </li>
       ))}
 
-      {/* CTA de conversión — destacado en color de marca, con ícono de WhatsApp */}
+      {/* CTA de conversión — ruta interna para continuar el recorrido. */}
       {cta && (
         <li class="secmenu__cell secmenu__cell--cta">
           <a
@@ -79,9 +78,7 @@ const {
             {...(cta.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
           >
             <span class="secbtn__top">
-              <span class="secbtn__icon" aria-hidden="true">
-                <Icon name="wa-alt" size={18} />
-              </span>
+              <span class="secbtn__icon" aria-hidden="true"><Icon name="arrow" size={18} /></span>
               <span class="secbtn__label">{cta.label}</span>
             </span>
             {cta.sub && <span class="secbtn__sub">{cta.sub}</span>}
