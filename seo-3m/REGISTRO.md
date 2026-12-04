@@ -10,18 +10,19 @@ Rama `seo/tres-modulos` (desde `origin/main` 5e5abbe). **Publicado 2026-11-30** 
 build-id verificado en equiposcontraincendio.com, HSTS y CSP presentes. Línea base para medir:
 88 URLs migradas desde esta fecha; grupo de control = las 106 pendientes.
 
-## Estado al 2026-11-30 (lote 1 = piloto)
+## Estado al 2026-12-03 (tras la fusión del catálogo multimarca)
 
 | Estado | URLs |
 |---|---|
-| Migradas y verificadas en compilación | 186 (lote 1: 6 · lote 2: 13 · lote 3: 68 · Edomex · lote 5: 26 · lote 6: 15 · lote 7: 57) |
+| Migradas y verificadas en compilación | 229 (lotes 1 a 7: 186 · lote 8: 43) |
 | Pendientes (indexables sin módulos) | 0 — el `postbuild` corre el gate en modo `--estricto` |
 | Archivos de categoría del blog (pendientes de decisión) | 8 |
 | Utilitarias indexables (privacidad, términos, cookies) | 3 — fuera del estándar, sin cambio de indexación |
-| noindex (paginación, archivos, 404, gracias) | 9 — excluidas |
+| noindex (paginación, archivos, 404, gracias) | 11 — excluidas |
 
-Matriz completa por URL: `seo-3m/inventario-2026-11-30.csv` (tipo, estado, módulos, title,
-description y H1 actuales, errores y avisos).
+Matriz completa por URL: `seo-3m/inventario-2026-12-03.csv` (tipo, estado, módulos, title,
+description y H1 actuales, errores y avisos). La del 30-nov se conserva como línea base:
+`seo-3m/inventario-2026-11-30.csv`.
 
 ## Piloto: antes → después
 
@@ -182,6 +183,58 @@ CDMX; `mantenimiento-recarga-extintores-nom` frente a mantenimiento y recarga; `
 «Fórmula NOM-002», «Comparar proveedores», «Color y forma», «Visto bueno».
 
 60 títulos quedan entre 81 y 90 caracteres (aviso, dentro del techo).
+
+## Lote 8 (2026-12-03): 43 páginas del catálogo multimarca
+
+La rama `codex/catalogo-multimarca` salió el 23-nov, antes del estándar, y al fusionarla a `main`
+trajo 43 URLs nuevas sin módulos: 26 de marca (índice y 25 fichas), 8 fichas de producto, 2
+categorías L3 y 6 guías del blog. Se migraron en la misma fusión, así que el gate `--estricto`
+nunca quedó en rojo en `main`.
+
+**Fichas de producto nuevas (8)** — puerta y cortina cortafuego, pintura intumescente, camilla
+rígida, DEA, manta ignífuga, campana de alarma y gabinete para traje. Mismo criterio del lote 3:
+M1 = la familia en singular que ya encabeza el H1; M2 = la intención comercial («venta de…»,
+«venta e instalación»), que pasa al H2 de la vitrina; M3 = el dato que define la cotización
+(resistencia en minutos, espesor por perfil, temperatura de servicio, nivel sonoro, medidas y
+capacidad, gabinete y vigencias, claro/manto/control, cinturones de sujeción), que pasa al H2
+de la guía. Los textos anteriores de esos dos H2 se conservan como acento.
+
+**Categorías L3 nuevas (2)** — `proteccion-pasiva` (M1 «protección pasiva contra incendio» ·
+«puerta y cortina» · «pintura intumescente») y `rescate-primeros-auxilios` (M1 «rescate y primeros
+auxilios» · «botiquín y camilla» · «desfibrilador DEA»). En las dos, el H2 de la vitrina pasa a
+nombrar las familias para desarrollar M2 y M3; se respeta el criterio categoría ↔ ficha (la
+categoría nombra las familias, la ficha el producto en singular).
+
+**Guías del blog (6)** — accesorios de hidrante, montaje de extintor, agente especial, panel
+convencional o direccionable, sistemas fijos y detectores por área. Los módulos salen de los `##`
+que ya tenía cada guía; solo se reescribió un encabezado («Manguera: 1½ o 2½…» → «Rosca y diámetro
+de manguera: …») para que un H2 desarrollara M2.
+
+**Páginas de marca (26)** — el directorio multimarca es plantilla, así que los módulos viven en
+los datos: `marcas-editorial.ts` lleva por marca el campo `m1` (nombre + su especialidad, p. ej.
+«Amerex extintores portátiles», «Tornatech controladores de bombas») y su `metaDescription`
+redactada sobre lo que esa marca pide al cotizar. M2 y M3 son comunes a las 26 —«guías por
+familia» y «datos para cotizar»— porque son los dos H2 fijos de la plantilla
+(`src/pages/marcas/[marca].astro`), reescritos para desarrollarlos. El índice `/marcas/` usa
+«marcas de equipo contra incendio · guías por familia · catálogo multimarca».
+
+La marca no compite con la ficha de producto: M1 lleva el nombre del fabricante y la página enlaza
+a la guía de familia, que es la que conserva la intención de producto. El enfoque es deliberado:
+las fichas de marca son guías de selección, no listas de SKU.
+
+**Cinco fichas ya migradas rompieron el H1 al fusionar** (base trípode, refacciones de manómetro y
+válvula, soporte vehicular, soportes y accesorios, tablero de brigada): la rama había reescrito su
+`heroAccent` y el H1 dejó de llevar la palabra clave de M1. Se devolvió al acento («para
+extintor», «para brigada»), sin tocar los módulos.
+
+**Criterio de fusión del frontmatter SEO:** donde la rama y `main` tocaron la misma ficha, ganó
+`main` en title, description y módulos (su versión ya estaba migrada) y ganó la rama en cuerpo,
+FAQ y variantes (reescritura de integridad editorial). El enlazado interno nuevo de la rama
+(`relatedProducts`, `relatedServices` de la auditoría C2/C3/C8) se portó encima.
+
+Publicado el 2026-12-03 en `main` (`c332b0a`), deploy por Action —monitor de Actions en OK— y
+build-id verificado en el dominio. Gates en verde: 122 tests, 19 e2e, 252 páginas,
+`audit-tres-modulos --estricto` con 229 ok, 0 errores y 0 pendientes.
 
 ## Decisiones (confirmadas por Frank el 2026-11-30)
 
