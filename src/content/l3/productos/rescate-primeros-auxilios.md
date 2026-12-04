@@ -12,7 +12,7 @@ seo:
   description: "Rescate y primeros auxilios para tu brigada: botiquín, camilla rígida y desfibrilador DEA en CDMX y Edomex, con procedimiento y capacitación."
   serviceName: Equipo de rescate y primeros auxilios para brigadas
   serviceType: Suministro de equipo de atención y rescate para brigadas de emergencia
-  image: /images/productos/botiquin-primeros-auxilios-empresa.avif
+  image: /images/productos/botiquin-pared-metal-primeros-auxilios.avif
 breadcrumb: Rescate y primeros auxilios
 wa: "Hola, quiero equipar la brigada de primeros auxilios de mi empresa. Mi operación es:"
 menuCtaSub: Brigada y procedimiento
@@ -37,7 +37,7 @@ vitrina:
   tarjetas:
     - title: Botiquín de primeros auxilios
       href: /productos/botiquin-primeros-auxilios/
-      image: /images/productos/botiquin-primeros-auxilios-empresa.avif
+      image: /images/productos/botiquin-pared-metal-primeros-auxilios.avif
       imageAlt: Botiquín de primeros auxilios de pared abierto en un centro de trabajo
       badge: Pared, portátil o vehículo
       description: "El contenido se aprueba con el responsable de salud, no por etiqueta comercial."
