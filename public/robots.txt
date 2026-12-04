@@ -11,10 +11,18 @@
 #   citado en ChatGPT, Gemini, Claude, Perplexity y AI Overviews. Si el cliente
 #   NO quiere alimentar entrenamiento de IA, mover GPTBot/CCBot/Google-Extended/
 #   anthropic-ai/ClaudeBot al bloque "Disallow: /" (variante EVENTECH).
+# CONTENT SIGNALS (SEO-08 del manual de la flota): robots.txt dice a qué puede
+#   entrar un bot, no qué puede hacer con lo que lee. Declaramos las tres señales
+#   en el grupo global, en cada buscador con grupo propio (un bot con grupo propio
+#   ignora el grupo *) y en cada motor de IA/GEO. search=yes, ai-input=yes y
+#   ai-train=yes: queremos aparecer en resultados, ser citados en respuestas de IA
+#   y permitir entrenamiento. Si algún día el negocio no quiere entrenamiento,
+#   ai-train=no debe ponerse en TODOS los grupos, no solo en uno.
 # ═══════════════════════════════════════════════════════════════════════════
 
 # ─── Reglas globales ───
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 Disallow: /api/
 Disallow: /draft/
@@ -24,6 +32,7 @@ Crawl-delay: 1
 
 # ─── Google (prioritario) ───
 User-agent: Googlebot
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 Crawl-delay: 0
 
@@ -42,13 +51,16 @@ Allow: /blog/
 
 # ─── Bing y otros buscadores ───
 User-agent: Bingbot
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 Crawl-delay: 1
 
 User-agent: DuckDuckBot
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 User-agent: Yandex
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 Crawl-delay: 2
 
@@ -79,39 +91,51 @@ Allow: /
 
 # ─── Motores de IA / GEO (PERMITIDOS por defecto — ver DECISIÓN arriba) ───
 User-agent: GPTBot
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 User-agent: ChatGPT-User
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 User-agent: OAI-SearchBot
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 User-agent: Google-Extended
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 User-agent: GoogleOther
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 User-agent: anthropic-ai
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 User-agent: Claude-Web
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 User-agent: ClaudeBot
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 User-agent: PerplexityBot
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 User-agent: Perplexity-User
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 User-agent: Applebot-Extended
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 User-agent: CCBot
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 # ─── Herramientas SEO propias (PERMITIDAS) ───

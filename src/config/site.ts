@@ -460,7 +460,7 @@ export const NAV: readonly NavItem[] = [
     href: '/cobertura/',
     sub: 'Toda la CDMX y el Estado de México',
     panel: 'dropdown',
-    allLabel: 'Ver cobertura',
+    allLabel: 'Cobertura en CDMX y Edomex',
     items: [
       { label: 'Ciudad de México', href: '/cobertura/cdmx/',   desc: 'Servicio en toda la Ciudad de México' },
       { label: 'Estado de México', href: '/cobertura/edomex/', desc: 'Servicio en el Estado de México' },
@@ -977,6 +977,61 @@ export function blogCategory(slug: string): BlogCategory | undefined {
 }
 
 // ── WA_MESSAGES — mensajes de WhatsApp pre-armados por intención ─────────────
+// ── FAQ_NEGOCIO — preguntas del giro para completar cualquier página ────────
+// CNV-07 del manual de la flota: toda página indexable publica al menos ocho
+// preguntas. Las propias de la página van primero; cuando no llegan a ocho se
+// completan DESDE AQUÍ, nunca inventando una pregunta para esa página.
+// Reglas con las que están escritas:
+//   · Redactadas como la gente las teclea en el buscador, no como las diría un
+//     catálogo («¿cuánto cuesta…», «¿cada cuándo…», «¿dan servicio en…»).
+//   · La respuesta resuelve en la PRIMERA frase; el resto es el porqué.
+//   · Cero datos inventados (CON-01): precios no se publican porque el negocio
+//     no tiene lista de precios, y los únicos datos duros que aparecen aquí
+//     —teléfono, horario, domicilio, cobertura— salen de CONTACT y de COMPANY.
+// Mantener el orden: así es como se agotan al completar una página.
+export const FAQ_NEGOCIO = [
+  {
+    question: '¿Cuánto cuesta un extintor o una recarga?',
+    answer:
+      'No hay precio de lista: el costo depende del agente, la capacidad, el estado del cilindro y la cantidad. Un extintor nuevo y la recarga de uno existente son dos cosas distintas, y en la recarga influye si el equipo pasa la prueba hidrostática o hay que darlo de baja. Mándanos la foto de la etiqueta y la cantidad, y te regresamos la cotización con el alcance desglosado.',
+  },
+  {
+    question: '¿Cada cuándo se le da mantenimiento a un extintor?',
+    answer:
+      'La revisión es mensual y la realiza el propio inmueble; el mantenimiento con recarga lo hace un prestador de servicio conforme a la NOM-154-SCFI-2005. Lo que define la frecuencia es la condición del equipo y lo que indique su etiqueta de servicio, no una regla general. Cada servicio deja etiqueta, collarín y el registro que te van a pedir en una verificación.',
+  },
+  {
+    question: '¿Qué extintor necesito para mi negocio?',
+    answer:
+      'Lo determinan el riesgo de incendio del inmueble y su superficie, no el tamaño del local: la NOM-002-STPS-2010 clasifica el riesgo en su Tabla A.1 y de ahí sale el tipo de agente y la cantidad. Una cocina, un cuarto eléctrico y una bodega de cartón piden agentes distintos. Si no sabes en qué categoría caes, el clasificador de riesgo y la calculadora del sitio te dan un punto de partida antes de cotizar.',
+  },
+  {
+    question: '¿Dan servicio en mi zona?',
+    answer:
+      'Trabajamos en toda la Ciudad de México y el Estado de México. Si tu inmueble está fuera de esa cobertura, dilo al escribir: te decimos si podemos atenderlo antes de que inviertas tiempo en armar la solicitud.',
+  },
+  {
+    question: '¿Atienden negocios chicos o solo industria?',
+    answer:
+      'Atendemos desde un local comercial hasta una nave industrial. Lo que cambia no es el tamaño del cliente sino el alcance: un consultorio puede resolverse con extintores y señalización, mientras que una nave suele necesitar detección, hidrantes y brigada capacitada.',
+  },
+  {
+    question: '¿Cómo cotizo y qué datos necesitan?',
+    answer:
+      'Escríbenos por WhatsApp al 55 8792 7267 con el giro del inmueble, la superficie aproximada y lo que ya tienes instalado. Con eso armamos la propuesta; si es una reposición, una fotografía legible de la etiqueta del equipo ahorra la mitad de las preguntas. El horario de atención es de lunes a viernes de 9:00 a 18:00 y sábado de 9:00 a 14:00.',
+  },
+  {
+    question: '¿Tienen oficina donde pueda ir?',
+    answer:
+      'Sí: Lago Alberto 319, Piso 6, Col. Granada, Miguel Hidalgo, 11520, Ciudad de México. Conviene avisar antes por WhatsApp o teléfono para confirmar que esté quien atiende tu caso.',
+  },
+  {
+    question: '¿Me ayudan con los papeles para Protección Civil o la STPS?',
+    answer:
+      'Entregamos el expediente del equipo: constancias de servicio, etiquetas, bitácoras y las constancias DC-3 de la capacitación, que es lo que revisan en una verificación. CONINC no elabora ni firma el Programa Interno de Protección Civil; eso corresponde a un tercero acreditado, y nosotros dejamos el equipo y la evidencia que ese programa documenta.',
+  },
+] as const;
+
 export const WA_MESSAGES = {
   default: 'Hola, necesito información sobre equipo contra incendio.',
   cotizar: 'Hola, quiero una cotización de equipo contra incendio.',

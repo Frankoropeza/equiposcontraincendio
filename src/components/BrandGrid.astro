@@ -28,11 +28,11 @@ const { marcas, nota, copy } = Astro.props as { marcas: Marca[]; nota: string; c
           <p class="brands__origin">{marca.origen}</p>
           <p>{marca.productos}</p>
           {marca.nota && <small>{marca.nota}</small>}
-          {brand && <p><a href={`/marcas/${brand.slug}/`}>Consultar {brand.name} →</a></p>}
+          {brand && <p><a href={`/marcas/${brand.slug}/`}>Equipo {brand.name}</a></p>}
         </article>
       ); })}
     </div>
-    <p><a href="/marcas/">Explorar todas las marcas del directorio →</a></p>
+    <p><a href="/marcas/">Directorio de marcas de equipo contra incendio</a></p>
   </div>
 </section>
 

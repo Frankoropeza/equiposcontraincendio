@@ -34,7 +34,7 @@ const schemaData = { list: {
   breadcrumbs={[{ label: 'Marcas', href: '/marcas/' }, { label: brand.name }]}>
   <Hero badge="Equipo por marca" title={brand.name} accent={editorial.specialty} subtitle={brand.summary}
     descRight={[brand.selection, '¿Ya tienes una lista de materiales? Compártela con las cantidades y el lugar de entrega. Si buscas una reposición, una fotografía legible de la etiqueta es un buen punto de partida.']}
-    ctas={[{ text: `Cotizar ${brand.name}`, href: quote, variant: 'primary', whatsapp: true }, { text: 'Explorar marcas', href: '/marcas/', variant: 'outline' }]} />
+    ctas={[{ text: `Cotizar ${brand.name}`, href: quote, variant: 'primary', whatsapp: true }, { text: 'Marcas de equipo contra incendio', href: '/marcas/', variant: 'outline' }]} />
   <nav class="container brand-toc" aria-label={`Contenido de ${brand.name}`}>
     <a href="#seleccion">Antes de elegir</a>
     <a href="#familias">Guías de equipo</a>
@@ -62,7 +62,7 @@ const schemaData = { list: {
         <a class="btn btn--primary" href={quote} target="_blank" rel="noopener noreferrer">Solicitar cotización</a>
         <h3>Documentación del fabricante</h3>
         <p>Consulta las líneas de {brand.name} en su sitio oficial. Para confirmar una compra, revisa la ficha correspondiente al modelo de tu propuesta.</p>
-        <a href={brand.source} target="_blank" rel="noopener noreferrer">Consultar información de {brand.name} ↗</a>
+        <a href={brand.source} target="_blank" rel="noopener noreferrer">Sitio oficial de {brand.name} ↗</a>
       </aside>
     </div>
   </section>
