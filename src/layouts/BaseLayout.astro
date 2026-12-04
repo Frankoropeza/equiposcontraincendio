@@ -24,7 +24,7 @@
 // ============================================================================
 
 import { SITE } from "@config/site";
-import { buildMeta, buildSchema, buildKeywordTitle, buildKeywordDescription, tituloTresModulos, type PageType, type SchemaData, type SeoModulos } from "@lib/seo";
+import { buildMeta, buildSchema, buildKeywordTitle, buildKeywordDescription, serializeJsonLd, tituloTresModulos, type PageType, type SchemaData, type SeoModulos } from "@lib/seo";
 
 // Tokens de diseño (FUENTE ÚNICA, C2). Se importa UNA sola vez aquí — todo el
 // sitio cuelga de BaseLayout, así que basta este import para exponer las
@@ -192,7 +192,7 @@ const jsonLd = buildSchema(pageType, schemaData);
        is:inline obligatorio: JSON-LD es DATA, no JS — saltar el bundler
        de Astro evita el hint astro(4000) y mantiene el script tal cual. */}
     {jsonLd.map((node) => (
-      <script type="application/ld+json" is:inline set:html={JSON.stringify(node)} />
+      <script type="application/ld+json" is:inline set:html={serializeJsonLd(node)} />
     ))}
 
     {/* 2026-11-19: se retiró el snippet de TruConversion (cuenta 63920, alta

@@ -40,7 +40,7 @@
 //   blurb          → texto de venta (110–125 caracteres ≈ 3 líneas).
 //   subcategories  → [{ label, href }] enlaces hijos (idealmente 3).
 //   ctaLabel       → texto del botón principal (default "Catálogo completo").
-//   index          → posición en el grid; los primeros cargan la imagen `eager`.
+//   index          → posición en el grid para consumidores que ordenan tarjetas.
 //   priority       → marca el recurso LCP y añade `fetchpriority="high"`.
 //   loading        → permite forzar `eager` o `lazy` según la posición real.
 //   disabled       → tarjeta sin enlace (módulo "próximo").
@@ -75,13 +75,13 @@ const {
   blurb,
   subcategories = [],
   ctaLabel = label,
-  index = 99,
   priority = false,
   loading,
   disabled = false,
   external = false,
 } = Astro.props;
-const imageLoading = loading ?? (priority || index < 4 ? 'eager' : 'lazy');
+const imageLoading = loading ?? (priority ? 'eager' : 'lazy');
+const imageFetchPriority = imageLoading === 'eager' ? 'high' : undefined;
 // 'disabled' (p. ej. módulo 'próximo'): ni la imagen ni las filas enlazan.
 const MediaTag = disabled ? "div" : "a";
 const RowTag = disabled ? "span" : "a";
@@ -99,7 +99,7 @@ const RowTag = disabled ? "span" : "a";
           decoding="async"
           srcset={srcsetFor(image)}
           sizes="(min-width: 1280px) 21vw, (min-width: 640px) 45vw, 92vw"
-          fetchpriority={priority ? "high" : undefined}
+          fetchpriority={imageFetchPriority}
           class="ccard__img"
         />
         <span class="ccard__overlay" aria-hidden="true"></span>

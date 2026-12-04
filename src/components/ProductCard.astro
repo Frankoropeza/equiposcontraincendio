@@ -30,14 +30,14 @@ interface Props {
   description?: string
   /** Texto del CTA. */
   ctaLabel?: string
-  /** Posición del card en el grid (para loading eager en los primeros). */
+/** Posición del card en el grid para consumidores que ordenan tarjetas. */
   index?: number
   /** Recurso LCP (primer card del primer grid). */
   priority?: boolean
   external?: boolean
 }
-const { title, href, image, imageAlt, badge, description, ctaLabel = title, index = 99, priority = false, external = false } = Astro.props
-const eager = priority || index < 4
+const { title, href, image, imageAlt, badge, description, ctaLabel = title, priority = false, external = false } = Astro.props
+const eager = priority
 ---
 
 <Card variant="product" class="pcard" aria-label={title}>
@@ -51,7 +51,7 @@ const eager = priority || index < 4
           loading={eager ? 'eager' : 'lazy'}
           decoding="async"
           srcset={srcsetFor(image)}
-          fetchpriority={priority ? 'high' : undefined}
+          fetchpriority={eager ? 'high' : undefined}
           sizes="(min-width: 1280px) 21vw, (min-width: 640px) 45vw, 92vw"
           class="pcard__img"
         />

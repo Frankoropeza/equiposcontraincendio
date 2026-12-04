@@ -121,3 +121,4 @@ test-results/
 
 # Taller fase 0 (homologación con el manual de la flota) — scratch, no es parte del sitio
 /.tmp-fase0/
+/.tmp-fase1/

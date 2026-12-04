@@ -21,7 +21,7 @@ import SectionHeading from '@components/SectionHeading.astro'
 import ToolSidebar from '@components/ToolSidebar.astro'
 import FAQAccordion from '@components/FAQAccordion.astro'
 import CTABanner from '@components/CTABanner.astro'
-import { waUrl, WA_MESSAGES, CONTACT, sectionMenuItems } from '@config/site'
+import { waUrl, WA_MESSAGES, sectionMenuItems } from '@config/site'
 
 const PUNTOS = [
   { id: 'fecha', txt: 'La etiqueta de servicio tiene una fecha y esa fecha es de hace menos de un año.' },
@@ -63,7 +63,7 @@ const faqs = [
 
 const schemaData = { faqs }
 const waHref = waUrl('Hola, revisé mis extintores con su checklist y quiero que vengan a verlos.')
-const waBase = `https://wa.me/${CONTACT.whatsapp}?text=`
+const waBase = waUrl('')
 
 const menuSecciones = sectionMenuItems()
 const menuCta = {

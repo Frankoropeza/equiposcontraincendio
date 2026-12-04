@@ -276,6 +276,13 @@ export function tituloTresModulos(modulos: readonly string[]): string {
   return mods.map((m) => m.charAt(0).toUpperCase() + m.slice(1)).join(' | ');
 }
 
+/** Serializa JSON-LD para un bloque HTML sin permitir cierre de etiqueta ni saltos JS. */
+export function serializeJsonLd(value: unknown): string {
+  return (JSON.stringify(value) ?? 'null').replace(/[<>&\u2028\u2029]/g, (character) =>
+    `\\u${character.codePointAt(0)?.toString(16).padStart(4, '0')}`,
+  )
+}
+
 /** Recorta la description a ≤160 sin sobreoptimizar. NO fuerza la kw1 al frente
  *  (inyectar «Kw1: …» producía un patrón robótico de keyword-stuffing, justo lo
  *  que el sistema predica evitar). metaAudit.opensWithK1 avisa si conviene

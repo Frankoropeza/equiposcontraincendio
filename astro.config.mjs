@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 import sitemap from '@astrojs/sitemap';
 import mdx from '@astrojs/mdx';
 import { unified } from '@astrojs/markdown-remark';
-import { execSync } from 'node:child_process';
+import { execFileSync } from 'node:child_process';
 import { existsSync, statSync, readdirSync, readFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 
@@ -27,7 +27,7 @@ function sourceDate(relPath) {
   const abs = join(ROOT, relPath);
   if (existsSync(abs)) {
     try {
-      const out = execSync(`git log -1 --format=%cI -- "${relPath}"`, {
+      const out = execFileSync('git', ['log', '-1', '--format=%cI', '--', relPath], {
         cwd: ROOT,
         encoding: 'utf8',
         stdio: ['ignore', 'pipe', 'ignore'],
@@ -82,6 +82,17 @@ function lastmodForUrl(url) {
   if (seg[0] === 'blog' && seg[1] === 'categoria' && seg[2] && seg.length === 3) {
     const d = lastmodForCategory(seg[2]);
     if (d) return d;
+  }
+
+  // /marcas/<slug>/ es una ruta dinámica cuya fuente es la plantilla y los dos
+  // catálogos TypeScript; toma la fecha más reciente de esas dependencias.
+  if (seg[0] === 'marcas' && seg.length === 2) {
+    const dates = [
+      'src/pages/marcas/[marca].astro',
+      'src/data/marcas.ts',
+      'src/data/marcas-editorial.ts',
+    ].map(sourceDate).filter(Boolean);
+    if (dates.length) return new Date(Math.max(...dates.map((date) => date.getTime())));
   }
 
   const candidates = [`src/pages/${rel}/index.astro`, `src/pages/${rel}.astro`];

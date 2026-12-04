@@ -26,7 +26,7 @@ import SectionHeading from '@components/SectionHeading.astro'
 import ToolSidebar from '@components/ToolSidebar.astro'
 import FAQAccordion from '@components/FAQAccordion.astro'
 import CTABanner from '@components/CTABanner.astro'
-import { waUrl, WA_MESSAGES, CONTACT, sectionMenuItems } from '@config/site'
+import { waUrl, WA_MESSAGES, sectionMenuItems } from '@config/site'
 
 const faqs = [
   {
@@ -68,7 +68,7 @@ const faqs = [
 
 const schemaData = { faqs }
 const waHref = waUrl('Hola, calculé los extintores de mi inmueble en su herramienta y quiero cotizar.')
-const waBase = `https://wa.me/${CONTACT.whatsapp}?text=`
+const waBase = waUrl('')
 
 const menuSecciones = sectionMenuItems()
 const menuCta = {

@@ -31,6 +31,8 @@
     "check:demo": "node scripts/check-demo.mjs",
     "check:parity": "node scripts/text-parity.mjs",
     "check:url-shape": "node scripts/check-url-shape.mjs",
+    "check:seo": "node scripts/check-seo.mjs",
+    "conformance": "node scripts/conformance.mjs",
     "indexnow": "node scripts/indexnow.mjs"
   },
   "dependencies": {
