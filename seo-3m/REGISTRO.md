@@ -159,11 +159,12 @@ Programa de Protección Civil Edomex · Programa Específico · Revalidación de
 
 La marca entra como módulo solo donde es la búsqueda (contacto, nosotros); nunca como 4.º módulo.
 
-**Archivos de categoría del blog (8) — pendientes de decisión, no migrados.** Son listados de
-artículos: sus intenciones posibles («guías de extintores», «costos de equipo…») ya las cubren
-artículos y categorías de producto, y añadir tres módulos los haría competir. Falta decidir:
-(a) darles una introducción editorial propia con su propio ángulo, o (b) `noindex,follow`
-(cambio de indexación: requiere autorización). El gate los cuenta aparte como «archivo».
+**Archivos de categoría del blog (8) — DECIDIDO el 2026-12-03: se quedan como están.** Son
+listados de artículos: sus intenciones posibles («guías de extintores», «costos de equipo…») ya
+las cubren artículos y categorías de producto, y añadir tres módulos los haría competir. Frank
+descartó tanto la introducción editorial propia como el `noindex,follow`: siguen indexables, sin
+módulos, y el gate los cuenta aparte como «archivo». No volver a proponerlo sin dato nuevo de
+Search Console.
 
 ## Lote 7 (2026-11-30): 57 artículos del blog
 
