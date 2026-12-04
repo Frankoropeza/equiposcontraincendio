@@ -115,3 +115,6 @@ test-results/
 /.tmp-brand/
 /outputs/
 /public/images/generadas/
+
+# Taller de imágenes 2026-12-04 (scratch de Codex, no es parte del sitio)
+/.tmp-imagenes/

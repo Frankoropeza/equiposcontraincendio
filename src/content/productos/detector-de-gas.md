@@ -4,7 +4,7 @@ description: Un detector de gas combustible se elige a partir del combustible qu
 cardTitle: Detector de gas LP y natural
 cardDescription: Sensores para gas LP o natural con ubicación, avisos y corte definidos por proyecto.
 category: deteccion-alarmas
-image: /images/servicios/supresion-cocina-comercial.avif
+image: /images/productos/detector-de-gas-lp-natural.avif
 price: Cotizar
 brand: CONINC
 order: 7

@@ -79,7 +79,7 @@ vitrina:
       ctaLabel: Ver recubrimiento intumescente
     - title: Instalación de sistemas
       href: /servicios/instalacion/
-      image: /images/servicios/instalacion-sistemas-contra-incendio.avif
+      image: /images/servicios/integracion-sistemas-contra-incendio.avif
       imageAlt: Instalación de equipo contra incendio en un inmueble
       badge: Proyecto y montaje
       description: "La protección pasiva se mide en sitio antes de comprometer un modelo."

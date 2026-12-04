@@ -4,7 +4,7 @@ description: Un detector fotoeléctrico utiliza una cámara óptica para reconoc
 cardTitle: Detectores de humo fotoeléctricos
 cardDescription: Detección óptica de humo con aviso local, interconexión o integración a panel.
 category: deteccion-alarmas
-image: /images/productos/dispositivos-deteccion-alarma.avif
+image: /images/productos/detector-humo-fotoelectrico-plafon.avif
 price: Cotizar
 brand: CONINC
 order: 6

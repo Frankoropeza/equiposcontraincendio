@@ -229,7 +229,7 @@ export const GIROS_CATALOGO: Record<string, GiroCatalogCard> = {
     description: 'Botiquín abastecido y señalizado para cumplir el mínimo de tu negocio.',
     href: '/productos/botiquin-primeros-auxilios/',
     ctaLabel: 'Botiquines',
-    image: '/images/showcase/proteccion-primeros-auxilios.svg',
+    image: '/images/showcase/proteccion-primeros-auxilios.avif',
     imageAlt: 'Botiquín de primeros auxilios',
     badge: 'Producto',
     specs: [

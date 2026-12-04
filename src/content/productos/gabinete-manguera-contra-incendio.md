@@ -5,7 +5,7 @@ description: Elige un gabinete con manguera por medidas útiles, montaje y compo
 cardTitle: Gabinetes contra incendio
 cardDescription: Montaje y espacio interior para organizar el equipo de la red.
 category: hidrantes-mangueras
-image: /images/productos/extintor-oficina-gabinete.avif
+image: /images/productos/gabinete-manguera-contra-incendio-abierto.avif
 price: Cotizar
 brand: CONINC
 order: 7

@@ -5,7 +5,7 @@ description: Extintores de polvo químico seco ABC para riesgos de sólidos, lí
 cardTitle: "Extintores PQS ABC"
 cardDescription: 'PQS ABC para riesgos mixtos: compara clasificación, carga y formato de 1 a 70 kg.'
 category: extintores
-image: /images/showcase/extintores-catalogo-profesional.avif
+image: /images/productos/extintor-pqs-abc-portatil.avif
 price: "Cotizar"
 featured: true
 order: 1

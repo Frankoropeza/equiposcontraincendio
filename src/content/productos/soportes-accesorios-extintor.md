@@ -4,7 +4,7 @@ description: Selecciona soportes, abrazaderas y gabinetes por cilindro, peso car
 cardTitle: "Soportes y accesorios para extintor"
 cardDescription: 'Geometría y peso cargado: accesorio y anclaje.'
 category: accesorios
-image: /images/showcase/refacciones-equipo-contra-incendio.avif
+image: /images/productos/soportes-accesorios-extintor-gancho.avif
 price: "Cotizar"
 brand: "CONINC"
 order: 9

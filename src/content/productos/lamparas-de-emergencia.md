@@ -4,7 +4,7 @@ description: Lámparas de emergencia para rutas, escaleras y salidas. Compara di
 cardTitle: "Lámparas de emergencia"
 cardDescription: 'Autonomía y distribución: pruebas y mantenimiento.'
 category: senalizacion
-image: /images/productos/senalizacion-luces-emergencia.avif
+image: /images/productos/lampara-emergencia-dos-cabezales.avif
 price: "Cotizar"
 brand: "CONINC"
 order: 10

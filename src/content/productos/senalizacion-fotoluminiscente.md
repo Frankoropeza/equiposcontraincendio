@@ -4,7 +4,7 @@ description: Señalización fotoluminiscente para rutas y equipos. Evalúa carga
 cardTitle: "Señalización fotoluminiscente"
 cardDescription: 'Carga luminosa previa: continuidad del recorrido.'
 category: senalizacion
-image: /images/productos/senalizacion-luces-emergencia.avif
+image: /images/productos/senal-salida-fotoluminiscente.avif
 price: "Cotizar"
 brand: "CONINC"
 order: 8
