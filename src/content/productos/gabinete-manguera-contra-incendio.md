@@ -13,6 +13,8 @@ seoTitle: "Gabinete contra incendio de sobreponer o empotrar"
 seoModulos: ["gabinete contra incendio", "gabinete para manguera", "gabinete para hidrante"]
 seoDescription: "Gabinete contra incendio de sobreponer o de empotrar: gabinete para manguera de 15 o 30 m y gabinete para hidrante según tu muro. Cotiza en CDMX y Edomex."
 faqs:
+- question: ¿Qué debe llevar un gabinete contra incendio?
+  answer: "Lo que debe llevar depende de la clase de servicio que el proyecto le asigne, y ahí está la confusión más común. Un gabinete pensado para que lo use el ocupante lleva manguera de 1½ pulgadas con su chiflón, lista para operar por una persona. Uno pensado para el cuerpo de bomberos lleva salida de 2½ sin manguera. Y hay configuraciones que combinan ambas. Antes de cotizar, define quién va a operar la red: de esa respuesta salen el diámetro, la manguera, la válvula y el chiflón."
 - question: ¿Cuánto cuesta un gabinete contra incendio?
   answer: "En el mercado mexicano el gabinete de sobreponer se ofrece aproximadamente entre 1,900 pesos el de 15 metros y 6,500 el de 30 metros ya equipado con válvula, manguera y chiflón. Un análisis de precios unitarios de 2025 sitúa el gabinete vacío entre 2,800 y 4,500. La diferencia la hace el equipamiento, así que pide la cotización desglosada: gabinete, válvula angular, manguera, chiflón y soporte por separado."
 - question: ¿Gabinete equipado significa que incluye todo?

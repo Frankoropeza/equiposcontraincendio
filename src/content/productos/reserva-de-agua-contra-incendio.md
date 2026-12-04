@@ -13,6 +13,8 @@ seoTitle: "Reserva de agua contra incendio y cisterna"
 seoModulos: ["reserva de agua contra incendio", "cisterna contra incendio", "tanque dedicado"]
 seoDescription: "Reserva de agua contra incendio para tu red: cisterna contra incendio dedicada o tanque dedicado, con el volumen calculado para tu red. Cotiza en CDMX."
 faqs:
+- question: ¿Qué diferencia hay entre un tanque de agua y una cisterna?
+  answer: "En el uso común se nombran igual, pero para la red contra incendio lo que importa no es el nombre sino tres cosas: que el volumen de incendio esté reservado y no se pueda consumir en el servicio diario, que la succión de la bomba lo tome por debajo del nivel de uso general, y que la reposición esté resuelta. Un tanque elevado, una cisterna enterrada o un tanque superficial pueden cumplir si respetan eso; cualquiera de los tres falla si el agua del incendio es la misma que se usa para lavar."
 - question: ¿Cuántos litros necesito para mi inmueble?
   answer: El volumen se determina con la demanda, duración y criterios aplicables al sistema. No puede deducirse de una cifra genérica por superficie.
     Comparte la memoria hidráulica o solicita revisar la información necesaria para desarrollarla.

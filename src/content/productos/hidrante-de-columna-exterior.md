@@ -13,6 +13,12 @@ seoTitle: "Hidrante de columna exterior contra incendio"
 seoModulos: ["hidrante de columna", "hidrante exterior", "hidrante para parque industrial"]
 seoDescription: "Hidrante de columna exterior contra incendio: hidrante exterior de dos salidas e hidrante para parque industrial, nave y predio. Cotiza en CDMX y Edomex."
 faqs:
+- question: ¿Qué ventajas tiene el hidrante de columna seca?
+  answer: "Que la columna se vacía sola cuando se cierra la válvula principal, así que no queda agua expuesta en el tramo vertical. Eso evita daño por congelamiento donde hay heladas y, sobre todo, que una columna rota por el golpe de un vehículo deje fugando la red. La contrapartida es que la válvula de control queda bajo nivel y hay que poder llegar a ella para maniobrar y para darle servicio."
+- question: ¿Qué distancia debe haber entre hidrantes?
+  answer: "No existe una distancia universal y conviene desconfiar de quien dé una cifra sin ver el inmueble. La separación sale del proyecto hidráulico y del reglamento aplicable en la localidad, y la determinan el alcance de la manguera prevista, la superficie que debe quedar cubierta y los accesos por donde entraría el cuerpo de bomberos. Pide que la propuesta muestre la cobertura dibujada sobre el plano, no un número suelto."
+- question: ¿Cómo se instala un hidrante de columna?
+  answer: "Es trabajo de obra, no solo suministro de la pieza. Implica el ramal de alimentación desde la red, la válvula de control con su registro accesible, el dado o base de concreto que lo sostiene, la protección contra impacto vehicular cuando queda en zona de maniobra y la prueba de presión del tramo. Cotiza el hidrante y la obra por separado para poder comparar propuestas."
 - question: ¿Columna seca significa que el hidrante resiste cualquier impacto?
   answer: No. La configuración de columna no acredita por sí sola protección contra golpes. Revisa diseño del modelo y condiciones del sitio, incluida
     la protección física prevista sin bloquear el acceso.

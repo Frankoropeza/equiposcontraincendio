@@ -13,6 +13,8 @@ seoDescription: "Capucha para bombero con barrera de partículas bajo el casco: 
 relatedProducts: ["botas-brigada-contra-incendio"]
 relatedServices: ["diagnostico-de-riesgo", "gestion-documental"]
 faqs:
+- question: ¿Es lo mismo que una capucha de escape?
+  answer: "No, y conviene no confundirlas porque resuelven problemas distintos. Esta capucha es parte del equipo de protección personal del brigadista: trabaja junto al chaquetón y al equipo de respiración autónoma, y cubre la piel que el casco y la careta dejan expuesta. Una capucha de escape es un dispositivo de evacuación para alguien que necesita salir de una atmósfera con humo, con su propio filtro o suministro. Si lo que buscas es equipar a la brigada para entrar, es esta; si es para que el personal salga, es otro producto."
 - question: ¿Una capucha con barrera de partículas sustituye un respirador?
   answer: No. La barrera del textil y la protección respiratoria tienen funciones distintas; la capucha no suministra aire ni reemplaza la selección de ERA.
 - question: ¿El largo garantiza el traslape bajo el chaquetón?
