@@ -51,7 +51,7 @@ vitrina:
       ctaLabel: Ver botiquines
     - title: Camilla rígida de rescate
       href: /productos/camilla-rigida-de-rescate/
-      image: /images/productos/camilla-rigida-de-rescate-brigada.svg
+      image: /images/productos/camilla-rigida-de-rescate-brigada.avif
       imageAlt: Camilla rígida de rescate de polietileno con cinturones de sujeción
       badge: Traslado
       description: "La elección empieza por el recorrido, no por el modelo."
@@ -65,7 +65,7 @@ vitrina:
       ctaLabel: Ver camillas
     - title: Manta ignífuga
       href: /productos/manta-ignifuga/
-      image: /images/productos/manta-ignifuga-trabajos-en-caliente.svg
+      image: /images/productos/manta-ignifuga-trabajos-en-caliente.avif
       imageAlt: Manta ignífuga de fibra de vidrio cubriendo equipo durante trabajos en caliente
       badge: Trabajos en caliente
       description: "Cubre lo que puede prender mientras se corta o se suelda."
@@ -79,7 +79,7 @@ vitrina:
       ctaLabel: Ver mantas ignífugas
     - title: Desfibrilador DEA
       href: /productos/desfibrilador-dea/
-      image: /images/productos/desfibrilador-dea-gabinete-muro.svg
+      image: /images/productos/desfibrilador-dea-gabinete-muro.avif
       imageAlt: Desfibrilador externo automático en gabinete de pared con visor
       badge: Punto fijo
       description: "El gasto principal no es el equipo sino lo que caduca dentro de él."

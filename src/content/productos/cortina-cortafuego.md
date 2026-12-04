@@ -4,7 +4,7 @@ description: Cortinas cortafuego enrollables de acero o textiles para claros don
 cardTitle: "Cortina cortafuego"
 cardDescription: "Para claros donde no cabe una puerta."
 category: proteccion-pasiva
-image: /images/productos/cortina-cortafuego-enrollable.svg
+image: /images/productos/cortina-cortafuego-enrollable.avif
 price: "Cotizar"
 brand: "CONINC"
 order: 2

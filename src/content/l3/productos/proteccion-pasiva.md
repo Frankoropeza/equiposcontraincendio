@@ -12,7 +12,7 @@ seo:
   description: "Protección pasiva contra incendio en CDMX y Edomex: puerta y cortina cortafuego, y pintura intumescente para la estructura metálica del inmueble."
   serviceName: Protección pasiva contra incendio
   serviceType: Suministro e instalación de compartimentación y protección estructural contra incendio
-  image: /images/productos/puerta-cortafuego-hoja-y-marco.svg
+  image: /images/productos/puerta-cortafuego-hoja-y-marco.avif
 breadcrumb: Protección pasiva
 wa: "Hola, quiero revisar la protección pasiva de mi inmueble. El proyecto y los claros son:"
 menuCtaSub: Claros y resistencia
@@ -37,7 +37,7 @@ vitrina:
   tarjetas:
     - title: Puerta cortafuego
       href: /productos/puerta-cortafuego/
-      image: /images/productos/puerta-cortafuego-hoja-y-marco.svg
+      image: /images/productos/puerta-cortafuego-hoja-y-marco.avif
       imageAlt: Puerta cortafuego de acero con marco y barra antipánico en un cubo de escalera
       badge: Rutas de evacuación
       description: "Cierra el hueco del muro que compartimenta. Solo cumple si cierra sola."
@@ -51,7 +51,7 @@ vitrina:
       ctaLabel: Ver puertas cortafuego
     - title: Cortina cortafuego
       href: /productos/cortina-cortafuego/
-      image: /images/productos/cortina-cortafuego-enrollable.svg
+      image: /images/productos/cortina-cortafuego-enrollable.avif
       imageAlt: Cortina cortafuego enrollable descendiendo sobre el acceso de una nave
       badge: Claros amplios
       description: "Para el claro de nave o andén donde una puerta sería impracticable."
@@ -65,7 +65,7 @@ vitrina:
       ctaLabel: Ver cortinas cortafuego
     - title: Pintura intumescente
       href: /productos/pintura-intumescente/
-      image: /images/productos/pintura-intumescente-estructura-metalica.svg
+      image: /images/productos/pintura-intumescente-estructura-metalica.avif
       imageAlt: Estructura metálica recubierta con pintura intumescente blanca
       badge: Estructura metálica
       description: "El acero no se quema, pero pierde capacidad con el calor."

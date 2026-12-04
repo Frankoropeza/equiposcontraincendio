@@ -4,7 +4,7 @@ description: Recubrimiento que se expande con el calor y aísla el acero para qu
 cardTitle: "Pintura intumescente"
 cardDescription: "Protege el acero por espesor, no por litros."
 category: proteccion-pasiva
-image: /images/productos/pintura-intumescente-estructura-metalica.svg
+image: /images/productos/pintura-intumescente-estructura-metalica.avif
 price: "Cotizar"
 brand: "CONINC"
 order: 3

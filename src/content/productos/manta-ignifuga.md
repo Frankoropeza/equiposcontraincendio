@@ -4,7 +4,7 @@ description: Mantas de fibra de vidrio y de silicato para cubrir chispa y escori
 cardTitle: "Manta ignífuga"
 cardDescription: "Para soldadura o para emergencia: no es lo mismo."
 category: rescate-primeros-auxilios
-image: /images/productos/manta-ignifuga-trabajos-en-caliente.svg
+image: /images/productos/manta-ignifuga-trabajos-en-caliente.avif
 price: "Cotizar"
 brand: "CONINC"
 order: 13

@@ -4,7 +4,7 @@ description: Puertas cortafuego de una o dos hojas, con barra antipánico y cier
 cardTitle: "Puerta cortafuego"
 cardDescription: "Resistencia en minutos, marco y herraje."
 category: proteccion-pasiva
-image: /images/productos/puerta-cortafuego-hoja-y-marco.svg
+image: /images/productos/puerta-cortafuego-hoja-y-marco.avif
 price: "Cotizar"
 brand: "CONINC"
 order: 1

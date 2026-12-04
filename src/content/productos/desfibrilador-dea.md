@@ -4,7 +4,7 @@ description: Equipo DEA con gabinete, señalización y control de vigencia de el
 cardTitle: "Desfibrilador DEA"
 cardDescription: "Gabinete, señal y control de vigencias."
 category: rescate-primeros-auxilios
-image: /images/productos/desfibrilador-dea-gabinete-muro.svg
+image: /images/productos/desfibrilador-dea-gabinete-muro.avif
 price: "Cotizar"
 brand: "CONINC"
 order: 14

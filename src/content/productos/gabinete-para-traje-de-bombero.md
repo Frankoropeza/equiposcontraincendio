@@ -4,7 +4,7 @@ description: Gabinete de lámina para resguardar el conjunto estructural, el cas
 cardTitle: "Gabinete para traje de bombero"
 cardDescription: "Resguarda el equipo de brigada en punto fijo."
 category: equipo-bombero
-image: /images/productos/gabinete-para-traje-de-bombero.svg
+image: /images/productos/gabinete-para-traje-de-bombero.avif
 price: "Cotizar"
 brand: "CONINC"
 order: 31

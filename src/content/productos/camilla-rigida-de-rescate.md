@@ -4,7 +4,7 @@ description: Camilla rígida de polietileno para traslado de personas lesionadas
 cardTitle: "Camilla rígida de rescate"
 cardDescription: "Traslado con sujeción, para brigada capacitada."
 category: rescate-primeros-auxilios
-image: /images/productos/camilla-rigida-de-rescate-brigada.svg
+image: /images/productos/camilla-rigida-de-rescate-brigada.avif
 price: "Cotizar"
 brand: "CONINC"
 order: 12

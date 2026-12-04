@@ -4,7 +4,7 @@ description: Campana motorizada de 6, 8 y 10 pulgadas para notificación audible
 cardTitle: "Campana de alarma"
 cardDescription: "Notificación audible por nivel sonoro."
 category: deteccion-alarmas
-image: /images/productos/campana-de-alarma-contra-incendio.svg
+image: /images/productos/campana-de-alarma-contra-incendio.avif
 price: "Cotizar"
 brand: "CONINC"
 order: 21

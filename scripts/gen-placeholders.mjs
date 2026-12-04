@@ -184,38 +184,14 @@ function svg(icon) {
 
 // ── manifiesto: archivo → icono (sector: equipo contra incendio) ─────────────
 const MANIFEST = [
-  ['public/images/showcase/extintores-pqs-co2-agua.svg', 'extintor'],
-  ['public/images/showcase/deteccion-humo-alarma.svg', 'detector'],
-  ['public/images/showcase/hidrantes-mangueras-gabinete.svg', 'gabinete'],
-  ['public/images/showcase/senalizacion-rutas-evacuacion.svg', 'salida'],
-  ['public/images/showcase/sistemas-rociadores-supresion.svg', 'rociador'],
-  ['public/images/showcase/proteccion-primeros-auxilios.svg', 'primeros'],
-  ['public/images/servicios/instalacion-sistemas-contra-incendio.svg', 'instalacion'],
-  ['public/images/servicios/mantenimiento-recarga-extintores.svg', 'mantenimiento'],
-  ['public/images/servicios/inspeccion-dictamen-contra-incendio.svg', 'inspeccion'],
-  ['public/images/productos/extintor-pqs-6kg.svg', 'extintor'],
-  ['public/images/productos/extintor-co2-45kg.svg', 'co2'],
-  ['public/images/productos/extintor-clase-k-6l.svg', 'extintor'],
-  ['public/images/productos/detector-humo-fotoelectrico.svg', 'detector'],
-  ['public/images/productos/gabinete-manguera-contra-incendio.svg', 'gabinete'],
-  ['public/images/productos/senalizacion-fotoluminiscente.svg', 'salida'],
-  ['public/images/articulos/elegir-extintor-clase-fuego.svg', 'extintor'],
-  ['public/images/articulos/mantenimiento-recarga-extintores-nom.svg', 'mantenimiento'],
-  ['public/images/zonas/cobertura-cdmx.svg', 'hidrante'],
-  ['public/images/zonas/cobertura-edomex.svg', 'hidrante'],
-  ['public/images/casos/caso-exito-contra-incendio.svg', 'inspeccion'],
-  // Expansión de catálogo 2026-12-03 (outputs/demanda-2026-12-03/). Arte
-  // provisional de marca para las 8 fichas nuevas: deja el build verde sin
-  // publicar una fotografía que no corresponde al producto. Sustituir por AVIF
-  // real cuando lleguen las fotos (ver outputs/demanda-2026-12-03/prompts-imagenes.json).
-  ['public/images/productos/puerta-cortafuego-hoja-y-marco.svg', 'salida'],
-  ['public/images/productos/cortina-cortafuego-enrollable.svg', 'salida'],
-  ['public/images/productos/pintura-intumescente-estructura-metalica.svg', 'instalacion'],
-  ['public/images/productos/camilla-rigida-de-rescate-brigada.svg', 'primeros'],
-  ['public/images/productos/manta-ignifuga-trabajos-en-caliente.svg', 'accesorios'],
-  ['public/images/productos/desfibrilador-dea-gabinete-muro.svg', 'primeros'],
-  ['public/images/productos/campana-de-alarma-contra-incendio.svg', 'detector'],
-  ['public/images/productos/gabinete-para-traje-de-bombero.svg', 'gabinete'],
+  // VACÍO A PROPÓSITO (2026-12-04, decisión de Frank): en el sitio no queda
+  // ningún dibujo. Las 20 imágenes que este manifiesto generaba eran arte
+  // provisional —«imagen próximamente» y siluetas por categoría— y todas
+  // fueron sustituidas por fotografía; ninguna estaba ya referenciada desde
+  // src/. El generador se conserva para andamiar un catálogo nuevo, pero no
+  // debe volver a declarar una imagen que ya tiene foto: el SVG quedaría
+  // encima. Antes de añadir una entrada, comprueba que la ruta no exista ya
+  // como .avif en public/images/.
 ];
 
 let n = 0;
