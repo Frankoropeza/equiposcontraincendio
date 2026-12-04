@@ -4,7 +4,7 @@ description: Extintores clase K de químico húmedo para aceites y grasas de coc
 cardTitle: "Extintores clase K para cocinas"
 cardDescription: 'Químico húmedo para cocción: 4, 6 y 9.46 L con selección según la cocina.'
 category: extintores
-image: /images/productos/extintor-clase-k-cocina-industrial.avif
+image: /images/productos/extintor-clase-k-acero-inoxidable.avif
 price: "Cotizar"
 order: 3
 seoTitle: "Extintor tipo K (clase K): venta y recarga para cocinas"

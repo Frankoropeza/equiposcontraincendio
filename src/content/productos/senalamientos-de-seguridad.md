@@ -4,7 +4,7 @@ description: Señalamientos de prohibición, obligación, advertencia y condici�
 cardTitle: "Señalamientos de seguridad"
 cardDescription: 'Riesgo y función: material, medida y montaje.'
 category: senalizacion
-image: /images/productos/senalamientos-de-seguridad-salida-emergencia.avif
+image: /images/productos/senalamientos-seguridad-extintor-salida-auxilios.avif
 price: "Cotizar"
 brand: "CONINC"
 order: 9

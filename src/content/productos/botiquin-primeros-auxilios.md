@@ -4,7 +4,7 @@ description: Botiquines de pared, portátiles y vehiculares. Define contenido co
 cardTitle: "Botiquín de primeros auxilios"
 cardDescription: 'Listado aprobado: acceso y reposición.'
 category: rescate-primeros-auxilios
-image: /images/productos/botiquin-primeros-auxilios-empresa.avif
+image: /images/productos/botiquin-pared-metal-primeros-auxilios.avif
 price: "Cotizar"
 brand: "CONINC"
 order: 11

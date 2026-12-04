@@ -4,7 +4,7 @@ description: Señalamiento de extintor para identificar el equipo desde la circu
 cardTitle: "Señalamiento de extintor"
 cardDescription: 'Distancia de observación: plano o doble vista.'
 category: senalizacion
-image: /images/productos/senalamiento-de-extintor-muro.avif
+image: /images/productos/senalamiento-extintor-pvc-rojo.avif
 price: "Cotizar"
 order: 15
 seoTitle: "Señalamiento de extintor: señalética, medidas y venta"

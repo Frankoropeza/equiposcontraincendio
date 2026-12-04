@@ -5,7 +5,7 @@ description: Extintores de agua a presión para sólidos combustibles, con compa
 cardTitle: "Extintores de agua y espuma AFFF"
 cardDescription: Agua a presión para sólidos; compara sus diferencias frente a niebla y espuma.
 category: extintores
-image: /images/productos/extintor-de-agua-almacen-carton-clase-a.avif
+image: /images/productos/extintor-agua-presurizada-inoxidable.avif
 price: "Cotizar"
 order: 4
 seoTitle: "Extintor de agua a presión y de espuma AFFF: venta en CDMX"

@@ -5,7 +5,7 @@ description: Cotiza supresión de cocina por aparatos, campana y ducto. Revisa e
 cardTitle: Supresión para cocina UL 300
 cardDescription: Protección de cocina definida por aparatos y extracción.
 category: supresion-fija
-image: /images/productos/cocina-comercial-campana-de-extraccion.avif
+image: /images/productos/sistema-supresion-cocina-campana.avif
 price: Cotizar
 brand: CONINC
 order: 13

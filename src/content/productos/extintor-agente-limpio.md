@@ -5,7 +5,7 @@ description: Compara extintores de agente limpio Halotron I y FE-36 para áreas 
 cardTitle: "Extintores de agente limpio"
 cardDescription: Comparativa de Halotron I y FE-36 para seleccionar agente, modelo y servicio.
 category: extintores
-image: /images/productos/extintor-agente-limpio-site-de-servidores.avif
+image: /images/productos/extintor-agente-limpio-portatil.avif
 price: "Cotizar"
 order: 5
 seoTitle: "Extintores de agente limpio: venta para sites"
