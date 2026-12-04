@@ -1,8 +1,9 @@
 # CONINC · EQUIPOSCONTRAINCENDIO.COM — venta, instalación y mantenimiento de equipo contra incendio
 
 > Venta de equipo contra incendio en México: extintores, detección y alarmas,
-> hidrantes, rociadores, señalamientos de seguridad, lámparas de emergencia y botiquines,
-> con instalación, mantenimiento, recarga e inspección.
+> hidrantes, rociadores, protección pasiva, señalamientos de seguridad, lámparas de
+> emergencia, equipo de rescate y botiquines, con instalación, mantenimiento, recarga
+> e inspección.
 > Cobertura en Ciudad de México y Estado de México. Cotización por contacto.
 
 Idioma: español (es-MX). País: México.
@@ -23,7 +24,8 @@ Idioma: español (es-MX). País: México.
 - Hidrantes y mangueras: gabinetes con manguera, mangueras de 1½ y 2½ pulgadas, válvulas angulares, pitones de chorro y niebla, carretes porta manguera, racores y adaptadores de rosca, llaves spanner, hidrantes de columna exteriores, tomas siamesas y reserva de agua contra incendio.
 - Sistemas fijos de supresión: rociadores automáticos, supresión de cocina con agente húmedo listado UL 300, agente limpio HFC-227ea y FK-5-1-12, CO2, niebla de agua, bombas contra incendio y jockey, válvulas de control, diluvio y preacción, y paneles de liberación de agente.
 - Señalización y emergencia: señalamientos de seguridad industriales (NOM-026) y de protección civil (NOM-003-SSPC), señalización fotoluminiscente y lámparas de emergencia.
-- Rescate y primeros auxilios: botiquines de primeros auxilios para centros de trabajo.
+- Rescate y primeros auxilios: botiquines de primeros auxilios para centros de trabajo, camillas rígidas de rescate, desfibriladores externos automáticos (DEA) con gabinete, mantas ignífugas y gabinetes para traje de bombero.
+- Protección pasiva: puertas cortafuego de una o dos hojas con barra antipánico y cierrapuertas, cortinas cortafuego enrollables para claros amplios y pintura (recubrimiento) intumescente para estructura metálica. No descargan ningún agente: compartimentan el inmueble y protegen la estructura para ganar tiempo de evacuación.
 - Accesorios y refacciones: soportes, bases vehiculares, gabinetes para extintor y refacciones.
 
 ## Servicios
@@ -104,6 +106,17 @@ Idioma: español (es-MX). País: México.
 - [Requisitos de Protección Civil para empresas](https://equiposcontraincendio.com/blog/requisitos-proteccion-civil-negocio/): pilar de requisitos por giro, superficie y aforo.
 - [Programa Interno de Protección Civil](https://equiposcontraincendio.com/blog/programa-interno-proteccion-civil/): qué es, quién está obligado y quién lo elabora.
 - [Formatos descargables](https://equiposcontraincendio.com/plantillas/): bitácora de revisión, acta de simulacro y censo de brigada.
+- [Protección pasiva contra incendio](https://equiposcontraincendio.com/productos/proteccion-pasiva/): puerta y cortina cortafuego y pintura intumescente; se especifican por minutos de resistencia y por espesor de película seca.
+- [Puerta cortafuego](https://equiposcontraincendio.com/productos/puerta-cortafuego/): una o dos hojas, barra antipánico y cierrapuertas; la resistencia la fija el muro que atraviesa y solo cumple si cierra sola (NFPA 80 como referencia de prueba).
+- [Cortina cortafuego enrollable](https://equiposcontraincendio.com/productos/cortina-cortafuego/): para el claro de nave o andén donde una puerta sería impracticable; desciende con la señal de alarma y por falla de energía.
+- [Pintura intumescente](https://equiposcontraincendio.com/productos/pintura-intumescente/): recubrimiento para estructura metálica; se especifica por espesor de película seca según el perfil, se verifica con galga y se registra.
+- [Rescate y primeros auxilios](https://equiposcontraincendio.com/productos/rescate-primeros-auxilios/): botiquín, camilla rígida, manta ignífuga y DEA para la brigada; el equipo se define con el procedimiento y la capacitación.
+- [Camilla rígida de rescate](https://equiposcontraincendio.com/productos/camilla-rigida-de-rescate/): de polietileno con cinturones de sujeción, para el traslado al punto de reunión; medidas, capacidad de carga y montaje en muro.
+- [Desfibrilador externo automático (DEA)](https://equiposcontraincendio.com/productos/desfibrilador-dea/): equipo con gabinete y señalización; el gasto recurrente está en la vigencia de electrodos y batería.
+- [Manta ignífuga](https://equiposcontraincendio.com/productos/manta-ignifuga/): fibra de vidrio o silicato para trabajos en caliente, y manta de emergencia; el dato que manda es la temperatura de servicio.
+- [Campana de alarma contra incendio](https://equiposcontraincendio.com/productos/campana-de-alarma-contra-incendio/): notificación audible de 6, 8 y 10 pulgadas; el criterio es el nivel sonoro sobre el ruido de fondo, no el tamaño de la copa.
+- [Gabinete para traje de bombero](https://equiposcontraincendio.com/productos/gabinete-para-traje-de-bombero/): de lámina, para traje estructural, casco, botas y ERA; capacidad de uno o dos equipos, con ventilación.
+- [Marcas de equipo contra incendio](https://equiposcontraincendio.com/marcas/): directorio multimarca con 26 fabricantes (Amerex, Kidde, Badger, Buckeye, ANSUL, ExtinguiMex, Notifier, Fire-Lite, Silent Knight, System Sensor, Gamewell-FCI, Xtralis, Hochiki, Edwards, Simplex, Potter, Macurco, Viking, Tyco, Victaulic, MSA Safety, Cairns, Globe, Dräger, Bullard, Tornatech). Cada ficha es una GUÍA DE SELECCIÓN por familia de equipo, no una lista de SKU: la disponibilidad, el precio y la documentación se confirman por modelo al cotizar.
 - [Nosotros](https://equiposcontraincendio.com/nosotros/): quiénes somos.
 - [Contacto](https://equiposcontraincendio.com/contacto/): cotizaciones y contacto.
 
