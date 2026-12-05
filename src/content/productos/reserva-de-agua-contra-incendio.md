@@ -10,7 +10,7 @@ price: Cotizar
 brand: CONINC
 order: 30
 seoTitle: "Reserva de agua contra incendio y cisterna"
-seoModulos: ["reserva de agua contra incendio", "cisterna contra incendio", "tanque dedicado"]
+seoModulos: ["Reserva de agua contra incendio", "Cisterna", "Tanque dedicado"]
 seoDescription: "Reserva de agua contra incendio para tu red: cisterna contra incendio dedicada o tanque dedicado, con el volumen calculado para tu red. Cotiza en CDMX."
 faqs:
 - question: ¿Qué diferencia hay entre un tanque de agua y una cisterna?

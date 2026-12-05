@@ -8,7 +8,7 @@ image: /images/productos/conjunto-estructural-chaqueton-pantalon.avif
 price: "Cotizar"
 order: 25
 seoTitle: "Trajes para bomberos | Chaquetón y pantalón"
-seoModulos: ["trajes para bomberos", "chaquetón y pantalón de bombero", "traje estructural"]
+seoModulos: ["Trajes para bomberos", "Chaquetón y pantalón", "Estructural"]
 seoDescription: "Trajes para bomberos para la brigada de tu empresa: chaquetón y pantalón de bombero en configuración de traje estructural. Cotiza según el riesgo en CDMX."
 relatedProducts: ["traje-aproximacion-aluminizado", "equipo-respiracion-autonoma-era"]
 relatedServices: ["diagnostico-de-riesgo", "capacitacion-dc3", "inspeccion"]

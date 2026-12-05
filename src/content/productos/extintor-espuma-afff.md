@@ -8,7 +8,7 @@ image: /images/productos/extintor-espuma-afff-portatil.avif
 price: "Cotizar"
 order: 43
 seoTitle: "Extintor de espuma AFFF para clase A y B"
-seoModulos: ["extintor de espuma AFFF", "venta de extintores de espuma", "AFFF de 6 a 150 L"]
+seoModulos: ["Extintor de espuma AFFF", "Venta", "De 6 a 150 L"]
 seoDescription: "Extintor de espuma AFFF para líquidos inflamables: venta de extintores de espuma en presentaciones de AFFF de 6 a 150 L, con recarga en CDMX y Edomex."
 faqs:
 - question: ¿AFFF sirve para cualquier solvente?

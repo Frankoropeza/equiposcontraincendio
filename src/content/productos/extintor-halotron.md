@@ -9,7 +9,7 @@ image: /images/productos/extintor-halotron-agente-limpio.avif
 price: "Cotizar"
 order: 45
 seoTitle: "Extintor de halotron agente limpio"
-seoModulos: ["extintor de halotron", "venta de extintores de halotron", "halotron de 2.5 a 15 lb"]
+seoModulos: ["Extintor de Halotron", "Venta", "De 2.5 a 15 lb"]
 seoDescription: "Extintor de halotron, agente limpio para electrónica: venta de extintores de halotron en presentaciones de halotron de 2.5 a 15 lb. Cotiza en CDMX."
 faqs:
 - question: ¿Halotron es lo mismo que agente limpio?

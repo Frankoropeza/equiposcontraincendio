@@ -8,7 +8,7 @@ image: /images/productos/traje-aproximacion-aluminizado.avif
 price: "Cotizar"
 order: 24
 seoTitle: "Traje aluminizado | Selección y cotización"
-seoModulos: ["traje aluminizado", "traje de aproximación", "traje para calor radiante"]
+seoModulos: ["Traje aluminizado", "Aproximación", "Calor radiante"]
 seoDescription: "Traje aluminizado para calor radiante industrial: traje de aproximación según distancia y exposición, y traje para calor radiante. Cotiza en CDMX."
 relatedProducts: ["conjunto-estructural-chaqueton-pantalon", "equipo-respiracion-autonoma-era"]
 relatedServices: ["diagnostico-de-riesgo", "capacitacion-dc3", "inspeccion"]

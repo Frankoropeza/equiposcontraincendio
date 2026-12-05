@@ -8,7 +8,7 @@ image: /images/productos/pintura-intumescente-estructura-metalica.avif
 price: "Cotizar"
 brand: "CONINC"
 order: 3
-seoModulos: ["pintura intumescente", "venta de recubrimiento intumescente", "espesor por perfil"]
+seoModulos: ["Pintura intumescente", "Venta", "Espesor por perfil"]
 seoDescription: "Pintura intumescente para estructura metálica: venta de recubrimiento intumescente especificado por espesor según el perfil y la resistencia buscada."
 faqs:
 - question: ¿Cuánto cuesta la pintura intumescente?

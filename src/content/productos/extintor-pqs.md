@@ -9,7 +9,7 @@ image: /images/productos/extintor-pqs-abc-portatil.avif
 price: "Cotizar"
 featured: true
 order: 1
-seoModulos: ["extintor PQS", "venta de extintores PQS ABC", "extintor PQS de 1 a 70 kg"]
+seoModulos: ["Extintor PQS", "Venta de extintores ABC", "De 1 a 70 kg"]
 seoTitle: "Extintores PQS ABC de 1 a 70 kg | Cotización en CDMX"
 seoDescription: "Extintor PQS de polvo químico seco ABC: venta de extintores PQS portátiles y sobre ruedas. Compara el extintor PQS de 1 a 70 kg y cotiza en CDMX."
 variantes:

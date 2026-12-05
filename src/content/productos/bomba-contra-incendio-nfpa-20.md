@@ -10,7 +10,7 @@ price: Cotizar
 brand: CONINC
 order: 17
 seoTitle: "Bomba contra incendio NFPA 20: venta e instalación"
-seoModulos: ["bomba contra incendio", "venta de bombas contra incendio", "bomba contra incendio NFPA 20"]
+seoModulos: ["Bomba contra incendio", "Venta de bombas", "NFPA 20"]
 seoDescription: "Bomba contra incendio para hidrantes y rociadores: venta de bombas contra incendio e instalación de la bomba contra incendio NFPA 20 en CDMX y Edomex."
 faqs:
 - question: ¿Cuánto cuesta una bomba contra incendio?

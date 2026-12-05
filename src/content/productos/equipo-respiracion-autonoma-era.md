@@ -8,7 +8,7 @@ image: /images/productos/equipo-respiracion-autonoma-era.avif
 price: "Cotizar"
 order: 26
 seoTitle: "Equipo de respiración autónoma | ERA y SCBA"
-seoModulos: ["equipo de respiración autónoma", "ERA para brigada", "SCBA para bomberos"]
+seoModulos: ["Equipo de respiración autónoma", "ERA para brigada", "SCBA"]
 seoDescription: "Equipo de respiración autónoma para tu brigada: ERA para brigada configurado según el riesgo y SCBA para bomberos con sus datos completos. Cotiza en CDMX."
 relatedProducts: ["traje-aproximacion-aluminizado", "conjunto-estructural-chaqueton-pantalon"]
 relatedServices: ["diagnostico-de-riesgo", "capacitacion-dc3", "inspeccion"]

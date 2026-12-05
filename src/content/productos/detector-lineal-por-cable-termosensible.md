@@ -9,7 +9,7 @@ price: Cotizar
 brand: CONINC
 order: 39
 seoTitle: "Detector lineal por cable termosensible"
-seoModulos: ["detector lineal por cable", "cable termosensible", "cable para charolas"]
+seoModulos: ["Detector lineal por cable", "Termosensible", "Charolas"]
 seoDescription: "Detector lineal por cable termosensible para charolas y túneles: cable termosensible digital o analógico y cable para charolas de cableado. Cotiza en CDMX."
 faqs:
 - question: ¿Solo el cable analógico puede indicar la distancia a una alarma?

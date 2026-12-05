@@ -8,7 +8,7 @@ image: /images/productos/tablero-brigada-emergencia-acrilico.avif
 price: "Cotizar"
 order: 16
 seoTitle: "Tablero acrílico para brigada de emergencia"
-seoModulos: ["tablero acrílico para brigada", "tablero de emergencia", "información de brigada"]
+seoModulos: ["Tablero acrílico para brigada", "Emergencias", "Información"]
 seoDescription: "Tablero acrílico para brigada de emergencia: tablero de emergencia con la información de brigada a la vista del personal. Cotiza en CDMX y Edomex."
 faqs:
 - question: ¿Incluye nombres y directorio de emergencia?

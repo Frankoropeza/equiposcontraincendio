@@ -8,7 +8,7 @@ image: /images/productos/desfibrilador-dea-gabinete-muro.avif
 price: "Cotizar"
 brand: "CONINC"
 order: 14
-seoModulos: ["desfibrilador externo automático", "venta de DEA", "gabinete y vigencias"]
+seoModulos: ["Desfibrilador externo automático", "Venta de DEA", "Gabinete"]
 seoDescription: "Desfibrilador externo automático para centros de trabajo: venta de DEA con gabinete, señalización y control de vigencias de electrodos y batería."
 faqs:
 - question: ¿Cuánto cuesta un desfibrilador DEA en México?

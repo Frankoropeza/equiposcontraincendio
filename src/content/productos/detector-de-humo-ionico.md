@@ -9,7 +9,7 @@ price: Cotizar
 brand: CONINC
 order: 35
 seoTitle: "Detector de humo iónico contra incendio"
-seoModulos: ["detector de humo iónico", "venta de detectores iónicos", "iónico o fotoeléctrico"]
+seoModulos: ["Detector de humo iónico", "Venta", "Iónico o fotoeléctrico"]
 seoDescription: "Detector de humo iónico para fuegos de llama rápida: venta de detectores iónicos convencionales o direccionables y cuándo elegir iónico o fotoeléctrico."
 faqs:
 - question: ¿Puedo cambiar un iónico por un fotoeléctrico en la misma base?

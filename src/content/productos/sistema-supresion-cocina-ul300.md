@@ -10,7 +10,7 @@ price: Cotizar
 brand: CONINC
 order: 13
 seoTitle: "Sistema de supresión para cocina UL 300 | Campana"
-seoModulos: ["sistema de supresión para cocina", "supresión UL 300", "campana de restaurante"]
+seoModulos: ["Sistema de supresión para cocina", "UL 300", "Campanas"]
 seoDescription: "Sistema de supresión para cocina comercial: supresión UL 300 con tanque de agente sobre la campana de restaurante. Cotiza en CDMX y Edomex."
 faqs:
 - question: ¿Un tanque de tres galones cubre toda mi campana?

@@ -9,7 +9,7 @@ price: Cotizar
 brand: CONINC
 order: 42
 seoTitle: "Panel de voz y evacuación contra incendio"
-seoModulos: ["panel de voz y evacuación", "sistema de voz y evacuación", "voz para edificio alto"]
+seoModulos: ["Panel de voz y evacuación", "Sistema de voz", "Edificio alto"]
 seoDescription: "Panel de voz y evacuación para hotel, plaza y edificio: sistema de voz y evacuación por zonas y voz para edificio alto que guía la salida. Cotiza en CDMX."
 faqs:
 - question: ¿Todo edificio alto debe evacuar por la misma secuencia de pisos?

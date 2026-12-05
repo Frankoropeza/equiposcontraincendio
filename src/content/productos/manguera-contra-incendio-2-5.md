@@ -10,7 +10,7 @@ price: Cotizar
 brand: CONINC
 order: 23
 seoTitle: "Manguera contra incendio de 2½ pulgadas"
-seoModulos: ["manguera de 2½ pulgadas", "manguera para hidrante", "manguera de 2½ de 15 a 30 m"]
+seoModulos: ["Manguera de 2½ pulgadas", "Hidrante", "De 15 a 30 m"]
 seoDescription: "Manguera de 2½ pulgadas contra incendio: manguera para hidrante y toma exterior, en manguera de 2½ de 15 a 30 m con racores. Cotiza en CDMX y Edomex."
 faqs:
 - question: ¿Puedo unir varios tramos de 2½?

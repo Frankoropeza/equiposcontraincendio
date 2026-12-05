@@ -8,7 +8,7 @@ image: /images/productos/soporte-vehicular-montacargas-extintor.avif
 price: "Cotizar"
 order: 11
 seoTitle: "Soporte vehicular para extintor y montacargas"
-seoModulos: ["soporte vehicular para extintor", "soporte para montacargas", "soporte con correa"]
+seoModulos: ["Soporte vehicular para extintor", "Montacargas", "Correa"]
 seoDescription: "Soporte vehicular para extintor en montacargas y maquinaria: soporte para montacargas y soporte con correa que aguanta la vibración. Cotiza en CDMX."
 faqs:
 - question: ¿Puedo instalar un gancho mural en el montacargas?

@@ -8,7 +8,7 @@ image: /images/productos/extintor-clase-k-acero-inoxidable.avif
 price: "Cotizar"
 order: 3
 seoTitle: "Extintor tipo K (clase K): venta y recarga para cocinas"
-seoModulos: ["extintor clase K", "venta de extintores clase K", "extintor para cocina"]
+seoModulos: ["Extintor clase K", "Venta", "Para cocina"]
 seoDescription: "Extintor clase K de químico húmedo para aceites y grasas: venta de extintores clase K y recarga del extintor para cocina comercial en CDMX y Edomex."
 variantes:
 - nombre: Extintor Clase K de 4 L

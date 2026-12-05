@@ -9,7 +9,7 @@ image: /images/productos/extintor-agente-limpio-portatil.avif
 price: "Cotizar"
 order: 5
 seoTitle: "Extintores de agente limpio: venta para sites"
-seoModulos: ["extintor de agente limpio", "extintor para site", "agente limpio HFC"]
+seoModulos: ["Extintor de agente limpio", "Site", "HFC"]
 seoDescription: "Extintor de agente limpio para equipo electrónico: extintor para site y equipo sensible con agente limpio HFC, Halotron I o FE-36, que no deja residuo."
 variantes:
 - nombre: Extintor de agente limpio Halotron I de 1.1 kg (2.5 lb)

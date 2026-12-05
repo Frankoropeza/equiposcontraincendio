@@ -9,7 +9,7 @@ price: Cotizar
 brand: CONINC
 order: 40
 seoTitle: "Detector de flama UV IR para industria"
-seoModulos: ["detector de flama", "venta de detectores de flama", "detector UV/IR para industria"]
+seoModulos: ["Detector de flama", "Venta", "UV/IR"]
 seoDescription: "Detector de flama ultravioleta, infrarrojo o UV/IR: venta de detectores de flama y del detector UV/IR para industria, con instalación en CDMX y Edomex."
 faqs:
 - question: ¿Un detector para hidrocarburos sirve también para cualquier otro combustible?

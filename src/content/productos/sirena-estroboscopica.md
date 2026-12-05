@@ -9,7 +9,7 @@ price: Cotizar
 brand: CONINC
 order: 33
 seoTitle: "Sirena estroboscópica contra incendio"
-seoModulos: ["sirena estroboscópica", "venta de sirenas con estrobo", "notificación contra incendio"]
+seoModulos: ["Sirena estroboscópica", "Venta", "Notificación contra incendio"]
 seoDescription: "Sirena estroboscópica contra incendio para muro o techo: venta de sirenas con estrobo audible y visible para la notificación contra incendio. CDMX."
 faqs:
 - question: ¿Cuánto cuesta una sirena estroboscópica?

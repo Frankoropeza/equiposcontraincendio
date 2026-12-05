@@ -10,7 +10,7 @@ price: Cotizar
 brand: CONINC
 order: 25
 seoTitle: "Pitón y boquilla chorro niebla para manguera"
-seoModulos: ["pitón para manguera", "boquilla de chorro y niebla", "pitón de 1½ pulgada"]
+seoModulos: ["Pitón para manguera", "Chorro y niebla", "Pitón de 1½"]
 seoDescription: "Pitón para manguera contra incendio: boquilla de chorro y niebla ajustable o tipo pistola, y pitón de 1½ pulgada para gabinete. Cotiza en CDMX y Edomex."
 faqs:
 - question: ¿Chorro ajustable significa caudal ajustable?

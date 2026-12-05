@@ -8,7 +8,7 @@ image: /images/productos/manta-ignifuga-trabajos-en-caliente.avif
 price: "Cotizar"
 brand: "CONINC"
 order: 13
-seoModulos: ["manta ignífuga", "venta de mantas para soldadura", "temperatura de servicio"]
+seoModulos: ["Manta ignífuga", "Soldadura", "Temperatura de servicio"]
 seoDescription: "Manta ignífuga para trabajos en caliente: venta de mantas para soldadura en fibra de vidrio o silicato, con la temperatura de servicio por modelo."
 faqs:
 - question: ¿Cuánto cuesta una manta ignífuga?

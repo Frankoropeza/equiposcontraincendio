@@ -8,7 +8,7 @@ image: /images/productos/campana-de-alarma-contra-incendio.avif
 price: "Cotizar"
 brand: "CONINC"
 order: 21
-seoModulos: ["campana de alarma contra incendio", "venta de campanas", "nivel sonoro y montaje"]
+seoModulos: ["Campana de alarma contra incendio", "Venta", "Nivel sonoro"]
 seoDescription: "Campana de alarma contra incendio de 6, 8 y 10 pulgadas: venta de campanas con el nivel sonoro y el montaje que pide cada área del inmueble."
 faqs:
 - question: ¿Campana o sirena estroboscópica?

@@ -10,7 +10,7 @@ price: Cotizar
 brand: CONINC
 order: 27
 seoTitle: "Racores, coples y adaptadores contra incendio"
-seoModulos: ["racores contra incendio", "coples y adaptadores", "racor de 1½ y 2½ pulgadas"]
+seoModulos: ["Racores contra incendio", "Coples y adaptadores", "De 1½ y 2½"]
 seoDescription: "Racores contra incendio para manguera y gabinete: coples y adaptadores para resolver la rosca, y racor de 1½ y 2½ pulgadas. Cotiza en CDMX y Edomex."
 faqs:
 - question: ¿Dos conexiones con el mismo diámetro siempre acoplan?

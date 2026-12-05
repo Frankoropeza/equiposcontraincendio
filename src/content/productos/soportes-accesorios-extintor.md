@@ -9,7 +9,7 @@ price: "Cotizar"
 brand: "CONINC"
 order: 9
 seoTitle: "Soporte y base para extintor, porta extintor y gabinetes"
-seoModulos: ["soporte para extintor", "porta extintor", "soporte de pared tipo gancho"]
+seoModulos: ["Soporte para extintor", "Porta extintor", "Gancho de pared"]
 seoDescription: "Soporte para extintor, base y porta extintor para cada equipo: soporte de pared tipo gancho, abrazadera mural y gabinetes. Cotiza en CDMX y Edomex."
 faqs:
 - question: ¿Cuánto cuesta un soporte para extintor?

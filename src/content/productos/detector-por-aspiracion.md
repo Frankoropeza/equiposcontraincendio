@@ -9,7 +9,7 @@ price: Cotizar
 brand: CONINC
 order: 37
 seoTitle: "Detección de humo por aspiración para site"
-seoModulos: ["detección por aspiración", "aspiración de varios ramales", "detección para site"]
+seoModulos: ["Detección por aspiración", "Ramales", "Site"]
 seoDescription: "Detección por aspiración de humo para site y archivo: detector de un ramal o aspiración de varios ramales, y detección para site. Cotiza en CDMX y Edomex."
 faqs:
 - question: ¿Varias tuberías permiten saber cuál detectó humo?

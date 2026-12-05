@@ -10,7 +10,7 @@ price: Cotizar
 brand: CONINC
 order: 16
 seoTitle: "Sistema de supresión por CO2 para industria"
-seoModulos: ["sistema de supresión por CO2", "inundación total con CO2", "CO2 de aplicación local"]
+seoModulos: ["Sistema de supresión por CO2", "Inundación", "Aplicación local"]
 seoDescription: "Sistema de supresión por CO2 para industria: inundación total con CO2 en cilindros de alta presión o CO2 de aplicación local sobre el equipo. CDMX."
 faqs:
 - question: ¿Un área normalmente desocupada siempre admite CO2?

@@ -8,7 +8,7 @@ image: /images/productos/panel-alarma-contra-incendio.avif
 price: Cotizar
 order: 14
 seoTitle: "Panel de alarma contra incendio: tipos y venta"
-seoModulos: ["panel de alarma contra incendio", "venta de paneles de alarma", "panel convencional"]
+seoModulos: ["Panel de alarma contra incendio", "Venta", "Convencional"]
 seoDescription: "Panel de alarma contra incendio convencional o direccionable: venta de paneles de alarma con instalación, y el panel convencional por zonas. CDMX y Edomex."
 relatedProducts: ["detector-humo-fotoelectrico", "detector-de-gas"]
 relatedServices: ["instalacion", "inspeccion"]

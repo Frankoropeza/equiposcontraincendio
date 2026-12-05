@@ -9,7 +9,7 @@ price: "Cotizar"
 brand: "CONINC"
 order: 9
 seoTitle: "Señalamientos de seguridad: tipos, colores y venta"
-seoModulos: ["señalamientos de seguridad", "venta de señalamientos", "señales de prohibición"]
+seoModulos: ["Señalamientos de seguridad", "Venta", "Prohibición"]
 seoDescription: "Señalamientos de seguridad para empresas: venta de señalamientos de obligación, precaución e información, y señales de prohibición por área en CDMX."
 faqs:
 - question: ¿Se puede comprar un paquete estándar para cualquier negocio?

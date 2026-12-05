@@ -9,7 +9,7 @@ price: Cotizar
 brand: CONINC
 order: 38
 seoTitle: "Detector de monóxido de carbono CO"
-seoModulos: ["detector de monóxido de carbono", "venta de detectores de CO", "CO en estacionamientos"]
+seoModulos: ["Detector de monóxido de carbono", "Venta", "Estacionamientos"]
 seoDescription: "Detector de monóxido de carbono para estacionamiento y caldera: venta de detectores de CO fijos para medir CO en estacionamientos y calderas."
 faqs:
 - question: ¿Una lectura de CO en cero confirma que un espacio confinado es seguro?

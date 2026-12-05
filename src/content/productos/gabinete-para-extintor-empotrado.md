@@ -8,7 +8,7 @@ image: /images/productos/gabinete-para-extintor-empotrado.avif
 price: "Cotizar"
 order: 12
 seoTitle: "Gabinete para extintor de empotrar o sobreponer"
-seoModulos: ["gabinete para extintor", "venta de gabinete para extintor", "gabinete empotrable"]
+seoModulos: ["Gabinete para extintor", "Venta", "Empotrable"]
 seoDescription: "Gabinete para extintor de empotrar o de sobreponer: venta de gabinete para extintor y del gabinete empotrable según tu muro y tu extintor. CDMX y Edomex."
 faqs:
 - question: ¿Cuánto cuesta un gabinete para extintor?

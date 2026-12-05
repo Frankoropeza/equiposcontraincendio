@@ -9,7 +9,7 @@ price: "Cotizar"
 brand: "CONINC"
 order: 10
 seoTitle: "Lámparas de emergencia para empresas: venta e instalación"
-seoModulos: ["lámparas de emergencia", "venta de lámparas de emergencia", "lámparas para salidas"]
+seoModulos: ["Lámparas de emergencia", "Venta", "Salidas"]
 seoDescription: "Lámparas de emergencia para empresas: venta de lámparas de emergencia LED y de sobreponer, y lámparas para salidas y rutas de evacuación en CDMX y Edomex."
 faqs:
 - question: ¿Cuántas lámparas necesito por metro cuadrado?

@@ -9,7 +9,7 @@ price: Cotizar
 brand: CONINC
 order: 7
 seoTitle: "Detector de gas LP y natural: venta e instalación"
-seoModulos: ["detector de gas", "venta de detectores de gas", "detector de gas LP y natural"]
+seoModulos: ["Detector de gas", "Venta", "Gas LP y natural"]
 seoDescription: "Detector de gas para cocinas, calderas y cuartos de máquinas: venta de detectores de gas e instalación del detector de gas LP y natural en CDMX y Edomex."
 faqs:
 - question: ¿Cualquier detector de gas sirve dentro de una cocina comercial?

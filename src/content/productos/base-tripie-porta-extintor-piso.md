@@ -8,7 +8,7 @@ image: /images/productos/base-tripie-porta-extintor-piso.avif
 price: "Cotizar"
 order: 10
 seoTitle: "Base trípode porta extintor de piso"
-seoModulos: ["base trípode para extintor", "venta de bases porta extintor", "porta extintor de piso"]
+seoModulos: ["Base trípode para extintor", "Venta", "Porta extintor de piso"]
 seoDescription: "Base trípode para extintor autoportante: venta de bases porta extintor para colocar un porta extintor de piso en tu inmueble. Cotiza en CDMX y Edomex."
 faqs:
 - question: ¿Una base de piso sirve para cualquier capacidad?

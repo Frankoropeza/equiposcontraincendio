@@ -8,7 +8,7 @@ image: /images/productos/refacciones-manometro-valvula-extintor.avif
 conversionMode: service
 order: 13
 seoTitle: "Refacciones, manómetro y válvula para extintor"
-seoModulos: ["refacciones para extintor", "manómetro para extintor", "válvula para extintor"]
+seoModulos: ["Refacciones para extintor", "Manómetro", "Válvula"]
 seoDescription: "Refacciones para extintor que cambia el taller en el servicio: manómetro para extintor, válvula para extintor, empaques y sellos. Solicítalas en CDMX."
 faqs:
 - question: ¿Puedo pedir un manómetro por el diámetro de la rosca?

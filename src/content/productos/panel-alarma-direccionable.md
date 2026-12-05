@@ -9,7 +9,7 @@ price: Cotizar
 brand: CONINC
 order: 31
 seoTitle: "Panel de alarma direccionable contra incendio"
-seoModulos: ["panel de alarma direccionable", "panel por lazos", "panel de dos lazos"]
+seoModulos: ["Panel de alarma direccionable", "Panel por lazos", "Dos lazos"]
 seoDescription: "Panel de alarma direccionable contra incendio: panel por lazos que identifica cada dispositivo, de un lazo, panel de dos lazos o de cuatro o más."
 faqs:
 - question: ¿Puedo ampliar cualquier panel agregando otro lazo?

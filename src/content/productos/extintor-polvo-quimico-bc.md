@@ -9,7 +9,7 @@ image: /images/productos/extintor-polvo-quimico-bc.avif
 price: "Cotizar"
 order: 48
 seoTitle: "Extintor de polvo químico BC bicarbonato"
-seoModulos: ["extintor de polvo químico BC", "polvo BC bicarbonato", "extintor BC para gas"]
+seoModulos: ["Extintor de polvo químico BC", "Bicarbonato", "Para gas"]
 seoDescription: "Extintor de polvo químico BC para gas y líquidos: polvo BC bicarbonato de 4.5 a 50 kg y extintor BC para gas cuando no hay fuego clase A. Cotiza en CDMX."
 faqs:
 - question: ¿BC y ABC contienen el mismo polvo?

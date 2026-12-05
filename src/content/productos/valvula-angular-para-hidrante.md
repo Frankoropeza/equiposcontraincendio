@@ -10,7 +10,7 @@ price: Cotizar
 brand: CONINC
 order: 24
 seoTitle: "Válvula angular de bronce para hidrante"
-seoModulos: ["válvula angular para hidrante", "válvula de bronce", "válvula de 1½ y 2½"]
+seoModulos: ["Válvula angular para hidrante", "Bronce", "De 1½ y 2½"]
 seoDescription: "Válvula angular para hidrante y gabinete: válvula de bronce con tapa y cadena, en válvula de 1½ y 2½ pulgadas. Cotiza en CDMX y Edomex."
 faqs:
 - question: ¿Cuánto cuesta una válvula angular para hidrante?

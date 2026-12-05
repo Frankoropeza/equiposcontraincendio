@@ -10,7 +10,7 @@ price: Cotizar
 brand: CONINC
 order: 26
 seoTitle: "Hidrante de columna exterior contra incendio"
-seoModulos: ["hidrante de columna", "hidrante exterior", "hidrante para parque industrial"]
+seoModulos: ["Hidrante de columna", "Exterior", "Parques industriales"]
 seoDescription: "Hidrante de columna exterior contra incendio: hidrante exterior de dos salidas e hidrante para parque industrial, nave y predio. Cotiza en CDMX y Edomex."
 faqs:
 - question: ¿Qué ventajas tiene el hidrante de columna seca?

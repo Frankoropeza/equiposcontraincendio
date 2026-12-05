@@ -8,7 +8,7 @@ image: /images/productos/capucha-proteccion-brigada.avif
 price: "Cotizar"
 order: 23
 seoTitle: "Capucha para bombero | Barrera de partículas"
-seoModulos: ["capucha para bombero", "venta de capuchas para bombero", "capucha de 21 pulgadas"]
+seoModulos: ["Capucha para bombero", "Venta de capuchas", "21 pulgadas"]
 seoDescription: "Capucha para bombero con barrera de partículas bajo el casco: venta de capuchas para bombero, incluida la capucha de 21 pulgadas, según la exposición."
 relatedProducts: ["botas-brigada-contra-incendio"]
 relatedServices: ["diagnostico-de-riesgo", "gestion-documental"]

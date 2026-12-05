@@ -10,7 +10,7 @@ price: Cotizar
 brand: CONINC
 order: 7
 seoTitle: "Gabinete contra incendio de sobreponer o empotrar"
-seoModulos: ["gabinete contra incendio", "gabinete para manguera", "gabinete para hidrante"]
+seoModulos: ["Gabinete contra incendio", "Manguera", "Hidrante"]
 seoDescription: "Gabinete contra incendio de sobreponer o de empotrar: gabinete para manguera de 15 o 30 m y gabinete para hidrante según tu muro. Cotiza en CDMX y Edomex."
 faqs:
 - question: ¿Qué debe llevar un gabinete contra incendio?

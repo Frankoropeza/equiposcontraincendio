@@ -10,7 +10,7 @@ price: Cotizar
 brand: CONINC
 order: 18
 seoTitle: "Bomba jockey presurizadora contra incendio"
-seoModulos: ["bomba jockey", "venta de bombas jockey", "bomba presurizadora contra incendio"]
+seoModulos: ["Bomba jockey", "Venta de bombas", "Presurización"]
 seoDescription: "Bomba jockey para red contra incendio: venta de bombas jockey multietapas u horizontales y bomba presurizadora contra incendio con presostato."
 faqs:
 - question: ¿La jockey reemplaza la bomba contra incendio?

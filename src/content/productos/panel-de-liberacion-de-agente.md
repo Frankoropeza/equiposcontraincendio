@@ -10,7 +10,7 @@ price: Cotizar
 brand: CONINC
 order: 20
 seoTitle: "Panel de liberación de agente extintor"
-seoModulos: ["panel de liberación", "liberación de agente extintor", "panel para sistemas fijos"]
+seoModulos: ["Panel de liberación", "Agente extintor", "Sistemas fijos"]
 seoDescription: "Panel de liberación de agente extintor: controla la liberación de agente extintor por zona y es el panel para sistemas fijos de supresión. Cotiza en CDMX."
 faqs:
 - question: ¿Cualquier panel de alarma puede liberar agente?

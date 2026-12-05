@@ -10,7 +10,7 @@ price: Cotizar
 brand: CONINC
 order: 29
 seoTitle: "Llave spanner y herramienta para hidrante"
-seoModulos: ["llave spanner", "herramienta para hidrante", "llave para gabinete contra incendio"]
+seoModulos: ["Llave spanner", "Herramienta para hidrante", "Gabinete"]
 seoDescription: "Llave spanner de racor para manguera contra incendio: herramienta para hidrante y llave para gabinete contra incendio, una por gabinete. Cotiza en CDMX."
 faqs:
 - question: ¿Una llave spanner abre cualquier hidrante?

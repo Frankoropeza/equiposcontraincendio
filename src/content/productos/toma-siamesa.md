@@ -9,7 +9,7 @@ image: /images/productos/toma-siamesa-fachada-edificio.avif
 price: Cotizar
 order: 13
 seoTitle: "Toma siamesa para bomberos: qué es, medidas y venta"
-seoModulos: ["toma siamesa", "venta de tomas siamesas", "toma siamesa de bronce"]
+seoModulos: ["Toma siamesa", "Venta de tomas", "Bronce"]
 seoDescription: "Toma siamesa para bomberos en la fachada: venta de tomas siamesas y toma siamesa de bronce cromado según tu red. Cotiza en CDMX y Edomex."
 relatedProducts: ["gabinete-manguera-contra-incendio", "rociadores-contra-incendio"]
 relatedServices: ["instalacion", "inspeccion"]

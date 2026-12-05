@@ -8,7 +8,7 @@ image: /images/productos/etiqueta-collarin-mantenimiento-extintor.avif
 conversionMode: service
 order: 15
 seoTitle: "Etiqueta y collarín de mantenimiento de extintor"
-seoModulos: ["etiqueta y collarín de extintor", "etiqueta de mantenimiento", "collarín NOM-154"]
+seoModulos: ["Etiqueta y collarín de extintor", "Mantenimiento", "NOM-154"]
 seoDescription: "Etiqueta y collarín de extintor: la etiqueta de mantenimiento y el collarín NOM-154 se colocan en el servicio, como evidencia del trabajo realizado."
 faqs:
 - question: ¿Qué hago si la etiqueta perdió la fecha?

@@ -9,7 +9,7 @@ price: "Cotizar"
 brand: "CONINC"
 order: 11
 seoTitle: "Botiquín de primeros auxilios para empresas: qué debe tener"
-seoModulos: ["botiquín de primeros auxilios", "botiquín para empresas", "contenido del botiquín"]
+seoModulos: ["Botiquín de primeros auxilios", "Empresas", "Contenido"]
 seoDescription: "Botiquín de primeros auxilios para tu centro de trabajo: botiquín para empresas y el contenido del botiquín para una emergencia. Cotiza en CDMX."
 faqs:
 - question: ¿El precio corresponde al gabinete o al contenido?

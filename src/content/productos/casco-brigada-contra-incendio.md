@@ -8,7 +8,7 @@ image: /images/productos/casco-brigada-contra-incendio.avif
 price: "Cotizar"
 order: 20
 seoTitle: "Casco de bombero | Opciones estructurales"
-seoModulos: ["casco de bombero", "venta de cascos de bombero", "casco estructural"]
+seoModulos: ["Casco de bombero", "Venta de cascos", "Casco estructural"]
 seoDescription: "Casco de bombero para brigada contra incendio: venta de cascos de bombero y casco estructural con cascarón de fibra de vidrio. Cotiza en CDMX y Edomex."
 relatedProducts: ["guantes-brigada-contra-incendio"]
 relatedServices: ["diagnostico-de-riesgo", "capacitacion-dc3"]

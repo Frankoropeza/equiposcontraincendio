@@ -10,7 +10,7 @@ price: Cotizar
 brand: CONINC
 order: 21
 seoTitle: "Sistema de niebla de agua contra incendio"
-seoModulos: ["sistema de niebla de agua", "niebla de alta presión", "niebla para cocinas"]
+seoModulos: ["Sistema de niebla de agua", "Alta presión", "Cocinas"]
 seoDescription: "Sistema de niebla de agua contra incendio: niebla de alta presión o de baja presión para cuartos de máquinas, y niebla para cocinas. Cotiza en CDMX."
 faqs:
 - question: ¿La niebla siempre necesita menos agua que los rociadores?

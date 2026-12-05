@@ -9,7 +9,7 @@ price: "Cotizar"
 brand: "CONINC"
 order: 8
 seoTitle: "Señalización fotoluminiscente de emergencia"
-seoModulos: ["señalización fotoluminiscente", "ruta de evacuación", "señal que se ve sin luz"]
+seoModulos: ["Señalización fotoluminiscente", "Evacuación", "Señales sin luz"]
 seoDescription: "Señalización fotoluminiscente de emergencia: señales de ruta de evacuación, salida y equipo contra incendio, una señal que se ve sin luz. Cotiza en CDMX."
 faqs:
 - question: ¿Brilla aunque nunca reciba luz?

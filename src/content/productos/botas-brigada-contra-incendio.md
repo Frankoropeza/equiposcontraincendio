@@ -8,7 +8,7 @@ image: /images/productos/botas-brigada-contra-incendio.avif
 price: "Cotizar"
 order: 22
 seoTitle: "Botas para bombero | Calor, agua o electricidad"
-seoModulos: ["botas para bombero", "venta de botas para bombero", "botas para brigada"]
+seoModulos: ["Botas para bombero", "Venta de botas", "Brigadas"]
 seoDescription: "Botas para bombero según el riesgo dominante: venta de botas para bombero contra calor, agua o electricidad, y botas para brigada de emergencia en CDMX."
 relatedProducts: ["capucha-proteccion-brigada"]
 relatedServices: ["diagnostico-de-riesgo", "gestion-documental"]

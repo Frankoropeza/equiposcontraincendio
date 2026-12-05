@@ -9,7 +9,7 @@ price: Cotizar
 brand: CONINC
 order: 34
 seoTitle: "Detector térmico de temperatura contra incendio"
-seoModulos: ["detector térmico", "venta de detectores térmicos", "detector de temperatura"]
+seoModulos: ["Detector térmico", "Venta", "Temperatura"]
 seoDescription: "Detector térmico para cocina y bodega: venta de detectores térmicos fijos o termovelocimétricos, el detector de temperatura donde el humo engaña."
 faqs:
 - question: ¿Cuánto cuesta un detector térmico?

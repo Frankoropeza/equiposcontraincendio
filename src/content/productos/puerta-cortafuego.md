@@ -8,7 +8,7 @@ image: /images/productos/puerta-cortafuego-hoja-y-marco.avif
 price: "Cotizar"
 brand: "CONINC"
 order: 1
-seoModulos: ["puerta cortafuego", "venta e instalación", "resistencia en minutos"]
+seoModulos: ["Puerta cortafuego", "Instalación", "Resistencia en minutos"]
 seoDescription: "Puerta cortafuego de una o dos hojas: venta e instalación con la resistencia en minutos, el marco y el herraje que pide tu proyecto."
 faqs:
 - question: ¿Cuánto cuesta una puerta cortafuego?

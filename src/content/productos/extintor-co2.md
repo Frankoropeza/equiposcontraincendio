@@ -9,7 +9,7 @@ image: /images/productos/extintor-co2-dioxido-de-carbono.avif
 price: "Cotizar"
 order: 2
 seoTitle: "Extintor CO2 tipo BC: capacidades y venta en CDMX"
-seoModulos: ["extintor CO2", "venta de extintores de CO2", "extintor de 5 a 100 lb"]
+seoModulos: ["Extintor CO2", "Venta", "De 5 a 100 lb"]
 seoDescription: "Extintor CO2 de dióxido de carbono tipo BC para riesgo eléctrico: venta de extintores de CO2 y el extintor de 5 a 100 lb que va en tu área. CDMX y Edomex."
 variantes:
 - nombre: Extintor CO2 de 2.27 kg (5 lb)

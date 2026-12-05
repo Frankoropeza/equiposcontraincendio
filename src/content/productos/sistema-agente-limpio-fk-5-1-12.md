@@ -10,7 +10,7 @@ price: Cotizar
 brand: CONINC
 order: 15
 seoTitle: "Agente limpio FK-5-1-12: sustituto del Novec 1230"
-seoModulos: ["agente limpio FK-5-1-12", "sustituto del Novec 1230", "FK-5-1-12 para site"]
+seoModulos: ["Agente limpio FK-5-1-12", "Sustituto de Novec 1230", "Site"]
 seoDescription: "Agente limpio FK-5-1-12, el sustituto del Novec 1230: sistema con cilindros dimensionados por cuarto y FK-5-1-12 para site. Cotiza en CDMX y Edomex."
 faqs:
 - question: ¿FK-5-1-12 significa que el agente es Novec 1230 de 3M?

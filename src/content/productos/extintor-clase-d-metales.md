@@ -9,7 +9,7 @@ image: /images/productos/extintor-clase-d-metales.avif
 price: "Cotizar"
 order: 49
 seoTitle: "Extintor clase D para fuegos de metales"
-seoModulos: ["extintor clase D", "venta de extintores clase D", "extintor para metales"]
+seoModulos: ["Extintor clase D", "Venta", "Para metales"]
 seoDescription: "Extintor clase D para fuegos de metales combustibles: venta de extintores clase D de 13 kg o 30 lb, el extintor para metales que pide la metalmecánica."
 faqs:
 - question: ¿Cualquier polvo clase D sirve para litio metálico?

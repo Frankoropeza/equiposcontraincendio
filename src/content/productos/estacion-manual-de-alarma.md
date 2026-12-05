@@ -9,7 +9,7 @@ price: Cotizar
 brand: CONINC
 order: 32
 seoTitle: "Estación manual de alarma contra incendio"
-seoModulos: ["estación manual de alarma", "venta de estaciones manuales", "estación de doble acción"]
+seoModulos: ["Estación manual de alarma", "Venta", "Doble acción"]
 seoDescription: "Estación manual de alarma contra incendio de palanca: venta de estaciones manuales de simple acción, estación de doble acción y modelos direccionables."
 faqs:
 - question: ¿Todas las estaciones de doble acción se levantan y jalan?

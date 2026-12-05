@@ -9,7 +9,7 @@ image: /images/productos/extintor-agua-presurizada-inoxidable.avif
 price: "Cotizar"
 order: 4
 seoTitle: "Extintor de agua a presión y de espuma AFFF: venta en CDMX"
-seoModulos: ["extintor de agua a presión", "venta de extintores de agua", "extintor para fuego clase A"]
+seoModulos: ["Extintor de agua a presión", "Venta", "Fuego clase A"]
 seoDescription: "Extintor de agua a presión para papel, madera y textil: venta de extintores de agua y espuma AFFF, el extintor para fuego clase A, con recarga en CDMX."
 variantes:
 - nombre: Extintor de agua a presión de 9 L

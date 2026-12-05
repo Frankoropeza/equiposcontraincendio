@@ -10,7 +10,7 @@ price: Cotizar
 brand: CONINC
 order: 28
 seoTitle: "Carrete y soporte porta manguera contra incendio"
-seoModulos: ["carrete porta manguera", "soporte porta manguera", "carrete para gabinete"]
+seoModulos: ["Carrete porta manguera", "Soporte", "Gabinete"]
 seoDescription: "Carrete porta manguera giratorio para gabinete contra incendio: soporte porta manguera y carrete para gabinete según tu manguera. Cotiza en CDMX."
 faqs:
 - question: ¿Puedo poner cualquier manguera en un carrete?

@@ -10,7 +10,7 @@ price: Cotizar
 brand: CONINC
 order: 19
 seoTitle: "Válvulas para red contra incendio: OS&Y y diluvio"
-seoModulos: ["válvulas para red contra incendio", "válvula OS&Y", "válvula de diluvio"]
+seoModulos: ["Válvulas para red contra incendio", "OS&Y", "Diluvio"]
 seoDescription: "Válvulas para red contra incendio: válvula OS&Y de compuerta, mariposa, retención y válvula de diluvio para controlar la red por sectores. CDMX."
 faqs:
 - question: ¿Una válvula de preacción se activa siempre de la misma forma?

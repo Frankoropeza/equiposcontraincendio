@@ -10,7 +10,7 @@ price: Cotizar
 brand: CONINC
 order: 22
 seoTitle: "Manguera contra incendio de 1½ pulgada"
-seoModulos: ["manguera de 1½ pulgada", "manguera para gabinete", "manguera de 15 a 30 metros"]
+seoModulos: ["Manguera de 1½ pulgada", "Gabinete", "De 15 a 30 metros"]
 seoDescription: "Manguera de 1½ pulgada contra incendio: manguera para gabinete con cubierta de caucho o racores de bronce, en manguera de 15 a 30 metros. Cotiza en CDMX."
 faqs:
 - question: ¿Qué longitud de manguera de 1½ necesito?

@@ -8,7 +8,7 @@ image: /images/productos/sello-seguridad-pin-extintor.avif
 conversionMode: service
 order: 14
 seoTitle: "Pin y sello de seguridad para extintor"
-seoModulos: ["pin de seguridad para extintor", "sello de seguridad", "marchamo de extintor"]
+seoModulos: ["Pin de seguridad para extintor", "Sello", "Marchamo"]
 seoDescription: "Pin de seguridad para extintor: el sello de seguridad o marchamo de extintor muestra que no se ha usado. Qué hacer si falta o está roto, en el servicio."
 faqs:
 - question: ¿Un sello roto demuestra que alguien usó el extintor?

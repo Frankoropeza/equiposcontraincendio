@@ -8,7 +8,7 @@ image: /images/productos/extintor-movil-pqs-carretilla.avif
 price: "Cotizar"
 order: 46
 seoTitle: "Extintor móvil de PQS sobre ruedas 50 kg"
-seoModulos: ["extintor móvil de PQS", "PQS sobre ruedas", "extintor móvil de 25 a 125 kg"]
+seoModulos: ["Extintor móvil de PQS", "Sobre ruedas", "De 25 a 125 kg"]
 seoDescription: "Extintor móvil de PQS para industria: PQS sobre ruedas para áreas amplias, en presentación de extintor móvil de 25 a 125 kg. Cotiza en CDMX y Edomex."
 faqs:
 - question: ¿Más kilogramos significan más alcance?

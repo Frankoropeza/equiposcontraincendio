@@ -8,7 +8,7 @@ image: /images/productos/senalamiento-extintor-pvc-rojo.avif
 price: "Cotizar"
 order: 15
 seoTitle: "Señalamiento de extintor: señalética, medidas y venta"
-seoModulos: ["señalamiento de extintor", "letrero de extintor", "medidas del señalamiento"]
+seoModulos: ["Señalamiento de extintor", "Letrero", "Medidas"]
 seoDescription: "Señalamiento de extintor para ubicar el equipo: letrero de extintor con su pictograma y medidas del señalamiento según la distancia. Cotiza en CDMX."
 keywords: ["señalamiento de extintor", "señalética extintor", "señal de extintor", "letrero de extintor", "señalización de extintor", "señalamiento de extintor verde significado", "medida de señalética de extintor"]
 relatedProducts: ["senalizacion-fotoluminiscente", "senalamientos-de-seguridad"]

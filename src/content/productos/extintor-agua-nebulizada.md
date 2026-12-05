@@ -9,7 +9,7 @@ image: /images/productos/extintor-agua-nebulizada-inoxidable.avif
 price: "Cotizar"
 order: 44
 seoTitle: "Extintor de agua nebulizada para hospital"
-seoModulos: ["extintor de agua nebulizada", "extintor para hospital", "extintor de 6 y 9 litros"]
+seoModulos: ["Extintor de agua nebulizada", "Hospitales", "6 y 9 litros"]
 seoDescription: "Extintor de agua nebulizada para hospital, museo y site: extintor para hospital y áreas sensibles, en extintor de 6 y 9 litros. Cotiza en CDMX."
 faqs:
 - question: ¿El agua nebulizada deja completamente secos los objetos?

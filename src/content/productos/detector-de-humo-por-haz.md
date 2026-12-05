@@ -9,7 +9,7 @@ price: Cotizar
 brand: CONINC
 order: 36
 seoTitle: "Detector de humo por haz proyectado"
-seoModulos: ["detector de humo por haz", "venta de detectores por haz", "detector para techos altos"]
+seoModulos: ["Detector de humo por haz", "Venta", "Techos altos"]
 seoDescription: "Detector de humo por haz proyectado: venta de detectores por haz reflectivo o de alineación, el detector para techos altos donde no llega uno puntual."
 faqs:
 - question: ¿Reflectivo significa que no tiene alineación motorizada?

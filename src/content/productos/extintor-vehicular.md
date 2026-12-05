@@ -8,7 +8,7 @@ image: /images/productos/extintor-vehicular-automotriz.avif
 price: "Cotizar"
 order: 50
 seoTitle: "Extintor para vehículo, camión y flota"
-seoModulos: ["extintor para vehículo", "extintor para camión", "extintor para flota"]
+seoModulos: ["Extintor para vehículo", "Camiones", "Flotas"]
 seoDescription: "Extintor para vehículo de 1, 2.5 o 4.5 kg: extintor para camión y unidad de carga, y extintor para flota de transporte con su soporte. Cotiza en CDMX."
 faqs:
 - question: ¿Todos los automóviles necesitan la misma capacidad?

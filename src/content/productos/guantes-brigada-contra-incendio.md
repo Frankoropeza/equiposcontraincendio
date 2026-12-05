@@ -8,7 +8,7 @@ image: /images/productos/guantes-brigada-contra-incendio.avif
 price: "Cotizar"
 order: 21
 seoTitle: "Guantes para bombero | Protección estructural"
-seoModulos: ["guantes para bombero", "venta de guantes para bombero", "guante estructural"]
+seoModulos: ["Guantes para bombero", "Venta de guantes", "Guante estructural"]
 seoDescription: "Guantes para bombero para brigada contra incendio: venta de guantes para bombero según riesgo y función, incluido el guante estructural de carnaza."
 relatedProducts: ["casco-brigada-contra-incendio"]
 relatedServices: ["diagnostico-de-riesgo", "capacitacion-dc3"]

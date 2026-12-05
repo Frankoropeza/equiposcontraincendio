@@ -8,7 +8,7 @@ image: /images/productos/traje-forestal-brigada.avif
 price: "Cotizar"
 order: 26
 seoTitle: "Traje forestal de bombero | Prenda monocapa"
-seoModulos: ["Traje forestal de bombero", "Prenda monocapa", "Interfaz urbano-forestal"]
+seoModulos: ["Traje forestal", "Monocapa", "Interfaz urbano-forestal"]
 seoDescription: "Traje forestal de bombero para brigada: prenda monocapa ligera para incendio de vegetación e interfaz urbano-forestal. Cotiza según el riesgo en CDMX."
 relatedProducts: ["conjunto-estructural-chaqueton-pantalon", "traje-aproximacion-aluminizado", "botas-brigada-contra-incendio"]
 relatedServices: ["diagnostico-de-riesgo", "capacitacion-dc3", "inspeccion"]

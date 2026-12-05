@@ -8,7 +8,7 @@ image: /images/productos/camilla-rigida-de-rescate-brigada.avif
 price: "Cotizar"
 brand: "CONINC"
 order: 12
-seoModulos: ["camilla rígida de rescate", "venta de camillas de rescate", "cinturones de sujeción"]
+seoModulos: ["Camilla rígida de rescate", "Venta", "Cinturones de sujeción"]
 seoDescription: "Camilla rígida de rescate de polietileno: venta de camillas de rescate con cinturones de sujeción, medidas, capacidad de carga y montaje en muro."
 faqs:
 - question: ¿Cuánto cuesta una camilla rígida de rescate?

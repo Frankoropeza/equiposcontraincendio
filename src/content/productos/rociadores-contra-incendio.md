@@ -10,7 +10,7 @@ price: Cotizar
 brand: CONINC
 order: 12
 seoTitle: "Rociadores contra incendio: tipos, venta e instalación"
-seoModulos: ["rociadores contra incendio", "venta de rociadores", "sistema de rociadores"]
+seoModulos: ["Rociadores contra incendio", "Venta", "Sistemas de rociadores"]
 seoDescription: "Rociadores contra incendio para empresas: venta de rociadores colgantes, montantes, de pared u ocultos e instalación del sistema de rociadores en CDMX."
 faqs:
 - question: ¿Cuánto cuesta un rociador contra incendio?

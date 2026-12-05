@@ -8,7 +8,7 @@ image: /images/productos/gabinete-para-traje-de-bombero.avif
 price: "Cotizar"
 brand: "CONINC"
 order: 31
-seoModulos: ["gabinete para traje de bombero", "venta de gabinetes", "medidas y capacidad"]
+seoModulos: ["Gabinete para traje de bombero", "Venta", "Medidas y capacidad"]
 seoDescription: "Gabinete para traje de bombero, casco, botas y ERA: venta de gabinetes de lámina con las medidas y la capacidad que pide tu brigada."
 faqs:
 - question: ¿Cuánto cuesta un gabinete para traje de bombero?

@@ -9,7 +9,7 @@ price: Cotizar
 brand: CONINC
 order: 6
 seoTitle: "Detector de humo fotoeléctrico: autónomo y para panel"
-seoModulos: ["detector de humo fotoeléctrico", "venta de detectores de humo", "detector con batería AA"]
+seoModulos: ["Detector de humo fotoeléctrico", "Venta", "Batería AA"]
 seoDescription: "Detector de humo fotoeléctrico autónomo o para panel: venta de detectores de humo, incluido el detector con batería AA, con instalación en CDMX y Edomex."
 faqs:
 - question: ¿Cuánto cuesta un detector de humo?

@@ -8,7 +8,7 @@ image: /images/productos/cortina-cortafuego-enrollable.avif
 price: "Cotizar"
 brand: "CONINC"
 order: 2
-seoModulos: ["cortina cortafuego enrollable", "venta e instalación", "claro, manto y control"]
+seoModulos: ["Cortina cortafuego enrollable", "Instalación", "Control"]
 seoDescription: "Cortina cortafuego enrollable para claros amplios: venta e instalación, con el claro, el manto y el control de descenso que pide el proyecto."
 faqs:
 - question: ¿Cuánto cuesta una cortina cortafuego?

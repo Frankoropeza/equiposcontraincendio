@@ -8,7 +8,7 @@ image: /images/productos/extintor-movil-co2-ruedas.avif
 price: "Cotizar"
 order: 47
 seoTitle: "Extintor móvil de CO2 sobre ruedas"
-seoModulos: ["extintor móvil de CO2", "CO2 sobre ruedas", "extintor para subestación"]
+seoModulos: ["Extintor móvil de CO2", "Sobre ruedas", "Subestaciones"]
 seoDescription: "Extintor móvil de CO2 sobre ruedas de 20 a 45 kg: CO2 sobre ruedas para riesgo eléctrico y extintor para subestación y cuarto eléctrico. Cotiza en CDMX."
 faqs:
 - question: ¿Un CO2 móvil protege cualquier subestación?
