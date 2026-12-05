@@ -262,3 +262,41 @@ build-id verificado en el dominio. Gates en verde: 122 tests, 19 e2e, 252 págin
   descriptivo de la imagen.
 - Verificación en producción: **no aplica** (no publicado). Medición posterior: registrar fecha,
   versión y URLs al publicar; comparar GSC 28 días antes/después contra las URLs no migradas.
+
+## Inventario 2026-12-05 · línea base del clúster de trajes
+
+`seo-3m/inventario-2026-12-05.csv` · 259 URLs indexables (el 12-03 eran 251).
+
+Ocho URLs nuevas, seis del clúster de trajes para bomberos y dos de paginación:
+`/productos/trajes-para-bomberos/`, `/productos/traje-forestal-brigada/`,
+`/blog/cuanto-cuesta-un-traje-de-bombero/`, `/blog/lavado-inspeccion-y-retiro-del-traje-estructural/`,
+`/blog/como-medir-tallas-de-chaqueton-y-pantalon/`, `/blog/traje-de-bombero-o-ropa-antiflama/`.
+
+### Canibalización de M1 · dos casos, ambos corregidos
+
+El diff contra el inventario del 12-03 se usó para comprobar la regla 4 de arriba («una URL por
+intención») de forma medible, comparando el M1 de cada URL. Resultado: **el 12-03 había cero M1
+duplicados en todo el sitio; el 12-05 aparecieron dos colisiones**, de origen distinto.
+
+1. **`Trajes para bomberos`** — `/productos/trajes-para-bomberos/` y
+   `/productos/conjunto-estructural-chaqueton-pantalon/`. Introducida al crear el hub: se publicó la
+   página nueva con el término comercial sin bajar la ficha. Corregido: la ficha pasa a
+   `Chaquetón y pantalón de bombero | Conjunto tricapa | Tallaje y ajuste`.
+
+2. **`Señales de protección civil`** — `/productos/senalizacion/` y
+   `/blog/senales-proteccion-civil-significado/`. **Regresión de la pasada de acortado de títulos
+   del 12-05**: el M1 del artículo pasó de «Señales de protección civil y su significado» a
+   «Señales de protección civil», que es el M1 que la categoría ya tenía desde el 11-30. El resto de
+   esa pasada quedó limpio: fue la única colisión que produjo. Corregido restaurando el M1 largo del
+   artículo; `title` y `seoTitle` del archivo nunca habían perdido «y su significado», así que la
+   página ya era coherente con el cambio.
+
+Tras ambas correcciones: **cero M1 duplicados en las 259 URLs**.
+
+### Medición pendiente, con un obstáculo
+
+La comparación en GSC que pide el apartado anterior **no se puede hacer hoy desde las herramientas
+de esta sesión**: el dominio está verificado en Google (`dist/googleea33e2049c95a267.html`) pero la
+propiedad **no está conectada** al workspace CONINC de ZeroRank, y el sitio **no tiene ninguna
+analítica instalada** —ni Clarity, ni GA, ni GTM—. Mientras eso no se resuelva, la línea base
+medible es este CSV: URLs, M1/M2/M3, títulos, descriptions y H1 del día de publicación.
