@@ -18,6 +18,8 @@ faqs:
   answer: La denominación comercial no confirma adecuación a tu operación. El contenido debe aprobarse según riesgos y procedimientos del centro de trabajo.
 - question: ¿Puede llevar cerradura?
   answer: Si se elige esa configuración, debe resolverse el acceso oportuno en todos los turnos. Revisa quién tendrá la llave y cómo se atenderán ausencias.
+- question: "¿Cuánto cuesta un botiquín para empresa?"
+  answer: "Como referencia de mercado mexicano, sin IVA, el gabinete metálico de pared vacío se mueve entre unos 600 y 1,200 pesos, y un botiquín industrial ya equipado entre 1,500 y 6,000 según el contenido. La reposición anual de consumibles ronda entre 300 y 1,000 pesos por botiquín. Son rangos para dimensionar el presupuesto, no una cotización."
 variantes:
 - nombre: Botiquín de pared
   badge: Fijo por área
