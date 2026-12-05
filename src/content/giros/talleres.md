@@ -121,7 +121,7 @@ La confusión más común en talleres es mezclar la norma mexicana con práctica
 | Vigilancia posterior | **No la exige** | Vigía de fuego (NFPA 51B) |
 | Manta contra fuego | No la exige | Útil para proteger lo que no se puede mover |
 
-La guía de [trabajos en caliente en taller](/blog/trabajos-en-caliente-taller/) desarrolla el formato de autorización y lo que debe contener.
+La guía de [trabajos en caliente en taller](/blog/trabajos-en-caliente-taller/) desarrolla el formato de autorización y lo que debe contener. Y si el análisis de riesgos determina que el puesto necesita ropa de trabajo con protección, esa ropa pasa a ser EPP: qué separa la [ropa antiflama del traje de bombero](/blog/traje-de-bombero-o-ropa-antiflama/) es una decisión distinta de la del extintor, y se documenta aparte.
 
 ## El extintor para tres clases de fuego
 

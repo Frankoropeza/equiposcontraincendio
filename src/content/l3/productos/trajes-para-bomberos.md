@@ -306,9 +306,9 @@ decision:
     - - Traje de aproximación aluminizado
       - 35,000 a 120,000
       - De una chaqueta monocapa a un conjunto con visor dorado y alojamiento para ERA
-    - - Ropa FR industrial de uso diario
+    - - Ropa antiflama industrial de uso diario
       - 4,000 a 12,000
-      - "Otra categoría: arco y flama momentánea, no combate"
+      - "Otra categoría: flash fire de segundos, no combate de incendio"
     - - Gabinete para resguardar el traje
       - 3,600 a 4,400
       - Capacidad de uno o dos equipos, alojamiento para ERA y acabados
@@ -422,12 +422,12 @@ related:
     - label: Cómo medir tallas de chaquetón y pantalón
       href: /blog/como-medir-tallas-de-chaqueton-y-pantalon/
       desc: Medidas que pide el proveedor y cómo tomarlas.
+    - label: Traje de bombero o ropa antiflama
+      href: /blog/traje-de-bombero-o-ropa-antiflama/
+      desc: Tres peligros térmicos distintos y la prenda que toca a cada uno.
     - label: Capacitación DC-3 para brigada
       href: /servicios/capacitacion-dc3/
       desc: Capacitación de brigada con constancia DC-3.
-    - label: Gestión documental
-      href: /servicios/gestion-documental/
-      desc: Expediente para Protección Civil y STPS.
     - label: Cobertura para inmuebles en CDMX
       href: /cobertura/cdmx/
       desc: Atención para inmuebles en Ciudad de México.

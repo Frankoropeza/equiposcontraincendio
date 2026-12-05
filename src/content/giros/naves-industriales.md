@@ -131,7 +131,7 @@ La [Protección Civil para bodegas](/proteccion-civil/bodegas/) explica cómo la
 
 La [herramienta de riesgo de incendio](/herramientas/riesgo-de-incendio/) hace la suma de fracciones con tu inventario.
 
-La dotación de la brigada se define por las funciones y riesgos de cada integrante; las [botas para bombero](/productos/botas-brigada-contra-incendio/) se revisan como parte de ese conjunto, no como una compra aislada. En una planta con proceso térmico, la prenda que corresponde no siempre es la misma: los [trajes para bomberos](/productos/trajes-para-bomberos/) se eligen por el escenario —fuego interior, calor radiante frente a un horno o vegetación en el lindero del predio—, y esa decisión debe quedar documentada junto con el resto del EPP.
+La dotación de la brigada se define por las funciones y riesgos de cada integrante; las [botas para bombero](/productos/botas-brigada-contra-incendio/) se revisan como parte de ese conjunto, no como una compra aislada. En una planta con proceso térmico, la prenda que corresponde no siempre es la misma: los [trajes para bomberos](/productos/trajes-para-bomberos/) se eligen por el escenario —fuego interior, calor radiante frente a un horno o vegetación en el lindero del predio—, y esa decisión debe quedar documentada junto con el resto del EPP. Conviene no confundirla con la ropa de trabajo del personal de proceso: la diferencia entre [ropa antiflama y traje de bombero](/blog/traje-de-bombero-o-ropa-antiflama/) es de escenario, no de calidad.
 
 ## La vigencia que más se olvida
 
