@@ -17,7 +17,7 @@ image: "/images/servicios/prueba-electrica-panel-alarma-incendio.avif"
 imageAlt: "Prueba del panel de alarma contra incendio de un plantel"
 seoTitle: "Programa Interno de Protección Civil para escuelas | CDMX"
 seoDescription: "Protección Civil para escuelas en CDMX y Edomex: programa interno escolar, señalamientos, simulacros y alerta sísmica en escuelas."
-seoModulos: ["Protección Civil para escuelas", "programa interno escolar", "alerta sísmica en escuelas"]
+seoModulos: ["Protección Civil para escuelas", "Programa", "Alerta"]
 seoH2: {"pasos": 2, "equipo": 3}
 kwPrincipal: "requisitos de protección civil para escuelas"
 kwSecundarias:

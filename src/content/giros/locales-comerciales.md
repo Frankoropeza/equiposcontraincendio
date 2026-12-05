@@ -17,7 +17,7 @@ image: "/images/servicios/etiquetado-inspeccion-extintor.avif"
 imageAlt: "Etiqueta de servicio en un extintor revisado para un local comercial"
 seoTitle: "Visto bueno de Protección Civil para un local comercial"
 seoDescription: "Protección Civil para local comercial: requisitos, visto bueno, dictamen municipal en Edomex y extintor para local comercial en CDMX y Edomex."
-seoModulos: ["Protección Civil para local comercial", "dictamen municipal", "extintor para local comercial"]
+seoModulos: ["Protección Civil para locales", "Dictamen", "Extintores"]
 seoH2: {"edomex": 2, "servicios": 3}
 kwPrincipal: "requisitos de protección civil para un local comercial"
 kwSecundarias:

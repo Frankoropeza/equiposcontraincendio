@@ -17,7 +17,7 @@ image: "/images/servicios/cuarto-bomba-contra-incendio.avif"
 imageAlt: "Cuarto de bombas de un sistema contra incendio"
 seoTitle: "Protección Civil para negocios de mediano y alto riesgo"
 seoDescription: "Protección Civil de alto riesgo para tu negocio: qué necesita una empresa de mediano riesgo y cómo mantener el programa interno vigente."
-seoModulos: ["Protección Civil de alto riesgo", "empresa de mediano riesgo", "programa interno vigente"]
+seoModulos: ["Protección Civil de alto riesgo", "Mediano riesgo", "Programa"]
 seoH2: {"aplica": 2, "pasos": 3}
 kwPrincipal: "programa interno de protección civil mediano riesgo"
 kwSecundarias:

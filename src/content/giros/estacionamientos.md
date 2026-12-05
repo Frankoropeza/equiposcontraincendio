@@ -17,7 +17,7 @@ image: "/images/servicios/inspeccion-gabinete-hidrante-extintor.avif"
 imageAlt: "Inspección de gabinete con hidrante y extintor"
 seoTitle: "Protección Civil para estacionamientos públicos"
 seoDescription: "Protección Civil en estacionamiento público: requisitos, seguro, señalización y extintores por nivel, junto a rampas y caseta. CDMX y Edomex."
-seoModulos: ["Protección Civil estacionamiento", "estacionamiento público", "extintores por nivel"]
+seoModulos: ["Protección Civil en estacionamientos", "Públicos", "Extintores"]
 seoH2: {"aplica": 2, "equipo": 3}
 kwPrincipal: "protección civil para estacionamientos"
 kwSecundarias:

@@ -218,7 +218,7 @@ function shortDescription(value?: string) { return value ?? ''; }
     </div>
   </section>
 
-  {comparable.length >= 2 && <DataTable id="comparativa" eyebrow="Comparativa" title="Todas las presentaciones" titleAccent="frente a frente" desc="Capacidad, formato y clases de fuego de cada presentación." body={heads.comparativa} columns={tableColumns} rows={tableRows} />}
+  {comparable.length >= 2 && <DataTable id="comparativa" eyebrow="Comparativa" title="Comparativa de presentaciones" titleAccent={title} desc="Capacidad, formato y clases de fuego de cada presentación." body={heads.comparativa} columns={tableColumns} rows={tableRows} />}
 
   <section class="section section--surface">
     <div class="container">

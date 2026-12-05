@@ -145,8 +145,8 @@ export const KEYWORDS = [
 // CDMX» es de /cobertura/cdmx/ y no debe competir con la portada.
 export const MODULOS_HOME = [
   'equipo contra incendio',
-  'venta de equipos contra incendios',
-  'equipo certificado NOM',
+  'venta',
+  'Certificación NOM',
 ] as const;
 export const DESCRIPCION_HOME =
   'Equipo contra incendio para empresas en CDMX y Edomex: venta de equipos contra incendios, instalación, mantenimiento y equipo certificado NOM.';

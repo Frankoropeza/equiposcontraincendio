@@ -17,7 +17,7 @@ image: "/images/servicios/inspeccion-sistema-alarma-extintor.avif"
 imageAlt: "Revisión de extintor y alarma en un consultorio"
 seoTitle: "Requisitos y trámite de Protección Civil: consultorio dental"
 seoDescription: "Protección Civil para consultorios médicos y de consultorio dental: requisitos, trámite, señalamientos y extintor para consultorio en CDMX y Edomex."
-seoModulos: ["Protección Civil para consultorios", "consultorio dental", "extintor para consultorio"]
+seoModulos: ["Protección Civil para consultorios", "Dental", "Extintores"]
 seoH2: {"aplica": 2, "servicios": 3}
 kwPrincipal: "requisitos de protección civil para consultorio dental"
 kwSecundarias:

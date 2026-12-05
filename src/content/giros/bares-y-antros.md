@@ -17,7 +17,7 @@ image: "/images/productos/senalizacion-luces-emergencia.avif"
 imageAlt: "Señal de salida iluminada y luces de emergencia en un pasillo"
 seoTitle: "Requisitos de Protección Civil para bares y antros"
 seoDescription: "Protección Civil para bares y antros en CDMX y Edomex: requisitos para abrir un bar, visto bueno, programa interno y extintores para bar."
-seoModulos: ["Protección Civil para bares", "requisitos para abrir un bar", "extintores para bar"]
+seoModulos: ["Protección Civil para bares", "Requisitos", "Extintores"]
 seoH2: {"aplica": 2, "servicios": 3}
 kwPrincipal: "requisitos de protección civil para un bar"
 kwSecundarias:

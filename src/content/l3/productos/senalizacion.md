@@ -7,7 +7,7 @@ seccion:
   href: /productos/
 categoriaProductos: senalizacion
 seo:
-  modulos: ["señales de protección civil", "señales de evacuación", "señalización NOM-003-SSPC"]
+  modulos: ["Señales de protección civil", "Evacuación", "NOM-003-SSPC"]
   title: Señales de protección civil y señalamientos de extintor
   description: "Señales de protección civil en CDMX y Edomex: señales de evacuación, de equipo contra incendio y punto de reunión, con señalización NOM-003-SSPC."
   serviceName: Señalización de protección civil y emergencia

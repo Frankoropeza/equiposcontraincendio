@@ -17,7 +17,7 @@ image: "/images/servicios/instalacion-equipo-almacen.avif"
 imageAlt: "Equipo contra incendio instalado en un almacén con racks"
 seoTitle: "Equipo contra incendio y Protección Civil para bodegas"
 seoDescription: "Protección Civil para bodegas y almacenes: programa interno para bodega, riesgo de incendio y extintores para bodega en CDMX y Edomex."
-seoModulos: ["Protección Civil para bodegas", "programa interno para bodega", "extintores para bodega"]
+seoModulos: ["Protección Civil para bodegas", "Programa", "Extintores"]
 seoH2: {"pasos": 2, "servicios": 3}
 kwPrincipal: "requisitos de protección civil para bodegas"
 kwSecundarias:

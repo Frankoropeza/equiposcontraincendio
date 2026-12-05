@@ -3,7 +3,7 @@ kind: service
 id: mantenimiento
 path: /servicios/mantenimiento/
 seo:
-  modulos: ["mantenimiento de extintores", "mantenimiento NOM-154", "mantenimiento en CDMX"]
+  modulos: ["Mantenimiento de extintores", "NOM-154", "CDMX"]
   title: Mantenimiento de extintores en CDMX y Edomex | NOM-154
   description: "Mantenimiento de extintores en CDMX y Edomex: mantenimiento NOM-154 con apertura, recarga, prueba hidrostática, etiqueta y collarín de servicio."
   serviceName: Mantenimiento de extintores
@@ -391,7 +391,7 @@ detalleAparte:
   seo:
     # SEO-3M 2026-11-30: «mantenimiento de extintores» es de la madre
     # (/servicios/mantenimiento/); esta URL se queda con recarga, costo y CDMX.
-    modulos: ["recarga de extintores", "costo de recarga de extintor", "recarga en CDMX"]
+    modulos: ["Recarga de extintores", "Costo de la recarga", "CDMX"]
     title: Recarga y mantenimiento de extintores en CDMX y Edomex
     description: "Recarga de extintores PQS, CO₂, clase K y agente limpio: qué define el costo de recarga de extintor y cómo pedir el servicio de recarga en CDMX."
   hero:

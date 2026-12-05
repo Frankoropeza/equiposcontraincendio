@@ -24,7 +24,7 @@ steps:
   - "Firmas y archivo: recaba firmas y archiva el acta con el expediente."
 seoTitle: "Acta de simulacro de evacuación (descarga)"
 seoDescription: "Acta de simulacro de evacuación gratis: formato de simulacro con tiempos, puntos observados, acciones correctivas y firmas, y el acta en Word o PDF."
-seoModulos: ["acta de simulacro de evacuación", "formato de simulacro", "acta en Word"]
+seoModulos: ["Acta de simulacro de evacuación", "Formato", "Word"]
 seoH2: {"expediente": 2, "descarga": 3}
 relatedServices: ["capacitacion-dc3", "gestion-documental"]
 relatedProducts: ["senalizacion-fotoluminiscente", "lamparas-de-emergencia"]

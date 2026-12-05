@@ -17,7 +17,7 @@ image: "/images/showcase/sistema-rociadores-industrial.avif"
 imageAlt: "Sistema de rociadores contra incendio en una nave industrial"
 seoTitle: "Protección Civil para naves industriales | CDMX y Edomex"
 seoDescription: "Protección Civil para naves industriales: programa interno de planta industrial, riesgo alto y sistema contra incendio para nave. CDMX y Edomex."
-seoModulos: ["Protección Civil para naves industriales", "planta industrial", "sistema contra incendio"]
+seoModulos: ["Protección Civil en naves industriales", "Plantas", "Sistemas"]
 seoH2: {"cambia": 2, "servicios": 3}
 kwPrincipal: "protección civil para naves industriales"
 kwSecundarias:

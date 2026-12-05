@@ -17,7 +17,7 @@ image: "/images/productos/dispositivos-deteccion-alarma.avif"
 imageAlt: "Detectores de humo y dispositivos de alarma contra incendio"
 seoTitle: "Requisitos de Protección Civil para guarderías | NOM-009"
 seoDescription: "Protección Civil para guarderías y estancias infantiles: lo que pide la NOM-009-SSPC-2015, detectores de humo y extintores para guardería."
-seoModulos: ["Protección Civil para guarderías", "NOM-009-SSPC-2015", "extintores para guardería"]
+seoModulos: ["Protección Civil para guarderías", "NOM-009-SSPC", "Extintores"]
 seoH2: {"normas": 2, "servicios": 3}
 kwPrincipal: "requisitos de protección civil para guarderías"
 kwSecundarias:

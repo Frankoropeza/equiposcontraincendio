@@ -17,7 +17,7 @@ image: "/images/productos/extintor-co2-dioxido-de-carbono.avif"
 imageAlt: "Extintor de dióxido de carbono"
 seoTitle: "Protección Civil para laboratorios | Químicos e incendio"
 seoDescription: "Protección Civil para laboratorios clínicos y químicos: NOM-005-STPS, hojas de datos de seguridad y extintores para laboratorio en CDMX y Edomex."
-seoModulos: ["Protección Civil para laboratorios", "NOM-005-STPS", "extintores para laboratorio"]
+seoModulos: ["Protección Civil para laboratorios", "NOM-005", "Extintores"]
 seoH2: {"normas": 2, "servicios": 3}
 kwPrincipal: "protección civil para laboratorios"
 kwSecundarias:

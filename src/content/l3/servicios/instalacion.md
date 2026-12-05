@@ -3,7 +3,7 @@ kind: service
 id: instalacion
 path: /servicios/instalacion/
 seo:
-  modulos: ["instalación contra incendio", "instalación de extintores", "instalación en CDMX"]
+  modulos: ["Instalación contra incendio", "Extintores", "CDMX"]
   title: "Sistemas contra incendio: instalación en CDMX y Edomex"
   description: "Instalación contra incendio en CDMX y Edomex: instalación de extintores, detección y alarma, red hidráulica y señalización, con planos y memoria técnica."
   serviceName: Instalación de sistemas contra incendio

@@ -17,7 +17,7 @@ image: "/images/productos/extintor-pqs-y-extintor-co2-en-muro.avif"
 imageAlt: "Extintor de polvo químico seco y extintor de CO₂ montados en muro"
 seoTitle: "Protección Civil para farmacias | Requisitos y equipo"
 seoDescription: "Protección Civil para farmacias en CDMX y Edomex: requisitos para farmacia, señalamientos, programa interno y extintor para farmacia."
-seoModulos: ["Protección Civil para farmacias", "requisitos para farmacia", "extintor para farmacia"]
+seoModulos: ["Protección Civil para farmacias", "Requisitos", "Extintores"]
 seoH2: {"aplica": 2, "servicios": 3}
 kwPrincipal: "protección civil para farmacias"
 kwSecundarias:

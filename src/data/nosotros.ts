@@ -16,7 +16,7 @@ import { COMPANY, CONTACT, SERVICES } from '@config/site'
 
 export const nosotrosMeta = {
   title: 'CONINC | equipo contra incendio en CDMX',
-  modulos: ["CONINC equipos contra incendios", "empresa contra incendios", "proveedor en CDMX"] as const,
+  modulos: ["CONINC equipos contra incendios", "Empresa", "CDMX"] as const,
   description:
     "CONINC equipos contra incendios: empresa contra incendios con más de 35 años que vende, instala y da mantenimiento; proveedor en CDMX y Edomex.",
 }

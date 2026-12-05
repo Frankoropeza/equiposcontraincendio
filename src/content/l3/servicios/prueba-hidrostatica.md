@@ -3,7 +3,7 @@ kind: service
 id: prueba-hidrostatica
 path: /servicios/prueba-hidrostatica/
 seo:
-  modulos: ["prueba hidrostática", "retimbrado de extintores", "prueba hidrostática en CDMX"]
+  modulos: ["Prueba hidrostática", "Retimbrado de extintores", "CDMX"]
   title: Prueba hidrostática de extintores en CDMX | NOM-154
   description: "Prueba hidrostática de extintores cada 5 años según la NOM-154: retimbrado de extintores, cilindro marcado y recarga. Prueba hidrostática en CDMX y Edomex."
   serviceName: Prueba hidrostática de extintores

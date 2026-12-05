@@ -7,7 +7,7 @@ seccion:
   href: /productos/
 categoriaProductos: equipo-bombero
 seo:
-  modulos: ["equipo para bomberos", "venta de equipo de bombero", "EPP para brigada"]
+  modulos: ["Equipo para bomberos", "Venta de equipo", "EPP para brigada"]
   title: Equipo para bomberos | EPP según el riesgo
   description: "Equipo para bomberos en CDMX y Edomex: venta de equipo de bombero —casco, traje, guantes, botas, capucha y ERA— y EPP para brigada según el riesgo."
   serviceName: Equipo para bomberos y EPP para brigadas

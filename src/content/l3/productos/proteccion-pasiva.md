@@ -7,7 +7,7 @@ seccion:
   href: /productos/
 categoriaProductos: proteccion-pasiva
 seo:
-  modulos: ["protección pasiva contra incendio", "puerta y cortina", "pintura intumescente"]
+  modulos: ["Protección pasiva contra incendio", "Puertas", "Intumescentes"]
   title: Protección pasiva contra incendio | Puertas y cortinas
   description: "Protección pasiva contra incendio en CDMX y Edomex: puerta y cortina cortafuego, y pintura intumescente para la estructura metálica del inmueble."
   serviceName: Protección pasiva contra incendio

@@ -3,7 +3,7 @@ kind: service
 id: diagnostico-de-riesgo
 path: /servicios/diagnostico-de-riesgo/
 seo:
-  modulos: ["diagnóstico de riesgo de incendio", "estudio de riesgo", "diagnóstico en CDMX"]
+  modulos: ["Diagnóstico de riesgo de incendio", "Estudio", "CDMX"]
   title: Diagnóstico de riesgo de incendio | NOM-002-STPS Tabla 1
   description: "Diagnóstico de riesgo de incendio: estudio de riesgo con la Tabla 1 de la NOM-002, ordinario o alto, y el equipo que te toca. Diagnóstico en CDMX y Edomex."
   serviceName: Diagnóstico de riesgo de incendio

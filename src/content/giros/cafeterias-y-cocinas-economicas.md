@@ -17,7 +17,7 @@ image: "/images/showcase/extintores-catalogo-profesional.avif"
 imageAlt: "Extintores de distintos agentes para negocios de comida"
 seoTitle: "Protección Civil para cafeterías y cocinas económicas"
 seoDescription: "Protección Civil para cafeterías y cocinas económicas en CDMX y Edomex: requisitos, documentos y el extintor para cafetería que revisa la inspección."
-seoModulos: ["Protección Civil para cafeterías", "cocinas económicas", "extintor para cafetería"]
+seoModulos: ["Protección Civil para cafeterías", "Cocinas", "Extintores"]
 seoH2: {"aplica": 2, "servicios": 3}
 kwPrincipal: "protección civil para cafeterías"
 kwSecundarias:

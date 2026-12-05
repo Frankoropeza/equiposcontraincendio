@@ -6,7 +6,7 @@ seccion:
   label: Productos
   href: /productos/
 seo:
-  modulos: ["Trajes para bomberos", "Estructural, forestal o aluminizado", "Venta en CDMX"]
+  modulos: ["Trajes para bomberos", "Estructural o forestal", "CDMX"]
   title: Trajes para bomberos | Estructural, forestal o aluminizado | Venta en CDMX
   description: "Trajes para bomberos por escenario: traje estructural, forestal o aluminizado para la brigada de tu empresa. Venta y selección por riesgo en CDMX."
   serviceName: Trajes para bomberos y conjuntos de protección para brigada

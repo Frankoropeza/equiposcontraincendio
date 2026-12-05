@@ -7,7 +7,7 @@ seccion:
   href: /productos/
 categoriaProductos: deteccion-alarmas
 seo:
-  modulos: ["alarma contra incendio", "sistema de detección de humo", "alarma contra incendio en CDMX"]
+  modulos: ["Alarma contra incendio", "Detección de humo", "CDMX"]
   title: Sistema de alarma contra incendio y detección en CDMX
   description: "Alarma contra incendio para tu inmueble: sistema de detección de humo, calor y gas, panel y sirenas. Alarma contra incendio en CDMX y Edomex."
   serviceName: Detección y alarmas contra incendio

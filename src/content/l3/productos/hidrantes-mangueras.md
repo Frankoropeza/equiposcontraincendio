@@ -7,7 +7,7 @@ seccion:
   href: /productos/
 categoriaProductos: hidrantes-mangueras
 seo:
-  modulos: ["hidrantes contra incendio", "mangueras contra incendio", "red de hidrantes NTC 2024"]
+  modulos: ["Hidrantes contra incendio", "Mangueras", "NTC 2024"]
   title: Sistema de hidrantes, gabinetes y mangueras contra incendio
   description: "Hidrantes contra incendio en CDMX y Edomex: mangueras contra incendio, gabinetes, tomas siamesas y bombeo para tu red de hidrantes NTC 2024."
   serviceName: Hidrantes, gabinetes y mangueras contra incendio

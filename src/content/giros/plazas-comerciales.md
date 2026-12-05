@@ -17,7 +17,7 @@ image: "/images/showcase/gabinetes-estaciones-contra-incendio.avif"
 imageAlt: "Gabinetes y estaciones contra incendio en un pasillo comercial"
 seoTitle: "Protección Civil para plazas y centros comerciales"
 seoDescription: "Protección Civil para plazas comerciales: programa interno del centro comercial, locatarios, sistema contra incendio y dictamen de bomberos."
-seoModulos: ["Protección Civil para plazas comerciales", "centro comercial", "dictamen de bomberos"]
+seoModulos: ["Protección Civil para plazas", "Centro comercial", "Dictamen"]
 seoH2: {"cambia": 2, "cdmx": 3}
 kwPrincipal: "protección civil para plazas comerciales"
 kwSecundarias:

@@ -17,7 +17,7 @@ image: "/images/productos/extintor-oficina-gabinete.avif"
 imageAlt: "Extintor en gabinete dentro de un edificio de oficinas"
 seoTitle: "Requisitos de Protección Civil para oficinas | CDMX y Edomex"
 seoDescription: "Protección Civil para oficinas y corporativos: programa interno de oficina, brigadas y extintores para oficinas en CDMX y Edomex."
-seoModulos: ["Protección Civil para oficinas", "programa interno de oficina", "extintores para oficinas"]
+seoModulos: ["Protección Civil para oficinas", "Programa", "Extintores"]
 seoH2: {"pasos": 2, "servicios": 3}
 kwPrincipal: "requisitos de protección civil para oficinas"
 kwSecundarias:

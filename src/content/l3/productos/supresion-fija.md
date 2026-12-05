@@ -7,7 +7,7 @@ seccion:
   href: /productos/
 categoriaProductos: supresion-fija
 seo:
-  modulos: ["sistemas fijos contra incendio", "sistemas de supresión", "sistemas fijos en CDMX"]
+  modulos: ["Sistemas fijos contra incendio", "Supresión", "CDMX"]
   title: "Sistemas fijos contra incendio: rociadores y supresión"
   description: "Sistemas fijos contra incendio: rociadores y sistemas de supresión de cocina UL 300, agente limpio, CO₂ y niebla de agua. Sistemas fijos en CDMX y Edomex."
   serviceName: Sistemas fijos de supresión contra incendio

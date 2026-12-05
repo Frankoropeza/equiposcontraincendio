@@ -3,7 +3,7 @@ kind: service
 id: gestion-documental
 path: /servicios/gestion-documental/
 seo:
-  modulos: ["gestión documental contra incendio", "expediente STPS", "carpeta de protección civil"]
+  modulos: ["Gestión documental contra incendio", "STPS", "Protección civil"]
   title: Gestión documental contra incendio | Protección Civil y STPS
   description: "Gestión documental contra incendio en CDMX y Edomex: expediente STPS con evidencia de servicio, bitácora y programa anual, y carpeta de protección civil."
   serviceName: Gestión documental de protección contra incendio

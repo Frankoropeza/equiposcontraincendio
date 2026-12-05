@@ -31,7 +31,7 @@ faqs:
     answer: "Las normas oficiales mexicanas son federales y aplican igual: NOM-002-STPS-2010 en centros de trabajo, NOM-154-SCFI-2005 para el servicio de extintores y NOM-003-SSPC-2011 para señalización. Lo que cambia son los reglamentos municipales y los términos de referencia de Protección Civil de cada municipio, que pueden pedir requisitos o trámites adicionales."
   - question: "¿Hay costo por el traslado a mi municipio?"
     answer: "Depende de la ubicación y del alcance del trabajo. Lo indicamos en la cotización antes de agendar, sin sorpresas: escríbenos tu dirección y lo que necesitas y te lo desglosamos."
-seoModulos: ["equipo contra incendio en Edomex", "extintores en Edomex", "servicio en 12 municipios"]
+seoModulos: ["Equipo contra incendio en Edomex", "Extintores", "Municipios"]
 seoTitle: "Equipo contra incendio en Edomex | zona conurbada"
 seoDescription: "Equipo contra incendio en Edomex para naves, bodegas y comercios: extintores en Edomex, hidrantes, detección y servicio en 12 municipios conurbados."
 ---

@@ -17,7 +17,7 @@ image: "/images/productos/extintores-pqs-abc-en-muro.avif"
 imageAlt: "Extintores de polvo químico seco ABC montados en muro"
 seoTitle: "Protección Civil para tiendas y supermercados"
 seoDescription: "Protección Civil para supermercados y tienda de abarrotes: requisitos, programa interno y extintores para supermercado en CDMX y Edomex."
-seoModulos: ["Protección Civil para supermercados", "tienda de abarrotes", "extintores para supermercado"]
+seoModulos: ["Protección Civil para supermercados", "Abarrotes", "Extintores"]
 seoH2: {"aplica": 2, "servicios": 3}
 kwPrincipal: "protección civil para tiendas de autoservicio"
 kwSecundarias:

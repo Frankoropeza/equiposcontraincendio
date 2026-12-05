@@ -3,7 +3,7 @@ kind: service
 id: capacitacion-dc3
 path: /servicios/capacitacion-dc3/
 seo:
-  modulos: ["capacitación de brigada contra incendios", "constancia DC-3", "curso de extintores"]
+  modulos: ["Capacitación de brigadas", "DC-3", "Curso de extintores"]
   title: Capacitación de brigada contra incendios y DC-3 | CDMX
   description: "Capacitación de brigada contra incendios en CDMX y Edomex: curso de extintores con fuego controlado, combate y evacuación, y constancia DC-3 de tu brigada."
   serviceName: Capacitación de brigada contra incendio y constancias DC-3

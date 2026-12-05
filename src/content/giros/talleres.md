@@ -17,7 +17,7 @@ image: "/images/showcase/refacciones-equipo-contra-incendio.avif"
 imageAlt: "Refacciones y componentes de equipo contra incendio"
 seoTitle: "Protección Civil para talleres mecánicos | Requisitos"
 seoDescription: "Protección Civil para talleres mecánicos y taller de pintura u hojalatería: requisitos, soldadura y extintor para taller en CDMX y Edomex."
-seoModulos: ["Protección Civil para talleres mecánicos", "taller de pintura", "extintor para taller"]
+seoModulos: ["Protección Civil para talleres", "Pintura", "Extintores"]
 seoH2: {"cambia": 2, "servicios": 3}
 kwPrincipal: "protección civil para talleres mecánicos"
 kwSecundarias:

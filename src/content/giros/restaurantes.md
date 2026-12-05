@@ -17,7 +17,7 @@ image: "/images/servicios/supresion-cocina-comercial.avif"
 imageAlt: "Cocina comercial con campana de extracción y equipo contra incendio"
 seoTitle: "Requisitos de Protección Civil para restaurantes en CDMX"
 seoDescription: "Protección Civil para restaurantes: requisitos de un restaurante en CDMX y Edomex, programa interno, señalamientos y extintor para restaurante."
-seoModulos: ["Protección Civil para restaurantes", "restaurante en CDMX", "extintor para restaurante"]
+seoModulos: ["Protección Civil para restaurantes", "CDMX", "Extintores"]
 seoH2: {"cdmx": 2, "servicios": 3}
 kwPrincipal: "requisitos de protección civil para un restaurante"
 kwSecundarias:

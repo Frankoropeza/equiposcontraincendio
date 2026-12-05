@@ -24,7 +24,7 @@ steps:
   - "Actualización: modifícalo cuando entre o salga personal de la brigada."
 seoTitle: "Censo de brigada de emergencia (descarga)"
 seoDescription: "Censo de brigada de emergencia gratis: formato de brigada con integrantes, rol, contacto y capacitación con constancia, y el censo en Excel o PDF."
-seoModulos: ["censo de brigada de emergencia", "formato de brigada", "censo en Excel"]
+seoModulos: ["Censo de brigada de emergencia", "Formato", "Excel"]
 seoH2: {"expediente": 2, "descarga": 3}
 relatedServices: ["capacitacion-dc3", "gestion-documental"]
 relatedProducts: ["tablero-brigada-emergencia-acrilico", "botiquin-primeros-auxilios"]

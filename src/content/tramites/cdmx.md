@@ -24,7 +24,7 @@ imageAlt: "Inmueble equipado con protección contra incendio en la Ciudad de Mé
 verifiedAt: 2026-09-09
 seoTitle: "Programa Interno de Protección Civil CDMX"
 seoDescription: "Programa Interno de Protección Civil CDMX: cómo es el trámite en línea en la plataforma SGIRPC, quién firma el programa y si estás obligado."
-seoModulos: ["Programa Interno de Protección Civil CDMX", "trámite en línea", "quién firma el programa"]
+seoModulos: ["Programa Interno de Protección Civil CDMX", "Trámite", "Firma"]
 seoH2: {"datos": 3}
 relatedServices: ["gestion-documental", "diagnostico-de-riesgo", "inspeccion"]
 relatedZones: ["cdmx"]

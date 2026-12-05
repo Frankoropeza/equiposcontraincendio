@@ -25,7 +25,7 @@ steps:
   - "Comprobantes: corrige lo observado y archiva el servicio junto a la bitácora."
 seoTitle: "Bitácora y check list de extintores (descarga)"
 seoDescription: "Bitácora de extintores gratis: check list de extintores para la revisión mensual de extintores que pide la NOM-002-STPS-2010, en Excel y en PDF."
-seoModulos: ["bitácora de extintores", "check list de extintores", "revisión mensual de extintores"]
+seoModulos: ["Bitácora de extintores", "Checklist", "Revisión mensual"]
 seoH2: {"descarga": 2, "expediente": 3}
 relatedServices: ["mantenimiento", "inspeccion"]
 relatedPosts: ["mantenimiento-recarga-extintores-nom"]

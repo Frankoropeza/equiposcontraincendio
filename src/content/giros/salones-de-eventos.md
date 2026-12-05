@@ -17,7 +17,7 @@ image: "/images/servicios/capacitacion-brigada-extintores.avif"
 imageAlt: "Capacitación de personal en el uso de extintores"
 seoTitle: "Protección Civil para salones de eventos y fiestas"
 seoDescription: "Protección Civil para salones de eventos y salón de fiestas: requisitos, visto bueno y programa especial de eventos en CDMX y Edomex."
-seoModulos: ["Protección Civil para salones de eventos", "salón de fiestas", "programa especial de eventos"]
+seoModulos: ["Protección Civil para salones", "Fiestas", "Programa especial"]
 seoH2: {"aplica": 2, "pasos": 3}
 kwPrincipal: "protección civil para salones de eventos"
 kwSecundarias:

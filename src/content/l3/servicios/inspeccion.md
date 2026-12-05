@@ -3,7 +3,7 @@ kind: service
 id: inspeccion
 path: /servicios/inspeccion/
 seo:
-  modulos: ["inspección de equipo contra incendio", "revisión de extintor", "inspección en CDMX"]
+  modulos: ["Inspección de equipo contra incendio", "Extintores", "CDMX"]
   title: Inspección y revisión de extintores en CDMX | dictamen
   description: "Inspección de equipo contra incendio: revisión de extintor por extintor, detección, red hidráulica y señalización. Inspección en CDMX y Edomex."
   serviceName: Inspección y dictamen de equipo contra incendio

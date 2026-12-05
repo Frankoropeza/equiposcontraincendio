@@ -7,7 +7,7 @@ seccion:
   href: /productos/
 categoriaProductos: rescate-primeros-auxilios
 seo:
-  modulos: ["rescate y primeros auxilios", "botiquín y camilla", "desfibrilador DEA"]
+  modulos: ["Rescate y primeros auxilios", "Botiquín y camilla", "DEA"]
   title: Rescate y primeros auxilios | Equipo para brigadas
   description: "Rescate y primeros auxilios para tu brigada: botiquín, camilla rígida y desfibrilador DEA en CDMX y Edomex, con procedimiento y capacitación."
   serviceName: Equipo de rescate y primeros auxilios para brigadas
