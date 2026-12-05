@@ -1,15 +1,15 @@
 ---
-title: "Trajes para bomberos: chaquetón y pantalón estructural"
+title: "Chaquetón y pantalón de bombero: conjunto estructural tricapa"
 description: Conjunto estructural de chaquetón y pantalón para brigada. Revisa ensamble de capas, movilidad, tallaje y compatibilidad con el resto del EPP.
-cardTitle: "Trajes para bomberos"
+cardTitle: "Chaquetón y pantalón"
 cardDescription: 'Ensamble de capas: ajuste individual.'
 category: equipo-bombero
 image: /images/productos/conjunto-estructural-chaqueton-pantalon.avif
 price: "Cotizar"
 order: 25
-seoTitle: "Trajes para bomberos | Chaquetón y pantalón"
-seoModulos: ["Trajes para bomberos", "Chaquetón y pantalón", "Estructural"]
-seoDescription: "Trajes para bomberos para la brigada de tu empresa: chaquetón y pantalón de bombero en configuración de traje estructural. Cotiza según el riesgo en CDMX."
+seoTitle: "Chaquetón y pantalón de bombero | Conjunto tricapa"
+seoModulos: ["Chaquetón y pantalón de bombero", "Conjunto tricapa", "Tallaje y ajuste"]
+seoDescription: "Chaquetón y pantalón de bombero para la brigada de tu empresa: conjunto tricapa de tres barreras, con tallaje y ajuste revisados pieza por pieza."
 relatedProducts: ["traje-aproximacion-aluminizado", "equipo-respiracion-autonoma-era"]
 relatedServices: ["diagnostico-de-riesgo", "capacitacion-dc3", "inspeccion"]
 faqs:
@@ -56,7 +56,7 @@ variantes:
   resumen: Define los accesorios de rescate que requiere la intervención y solicita compatibilidad con el conjunto.
 ficha:
   heroBadge: Chaquetón y pantalón · Ensamble de capas
-  heroTitle: "Trajes para bomberos:"
+  heroTitle: "Chaquetón y pantalón de bombero:"
   heroAccent: capas y ajuste como un solo ensamble
   descRight:
   - Conjunto estructural de chaquetón y pantalón para brigada. Revisa ensamble de capas, movilidad, tallaje y compatibilidad con el resto del EPP.
@@ -98,13 +98,13 @@ El chaquetón y el pantalón estructurales se evalúan como un conjunto de prote
 
 Una propuesta útil identifica las barreras del traje, las medidas de cada usuario y los accesorios necesarios. Esa combinación permite comparar prendas completas con el mismo alcance.
 
-## Comprende la construcción que estás cotizando
+## El conjunto tricapa que estás cotizando
 
 La capa exterior, la barrera de humedad y la barrera térmica cumplen funciones distintas dentro del ensamble. Pide la identificación de cada una y confirma si el precio corresponde a la prenda completa. Un material comercial conocido no acredita el desempeño de todas las capas ni su combinación.
 
 Los resultados de ensayos deben leerse dentro de su método y configuración. No conviertas un valor térmico en minutos de permanencia segura. Tampoco traslades una certificación de tela al conjunto terminado si la documentación no respalda esa relación.
 
-## Tallaje que permita moverse y conserve cobertura
+## Tallaje y ajuste que permitan moverse sin perder cobertura
 
 Registra medidas por persona y revisa el ajuste con los demás elementos de la dotación. En una prueba controlada, observa flexión, alcance de brazos y unión entre chaquetón y pantalón. Comprueba cierres, tirantes, puños y traslapes con [guantes](/productos/guantes-brigada-contra-incendio/) y [botas](/productos/botas-brigada-contra-incendio/).
 

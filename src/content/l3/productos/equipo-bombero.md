@@ -118,7 +118,7 @@ vitrina:
           value: TPP 38-41
         - label: Cinta
           value: Cinta microperforada 3 pulg
-      ctaLabel: Trajes para bomberos
+      ctaLabel: Chaquetón y pantalón de bombero
     - title: Prenda forestal de brigada
       href: /productos/traje-forestal-brigada/
       image: /images/productos/traje-forestal-brigada.avif
