@@ -20,6 +20,8 @@ faqs:
   answer: No. La ubicación se programa y debe coincidir con planos y señalización. Los cambios de distribución requieren actualizar las etiquetas.
 - question: ¿La orden a elevadores siempre es bajar a planta baja?
   answer: No. El retorno y las condiciones de activación se definen con el proyecto de elevadores y la matriz de causas y efectos aprobada.
+- question: "¿Cuánto cuesta un panel direccionable?"
+  answer: "El precio escala con los puntos que admite. En el mercado mexicano un panel de alrededor de 50 puntos ronda los 18,000 pesos; uno de cerca de 200 puntos, entre 23,000 y 24,000; y los de más de 300 puntos, desde unos 35,000 en adelante. A eso se suma la programación en sitio, que en direccionable se hace dispositivo por dispositivo."
 variantes:
 - nombre: Panel de un lazo
   badge: Inmueble chico

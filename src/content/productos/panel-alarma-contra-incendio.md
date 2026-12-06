@@ -21,6 +21,8 @@ faqs:
   answer: Se revisan referencia, base y compatibilidad documentada con el nuevo panel. La reutilización no se confirma únicamente por tensión o número de hilos.
 - question: ¿Una batería más grande siempre mejora el respaldo?
   answer: Debe estar dentro de la capacidad de carga y gabinete admitida por el fabricante. El tamaño se determina con el cálculo de consumo y autonomía del sistema.
+- question: "¿Cuánto cuesta un panel de alarma contra incendio?"
+  answer: "Como referencia de mercado mexicano, un panel convencional de cuatro zonas se ofrece aproximadamente entre 9,800 y 11,300 pesos. Confirma si el precio incluye IVA, porque unos distribuidores lo publican con impuesto y otros sin él, y si incluye las dos baterías de respaldo, que con frecuencia se venden aparte."
 variantes:
 - nombre: Panel de alarma convencional por zonas
   badge: Locales y oficinas

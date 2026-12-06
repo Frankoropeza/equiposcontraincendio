@@ -20,6 +20,8 @@ faqs:
   answer: La operación de emergencia debe realizarse conforme al diseño de la estación, sin depender de una llave de servicio. La llave suele corresponder a apertura o restablecimiento.
 - question: ¿Una estación para exterior sirve en cualquier zona industrial?
   answer: No. La resistencia ambiental y la aptitud para áreas clasificadas son requisitos distintos y deben confirmarse para el conjunto instalado.
+- question: "¿Cuánto cuesta una estación manual de alarma?"
+  answer: "Depende de la arquitectura del sistema. La estación convencional se ofrece aproximadamente entre 300 y 900 pesos, y la direccionable entre 2,000 y 2,700. La diferencia no está en la carcasa: la direccionable se identifica y se supervisa individualmente desde el panel."
 variantes:
 - nombre: Estación de simple acción
   badge: La estándar
