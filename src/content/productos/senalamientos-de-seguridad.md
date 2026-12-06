@@ -18,6 +18,8 @@ faqs:
   answer: Los colores y formas de seguridad tienen un significado definido. La identidad gráfica no debe alterar ese lenguaje ni dificultar su comprensión.
 - question: ¿Qué debo revisar después de una remodelación?
   answer: Sentido de flechas, salidas, ubicación de equipos, visibilidad y señales que ya no correspondan. El recorrido completo debe conservar coherencia.
+- question: "¿Cuánto cuestan los señalamientos de seguridad?"
+  answer: "Por pieza, el mercado mexicano los ofrece desde unos 30 pesos en material estándar y desde unos 40 a 65 pesos en versión fotoluminiscente, según medida y material. Para dimensionar el conjunto, un juego completo de un inmueble de 500 a 1,000 metros cuadrados suele quedar entre 2,000 y 6,000 pesos con instalación."
 variantes:
 - nombre: Señalamientos de prohibición
   badge: Rojo · círculo

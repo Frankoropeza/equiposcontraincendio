@@ -18,6 +18,10 @@ faqs:
   answer: No. La reflejante necesita iluminación incidente para devolverla; la fotoluminiscente emite luz después de haber recibido energía luminosa.
 - question: ¿Sustituye una lámpara de emergencia?
   answer: No. La señal comunica orientación o ubicación; la iluminación del recorrido debe evaluarse por separado.
+- question: "¿Cuánto cuesta la señalización fotoluminiscente?"
+  answer: "Por pieza, el mercado mexicano ofrece señales fotoluminiscentes desde unos 40 pesos en medidas chicas y alrededor de 65 pesos en adelante cuando se declara certificación, con piezas de 30 por 40 centímetros cerca de 162 pesos más IVA. Un juego completo para un inmueble de 500 a 1,000 metros cuadrados suele moverse entre 2,000 y 6,000 pesos con instalación."
+- question: "¿Por qué una señal cuesta 30 pesos y otra 160?"
+  answer: "Por material, medida y si realmente es fotoluminiscente. Una lámina de estireno impresa y una señal con pigmento fotoluminiscente certificado no son el mismo producto, aunque el dibujo se vea igual. La diferencia aparece justo cuando se va la luz, que es el único momento en que la señal tiene que trabajar."
 variantes:
   - nombre: "Señal de ruta de evacuación"
     badge: "Orientación"

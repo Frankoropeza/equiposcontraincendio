@@ -20,6 +20,8 @@ faqs:
   answer: Cuando la aproximación es lateral y una placa plana queda fuera de la vista. Deben revisarse ambos sentidos del pasillo y el espacio del montaje.
 - question: ¿Qué medida debo cotizar?
   answer: La que corresponda a la distancia de observación y las condiciones del punto. Envía una vista desde el recorrido y la distancia de lectura.
+- question: "¿Cuánto cuesta el señalamiento de extintor?"
+  answer: "Es de las piezas más económicas del inmueble: en el mercado mexicano se ofrece desde unos 30 pesos en material estándar y desde unos 40 en versión fotoluminiscente, según la medida. Conviene decidirlo junto con el resto de la señalización y no pieza por pieza, porque la instalación pesa más que el letrero."
 variantes:
 - nombre: Señalamiento de extintor estándar
   badge: Rojo · rectángulo

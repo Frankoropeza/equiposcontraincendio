@@ -18,6 +18,10 @@ faqs:
   answer: No necesariamente. Identificar la puerta y alumbrar el paso son funciones distintas; incluso un equipo combinado requiere revisar cobertura.
 - question: ¿Qué debo comparar además de la autonomía?
   answer: Distribución luminosa, condiciones ambientales, alimentación, batería, recarga, mantenimiento y procedimiento de prueba del modelo.
+- question: "¿Cuánto cuesta una lámpara de emergencia?"
+  answer: "Como referencia de mercado mexicano, una luminaria de emergencia con autonomía declarada de 90 minutos se ofrece aproximadamente entre 470 y 1,100 pesos por pieza para uso comercial ligero, y entre 1,200 y 7,000 en equipos profesionales de dos cabezales. Las lámparas de alrededor de 300 pesos suelen no declarar autonomía, que es justo el dato que importa."
+- question: "¿Qué dato hay que exigir antes de comparar precios?"
+  answer: "La autonomía declarada por el fabricante y el tiempo de recarga. Una lámpara que anuncia muchos LED pero no publica cuántos minutos sostiene con la batería no permite verificar si cubre el tiempo de evacuación del inmueble. Pide ese dato por escrito junto con la vida útil de la batería y su reemplazo."
 variantes:
 - nombre: Lámpara de emergencia LED de dos faros
   badge: Dos faros
