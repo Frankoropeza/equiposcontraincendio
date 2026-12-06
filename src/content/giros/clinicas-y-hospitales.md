@@ -125,7 +125,7 @@ La Tabla 4.4.1.1 de la NTC distingue entre salud de **primer nivel** —donde ba
 
 ## Evacuar a quien no puede caminar
 
-Un hospital no se evacúa como una oficina. Se evacúa **horizontalmente**, de un compartimento a otro del mismo piso, antes de bajar. Eso exige pasillos libres de camillas, brigadas por servicio y por turno —la noche es el turno con menos personal y más pacientes dormidos— y simulacros que practiquen el traslado de pacientes encamados.
+Un hospital no se evacúa como una oficina. Se evacúa **horizontalmente**, de un compartimento a otro del mismo piso, antes de bajar. Lo que separa un compartimento del siguiente es construcción, no equipo: muros resistentes al fuego y [puertas cortafuego](/productos/puerta-cortafuego/) que deben permanecer cerradas y con su cierrapuertas en servicio, porque una sola trabada con una cuña anula el compartimento entero. Eso exige pasillos libres de camillas, brigadas por servicio y por turno —la noche es el turno con menos personal y más pacientes dormidos— y simulacros que practiquen el traslado de pacientes encamados.
 
 ## El extintor junto al equipo médico
 
