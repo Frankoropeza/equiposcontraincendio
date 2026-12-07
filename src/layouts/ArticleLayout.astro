@@ -27,13 +27,34 @@
 //      ruta resuelve relatedPosts/relatedProducts/relatedServices del
 //      frontmatter y sólo cae al respaldo por categoría si no hay nada.
 //   5. Miga con el nivel de categoría (Inicio › Blog › Categoría › Artículo).
+//
+// HOMOLOGACIÓN DIS-24 (2026-12-06) — el artículo pasa a tener el esqueleto de
+// una ficha, porque era la única página de contenido con molde propio:
+//   • Encabezado propio (post__header) → HERO CANÓNICO, el MISMO del índice del
+//     blog: badge de categoría, H1 con acento, entradilla y argumento a la
+//     derecha (DIS-03). Antes el artículo abría distinto que su índice.
+//   • FRANJA DE SECCIONES tras el hero y al cierre (DIS-10): la página que más
+//     tráfico de búsqueda recibe era la que menos lo repartía.
+//   • Cuerpo en DOS COLUMNAS: lectura en .prosa (DIS-23) + ArticuloSidebar, la
+//     barra de enlazado homologada con la de la ficha (DIS-22), sin sticky.
+//   • Preguntas en FAQWithContact con formulario (CNV-07), completadas a 8 con
+//     completarFaq(), en lugar del acordeón suelto dentro del cuerpo.
+//   • «Sigue leyendo» en CUATRO fichas dentro de .reticula (DIS-18), fuera de la
+//     barra lateral: antes los relacionados vivían solo en el aside.
+//   • Sin WhatsApp en el cuerpo (CNV-05): el WhatsApp va en el formulario de las
+//     preguntas y en el chrome.
 // ============================================================================
 
 import PageLayout from "./PageLayout.astro";
-import RelatedLinks from "@components/RelatedLinks.astro";
-import FAQAccordion from "@components/FAQAccordion.astro";
+import Hero from "@components/Hero.astro";
+import SectionMenu from "@components/SectionMenu.astro";
+import SectionHeading from "@components/SectionHeading.astro";
+import CategoryCard from "@components/CategoryCard.astro";
+import ArticuloSidebar from "@components/ArticuloSidebar.astro";
+import FAQWithContact from "@components/FAQWithContact.astro";
 import CTABanner from "@components/CTABanner.astro";
-import { SITE } from "@config/site";
+import { SITE, CONTACT, sectionMenuItems, franjaCta } from "@config/site";
+import { completarFaq } from "@lib/faq";
 import { srcsetFor } from '@lib/img'
 
 export interface Props {
@@ -65,10 +86,12 @@ export interface Props {
   faqs?: { question: string; answer: string }[];
   /** Procedimiento visible que se emite como HowTo desde la fuente única de JSON-LD. */
   howTo?: { name: string; steps: { name: string; text: string; image?: string }[]; totalTime?: string };
-  /** Artículos relacionados (interlinking editorial). */
-  related?: { label: string; href: string; description?: string }[];
+  /** Artículos relacionados (interlinking editorial). Con imagen para la ficha. */
+  related?: { label: string; href: string; description?: string; image?: string }[];
   /** Producto / servicio que resuelve el tema del artículo (ruta comercial). */
   commercial?: { label: string; href: string; description?: string }[];
+  /** Minutos de lectura (los calcula la ruta con el cuerpo del .mdx). */
+  minutos?: number;
 }
 
 const {
@@ -91,6 +114,7 @@ const {
   howTo,
   related = [],
   commercial = [],
+  minutos = 5,
 } = Astro.props;
 
 const published = new Date(pubDate);
@@ -165,6 +189,42 @@ const CTA_BY_FUNNEL = {
   },
 };
 const cta = CTA_BY_FUNNEL[funnel] ?? CTA_BY_FUNNEL.mofu;
+
+// ── Hero canónico: el MISMO del índice del blog (DIS-03 + DIS-24) ───────────
+// El H1 se parte para que las dos últimas palabras lleven el color de acento,
+// como en /blog. Con títulos de menos de cuatro palabras no se parte: un acento
+// de una palabra sobre un título corto se lee como un error.
+const palabras = title.split(/\s+/);
+const h1Base = palabras.length >= 4 ? palabras.slice(0, -2).join(" ") : title;
+const h1Acento = palabras.length >= 4 ? palabras.slice(-2).join(" ") : undefined;
+
+// Argumento de la columna derecha: qué cubre el artículo y cómo se lee. Sale del
+// propio artículo (CON-01), no de una promesa escrita a mano.
+const minuscula = (t: string) => (/[A-ZÁÉÍÓÚÑ]/.test(t.split(/\s/)[0].slice(1)) ? t : t.charAt(0).toLocaleLowerCase("es-MX") + t.slice(1));
+const enumera = (xs: string[]) => (xs.length > 1 ? `${xs.slice(0, -1).join(", ")} y ${xs[xs.length - 1]}` : xs[0] ?? "");
+const temas = toc.slice(0, 4).map((h) => minuscula(h.text));
+const descRight = [
+  ...(temas.length ? [`En esta guía: ${enumera(temas)}.`] : []),
+  `Lectura de ${minutos} minutos, actualizada el ${fmt(updated)}${faqs.length ? `, con ${faqs.length} preguntas frecuentes resueltas al final` : ""}. Si prefieres que lo hagamos por ti, revisa el catálogo de servicios o escríbenos desde contacto.`,
+];
+
+// ── Franjas (DIS-10): celdas desde la SSoT, CTA de conversión al final ──────
+
+// Apertura: la categoría del artículo y sus hermanas, que es a dónde sigue quien
+// está leyendo; cierre: las secciones del sitio.
+const franjaApertura = [
+  ...(category ? [{ label: catLabel ?? category, href: `/blog/categoria/${category}/`, sub: "Más guías del tema" }] : []),
+  ...commercial.slice(0, 2).map((c) => ({ label: c.label, href: c.href, sub: "Lo que resuelve el tema" })),
+  { label: "Blog de prevención de incendios", href: "/blog/", sub: "Todas las guías" },
+];
+const franjaCierre = sectionMenuItems();
+
+// «Sigue leyendo»: cuatro fichas (DIS-18). Las que traen imagen van primero,
+// porque la tarjeta del canon enseña una.
+const fichas = [...related].sort((a, b) => Number(Boolean(b.image)) - Number(Boolean(a.image))).slice(0, 4);
+
+// Preguntas: las del artículo primero, completadas a 8 (CNV-07).
+const preguntas = completarFaq(faqs);
 ---
 
 <PageLayout
@@ -178,107 +238,145 @@ const cta = CTA_BY_FUNNEL[funnel] ?? CTA_BY_FUNNEL.mofu;
   breadcrumbs={breadcrumbs}
 >
   <article class="post">
-    <header class="post__header">
-      <div class="container">
-        {category && <a class="post__cat" href={`/blog/categoria/${category}/`}>{catLabel}</a>}
-        <h1 class="post__title">{title}</h1>
-        <p class="post__lede">{description}</p>
-        <p class="post__meta">
-          Por {author} · <time datetime={published.toISOString()}>{fmt(published)}</time>
-          {updated.getTime() !== published.getTime() && (
-            <> · Actualizado <time datetime={updated.toISOString()}>{fmt(updated)}</time></>
+    {/* 1 · HERO CANÓNICO (DIS-03): el mismo del índice del blog. */}
+    <Hero
+      badge={catLabel ?? "Blog"}
+      title={h1Base}
+      accent={h1Acento}
+      subtitle={description}
+      descRight={descRight}
+      ctas={[
+        ...(showToc ? [{ text: "Índice del artículo", href: "#indice", variant: "primary" as const }] : []),
+        { text: "Catálogo de servicios", href: "/servicios/", variant: (showToc ? "outline" : "primary") as "outline" | "primary" },
+      ]}
+      ariaLabel={`Encabezado: ${title}`}
+    />
+
+    {/* 2 · FRANJA (DIS-10): su categoría, la ruta comercial y el índice del blog. */}
+    <SectionMenu items={franjaApertura} cta={franjaCta("Te orientamos sobre lo que leíste")} ariaLabel="Sigue leyendo" />
+
+    {/* 3 · CUERPO EN DOS COLUMNAS (DIS-22, DIS-23): lectura + barra de enlazado. */}
+    <section class="section">
+      <div class="container post__body">
+        <div class="post__lectura">
+          {image && (
+            <figure class="post__imagen">
+              <img src={image} alt={imageAlt ?? title} width="1200" height="675" fetchpriority="high" decoding="async" srcset={srcsetFor(image)} sizes="(min-width: 1280px) 62vw, (min-width: 1024px) 60vw, 92vw" />
+            </figure>
           )}
-        </p>
-      </div>
-    </header>
 
-    {image && (
-      <figure class="post__hero">
-        <img src={image} alt={imageAlt ?? title} width="1200" height="675" fetchpriority="high" decoding="async" srcset={srcsetFor(image)} sizes="(min-width: 1280px) 96vw, (min-width: 1024px) 94vw, (min-width: 640px) 92vw, (min-width: 480px) 88vw, 80vw" />
-      </figure>
-    )}
+          <p class="post__meta">
+            Por {author} · <time datetime={published.toISOString()}>{fmt(published)}</time>
+            {updated.getTime() !== published.getTime() && (
+              <> · Actualizado <time datetime={updated.toISOString()}>{fmt(updated)}</time></>
+            )}
+            {" · "}{minutos} min de lectura
+          </p>
 
-    <div class="container post__body">
-      {/* prose: el cuerpo del .mdx entra por el slot */}
-      <div class="prosa">
-        {showToc && (
-          <nav class="toc" aria-labelledby="toc-heading">
-            <h2 id="toc-heading" class="toc__title">En este artículo</h2>
-            <ul class="toc__list" role="list">
-              {toc.map((h) => (
-                <li><a href={`#${h.slug}`}>{h.text}</a></li>
-              ))}
-            </ul>
-          </nav>
-        )}
+          {showToc && (
+            <nav class="toc" id="indice" aria-labelledby="toc-heading">
+              <p class="toc__title" id="toc-heading">En este artículo</p>
+              <ol class="toc__list" role="list">
+                {toc.map((h) => (
+                  <li><a href={`#${h.slug}`}>{h.text}</a></li>
+                ))}
+              </ol>
+            </nav>
+          )}
 
-        <slot />
-
-        {faqs.length > 0 && (
-          <div class="post__faq">
-            <FAQAccordion items={faqs} title="Preguntas frecuentes" openFirst bare />
+          <div class="prosa">
+            <slot />
           </div>
-        )}
-      </div>
-
-      <aside class="post__sidebar">
-        {commercial.length > 0 && (
-          <div class="post__widget">
-            <h2>Lo que resuelve tu caso</h2>
-            {/* AUDITORÍA 2026-12-03 (C2): `limit` explícito. El default de
-                RelatedLinks es 4 y recortaba la ruta comercial aunque el
-                generador del blog ya hubiera resuelto hasta 5 destinos
-                (2 servicios + 3 productos). */}
-            <RelatedLinks title="" limit={commercial.length} links={commercial.map((r) => ({ label: r.label, href: r.href, desc: r.description }))} />
-          </div>
-        )}
-        {related.length > 0 && (
-          <div class="post__widget">
-            <h2>Sigue leyendo</h2>
-            <RelatedLinks title="" links={related.map((r) => ({ label: r.label, href: r.href, desc: r.description }))} />
-          </div>
-        )}
-        <div class="post__widget post__widget--cta">
-          <h2>¿Te quedó una duda?</h2>
-          <p>Escríbenos y te orientamos sin compromiso.</p>
-          <a class="btn btn--primary btn--block" href="/contacto/">Contacto y cotización</a>
         </div>
-      </aside>
-    </div>
+
+        <ArticuloSidebar
+          keyword={title}
+          categoria={category ? { label: catLabel ?? category, href: `/blog/categoria/${category}/` } : undefined}
+          minutos={minutos}
+          actualizado={fmt(updated)}
+          preguntas={faqs.length}
+          indice={toc.map((h) => ({ label: h.text, href: `#${h.slug}` }))}
+          comercial={commercial.map((c) => ({ label: c.label, href: c.href, sub: c.description }))}
+          relacionados={related.slice(0, 4).map((r) => ({ label: r.label, href: r.href, image: r.image }))}
+        />
+      </div>
+    </section>
   </article>
 
+  {/* 4 · PREGUNTAS + FORMULARIO (CNV-07): las del artículo primero, completadas
+      a 8. Si el artículo NO trae preguntas propias, el módulo lo agrega
+      PageLayout con las generales: pintarlo aquí también daba DOS módulos de
+      FAQ en la misma página (lo cazó audit:tres-modulos en 23 artículos). */}
+  {faqs.length > 0 && (
+    <FAQWithContact
+      items={preguntas}
+      waNumber={CONTACT.whatsapp}
+      title="Dudas sobre"
+      titleAccent={catLabel ? minuscula(catLabel) : "este tema"}
+      desc="Las preguntas que nos hacen sobre el tema de esta guía, resueltas antes de cotizar."
+    />
+  )}
+
+  {/* 5 · SIGUE LEYENDO (DIS-18): cuatro fichas, no una lista en la barra. */}
+  {fichas.length > 0 && (
+    <section class="section section--surface">
+      <div class="container">
+        <SectionHeading
+          id="h-sigue"
+          layout="duo"
+          eyebrow="Sigue leyendo"
+          title="Guías relacionadas"
+          titleAccent={catLabel ? minuscula(catLabel) : undefined}
+          desc="Elegidas por tema: comparten categoría o están declaradas en el artículo."
+        />
+        <ul class="reticula" role="list">
+          {fichas.map((r) => (
+            <li>
+              <CategoryCard
+                label={r.label}
+                href={r.href}
+                image={r.image}
+                imageAlt={r.label}
+                badge={catLabel}
+                blurb={r.description}
+                ctaLabel={r.label}
+              />
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  )}
+
   <CTABanner {...cta} />
+
+  {/* 6 · FRANJA DE CIERRE (DIS-10): a dónde sigue quien terminó de leer. */}
+  <SectionMenu items={franjaCierre} cta={franjaCta()} ariaLabel="Secciones del sitio" />
 </PageLayout>
 
 <style>
   /* CSS vanilla con tokens. El estilo tipográfico de .prosa vive en
      src/styles/typography.css (fuente única). */
-  .post__header { padding: var(--space-10) 0 var(--space-6); }
-  .post__cat { color: var(--color-accent); text-transform: uppercase; letter-spacing: .08em; font-size: var(--text-sm); text-decoration: none; }
-  .post__title { font-family: var(--font-heading); font-size: var(--text-fluid-4xl); line-height: 1.1; margin: var(--space-2) 0; }
-  .post__lede { color: var(--color-text-muted); max-width: var(--container-prose); font-size: var(--text-lg); }
-  .post__meta { color: var(--color-text-muted); font-size: var(--text-sm); margin-top: var(--space-3); }
-  .post__hero img { width: 100%; height: auto; border-radius: var(--radius-lg); }
-  .post__body { display: grid; grid-template-columns: 1fr; gap: var(--space-8); padding: var(--space-8) 0; }
+  .post__meta { color: var(--c-ink-2); font-size: var(--text-sm); margin: var(--sp-4) 0 var(--sp-5); }
+  .post__imagen { margin: 0 0 var(--sp-4); }
+  .post__imagen img { width: 100%; height: auto; border-radius: var(--radius-lg); }
+  .post__body { display: grid; grid-template-columns: 1fr; gap: var(--sp-8); }
   /* min-width:0 → en el grid .post__body el track 1fr puede encoger por debajo del
      min-content de un <pre>/línea larga; sin esto la columna crece y desborda en X
      (mobile.css ya hace que <pre>/<table> scrolleen dentro de su caja). */
-  .prosa { min-width: 0; max-width: var(--container-prose); }
-  .post__sidebar { display: grid; gap: var(--space-5); align-content: start; }
-  .post__widget { padding: var(--space-5); border: 1px solid var(--color-border); border-radius: var(--radius-lg); }
-  .post__widget--cta { background: var(--color-surface); }
+  /* La columna, no la tipografía: .prosa NO se redefine aquí (DIS-23), vive en
+     src/styles/typography.css. Aquí solo se decide cuánto espacio ocupa. */
+  .post__lectura { min-width: 0; }
 
   /* Índice del artículo — anclas a los H2 (Astro genera los id). */
-  .toc { margin: 0 0 var(--space-7); padding: var(--space-5); border: 1px solid var(--color-border); border-radius: var(--radius-lg); background: var(--color-surface); }
-  .toc__title { font-size: var(--text-sm); text-transform: uppercase; letter-spacing: .08em; margin: 0 0 var(--space-3); color: var(--color-text-muted); }
-  .toc__list { margin: 0; padding: 0; list-style: none; display: grid; gap: var(--space-2); }
+  .toc { margin: 0 0 var(--sp-7); padding: var(--sp-5); border: 1px solid var(--c-border); border-radius: var(--radius-lg); background: var(--c-surface); }
+  .toc__title { font-size: var(--text-sm); text-transform: uppercase; letter-spacing: .08em; margin: 0 0 var(--sp-3); color: var(--c-ink-2); font-weight: var(--weight-semibold); }
+  .toc__list { margin: 0; padding: 0; list-style: none; display: grid; gap: var(--sp-2); }
   .toc__list a { text-decoration: none; }
   .toc__list a:hover { text-decoration: underline; }
 
-  .post__faq { margin-top: var(--space-8); padding-top: var(--space-6); border-top: 1px solid var(--color-border); }
-
   @media (min-width: 1024px) {
-    .post__body { grid-template-columns: minmax(0, 1fr) 20rem; }
-    .post__sidebar { position: sticky; top: calc(var(--header-height, 72px) + var(--space-4)); }
+    /* DIS-22: manda la columna de lectura; la barra mide 20–24rem y no es sticky. */
+    .post__body { grid-template-columns: minmax(0, 1fr) clamp(20rem, 24vw, 24rem); gap: var(--sp-10); }
   }
 </style>

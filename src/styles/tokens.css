@@ -424,3 +424,36 @@ viven en src/styles/mobile.css (se importa DESPUÉS en BaseLayout). Todo en
     padding: var(--sp-10) 0;
   }
 }
+
+/* ═════════════════════════════════════════════════════════════════════════════
+* RETÍCULA DE TARJETAS (.reticula) — regla DIS-18.
+* Las columnas las decide la COLUMNA que la contiene, no el navegador: una
+* retícula junto a una barra lateral pedía 3 columnas dentro de 666 px con
+* media queries y daba tarjetas de 206 px. Con @container mide su propio ancho.
+* 4 por fila a todo lo ancho · 3 cuando vive junto a una barra lateral.
+* ═════════════════════════════════════════════════════════════════════════════ */
+.reticula {
+  container-type: inline-size;
+  display: grid;
+  gap: var(--sp-5);
+  grid-template-columns: 1fr;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+@container (min-width: 34rem) {
+  .reticula { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@container (min-width: 52rem) {
+  .reticula { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@container (min-width: 68rem) {
+  .reticula { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+@container (min-width: 52rem) {
+  .reticula--sidebar { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
