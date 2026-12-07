@@ -41,7 +41,7 @@ const menuCta = {
   <section class="section section--surface">
     <div class="container">
       <div class="about-grid">
-        <article class="prose">
+        <article class="prosa">
           <SectionHeading eyebrow={trayectoria.eyebrow} title={trayectoria.title} titleAccent={trayectoria.titleAccent} />
           {trayectoria.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
         </article>
@@ -95,8 +95,8 @@ const menuCta = {
   /* .container/.section/.section--surface: utilidades globales de tokens.css (F3.3). */
   .section { padding: var(--section-py) 0; }
   .about-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--sp-8); align-items: start; }
-  .prose { max-width: 68ch; color: var(--c-ink-2); line-height: var(--leading-relaxed); }
-  .prose p { margin: 0 0 var(--sp-4); }
+  .prosa { max-width: 68ch; color: var(--c-ink-2); line-height: var(--leading-relaxed); }
+  .prosa p { margin: 0 0 var(--sp-4); }
   .principle-card { display: flex; flex-direction: column; gap: var(--sp-2); height: 100%; padding: var(--sp-5); background: var(--c-white); border: 1px solid var(--c-border); border-radius: var(--radius-lg); }
   .principle-card h3, .principle-card p { margin: 0; }
   .principle-card h3 { font-family: var(--font-heading); font-size: var(--text-lg); color: var(--c-ink); }

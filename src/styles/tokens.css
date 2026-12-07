@@ -389,9 +389,9 @@ viven en src/styles/mobile.css (se importa DESPUÉS en BaseLayout). Todo en
 }
 
 /* ═════════════════════════════════════════════════════════════════════════════
-* UTILIDADES DE MAQUETA (.container, .section, .prose) — homologación 2026-09-10.
+* UTILIDADES DE MAQUETA (.container, .section, .prosa) — homologación 2026-09-10.
 * Cada página repetía estas tres reglas en su bloque <style> scoped. El problema
-* no era la duplicación: era que ArticleLayout usaba `.container` y `.prose` SIN
+* no era la duplicación: era que ArticleLayout usaba `.container` y `.prosa` SIN
 * definirlas, así que TODOS los artículos del blog se publicaban a sangre
 * completa (sin ancho máximo ni padding lateral) y con el markdown pintado con
 * los estilos por defecto del navegador, sin ritmo tipográfico.
@@ -423,83 +423,4 @@ viven en src/styles/mobile.css (se importa DESPUÉS en BaseLayout). Todo en
   .section {
     padding: var(--sp-10) 0;
   }
-}
-
-/* Ritmo tipográfico del contenido largo (markdown de artículos, fichas y legales). */
-.prose {
-  max-width: var(--container-prose);
-  color: var(--c-ink-2);
-  line-height: var(--leading-relaxed);
-}
-
-.prose h2 {
-  font-family: var(--font-heading);
-  font-size: var(--text-2xl);
-  font-weight: var(--weight-bold);
-  color: var(--c-ink);
-  margin: var(--sp-6) 0 var(--sp-3);
-}
-
-.prose h3 {
-  font-family: var(--font-heading);
-  font-size: var(--text-xl);
-  font-weight: var(--weight-semibold);
-  color: var(--c-ink);
-  margin: var(--sp-5) 0 var(--sp-2);
-}
-
-.prose p {
-  margin: 0 0 var(--sp-4);
-}
-
-.prose ul,
-.prose ol {
-  margin: 0 0 var(--sp-4);
-  padding-left: 1.25rem;
-}
-
-.prose li {
-  margin-bottom: var(--sp-2);
-}
-
-.prose strong {
-  color: var(--c-ink);
-  font-weight: var(--weight-semibold);
-}
-
-.prose a {
-  color: var(--c-primary);
-}
-
-.prose table {
-  width: 100%;
-  border-collapse: collapse;
-  margin: 0 0 var(--sp-4);
-  font-size: var(--text-sm);
-}
-
-.prose th,
-.prose td {
-  border: 1px solid var(--c-border);
-  padding: var(--sp-3);
-  text-align: left;
-}
-
-.prose th {
-  background: var(--c-white);
-  font-weight: var(--weight-semibold);
-  color: var(--c-ink);
-}
-
-.prose blockquote {
-  margin: 0 0 var(--sp-4);
-  padding-left: var(--sp-4);
-  border-left: 3px solid var(--c-primary);
-  color: var(--c-ink-2);
-}
-
-.prose img {
-  max-width: 100%;
-  height: auto;
-  border-radius: var(--radius-lg, 12px);
 }

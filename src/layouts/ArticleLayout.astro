@@ -200,7 +200,7 @@ const cta = CTA_BY_FUNNEL[funnel] ?? CTA_BY_FUNNEL.mofu;
 
     <div class="container post__body">
       {/* prose: el cuerpo del .mdx entra por el slot */}
-      <div class="prose">
+      <div class="prosa">
         {showToc && (
           <nav class="toc" aria-labelledby="toc-heading">
             <h2 id="toc-heading" class="toc__title">En este artículo</h2>
@@ -251,7 +251,7 @@ const cta = CTA_BY_FUNNEL[funnel] ?? CTA_BY_FUNNEL.mofu;
 </PageLayout>
 
 <style>
-  /* CSS vanilla con tokens. El estilo tipográfico de .prose vive en
+  /* CSS vanilla con tokens. El estilo tipográfico de .prosa vive en
      src/styles/typography.css (fuente única). */
   .post__header { padding: var(--space-10) 0 var(--space-6); }
   .post__cat { color: var(--color-accent); text-transform: uppercase; letter-spacing: .08em; font-size: var(--text-sm); text-decoration: none; }
@@ -263,7 +263,7 @@ const cta = CTA_BY_FUNNEL[funnel] ?? CTA_BY_FUNNEL.mofu;
   /* min-width:0 → en el grid .post__body el track 1fr puede encoger por debajo del
      min-content de un <pre>/línea larga; sin esto la columna crece y desborda en X
      (mobile.css ya hace que <pre>/<table> scrolleen dentro de su caja). */
-  .prose { min-width: 0; max-width: var(--container-prose); }
+  .prosa { min-width: 0; max-width: var(--container-prose); }
   .post__sidebar { display: grid; gap: var(--space-5); align-content: start; }
   .post__widget { padding: var(--space-5); border: 1px solid var(--color-border); border-radius: var(--radius-lg); }
   .post__widget--cta { background: var(--color-surface); }
