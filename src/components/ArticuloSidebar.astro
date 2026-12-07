@@ -121,9 +121,11 @@ const { keyword, categoria, minutos, actualizado, preguntas = 0, indice = [], co
   .asb__acciones { display: grid; gap: var(--sp-2); }
   .asb__nota { margin: 0; color: var(--c-ink-2); font-size: var(--text-sm); }
 
-  /* Widgets: su alto se reparte en columnas, así la barra acompaña al texto. */
-  .asb__widgets { display: grid; gap: var(--sp-5); }
-  .asb__w { padding: var(--sp-5); border: 1px solid var(--c-border); border-radius: var(--radius-lg); }
+  /* Widgets en COLUMNAS reales (multicol): con `display: grid` quedaban
+     apilados siempre, también cuando la barra baja a ancho completo en
+     tablet. Con column-width el alto se reparte y la barra acompaña al texto. */
+  .asb__widgets { column-width: 17rem; column-gap: var(--sp-5); }
+  .asb__w { padding: var(--sp-5); border: 1px solid var(--c-border); border-radius: var(--radius-lg); break-inside: avoid; margin-bottom: var(--sp-5); }
   .asb__h { margin: 0 0 var(--sp-3); font-family: var(--font-heading); font-size: var(--text-base); color: var(--c-ink); }
   .asb__lista { margin: 0; padding: 0; list-style: none; display: grid; gap: var(--sp-2); }
   .asb__lista--indice { counter-reset: asb; }

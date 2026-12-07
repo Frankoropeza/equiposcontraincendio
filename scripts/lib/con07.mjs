@@ -32,7 +32,11 @@ export function partir(raw) {
  * aflojar el gate de este repo por el camino.
  */
 export const PERFILES = {
-  gate:  { claveFaq: 'question', borradorPublicado: false, fuentesFlexible: false, imagenesEnEtiqueta: false, medidaFlexible: false },
+  // `medidaFlexible` también en el gate: el gate original aceptaba la medida
+  // envuelta (`max-width: min(var(--container-prose), 72ch)`), que es la forma
+  // canónica de DIS-23. Ponerlo estricto fue un endurecimiento accidental de la
+  // extracción y hacía fallar a los sitios que ya la escriben bien.
+  gate:  { claveFaq: 'question', borradorPublicado: false, fuentesFlexible: false, imagenesEnEtiqueta: false, medidaFlexible: true },
   flota: { claveFaq: null,       borradorPublicado: true,  fuentesFlexible: true,  imagenesEnEtiqueta: true,  medidaFlexible: true },
 };
 

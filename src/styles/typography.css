@@ -19,7 +19,6 @@
 
 /* Ritmo tipográfico del contenido largo (markdown de artículos, fichas y legales). */
 .prosa {
-  max-width: var(--container-prose);
   color: var(--c-ink-2);
   line-height: var(--leading-relaxed);
 }

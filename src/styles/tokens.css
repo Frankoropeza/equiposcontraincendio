@@ -275,185 +275,35 @@ viven en src/styles/mobile.css (se importa DESPUÉS en BaseLayout). Todo en
 }
 
 /* ═════════════════════════════════════════════════════════════════════════════
-* RETÍCULA DE TARJETAS (.card-grid) — utilidad global, homologación 2026-09-10.
-* Cada página declaraba la suya, con distinto nombre y en su propio <style>:
-* `.showcase` en el index y en /productos/, `.svcs` también en el index, y
-* `.grid` en /servicios/ y /cobertura/ — la MISMA regla copiada cinco veces.
-* El precio de esa duplicación se veía a simple vista: a /cobertura/ le faltaba
-* el breakpoint de 768 px, así que era la única sección del sitio que nunca
-* pasaba de dos columnas.
-*
-* NO BORRAR creyéndola duplicada de los <style> de página: los estilos de Astro
-* son SCOPED, así que una retícula compartida solo puede vivir aquí, en el CSS
-* global. (Mismo motivo por el que .container vive aquí; ver el incidente de
-* 2026-09-09, cuando se borró de index.astro por "deduplicar".)
-* ═════════════════════════════════════════════════════════════════════════════ */
-.card-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: var(--sp-5);
-  margin-top: var(--sp-6);
-}
-
-@media (min-width: 640px) {
-  .card-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-/* 4 por fila desde 1280 px (regla del sitio, 2026-09-10). Medido en
-/servicios/mantenimiento/: a 1024 px la tarjeta queda en ~215 px y a 1200 en
-~230, y en ambos se cortan título, descripción, specs y CTA; a 1280 mide
-250 px y no se corta nada. Entre 640 y 1279 px van 2 por fila (4 = 2×2). */
-@media (min-width: 1280px) {
-  .card-grid {
-    grid-template-columns: repeat(4, 1fr);
-  }
-}
-
-/* ═════════════════════════════════════════════════════════════════════════════
-* BOTONES (.btn) — utilidad global, homologación 2026-09-10.
-* Hasta ahora cada componente pintaba su propio botón (.hero__btn, el CTA de
-* CTABanner, SectionMenu…) y no existía ninguna clase compartida. Las páginas
-* que no son de esos componentes —el CTA lateral del blog, los formularios de
-* las herramientas— usaban `class="btn btn--primary"` contra una clase que NO
-* ESTABA DEFINIDA: se veían como botones nativos del navegador, sin marca.
-*
-* Esta utilidad reproduce el mismo lenguaje visual del hero: mismo radio, mismo
-* peso y los mismos tokens de color. Sirve para <a> y para <button>.
-* ═════════════════════════════════════════════════════════════════════════════ */
-.btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: var(--sp-2, .5rem);
-  padding: var(--sp-3, .75rem) var(--sp-5, 1.25rem);
-  border: 1px solid transparent;
-  border-radius: var(--radius-md, 8px);
-  font-family: var(--font-body, system-ui);
-  font-size: var(--text-sm, .9rem);
-  font-weight: var(--weight-semibold, 600);
-  line-height: 1.2;
-  text-decoration: none;
-  cursor: pointer;
-  transition: var(--transition);
-}
-
-.btn:focus-visible {
-  outline: 2px solid var(--c-primary);
-  outline-offset: 2px;
-}
-
-.btn--primary {
-  background: var(--c-primary);
-  color: var(--c-white, #fff);
-}
-
-.btn--primary:hover {
-  background: var(--c-primary-dark, #8e0000);
-  color: var(--c-white, #fff);
-}
-
-.btn--outline {
-  background: transparent;
-  color: var(--c-ink);
-  border-color: var(--c-border);
-}
-
-.btn--outline:hover {
-  border-color: var(--c-primary);
-  color: var(--c-primary);
-}
-
-/* Ghost: acción secundaria dentro de un formulario (limpiar, cancelar). */
-.btn--ghost {
-  background: transparent;
-  color: var(--c-ink-2);
-  border-color: var(--c-border);
-}
-
-.btn--ghost:hover {
-  color: var(--c-ink);
-  border-color: var(--c-ink-2);
-}
-
-.btn--block {
-  width: 100%;
-}
-
-/* Botones deshabilitados: sin cambio de color al pasar el cursor. */
-.btn[disabled],
-.btn[aria-disabled="true"] {
-  opacity: .55;
-  cursor: not-allowed;
-}
-
-/* ═════════════════════════════════════════════════════════════════════════════
-* UTILIDADES DE MAQUETA (.container, .section, .prosa) — homologación 2026-09-10.
-* Cada página repetía estas tres reglas en su bloque <style> scoped. El problema
-* no era la duplicación: era que ArticleLayout usaba `.container` y `.prosa` SIN
-* definirlas, así que TODOS los artículos del blog se publicaban a sangre
-* completa (sin ancho máximo ni padding lateral) y con el markdown pintado con
-* los estilos por defecto del navegador, sin ritmo tipográfico.
-*
-* Al vivir aquí, cualquier página o componente nuevo hereda la misma maqueta.
-* Las definiciones scoped que ya existen en las páginas ganan por especificidad
-* y siguen mandando: esto es el piso, no una imposición.
-* ═════════════════════════════════════════════════════════════════════════════ */
-.container {
-  width: 100%;
-  max-width: var(--container-max);
-  margin-inline: auto;
-  padding-inline: var(--container-px);
-}
-
-.container--prose {
-  max-width: var(--container-prose);
-}
-
-.section {
-  padding: var(--sp-8) 0;
-}
-
-.section--surface {
-  background: var(--c-surface);
-}
-
-@media (min-width: 768px) {
-  .section {
-    padding: var(--sp-10) 0;
-  }
-}
-
-/* ═════════════════════════════════════════════════════════════════════════════
 * RETÍCULA DE TARJETAS (.reticula) — regla DIS-18.
-* Las columnas las decide la COLUMNA que la contiene, no el navegador: una
-* retícula junto a una barra lateral pedía 3 columnas dentro de 666 px con
-* media queries y daba tarjetas de 206 px. Con @container mide su propio ancho.
-* 4 por fila a todo lo ancho · 3 cuando vive junto a una barra lateral.
+* A todo el ancho manda la media query: 1 → 2 → 4 columnas. Cuando la retícula
+* vive dentro de una columna declarada `container: contenido / inline-size`
+* (p. ej. la columna de lectura del artículo), mandan las consultas de
+* contenedor y la retícula SE MIDE A SÍ MISMA contra esa columna: con media
+* queries, una retícula junto a una barra lateral pedía 4 columnas dentro de
+* 666 px y daba tarjetas de 206 px.
+* OJO: el `container-type` va en el ANCESTRO. Una consulta de contenedor no
+* puede medir el ancho del propio elemento que estiliza; declarándolo en
+* .reticula, las tres consultas no se cumplían nunca y el bloque se quedaba en
+* una sola columna. Lo encontró Codex revisando el piloto.
+* Cortes desde un piso de tarjeta de ~240 px: 2 ≥ 34rem · 3 ≥ 48rem · 4 ≥ 64rem.
 * ═════════════════════════════════════════════════════════════════════════════ */
 .reticula {
-  container-type: inline-size;
-  display: grid;
-  gap: var(--sp-5);
-  grid-template-columns: 1fr;
+  list-style: none;
   margin: 0;
   padding: 0;
-  list-style: none;
+  display: grid;
+  gap: var(--sp-5);
+  grid-template-columns: minmax(0, 1fr);
 }
 
-@container (min-width: 34rem) {
-  .reticula { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
+.reticula > li { display: flex; flex-direction: column; }
+/* Una tarjeta sola dentro del <li> estira a la altura de la fila. */
+.reticula > li > :only-child { flex: 1; }
 
-@container (min-width: 52rem) {
-  .reticula { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-}
+@media (min-width: 640px)  { .reticula { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1100px) { .reticula { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 
-@container (min-width: 68rem) {
-  .reticula { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-}
-
-@container (min-width: 52rem) {
-  .reticula--sidebar { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-}
+@container contenido (min-width: 34rem) { .reticula { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@container contenido (min-width: 48rem) { .reticula { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@container contenido (min-width: 64rem) { .reticula { grid-template-columns: repeat(4, minmax(0, 1fr)); } }

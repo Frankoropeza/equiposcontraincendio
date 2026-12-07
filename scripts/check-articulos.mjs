@@ -9,7 +9,7 @@
 // ============================================================================
 import fs from 'node:fs';
 import path from 'node:path';
-import { analizarArticulo, claveFaqDominante, medidaLectura, partir } from './lib/con07.mjs';
+import { analizarArticulo, claveFaqDominante, medidaLectura, partir, PERFILES } from './lib/con07.mjs';
 
 const DIR = 'src/content/articulos';
 
@@ -35,7 +35,7 @@ archivos.forEach((f, i) => {
 // Medida de lectura: el CSS global debe acotar el texto corrido (WCAG 2.2 SC 1.4.8).
 // Vive en `.prosa--medida` (DIS-23) y se acepta envuelta en min()/clamp().
 const css = fs.existsSync('src/styles/typography.css') ? fs.readFileSync('src/styles/typography.css', 'utf8') : '';
-const medida = medidaLectura(css);
+const medida = medidaLectura(css, PERFILES.gate);
 if (medida.problema) fallos.push(`  src/styles/typography.css — ${medida.problema}`);
 
 if (fallos.length) {
