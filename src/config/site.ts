@@ -562,6 +562,14 @@ export function sectionMenuItems(): { label: string; href: string; sub: string }
   }));
 }
 
+// ── franjaCta — celda de conversión de la franja (FUENTE ÚNICA) ──────────────
+// DIS-10: la última celda de toda franja de secciones lleva a /contacto, y su
+// texto no se escribe por página. Estaba escrito a mano en cada plantilla, así
+// que cada franja prometía una cosa distinta («Cotiza», «Pide informes»).
+export function franjaCta(sub?: string): { label: string; href: string; sub: string } {
+  return { label: 'Contacto y cotización', href: '/contacto/', sub: sub ?? 'Te respondemos el mismo día' };
+}
+
 // ── FOOTER_NAV — columnas de enlaces del Footer (FUENTE ÚNICA) ───────────────
 // Rediseño 2026-09-10: cuatro columnas del mismo tipo (enlaces), en vez de siete
 // columnas mezcladas con la ficha de la empresa. Etiquetas cortas: el footer es

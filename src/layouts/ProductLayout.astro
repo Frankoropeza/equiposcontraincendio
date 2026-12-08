@@ -223,7 +223,7 @@ function shortDescription(value?: string) { return value ?? ''; }
   <section class="section section--surface">
     <div class="container">
       <SectionHeading layout="duo" eyebrow="Guía de compra" title={fichaData.guia.title} titleAccent={fichaData.guia.titleAccent} desc={fichaData.guia.desc} body={heads.guia} />
-      <div class="guide-grid"><article class="prose"><slot /></article><QuoteCard title={title} price={publicPrice} waLink={waLink} telHref={telUrl()} eyebrow={serviceOnly ? 'Servicio de mantenimiento' : undefined} items={serviceOnly ? ['Tipo y capacidad del extintor', 'Fotografías del equipo y de la pieza', 'Ubicación del equipo'] : undefined} itemsLabel={serviceOnly ? 'Para revisar tu equipo, envíanos:' : undefined} showPrice={!serviceOnly} ctaLabel={ctaLabel} /></div>
+      <div class="guide-grid"><article class="prosa"><slot /></article><QuoteCard title={title} price={publicPrice} waLink={waLink} telHref={telUrl()} eyebrow={serviceOnly ? 'Servicio de mantenimiento' : undefined} items={serviceOnly ? ['Tipo y capacidad del extintor', 'Fotografías del equipo y de la pieza', 'Ubicación del equipo'] : undefined} itemsLabel={serviceOnly ? 'Para revisar tu equipo, envíanos:' : undefined} showPrice={!serviceOnly} ctaLabel={ctaLabel} /></div>
     </div>
   </section>
 
@@ -240,7 +240,7 @@ function shortDescription(value?: string) { return value ?? ''; }
   .guide-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--sp-8); align-items: start; }
   /* 2026-09-11: la prosa ocupa el 100% de su columna; el límite de 68ch dejaba
      un hueco de ~320 px entre el texto y la QuoteCard en desktop. */
-  .guide-grid .prose { max-width: none; }
+  .guide-grid .prosa { max-width: none; }
   .agent-info { margin: var(--sp-6) 0; padding: var(--sp-5); border: 1px solid var(--c-border); border-radius: var(--radius-lg); background: var(--c-white); color: var(--c-ink-2); }
   .agent-info h3, .agent-info p { margin: 0; }
   .agent-info h3 { color: var(--c-ink); font-family: var(--font-heading); font-size: var(--text-lg); }

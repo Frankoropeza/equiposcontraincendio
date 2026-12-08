@@ -167,7 +167,7 @@ const h2 = (key: string, title: string, accent: string) => {
         desc="Para qué sirve, qué no sustituye y cómo conservarlo."
       />
       <div class="guide-grid">
-        <article class="prose"><Content /></article>
+        <article class="prosa"><Content /></article>
         <QuoteCard
           title={d.label}
           waLink={waHref}
@@ -206,6 +206,6 @@ const h2 = (key: string, title: string, accent: string) => {
   .download-card__label { font-weight: var(--weight-semibold); }
   .download-card__size { color: var(--c-muted); font-size: var(--text-sm); }
   .guide-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--sp-8); align-items: start; }
-  .guide-grid .prose { max-width: 68ch; }
+  .guide-grid .prosa { max-width: 68ch; }
   @media (min-width: 900px) { .guide-grid { grid-template-columns: minmax(0, 1fr) minmax(18rem, 25rem); } }
 </style>

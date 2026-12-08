@@ -244,13 +244,13 @@ body.menu-open .wa-float {
 /* Mismo principio para el cuerpo de artículos/fichas: las columnas de contenido
 (prose) y las cajas dentro de grids no deben negarse a encoger por su
 min-content (código, palabras o URLs largas). Red de seguridad global. */
-.prose,
+.prosa,
 .post__body > *,
 .post__sidebar {
   min-width: 0;
 }
 
-.prose pre,
-.prose table {
+.prosa pre,
+.prosa table {
   max-width: 100%;
 }

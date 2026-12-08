@@ -30,6 +30,10 @@ import { buildMeta, buildSchema, buildKeywordTitle, buildKeywordDescription, ser
 // sitio cuelga de BaseLayout, así que basta este import para exponer las
 // variables :root a cada página/componente. NO reimportar tokens.css en otro lado.
 import "../styles/tokens.css";
+// Tipografía de lectura (DIS-23): .prosa vive aquí y en ningún otro sitio.
+// Va DESPUÉS de tokens.css (usa sus variables) y ANTES de mobile.css, que
+// ajusta la medida y el desbordamiento de <pre>/<table> en pantallas chicas.
+import "../styles/typography.css";
 // Overrides responsive de LAYOUT — ÚLTIMO en el cascade global (vence a los
 // estilos scoped de cada componente con !important quirúrgico). Breakpoints
 // canónicos 1024/768/640/480/380. Ver src/styles/mobile.css.

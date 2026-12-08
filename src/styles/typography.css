@@ -1,0 +1,101 @@
+/* ============================================================================
+ * typography.css — TIPOGRAFÍA DE LECTURA (regla DIS-23).
+ * ----------------------------------------------------------------------------
+ * Fuente ÚNICA del contenido largo del sitio: artículos del blog, fichas de
+ * producto y de servicio, páginas de zona y legales. Se importa UNA vez en
+ * BaseLayout; ninguna página redefine .prosa en su <style>.
+ *
+ * Antes estas reglas vivían al final de tokens.css con el nombre `.prosa`, que
+ * no es el del canon de la flota: el gate del blog y el auditor buscan `.prosa`,
+ * así que un sitio con `.prosa` quedaba fuera de la medición aunque su
+ * tipografía fuera correcta.
+ *
+ * MEDIDA DE LECTURA: la columna se corta en caracteres, no solo en px. WCAG 2.2
+ * SC 1.4.8 pide 80 caracteres como máximo para el texto corrido; `--container-prose`
+ * sigue acotando el ancho en px y `ch` lo acota cuando la fuente crece.
+ * `.prosa--medida` es para páginas SIN barra lateral (zonas, legales): en el
+ * artículo y en las fichas la segunda columna ya acota la línea.
+ * ============================================================================ */
+
+/* Ritmo tipográfico del contenido largo (markdown de artículos, fichas y legales). */
+.prosa {
+  color: var(--c-ink-2);
+  line-height: var(--leading-relaxed);
+}
+
+.prosa h2 {
+  font-family: var(--font-heading);
+  font-size: var(--text-2xl);
+  font-weight: var(--weight-bold);
+  color: var(--c-ink);
+  margin: var(--sp-6) 0 var(--sp-3);
+}
+
+.prosa h3 {
+  font-family: var(--font-heading);
+  font-size: var(--text-xl);
+  font-weight: var(--weight-semibold);
+  color: var(--c-ink);
+  margin: var(--sp-5) 0 var(--sp-2);
+}
+
+.prosa p {
+  margin: 0 0 var(--sp-4);
+}
+
+.prosa ul,
+.prosa ol {
+  margin: 0 0 var(--sp-4);
+  padding-left: 1.25rem;
+}
+
+.prosa li {
+  margin-bottom: var(--sp-2);
+}
+
+.prosa strong {
+  color: var(--c-ink);
+  font-weight: var(--weight-semibold);
+}
+
+.prosa a {
+  color: var(--c-primary);
+}
+
+.prosa table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 0 var(--sp-4);
+  font-size: var(--text-sm);
+}
+
+.prosa th,
+.prosa td {
+  border: 1px solid var(--c-border);
+  padding: var(--sp-3);
+  text-align: left;
+}
+
+.prosa th {
+  background: var(--c-white);
+  font-weight: var(--weight-semibold);
+  color: var(--c-ink);
+}
+
+.prosa blockquote {
+  margin: 0 0 var(--sp-4);
+  padding-left: var(--sp-4);
+  border-left: 3px solid var(--c-primary);
+  color: var(--c-ink-2);
+}
+
+.prosa img {
+  max-width: 100%;
+  height: auto;
+  border-radius: var(--radius-lg, 12px);
+}
+
+/* Páginas sin barra lateral: la medida la pone el propio contenedor. */
+.prosa--medida {
+  max-width: min(var(--container-prose), 72ch);
+}

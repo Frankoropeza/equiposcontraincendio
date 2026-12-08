@@ -138,7 +138,7 @@ const h2 = (key: string, title: string, accent: string) => {
   <section class:list={['section', usaSurface('contenido') && 'section--surface']}>
     <div class="container">
       <div class="guide-grid">
-        <article class="prose"><Content /></article>
+        <article class="prosa"><Content /></article>
         <QuoteCard
           title={`Tu inmueble en regla · ${d.entidad}`}
           waLink={waHref}
@@ -191,7 +191,7 @@ const h2 = (key: string, title: string, accent: string) => {
   .info-card__num { flex: none; color: var(--c-primary); font-family: var(--font-heading); font-weight: var(--weight-black); }
   .info-card p { margin: 0; color: var(--c-ink-2); line-height: var(--leading-relaxed); }
   .guide-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--sp-8); align-items: start; }
-  .guide-grid .prose { max-width: 68ch; }
+  .guide-grid .prosa { max-width: 68ch; }
   @media (min-width: 900px) { .guide-grid { grid-template-columns: minmax(0, 1fr) minmax(18rem, 25rem); } }
   .pending-list, .sources-list { display: grid; gap: var(--sp-3); margin: 0; padding-left: 1.25rem; color: var(--c-ink-2); line-height: var(--leading-relaxed); }
   .sources-list a { color: var(--c-primary); }

@@ -1,0 +1,145 @@
+---
+// ============================================================================
+// ArticuloSidebar.astro — barra de enlazado del ARTÍCULO del blog (DIS-22, DIS-24).
+// ----------------------------------------------------------------------------
+// POR QUÉ: el artículo es la página que más tráfico de búsqueda recibe y la que
+// menos lo repartía. Antes el aside del artículo eran tres cajas apiladas con
+// `position: sticky`, así que en escritorio la barra se quedaba fija, se
+// terminaba a la sexta parte del texto y dejaba un hueco alto hasta el final.
+//
+// FORMA CANÓNICA (la misma de la ficha de producto, DIS-22):
+//   • Tarjeta de resumen arriba, a todo el ancho de la barra: categoría, tiempo
+//     de lectura, actualización, preguntas resueltas y dos salidas INTERNAS.
+//   • Debajo, los widgets reparten su alto en columnas, de modo que la barra
+//     acompaña a la lectura en lugar de acabarse antes.
+//   • Sin scroll propio y sin sticky. Solo el índice se queda fijo al llegar a
+//     él, para que acompañe la lectura hasta el final.
+//
+// CNV-05: aquí NO hay WhatsApp. Las salidas son internas (contacto y catálogo);
+// el WhatsApp vive en el chrome y en el formulario de las preguntas.
+// CON-02: el texto de cada ancla es la palabra clave de su destino, nunca «ver».
+// CON-01: sin dato, el widget no se pinta.
+// ============================================================================
+import { srcsetFor } from '@lib/img'
+
+export type EnlaceArticulo = { label: string; href: string; sub?: string; image?: string }
+
+interface Props {
+  /** Tema del artículo: da nombre accesible a la barra. */
+  keyword: string
+  categoria?: { label: string; href: string }
+  minutos: number
+  actualizado: string
+  preguntas?: number
+  /** Secciones del artículo (H2) → índice. */
+  indice?: EnlaceArticulo[]
+  /** Producto o servicio que resuelve el tema (ruta comercial del artículo). */
+  comercial?: EnlaceArticulo[]
+  relacionados?: EnlaceArticulo[]
+}
+
+const { keyword, categoria, minutos, actualizado, preguntas = 0, indice = [], comercial = [], relacionados = [] } = Astro.props
+---
+
+<aside class="asb" aria-label={`Más sobre ${keyword}`}>
+  <section class="asb__resumen" aria-labelledby="asb-resumen">
+    <div>
+      {categoria && <a class="asb__cat" href={categoria.href}>{categoria.label}</a>}
+      <h2 class="asb__resumen-t" id="asb-resumen">Resumen del artículo</h2>
+      <dl class="asb__meta">
+        <div><dt>Lectura</dt><dd>{minutos} min</dd></div>
+        <div><dt>Actualizado</dt><dd>{actualizado}</dd></div>
+        {preguntas > 0 && <div><dt>Preguntas</dt><dd>{preguntas} resueltas</dd></div>}
+      </dl>
+    </div>
+    <div class="asb__acciones">
+      <a class="btn btn--primary btn--block" href="/contacto/">Contacto y cotización</a>
+      <a class="btn btn--block" href="/servicios/">Catálogo de servicios</a>
+      <p class="asb__nota">¿Prefieres que lo hagamos por ti? Te orientamos sin compromiso.</p>
+    </div>
+  </section>
+
+  <div class="asb__widgets">
+    {comercial.length > 0 && (
+      <nav class="asb__w" aria-labelledby="asb-com">
+        <h2 class="asb__h" id="asb-com">Lo que resuelve tu caso</h2>
+        <ul class="asb__lista" role="list">
+          {comercial.map((e) => (
+            <li>
+              <a class="asb__enlace" href={e.href}>
+                <span class="asb__t">{e.label}</span>
+                {e.sub && <span class="asb__s">{e.sub}</span>}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+    )}
+
+    {relacionados.length > 0 && (
+      <nav class="asb__w" aria-labelledby="asb-rel">
+        <h2 class="asb__h" id="asb-rel">Artículos relacionados</h2>
+        <ul class="asb__lista asb__lista--mini" role="list">
+          {relacionados.map((e) => (
+            <li>
+              <a class="asb__mini" href={e.href}>
+                {e.image && (
+                  <img class="asb__mini-img" src={e.image} alt="" width="96" height="72" loading="lazy" decoding="async" srcset={srcsetFor(e.image)} sizes="96px" />
+                )}
+                <span class="asb__t">{e.label}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+    )}
+
+    {indice.length > 1 && (
+      <nav class="asb__w asb__w--indice" aria-labelledby="asb-ind">
+        <h2 class="asb__h" id="asb-ind">En este artículo</h2>
+        <ol class="asb__lista asb__lista--indice">
+          {indice.map((e) => (
+            <li><a class="asb__enlace" href={e.href}><span class="asb__t">{e.label}</span></a></li>
+          ))}
+        </ol>
+      </nav>
+    )}
+  </div>
+</aside>
+
+<style>
+  .asb { display: grid; gap: var(--sp-5); align-content: start; }
+
+  .asb__resumen { display: grid; gap: var(--sp-4); padding: var(--sp-5); border: 1px solid var(--c-border); border-radius: var(--radius-lg); background: var(--c-surface); }
+  .asb__cat { display: inline-block; margin-bottom: var(--sp-1); color: var(--c-primary); font-size: var(--text-sm); text-transform: uppercase; letter-spacing: .08em; text-decoration: none; }
+  .asb__cat:hover { text-decoration: underline; }
+  .asb__resumen-t { margin: 0 0 var(--sp-3); font-family: var(--font-heading); font-size: var(--text-lg); color: var(--c-ink); }
+  .asb__meta { display: grid; gap: var(--sp-2); margin: 0; }
+  .asb__meta div { display: flex; justify-content: space-between; gap: var(--sp-3); border-bottom: 1px solid var(--c-border); padding-bottom: var(--sp-2); }
+  .asb__meta dt { color: var(--c-ink-2); font-size: var(--text-sm); }
+  .asb__meta dd { margin: 0; color: var(--c-ink); font-size: var(--text-sm); font-weight: var(--weight-semibold); }
+  .asb__acciones { display: grid; gap: var(--sp-2); }
+  .asb__nota { margin: 0; color: var(--c-ink-2); font-size: var(--text-sm); }
+
+  /* Widgets en COLUMNAS reales (multicol): con `display: grid` quedaban
+     apilados siempre, también cuando la barra baja a ancho completo en
+     tablet. Con column-width el alto se reparte y la barra acompaña al texto. */
+  .asb__widgets { column-width: 17rem; column-gap: var(--sp-5); }
+  .asb__w { padding: var(--sp-5); border: 1px solid var(--c-border); border-radius: var(--radius-lg); break-inside: avoid; margin-bottom: var(--sp-5); }
+  .asb__h { margin: 0 0 var(--sp-3); font-family: var(--font-heading); font-size: var(--text-base); color: var(--c-ink); }
+  .asb__lista { margin: 0; padding: 0; list-style: none; display: grid; gap: var(--sp-2); }
+  .asb__lista--indice { counter-reset: asb; }
+  .asb__enlace { display: grid; gap: 2px; padding: var(--sp-2) 0; text-decoration: none; border-bottom: 1px solid var(--c-border); }
+  .asb__lista li:last-child .asb__enlace { border-bottom: 0; }
+  .asb__t { color: var(--c-ink); font-size: var(--text-sm); font-weight: var(--weight-semibold); }
+  .asb__s { color: var(--c-ink-2); font-size: var(--text-sm); }
+  .asb__enlace:hover .asb__t { color: var(--c-primary); }
+  .asb__mini { display: grid; grid-template-columns: 96px 1fr; gap: var(--sp-3); align-items: center; padding: var(--sp-2) 0; text-decoration: none; }
+  .asb__mini-img { width: 96px; height: 72px; object-fit: cover; border-radius: var(--radius-md, 8px); }
+  .asb__mini:hover .asb__t { color: var(--c-primary); }
+
+  @media (min-width: 1024px) {
+    /* El índice sí acompaña la lectura: se queda al llegar a él, no desde arriba. */
+    .asb__w--indice { position: sticky; top: calc(var(--header-height, 72px) + var(--sp-4)); }
+  }
+</style>

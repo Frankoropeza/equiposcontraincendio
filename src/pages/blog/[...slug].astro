@@ -46,10 +46,14 @@ export async function getStaticPaths() {
       (a) => a.id !== articulo.id && !declared.some((x) => x.id === a.id) && !sameCategory.some((x) => x.id === a.id),
     )
 
-    const related = [...declared, ...sameCategory, ...rest].slice(0, 3).map((a) => ({
+    // CUATRO relacionadas, con su imagen: el cierre del artículo las pinta como
+    // fichas en .reticula (DIS-18 llena filas completas; DIS-24 pide cuatro) y
+    // la barra lateral enseña las mismas en miniatura.
+    const related = [...declared, ...sameCategory, ...rest].slice(0, 4).map((a) => ({
       label: a.data.cardTitle ?? a.data.title,
       href: `/blog/${a.id}/`,
       description: a.data.cardDescription ?? a.data.description,
+      image: a.data.heroImage,
     }))
 
     // ── Ruta comercial del artículo ───────────────────────────────────────
@@ -80,11 +84,14 @@ export async function getStaticPaths() {
 
     const commercial = [...commercialServices, ...commercialProducts]
 
-    return { params: { slug: articulo.id }, props: { articulo, related, commercial } }
+    // Minutos de lectura: se calculan UNA vez aquí, no en cada render (COD-08).
+    const minutos = Math.max(1, Math.round((articulo.body ?? '').split(/\s+/).length / 200))
+
+    return { params: { slug: articulo.id }, props: { articulo, related, commercial, minutos } }
   })
 }
 
-const { articulo, related, commercial } = Astro.props
+const { articulo, related, commercial, minutos } = Astro.props
 const { Content, headings } = await render(articulo)
 const d = articulo.data
 const cat = blogCategory(d.category)
@@ -109,6 +116,7 @@ const cat = blogCategory(d.category)
   faqs={d.faqs}
   related={related}
   commercial={commercial}
+  minutos={minutos}
 >
   <Content />
 </ArticleLayout>
