@@ -53,7 +53,10 @@ export const sinCodigo = (cuerpo) => cuerpo.replace(/```[\s\S]*?```/g, '');
 /** Cuántas preguntas declara el frontmatter, con la clave que use el sitio. */
 export function contarFaqs(fm, claves = CLAVES_FAQ) {
   let n = 0;
-  for (const k of claves) n += (fm.match(new RegExp(`^\\s+-\\s*${k}:`, 'gm')) || []).length;
+  // La sangría del guion NO es obligatoria en YAML: `faqs:` seguido de
+  // `- question:` en la columna cero es válido y se usa en la flota. Exigir
+  // espacio delante contaba cero preguntas en artículos que traían ocho.
+  for (const k of claves) n += (fm.match(new RegExp(`^\\s*-\\s*${k}:`, 'gm')) || []).length;
   return n;
 }
 
