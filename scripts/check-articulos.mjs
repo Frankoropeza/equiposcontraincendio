@@ -39,7 +39,11 @@ const medida = medidaLectura(css, PERFILES.gate);
 if (medida.problema) fallos.push(`  src/styles/typography.css — ${medida.problema}`);
 
 if (fallos.length) {
+  // `process.exit` corta la escritura pendiente cuando la salida va a una
+  // tubería: el informe aparecía recortado y el conteo real quedaba oculto.
+  // Con `exitCode` el proceso termina solo, ya vaciada la salida.
   console.error(`✗ check-articulos — ${fallos.length} problema(s) en ${revisados} artículos (regla CON-07):\n${fallos.join('\n')}`);
-  process.exit(1);
+  process.exitCode = 1;
+} else {
+  console.log(`✓ check-articulos — ${revisados} artículos: palabras clave resaltadas, estructura completa, imágenes con alt y medida de lectura dentro de WCAG.`);
 }
-console.log(`✓ check-articulos — ${revisados} artículos: palabras clave resaltadas, estructura completa, imágenes con alt y medida de lectura dentro de WCAG.`);
