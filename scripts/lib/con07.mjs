@@ -146,9 +146,22 @@ export function analizarArticulo(raw, opciones = {}) {
     ? [...bloqueFaq.matchAll(/^(?:\*\*(¿[^\n]+?)\*\*|#{3,4}\s*(¿[^\n]+))$/gm)].length
     : 0;
   const prosa = sinCodigo(faqEnCuerpo ? cuerpo.replace(SECCION_FAQ, '') : cuerpo);
+  // Qué líneas son fila de tabla. GFM admite tablas sin barras exteriores, así
+  // que no basta con que la línea empiece por «|»: una tabla es la línea que
+  // precede a un separador («--- | ---») y las que la siguen hasta el corte.
+  const filasDeTabla = tablasDe(prosa);
   const problemas = [];
 
-  const negritas = (prosa.match(/\*\*[^*\n]+\*\*/g) || []).length;
+  // La negrita se cuenta en el texto corrido, no dentro de las tablas: la
+  // primera celda de cada fila va en negrita por la regla de la tabla (GFM no
+  // tiene cabecera de fila), así que contarla castigaba justo al artículo que
+  // sí publica su comparativa —una tabla de 30 filas gastaba el presupuesto
+  // entero de marcas—.
+  const prosaSinTablas = prosa
+    .split('\n')
+    .filter((_, i) => !filasDeTabla.has(i))
+    .join('\n');
+  const negritas = (prosaSinTablas.match(/\*\*[^*\n]+\*\*/g) || []).length;
   if (negritas < LIMITES.MIN_NEGRITAS) problemas.push(`${negritas} negritas (mínimo ${LIMITES.MIN_NEGRITAS}: sin ellas el texto no se puede escanear)`);
   if (negritas > LIMITES.MAX_NEGRITAS) problemas.push(`${negritas} negritas (máximo ${LIMITES.MAX_NEGRITAS}: si todo resalta, nada resalta)`);
   if ((prosa.match(/\*\*/g) || []).length % 2 !== 0) problemas.push('`**` desbalanceado');
@@ -190,7 +203,6 @@ export function analizarArticulo(raw, opciones = {}) {
   // Qué líneas son fila de tabla. GFM admite tablas sin barras exteriores, así
   // que no basta con que la línea empiece por «|»: una tabla es la línea que
   // precede a un separador («--- | ---») y las que la siguen hasta el corte.
-  const filasDeTabla = tablasDe(prosa);
   let enCodigo = false;
   // `prosa` ya excluye la sección «## Preguntas frecuentes» cuando el sitio
   // publica ahí sus preguntas: marcarlas como «párrafo que abre en negrita»
