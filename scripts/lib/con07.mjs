@@ -36,8 +36,12 @@ export const PERFILES = {
   // envuelta (`max-width: min(var(--container-prose), 72ch)`), que es la forma
   // canónica de DIS-23. Ponerlo estricto fue un endurecimiento accidental de la
   // extracción y hacía fallar a los sitios que ya la escriben bien.
-  gate:  { claveFaq: 'question', borradorPublicado: false, fuentesFlexible: false, imagenesEnEtiqueta: false, medidaFlexible: true },
-  flota: { claveFaq: null,       borradorPublicado: true,  fuentesFlexible: true,  imagenesEnEtiqueta: true,  medidaFlexible: true },
+  gate:  { claveFaq: 'question', borradorPublicado: false, fuentesFlexible: false, imagenesEnEtiqueta: false, medidaFlexible: true, faqEnCuerpo: false },
+  // La flota tiene sitios que publican las preguntas en el CUERPO, bajo
+  // «## Preguntas frecuentes», y las suben al módulo al renderizar. Medirlas
+  // solo en el frontmatter marcaba «0 preguntas» en artículos que sí las
+  // responden, y contaba esa sección como prosa llena de negritas.
+  flota: { claveFaq: null,       borradorPublicado: true,  fuentesFlexible: true,  imagenesEnEtiqueta: true,  medidaFlexible: true, faqEnCuerpo: true },
 };
 
 export const esBorrador = (fm, { borradorPublicado = false } = {}) =>
@@ -51,12 +55,34 @@ export const esBorrador = (fm, { borradorPublicado = false } = {}) =>
 export const sinCodigo = (cuerpo) => cuerpo.replace(/```[\s\S]*?```/g, '');
 
 /** Cuántas preguntas declara el frontmatter, con la clave que use el sitio. */
+/**
+ * El bloque de la lista `faqs:` dentro del frontmatter, sin lo que venga
+ * después. Contar en todo el frontmatter daba de más: cualquier otra lista
+ * con un campo `question` sumaba como pregunta.
+ */
+function bloqueFaqs(fm) {
+  const m = fm.match(/^(\s*)faqs?\s*:[^\n]*\n([\s\S]*)$/m);
+  if (!m) return '';
+  const sangria = m[1].length;
+  const resto = [];
+  for (const linea of m[2].split('\n')) {
+    if (!linea.trim()) { resto.push(linea); continue; }
+    const indent = linea.length - linea.trimStart().length;
+    // Otra clave del frontmatter al mismo nivel (o menor) cierra la lista.
+    if (indent <= sangria && /^[\s]*[\w$-]+\s*:/.test(linea) && !/^\s*-/.test(linea)) break;
+    resto.push(linea);
+  }
+  return resto.join('\n');
+}
+
 export function contarFaqs(fm, claves = CLAVES_FAQ) {
+  const bloque = bloqueFaqs(fm);
+  if (!bloque) return 0;
   let n = 0;
   // La sangría del guion NO es obligatoria en YAML: `faqs:` seguido de
   // `- question:` en la columna cero es válido y se usa en la flota. Exigir
   // espacio delante contaba cero preguntas en artículos que traían ocho.
-  for (const k of claves) n += (fm.match(new RegExp(`^\\s*-\\s*${k}:`, 'gm')) || []).length;
+  for (const k of claves) n += (bloque.match(new RegExp(`^\\s*-\\s*${k}:`, 'gm')) || []).length;
   return n;
 }
 
@@ -76,13 +102,21 @@ export function claveFaqDominante(frontmatters) {
  */
 export function analizarArticulo(raw, opciones = {}) {
   const { claveFaq = null, clavesFrontmatter = ['title:', 'description:', 'heroImage:', 'pubDate:'],
-          borradorPublicado = false, fuentesFlexible = false, imagenesEnEtiqueta = false } = { ...PERFILES.gate, ...opciones };
+          borradorPublicado = false, fuentesFlexible = false, imagenesEnEtiqueta = false,
+          faqEnCuerpo = false } = { ...PERFILES.gate, ...opciones };
   const partes = partir(raw);
   if (!partes) return { problemas: ['sin frontmatter'], negritas: 0, h2: 0 };
   const { fm, cuerpo } = partes;
   if (esBorrador(fm, { borradorPublicado })) return { borrador: true };
 
-  const prosa = sinCodigo(cuerpo);
+  // La sección «## Preguntas frecuentes» del cuerpo no es prosa del artículo:
+  // es el módulo de preguntas escrito en Markdown. Se mide aparte.
+  const SECCION_FAQ = /^## Preguntas frecuentes[^\n]*\n([\s\S]*?)(?=^## |(?![\s\S]))/m;
+  const bloqueFaq = faqEnCuerpo ? (cuerpo.match(SECCION_FAQ)?.[1] ?? '') : '';
+  const faqsDelCuerpo = bloqueFaq
+    ? [...bloqueFaq.matchAll(/^\*\*(¿[^\n]+?)\*\*/gm)].length
+    : 0;
+  const prosa = sinCodigo(faqEnCuerpo ? cuerpo.replace(SECCION_FAQ, '') : cuerpo);
   const problemas = [];
 
   const negritas = (prosa.match(/\*\*[^*\n]+\*\*/g) || []).length;
@@ -103,7 +137,7 @@ export function analizarArticulo(raw, opciones = {}) {
     : /^## Fuentes/m.test(prosa);
   if (!tieneFuentes) problemas.push('sin sección de fuentes');
 
-  const faqs = contarFaqs(fm, claveFaq ? [claveFaq] : CLAVES_FAQ);
+  const faqs = contarFaqs(fm, claveFaq ? [claveFaq] : CLAVES_FAQ) + faqsDelCuerpo;
   if (faqs < LIMITES.MIN_FAQS) problemas.push(`${faqs} preguntas en faqs (mínimo ${LIMITES.MIN_FAQS})`);
 
   // Imágenes del cuerpo: toda captura necesita alt descriptivo, también en MDX.
@@ -123,7 +157,10 @@ export function analizarArticulo(raw, opciones = {}) {
   // DÓNDE se marca: una negrita mal puesta estorba más que la falta de negritas.
   const desplazamiento = fm.split('\n').length + 2;
   let enCodigo = false;
-  cuerpo.split('\n').forEach((l, i) => {
+  // `prosa` ya excluye la sección «## Preguntas frecuentes» cuando el sitio
+  // publica ahí sus preguntas: marcarlas como «párrafo que abre en negrita»
+  // señalaba 328 defectos inexistentes en un solo sitio.
+  prosa.split('\n').forEach((l, i) => {
     if (l.trim().startsWith('```')) { enCodigo = !enCodigo; return; }
     if (enCodigo) return;
     const marcas = [...l.matchAll(/\*\*([^*\n]+)\*\*/g)];
