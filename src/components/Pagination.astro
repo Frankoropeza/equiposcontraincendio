@@ -38,7 +38,7 @@ pages.forEach((n, i) => {
 {total > 1 && (
   <nav class="pg" aria-label="Paginación del blog">
     {current > 1 ? (
-      <a class="pg__step" href={urlFor(current - 1)} rel="prev">← Anterior</a>
+      <a class="pg__step" href={urlFor(current - 1)} rel="prev">← Página {current - 1}</a>
     ) : (
       <span class="pg__step is-off" aria-hidden="true">← Anterior</span>
     )}
@@ -60,7 +60,7 @@ pages.forEach((n, i) => {
     </ol>
 
     {current < total ? (
-      <a class="pg__step" href={urlFor(current + 1)} rel="next">Siguiente →</a>
+      <a class="pg__step" href={urlFor(current + 1)} rel="next">Página {current + 1} →</a>
     ) : (
       <span class="pg__step is-off" aria-hidden="true">Siguiente →</span>
     )}
