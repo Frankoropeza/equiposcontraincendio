@@ -167,7 +167,7 @@ El **extintor de agua a presión** se evalúa para sólidos combustibles como ma
 
 ## Una página para distinguir tres familias
 
-Aunque compartan una base acuosa, agua a presión, agua nebulizada y espuma son productos diferentes. El [manual de extintores portátiles de Amerex](https://amerex-fire.com/upl/downloads/manuals/english/hand-portable-extinguishers-5a40ce44.pdf) separa instrucciones y condiciones de sus equipos de agua y niebla. Esa distinción debe conservarse en la compra y en el servicio.
+Aunque compartan una base acuosa, agua a presión, agua nebulizada y espuma son productos diferentes. El [manual de extintores portátiles de Amerex](https://mcwane-documents-amerex.s3.us-east-2.amazonaws.com/legacy-upl-amerex-library-00914-hand-portable-extinguisher-owner-s-manual-english/en/69cfff72b53b169193f78f9d7006523b/00914-hand-portable-extinguisher-owner-s-manual-english.pdf) separa instrucciones y condiciones de sus equipos de agua y niebla. Esa distinción debe conservarse en la compra y en el servicio.
 
 | Familia | Dato que conviene resolver primero |
 |---|---|

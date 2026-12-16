@@ -138,7 +138,7 @@ Una camioneta de herramientas, un autobús y un montacargas pueden compartir esp
 
 ## El soporte debe corresponder al equipo
 
-El [manual de portátiles de Amerex](https://amerex-fire.com/upl/downloads/manuals/english/hand-portable-extinguishers-5a40ce44.pdf) distingue instrucciones de montaje y el uso de soportes vehiculares aprobados para sus equipos. Esa indicación ilustra por qué un gancho de pared o una abrazadera improvisada no deben considerarse equivalentes.
+El [manual de portátiles de Amerex](https://mcwane-documents-amerex.s3.us-east-2.amazonaws.com/legacy-upl-amerex-library-00914-hand-portable-extinguisher-owner-s-manual-english/en/69cfff72b53b169193f78f9d7006523b/00914-hand-portable-extinguisher-owner-s-manual-english.pdf) distingue instrucciones de montaje y el uso de soportes vehiculares aprobados para sus equipos. Esa indicación ilustra por qué un gancho de pared o una abrazadera improvisada no deben considerarse equivalentes.
 
 Solicita un [soporte compatible](/productos/soportes-accesorios-extintor/) con diámetro, peso y modelo de extintor. Confirma qué incluye la propuesta y quién realizará la fijación. El punto de instalación debe evitar interferencias con pedales, bolsas de aire, cinturones, ajustes de asiento y accesos de emergencia.
 
