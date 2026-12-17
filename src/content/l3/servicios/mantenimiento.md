@@ -206,7 +206,7 @@ guia:
     - nivel: Manguera o boquilla dañada
       ejemplos: La descarga sale desviada, débil o bloqueada
       minimo: Cambio por refacción certificada
-      complementos: "Adaptar piezas de otro modelo: la NOM-154 lo prohíbe"
+      complementos: "Adaptar piezas: la NOM-154 prohíbe hacer adaptaciones a las partes del extintor"
     - nivel: Etiqueta sin datos del taller
       ejemplos: No hay evidencia de quién dio el último servicio
       minimo: Servicio completo con etiqueta y orden de servicio

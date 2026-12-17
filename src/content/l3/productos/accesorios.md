@@ -185,7 +185,7 @@ tablaPrincipal:
     - - Manguera y boquilla
       - Dirigen la descarga
       - "No: la cambia el taller"
-      - Pieza certificada; la NOM-154 prohíbe adaptar la de otro modelo
+      - Pieza certificada; la NOM-154 prohíbe hacer adaptaciones a las partes
     - - Seguro y marchamo
       - Indican que el extintor no se ha usado
       - "No: los pone el taller"
@@ -394,14 +394,14 @@ modulos:
     eyebrow: Mangueras y boquillas · Pieza certificada
     title: Mangueras y boquillas
     titleAccent: de extintor
-    description: "Una manguera agrietada o una boquilla tapada hace que la descarga salga desviada, débil o no salga. Se cambian por una pieza certificada del mismo modelo: la NOM-154 prohíbe adaptar piezas de otro extintor. En un clase K, además, la boquilla acumula grasa y se revisa en cada servicio."
+    description: "Una manguera agrietada o una boquilla tapada hace que la descarga salga desviada, débil o no salga. Se cambian por una pieza certificada, de preferencia original: la NOM-154 prohíbe hacer adaptaciones a las partes del extintor. En un clase K, además, la boquilla acumula grasa y se revisa en cada servicio."
     features:
       - label: Cuándo cambiarla
         desc: Grietas, dobleces permanentes o boquilla tapada.
       - label: Pieza certificada
         desc: Del mismo modelo del extintor.
       - label: Nada adaptado
-        desc: La NOM-154 prohíbe usar piezas de otro modelo.
+        desc: La NOM-154 prohíbe hacer adaptaciones a las partes del extintor.
       - label: Clase K
         desc: Boquilla revisada por la grasa que acumula.
     ctaLabel: Cotizar servicio
@@ -550,7 +550,7 @@ empresa:
     body:
       - "Selección del accesorio por diámetro, peso cargado, geometría del cilindro, ambiente y tipo de anclaje: soportes de pared, abrazaderas, soportes vehiculares y gabinetes de sobreponer o empotrables."
       - Instalación con la parte más alta del extintor a no más de 1.50 m del piso (NOM-002-STPS-2010, 7.17 f) y con su señal de ubicación.
-      - Si alguna pieza del extintor está dañada, su cambio dentro del mantenimiento conforme a la NOM-154-SCFI-2005, con refacción del mismo modelo, etiqueta nueva y orden de servicio.
+      - Si alguna pieza del extintor está dañada, su cambio dentro del mantenimiento conforme a la NOM-154-SCFI-2005, con refacción certificada y de preferencia original, etiqueta nueva y orden de servicio.
   como:
     title: Cómo lo hacemos
     pillars:
@@ -601,7 +601,7 @@ faq:
     - question: ¿Puedo comprar la etiqueta o el collarín por separado?
       answer: "No. La etiqueta y el collarín son la evidencia de que un taller dio el servicio: llevan sus datos, el mes y año del servicio, la contraseña oficial y el número de dictamen. Una etiqueta pegada sin el servicio que la respalde no es evidencia; es el fraude más común del mercado."
     - question: ¿Puedo cambiar yo la manguera o el manómetro?
-      answer: "No conviene: son piezas del equipo a presión y se cambian con el extintor despresurizado, dentro del mantenimiento. Además, la refacción tiene que ser certificada y del mismo modelo; la NOM-154-SCFI-2005 prohíbe adaptar piezas de otro extintor."
+      answer: "No conviene: son piezas del equipo a presión y se cambian con el extintor despresurizado, dentro del mantenimiento. Además, la refacción tiene que ser certificada y, de preferencia, original; la NOM-154-SCFI-2005 prohíbe hacer adaptaciones a las partes del extintor."
     - question: ¿Qué soporte necesita mi extintor?
       answer: Depende del cilindro y del lugar. Compártenos la capacidad, la marca o las medidas del extintor y si va en muro, vehículo, maquinaria o gabinete. Con eso sabemos el diámetro, el peso cargado y el anclaje, y te decimos qué soporte le queda.
     - question: ¿Soporte o gabinete?
@@ -643,7 +643,7 @@ FUENTES (verificadas en el sitio):
     gabinete de sobreponer y empotrable; elección por diámetro, peso cargado,
     geometría, ambiente y anclaje; liberación manual sin herramientas).
   · src/data/mantenimiento.ts (tablas verificadas): refacción certificada y
-    «adaptar piezas de otro modelo: la NOM-154 lo prohíbe»; contenido de la
+    «la NOM-154 prohíbe adaptaciones a las partes»; contenido de la
     etiqueta y del collarín (solo PQS de presión contenida con manómetro);
     seguro y marchamo íntegros; recarga tras cualquier uso; mantenimiento
     anual (NOM-002-STPS-2010, 7.18); prueba hidrostática a 5 años (NOM-154, 5.6).
