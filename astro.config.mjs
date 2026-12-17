@@ -230,6 +230,9 @@ function rehypeExternalLinks() {
 // Si el proyecto NO tiene blog .mdx, puedes quitar mdx() y la dep del package.json.
 // ─────────────────────────────────────────────────────────────────────────────
 export default defineConfig({
+  // Astro 7 cambió el default a 'jsx' (quita espacios entre texto y elementos en
+  // línea, como React). true conserva el comportamiento de Astro 6.
+  compressHTML: true,
   site: 'https://equiposcontraincendio.com', // URL canónica con protocolo, sin slash final.
   output: 'static',
   // MEDIDO en vivo 2026-08-12: Cloudflare Pages sirve /ruta → 308 → /ruta/ (200).
