@@ -78,7 +78,35 @@
       "porque": "No son canales de contacto: calculan en el navegador."
     }
   ],
-  "bloques_html": [],
-  "limitaciones": [],
+  "bloques_html": [
+    {
+      "regex": "<form\\b[^>]*id=\"fwc-form\"[\\s\\S]*?</form>",
+      "reemplazo": "neutral",
+      "nota": "Formulario de la tarjeta FAQ (218 páginas): en pausa el gate quita data-wa-base y el botón «Enviar por WhatsApp» queda sin destino. Se sustituye por el mensaje neutral. Portado de Origenlab 7d0eb7c (2026-12-18)."
+    },
+    {
+      "regex": "<script type=\"module\" src=\"/_astro/FAQWithContact[^\"]*\"></script>",
+      "reemplazo": "",
+      "nota": "Módulo del formulario anterior: sin el <form> lanzaría un TypeError en consola. En Origenlab era un script inline (const waNumber); aquí es un módulo externo."
+    },
+    {
+      "regex": "<p class=\"fwc__card-sub[^>]*>\\s*Escríbenos por WhatsApp[^<]*</p>",
+      "reemplazo": "",
+      "nota": "Subtítulo que promete WhatsApp sobre una tarjeta que en pausa ya no lo ofrece."
+    },
+    {
+      "regex": "<div class=\"fwc__card-ft[^>]*>[\\s\\S]*?</div>",
+      "reemplazo": "",
+      "nota": "Pie de la tarjeta: en pausa queda solo el icono de teléfono sin número."
+    },
+    {
+      "regex": "<p class=\"[^\"]*astro-[^\"]*\">\\s*Escríbenos por WhatsApp o llámanos[^<]*</p>",
+      "reemplazo": "neutral",
+      "nota": "Línea del CTA del footer: ofrece WhatsApp y teléfono cuando en pausa no hay ninguno y los botones del CTA ya se retiraron."
+    }
+  ],
+  "limitaciones": [
+    "Prosa editorial del tipo «Cotiza por WhatsApp…» dentro de párrafos de contenido: Es contenido, no un canal: retirarla sería borrar contenido (mismo criterio que Origenlab 7d0eb7c)."
+  ],
   "nota_origen": "Portado desde Origenlab/equiposcontraincendio (91cee6d) el 2026-12-18; teléfono actualizado a la línea definitiva del 2026-12-03."
 }
