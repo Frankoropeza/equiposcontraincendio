@@ -1,0 +1,84 @@
+{
+  "dominio": "equiposcontraincendio.com",
+  "cliente": "CONINC",
+  "repo": "Frankoropeza/equiposcontraincendio",
+  "url": "https://equiposcontraincendio.com",
+  "rama": "main",
+  "hosting": "Cloudflare Pages (deploy-local.sh o GitHub Actions, push a main)",
+  "stack": "Astro 6 · SSG (trailingSlash: always)",
+  "fuente_unica": "src/config/site.ts → CONTACT",
+  "respaldado": "2026-12-18",
+  "responsable": "Frank (OrigenLab)",
+  "mensaje_neutral": "El canal de contacto comercial no está disponible por el momento.",
+  "paginas_neutral": [
+    "/contacto"
+  ],
+  "canales": [
+    {
+      "id": "tel-ventas",
+      "tipo": "telefono",
+      "proposito": "Línea comercial única (teléfono y WhatsApp)",
+      "valor": "55 8792 7267",
+      "valor_publicado": "55 8792 7267",
+      "variantes": [
+        "55 8792 7267",
+        "+525587927267",
+        "525587927267",
+        "5587927267"
+      ],
+      "ubicaciones": [
+        "header",
+        "topbar",
+        "footer",
+        "botón flotante de WhatsApp",
+        "página de contacto",
+        "JSON-LD (telephone)"
+      ]
+    },
+    {
+      "id": "wa-ventas",
+      "tipo": "whatsapp",
+      "proposito": "WhatsApp comercial",
+      "valor": "525587927267",
+      "valor_publicado": "525587927267",
+      "variantes": [
+        "wa.me/525587927267",
+        "525587927267"
+      ],
+      "ubicaciones": [
+        "botón flotante",
+        "CTA de servicio",
+        "FAQWithContact.astro"
+      ]
+    },
+    {
+      "id": "mail-ventas",
+      "tipo": "correo",
+      "proposito": "Correo comercial",
+      "valor": "equipocontraincendios737@gmail.com",
+      "valor_publicado": "equipocontraincendios737@gmail.com",
+      "variantes": [
+        "equipocontraincendios737@gmail.com"
+      ],
+      "ubicaciones": [
+        "src/config/site.ts CONTACT.email",
+        "JSON-LD",
+        "página de contacto"
+      ]
+    }
+  ],
+  "formularios": [],
+  "excepciones": [
+    {
+      "que": "Número de emergencia 911 y avisos de seguridad",
+      "porque": "Canal de emergencia: nunca se retira."
+    },
+    {
+      "que": "Herramientas interactivas (/herramientas/*) sin envío de datos",
+      "porque": "No son canales de contacto: calculan en el navegador."
+    }
+  ],
+  "bloques_html": [],
+  "limitaciones": [],
+  "nota_origen": "Portado desde Origenlab/equiposcontraincendio (91cee6d) el 2026-12-18; teléfono actualizado a la línea definitiva del 2026-12-03."
+}
