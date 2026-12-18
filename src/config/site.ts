@@ -826,6 +826,34 @@ export const SERVICE_ANCHOR: Record<string, string> = {
   'gestion-documental':    'Gestión documental',
 };
 
+// ── SELLOS — icono de la serie dibujada sobre cada tarjeta ──────────────────
+// Decisión de Frank 2026-12-18: las tarjetas conservan su foto y llevan, como
+// sello, el icono plano de la serie (rojo #D32F2F + gris carbón) entre la foto
+// y el título. Fuente: src/assets/graficos/*.png (512 px, manifiesto
+// datos/assets.full.md) → public/images/iconos/*.webp a 112 px (2× del hueco
+// visible). Si se regenera un icono, se vuelve a convertir con sharp.
+export const CATEGORY_SELLO: Record<string, string> = {
+  'extintores':                   '/images/iconos/cat-extintores-portatiles.webp',
+  'deteccion-alarmas':            '/images/iconos/cat-deteccion-alarmas.webp',
+  'hidrantes-mangueras':          '/images/iconos/cat-hidrantes-mangueras.webp',
+  'senalizacion':                 '/images/iconos/cat-senalizacion.webp',
+  'sistemas-supresion':           '/images/iconos/cat-sistemas.webp',
+  'proteccion-primeros-auxilios': '/images/iconos/cat-primeros-auxilios.webp',
+  'equipo-proteccion-personal':   '/images/iconos/cat-proteccion-personal.webp',
+  'accesorios-refacciones':       '/images/iconos/cat-accesorios.webp',
+};
+export const SERVICE_SELLO: Record<string, string> = {
+  'instalacion':           '/images/iconos/svc-instalacion.webp',
+  'mantenimiento':         '/images/iconos/svc-recarga.webp',
+  'prueba-hidrostatica':   '/images/iconos/svc-hidrostatica.webp',
+  'inspeccion':            '/images/iconos/svc-dictamen.webp',
+  'diagnostico-de-riesgo': '/images/iconos/svc-diagnostico.webp',
+  'capacitacion-dc3':      '/images/iconos/svc-capacitacion.webp',
+  'gestion-documental':    '/images/iconos/svc-documentacion.webp',
+};
+/** Sello de la tarjeta de cierre «¿No sabes qué servicio necesitas?». */
+export const SELLO_ASESORIA = '/images/iconos/svc-asesoria.webp';
+
 // ── BRANCHES — sucursales (opcional). Vacío → el Footer omite el bloque. ──────
 export const BRANCHES: { label: string; address: string; mapsUrl?: string }[] = [];
 

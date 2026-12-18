@@ -29,7 +29,7 @@ import {
 } from '@data/servicios'
 import ServiceCard from '@components/ServiceCard.astro'
 import { getCollection } from 'astro:content'
-import { SERVICES, SERVICE_ANCHOR, CONTACT, sectionMenuItems } from '@config/site'
+import { SERVICES, SERVICE_ANCHOR, SERVICE_SELLO, SELLO_ASESORIA, CONTACT, sectionMenuItems } from '@config/site'
 
 // Menú de secciones: subtítulos desde SECTION_MENU_SUB (site.ts), no un mapa
 // local — así todas las páginas describen las secciones igual.
@@ -101,6 +101,7 @@ const SERVICE_META = Object.fromEntries(
             blurb={s.desc}
             badge={SERVICE_META[s.id]?.badge ?? 'Servicio'}
             ctaLabel={SERVICE_ANCHOR[s.id] ?? s.label}
+            sello={SERVICE_SELLO[s.id]}
             index={i}
           />
         ))}
@@ -114,6 +115,7 @@ const SERVICE_META = Object.fromEntries(
           imageAlt="Técnico inspeccionando un gabinete de manguera contra incendio"
           badge="Asesoría sin costo"
           ctaLabel="Clasificador de riesgo de incendio"
+          sello={SELLO_ASESORIA}
         />
       </div>
   </Section>

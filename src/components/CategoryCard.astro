@@ -44,6 +44,9 @@
 //   priority       → marca el recurso LCP y añade `fetchpriority="high"`.
 //   loading        → permite forzar `eager` o `lazy` según la posición real.
 //   disabled       → tarjeta sin enlace (módulo "próximo").
+//   sello          → icono de la serie (public/images/iconos/*.webp) que se
+//                    monta a caballo entre la foto y el cuerpo. Decorativo.
+//                    Solo se pinta si hay imagen; ver .card-sello en Card.astro.
 //
 // ESTILO: tokens de src/styles/tokens.css. A11y: filas de 44 px, foco visible.
 // ============================================================================
@@ -65,6 +68,7 @@ interface Props {
   loading?: 'eager' | 'lazy';
   disabled?: boolean;
   external?: boolean;
+  sello?: string;
 }
 const {
   label,
@@ -79,6 +83,7 @@ const {
   loading,
   disabled = false,
   external = false,
+  sello,
 } = Astro.props;
 const imageLoading = loading ?? (priority ? 'eager' : 'lazy');
 const imageFetchPriority = imageLoading === 'eager' ? 'high' : undefined;
@@ -109,6 +114,11 @@ const RowTag = disabled ? "span" : "a";
   )}
 
   <div class="ccard__body">
+    {image && sello && (
+      <span class="card-sello" aria-hidden="true">
+        <img src={sello} alt="" width="112" height="112" loading="lazy" decoding="async" />
+      </span>
+    )}
     {badge && !image && (
       <span class:list={["ccard__badge", "ccard__badge--inline", { "ccard__badge--soon": disabled }]}>{badge}</span>
     )}
