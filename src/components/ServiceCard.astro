@@ -41,8 +41,10 @@ interface Props {
   /** true → CTA estilo WhatsApp (verde) + target _blank. */
   whatsapp?: boolean
   specs?: { label: string; value: string }[]
+  /** Icono de la serie (public/images/iconos/*.webp) entre foto y cuerpo. Decorativo; solo con `image`. */
+  sello?: string
 }
-const { title, description, href, icon, image, imageAlt, badge, ctaLabel = title, whatsapp = false, specs = [] } = Astro.props
+const { title, description, href, icon, image, imageAlt, badge, ctaLabel = title, whatsapp = false, specs = [], sello } = Astro.props
 const external = whatsapp || href.startsWith('http')
 ---
 
@@ -60,6 +62,11 @@ const external = whatsapp || href.startsWith('http')
   ) : null}
 
   <div class="scard__body">
+    {image && sello && (
+      <span class="card-sello" aria-hidden="true">
+        <img src={sello} alt="" width="112" height="112" loading="lazy" decoding="async" />
+      </span>
+    )}
     {badge && !image && <span class="scard__badge scard__badge--inline">{badge}</span>}
     <h3 class="scard__title"><a href={href} target={external ? '_blank' : undefined} rel={external ? 'noopener noreferrer' : undefined}>{title}</a></h3>
     <p class="scard__desc">{description}</p>

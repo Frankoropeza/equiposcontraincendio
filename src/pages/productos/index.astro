@@ -46,7 +46,7 @@ import {
   productosFaqHead,
 } from '@data/productos';
 import { getCollection } from 'astro:content';
-import { SHOWCASE, CONTACT, sectionMenuItems } from '@config/site';
+import { SHOWCASE, CATEGORY_SELLO, CONTACT, sectionMenuItems } from '@config/site';
 
 const productos = (await getCollection('productos', ({ data }) => !data.draft)).sort((a, b) => {
   const aOrder = productosOrden.indexOf(a.id);
@@ -159,6 +159,7 @@ const schemaData = {
             blurb={c.blurb}
             subcategories={c.subcategories}
             ctaLabel={c.ctaLabel}
+            sello={CATEGORY_SELLO[c.slug]}
             index={i}
           />
         ))}

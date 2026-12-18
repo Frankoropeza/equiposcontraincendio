@@ -19,7 +19,7 @@ import CompanyAbout from "@components/CompanyAbout.astro";
 import Testimonios from "@components/Testimonios.astro";
 import RelatedLinks from "@components/RelatedLinks.astro";
 import FAQWithContact from "@components/FAQWithContact.astro";
-import { MODULOS_HOME, DESCRIPCION_HOME, SECTION_MENU, SECTION_MENU_SUB, SHOWCASE, SERVICE_ANCHOR, CONTACT } from "@config/site";
+import { MODULOS_HOME, DESCRIPCION_HOME, SECTION_MENU, SECTION_MENU_SUB, SHOWCASE, SERVICE_ANCHOR, CATEGORY_SELLO, SERVICE_SELLO, SELLO_ASESORIA, CONTACT } from "@config/site";
 import { testimonios } from "@data/testimonios";
 import {
   homeCompany,
@@ -58,6 +58,7 @@ const servicios = (await getCollection("servicios", ({ data }) => !data.draft))
     imageAlt: s.data.title,
     badge: s.data.badge,
     anchor: SERVICE_ANCHOR[s.id] ?? s.data.title,
+    sello: SERVICE_SELLO[s.id],
   }));
 
 ---
@@ -106,6 +107,7 @@ const servicios = (await getCollection("servicios", ({ data }) => !data.draft))
             blurb={c.blurb}
             subcategories={c.subcategories}
             ctaLabel={c.ctaLabel}
+            sello={CATEGORY_SELLO[c.slug]}
             index={99}
             priority={i === 0}
           />
@@ -183,6 +185,7 @@ const servicios = (await getCollection("servicios", ({ data }) => !data.draft))
             imageAlt={s.imageAlt}
             badge={s.badge}
             ctaLabel={s.anchor}
+            sello={s.sello}
           />
         ))}
         {/* Tarjeta de cierre: la colección tiene 7 servicios y el grid es de 4
@@ -197,6 +200,7 @@ const servicios = (await getCollection("servicios", ({ data }) => !data.draft))
           imageAlt="Técnico revisando el tablero de alarma y el gabinete de un inmueble"
           badge="Asesoría sin costo"
           ctaLabel="Clasificador de riesgo de incendio"
+          sello={SELLO_ASESORIA}
         />
       </div>
     </div>

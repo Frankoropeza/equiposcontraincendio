@@ -101,6 +101,32 @@ const Tag = as;
     padding: var(--sp-5);
   }
 
+  /* SELLO (2026-12-18): icono de la serie a caballo entre la foto y el cuerpo.
+     Es el primer hijo del cuerpo; el margen negativo lo sube la mitad de su
+     alto sobre la foto. Todas las tarjetas de un grid lo llevan o ninguna, así
+     que los +sello/2 px de alto se suman igual en toda la fila. */
+  .card-sello {
+    --sello: 64px;
+    --sello-pad: var(--sp-5);
+    position: relative;
+    z-index: 1;
+    display: grid;
+    flex: none;
+    place-items: center;
+    width: var(--sello);
+    height: var(--sello);
+    margin: calc(-1 * (var(--sello-pad) + var(--sello) / 2)) 0 var(--sp-3);
+    border: 1px solid var(--c-border);
+    border-radius: 50%;
+    background: var(--c-white);
+  }
+
+  .card-sello img {
+    width: 72%;
+    height: 72%;
+    object-fit: contain;
+  }
+
   :is(.ccard__title, .scard__title, .pcard__title) {
     margin: 0 0 var(--sp-3);
     height: calc(var(--text-lg) * var(--leading-snug) * 2);
@@ -151,6 +177,10 @@ const Tag = as;
   @media (min-width: 1280px) and (max-width: 1439.98px) {
     :is(.ccard__body, .scard__body, .pcard__body) {
       padding: var(--sp-4);
+    }
+
+    .card-sello {
+      --sello-pad: var(--sp-4);
     }
 
     :is(.ccard__cta, .scard__cta, .pcard__cta) {
